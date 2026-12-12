@@ -1,0 +1,15 @@
+Rarity: Rare
+Doom Loop
+Biostatic Ring
+--------
+Quality: +20% (augmented)
+--------
+Requirements:
+Level: 60
+--------
+Item Level: 82
+--------
+20% increased Cast Speed
++33 to Intelligence
++45% to Fire Resistance
++95 to maximum Life

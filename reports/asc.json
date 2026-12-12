@@ -1,0 +1,1024 @@
+{
+  "query": "Infernalist",
+  "patch": "1.0.0",
+  "matched_kind": "ascendancy",
+  "class_name": "Witch",
+  "primary": {
+    "name": "Infernalist",
+    "class_name": "Witch",
+    "class_id": 1,
+    "internal_id": "Witch1",
+    "replaces_ascendancy": null,
+    "replaced_by_ascendancy": null,
+    "notable_count": 11,
+    "small_passive_count": 11,
+    "choice_option_count": 3,
+    "notable_names": [
+      "Altered Flesh",
+      "Beidat's Gaze",
+      "Beidat's Hand",
+      "Beidat's Will",
+      "Demonic Possession",
+      "Infernal Covenant",
+      "Loyal Hellhound",
+      "Loyal Pack",
+      "Mastered Darkness",
+      "Pyromantic Pact",
+      "Vassal of K'Tash"
+    ],
+    "granted_skills": [
+      "Summon Infernal Hound",
+      "Demon Form",
+      "Demon Magus",
+      "Covenant of Beidat",
+      "Covenant of Ghorr",
+      "Covenant of K'Tash",
+      "Pyromantic Pact"
+    ],
+    "archetype_summary": "1.0.0 overhauled Demonflame/Hound/Covenant Witch: 3-choice Infernal Covenant (Beidat/Ghorr/K'Tash), Loyal Hellhound (non-Companion) + Loyal Pack (+2 Hounds), Vassal of K'Tash (Demon Magus), reworked Pyromantic Pact, 33% Beidat Life reservations, and 15% Phys-as-Fire Altered Flesh (Bringer/Grinning/Seething removed).",
+    "base_str": 7,
+    "base_dex": 7,
+    "base_int": 15,
+    "meta_archetypes": [
+      "Loyal Pack + Vassal of K'Tash / Covenant of K'Tash Minion Army",
+      "Covenant of Ghorr Withering Bloatflies DoT Caster",
+      "Pyromantic Pact High-Mana Fire / Demon Form Caster"
+    ],
+    "notables": [
+      {
+        "node_id": 18348,
+        "name": "Altered Flesh",
+        "stats": [
+          "15% of Physical Damage taken as Fire Damage",
+          "20% of Cold Damage taken as Fire Damage",
+          "20% of Lightning Damage taken as Fire Damage"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      },
+      {
+        "node_id": 36564,
+        "name": "Beidat's Gaze",
+        "stats": [
+          "+1 to Maximum Mana per 6 Maximum Life",
+          "Reserves 33% of Life"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [
+          "Altered Flesh"
+        ],
+        "min_points": 4,
+        "flavour_text": []
+      },
+      {
+        "node_id": 24039,
+        "name": "Beidat's Hand",
+        "stats": [
+          "+1 to Maximum Energy Shield per 8 Maximum Life",
+          "Reserves 33% of Life"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [
+          "Altered Flesh"
+        ],
+        "min_points": 4,
+        "flavour_text": []
+      },
+      {
+        "node_id": 46644,
+        "name": "Beidat's Will",
+        "stats": [
+          "+1 to Maximum Spirit per 25 Maximum Life",
+          "Reserves 33% of Life"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [
+          "Altered Flesh"
+        ],
+        "min_points": 4,
+        "flavour_text": []
+      },
+      {
+        "node_id": 25239,
+        "name": "Demonic Possession",
+        "stats": [
+          "Maximum Demonflame@10",
+          "Grants Skill: Demon Form"
+        ],
+        "granted_skills": [
+          "Demon Form"
+        ],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      },
+      {
+        "node_id": 18158,
+        "name": "Infernal Covenant",
+        "stats": [
+          "Choose one: Surrender to Beidat, Surrender to Ghorr, Surrender to K'Tash"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": true,
+        "is_free_entry": false,
+        "choice_options": [
+          {
+            "node_id": 60556,
+            "name": "Surrender to Beidat",
+            "stats": [
+              "Grants Skill: Covenant of Beidat"
+            ],
+            "granted_skills": [
+              "Covenant of Beidat"
+            ]
+          },
+          {
+            "node_id": 14424,
+            "name": "Surrender to Ghorr",
+            "stats": [
+              "Grants Skill: Covenant of Ghorr"
+            ],
+            "granted_skills": [
+              "Covenant of Ghorr"
+            ]
+          },
+          {
+            "node_id": 10155,
+            "name": "Surrender to K'Tash",
+            "stats": [
+              "Grants Skill: Covenant of K'Tash"
+            ],
+            "granted_skills": [
+              "Covenant of K'Tash"
+            ]
+          }
+        ],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      },
+      {
+        "node_id": 17754,
+        "name": "Loyal Hellhound",
+        "stats": [
+          "Grants Skill: Summon Infernal Hound"
+        ],
+        "granted_skills": [
+          "Summon Infernal Hound"
+        ],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      },
+      {
+        "node_id": 10694,
+        "name": "Loyal Pack",
+        "stats": [
+          "Summon 2 additional Infernal Hounds"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [
+          "Loyal Hellhound"
+        ],
+        "min_points": 4,
+        "flavour_text": []
+      },
+      {
+        "node_id": 61267,
+        "name": "Mastered Darkness",
+        "stats": [
+          "Demonflame has no maximum"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [
+          "Demonic Possession"
+        ],
+        "min_points": 4,
+        "flavour_text": []
+      },
+      {
+        "node_id": 34419,
+        "name": "Pyromantic Pact",
+        "stats": [
+          "Gain 5% of Damage as Extra Fire Damage",
+          "Grants Skill: Pyromantic Pact"
+        ],
+        "granted_skills": [
+          "Pyromantic Pact"
+        ],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      },
+      {
+        "node_id": 13174,
+        "name": "Vassal of K'Tash",
+        "stats": [
+          "Grants Skill: Demon Magus"
+        ],
+        "granted_skills": [
+          "Demon Magus"
+        ],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      }
+    ],
+    "small_passives": [
+      {
+        "node_id": 63484,
+        "name": "Cooldown Recovery Rate",
+        "stats": [
+          "6% increased Cooldown Recovery Rate"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 7793,
+        "name": "Life",
+        "stats": [
+          "3% increased maximum Life"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 8854,
+        "name": "Life",
+        "stats": [
+          "3% increased maximum Life"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 19482,
+        "name": "Life",
+        "stats": [
+          "3% increased maximum Life"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 46016,
+        "name": "Life",
+        "stats": [
+          "3% increased maximum Life"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 24135,
+        "name": "Mana",
+        "stats": [
+          "3% increased maximum Mana"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 23880,
+        "name": "Minion Damage",
+        "stats": [
+          "Minions deal 15% increased Damage"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 39470,
+        "name": "Minion Life",
+        "stats": [
+          "Minions have 12% increased maximum Life"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 770,
+        "name": "Minion Revive Speed",
+        "stats": [
+          "Minions Revive 10% faster"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 63894,
+        "name": "Spell Damage",
+        "stats": [
+          "12% increased Spell Damage"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 64379,
+        "name": "Spell Damage",
+        "stats": [
+          "12% increased Spell Damage"
+        ],
+        "exclusive_entry_for": null
+      }
+    ],
+    "granted_skill_details": [
+      {
+        "name": "Summon Infernal Hound",
+        "skill_id": "SummonInfernalHoundPlayer",
+        "source": "other.lua",
+        "description": "Activate to summon a Reviving Infernal Hound which Ignites enemies near it.",
+        "base_effectiveness": null,
+        "base_multiplier_l20": null,
+        "cooldown": null,
+        "constant_stats": [
+          "display_minion_monster_type=8",
+          "infernal_familiar_minion_burns_for_%_max_life=20",
+          "infernal_familiar_minion_burn_radius=25"
+        ]
+      },
+      {
+        "name": "Demon Form",
+        "skill_id": "DemonFormPlayer",
+        "source": "other.lua",
+        "description": "Shapeshift into a demon, vastly boosting the power of your Spells. You gain Demonflame every second you remain in demon form, causing your Life to be lost at an ever-increasing rate. Maximum 10 Demonflame. Revert to human form if you reach 1 Life, use a Skill that isn't a Spell, or reactivate this Skill.",
+        "base_effectiveness": null,
+        "base_multiplier_l20": null,
+        "cooldown": 15.0,
+        "constant_stats": [
+          "demon_form_spell_damage_+%_final_per_stack=3"
+        ]
+      },
+      {
+        "name": "Demon Magus",
+        "skill_id": "ggg_tree:demon_magus",
+        "source": "ggg_tree",
+        "description": "Summon a Reviving Demon Magus which casts socketed Spells.",
+        "base_effectiveness": null,
+        "base_multiplier_l20": null,
+        "cooldown": null,
+        "constant_stats": [
+          "Tags: Minion, Companion, Persistent, Meta",
+          "Cost of Spells cast by Minion are paid by you",
+          "Spells cast by Minion cost 50% less",
+          "Minion deals 15% more Damage per different socketed Skill"
+        ]
+      },
+      {
+        "name": "Covenant of Beidat",
+        "skill_id": "ggg_tree:covenant_of_beidat",
+        "source": "ggg_tree",
+        "description": "Forms a Covenant of Beidat, draining your Mana while active and sacrificing all your Undead Minions on Cast to grant you Tribute of Beidat. You and Allies deal more Spell Damage and recover Mana on Kill while within the Covenant.",
+        "base_effectiveness": null,
+        "base_multiplier_l20": null,
+        "cooldown": 30.0,
+        "constant_stats": [
+          "Tags: Spell, AoE, Physical, Duration",
+          "Cost: 25% Mana, 5% Mana per second",
+          "Cooldown Time: 30.00s",
+          "Cast Time: 0.60s",
+          "Sacrifices your Undead Minions when Cast to grant Tribute of Beidat for 20.2 seconds",
+          "Covenant Buff grants 10% more Spell Damage",
+          "Covenant Buff grants Recover 1% of maximum Mana on Kill",
+          "Covenant radius is 4 metres",
+          "Covenant duration is 10 seconds",
+          "Limit 1 Covenant"
+        ]
+      },
+      {
+        "name": "Covenant of Ghorr",
+        "skill_id": "ggg_tree:covenant_of_ghorr",
+        "source": "ggg_tree",
+        "description": "Forms a Covenant of Ghorr that drains your Life while active to create a Swarm of Withering Bloatflies every few seconds. You and Allies deal more Damage over Time and recover Life on Kill while within the Covenant.",
+        "base_effectiveness": null,
+        "base_multiplier_l20": null,
+        "cooldown": 15.0,
+        "constant_stats": [
+          "Tags: Spell, Minion, AoE, Duration",
+          "Cost: 5% Life per second",
+          "Cooldown Time: 15.00s",
+          "Cast Time: 0.60s",
+          "Spawns a Swarm every 2 seconds",
+          "Modifiers to Cooldown Recovery Rate also apply to",
+          "Swarm spawn frequency",
+          "Swarm duration is 6 seconds",
+          "Covenant Buff grants 10% more Damage over Time",
+          "Covenant Buff grants Recover 1% of maximum Life on Kill",
+          "Covenant radius is 4 metres",
+          "Covenant duration is 10 seconds"
+        ]
+      },
+      {
+        "name": "Covenant of K'Tash",
+        "skill_id": "ggg_tree:covenant_of_k_tash",
+        "source": "ggg_tree",
+        "description": "Forms a Covenant of K'Tash that drains your Energy Shield and interrupts Energy Shield Recharge while it is active. You and Allies have more Minion Damage and recover Energy Shield on Kill while within the Covenant. All Allied Minions within the Covenant gain a Soul when any Ally within the Covenant Kills.",
+        "base_effectiveness": null,
+        "base_multiplier_l20": null,
+        "cooldown": 15.0,
+        "constant_stats": [
+          "Tags: Spell, AoE, Duration",
+          "Cost: 5% Energy Shield per second",
+          "Cooldown Time: 15.00s",
+          "Cast Time: 0.60s",
+          "Covenant Buff grants a Soul to all Minions within the Covenant on Kill",
+          "Covenant Buff grants 10% more Minion Damage",
+          "Covenant Buff grants Recover 1% of maximum Energy Shield on Kill",
+          "Covenant radius is 4 metres",
+          "Covenant duration is 10 seconds",
+          "Limit 1 Covenant"
+        ]
+      },
+      {
+        "name": "Pyromantic Pact",
+        "skill_id": "ggg_tree:pyromantic_pact",
+        "source": "ggg_tree",
+        "description": "Causes your Non-Channelling Spells to cost additional mana based on your maximum Mana and deal extra Fire damage based on your current Mana, both doubled while you have High Mana.",
+        "base_effectiveness": null,
+        "base_multiplier_l20": null,
+        "cooldown": null,
+        "constant_stats": [
+          "Tags: Buff, Persistent, Fire",
+          "Non-Channelling Spells Gain 4% of Damage as extra Fire damage for each 100 current Mana you have",
+          "Non-Channelling Spells cost an additional 8% of your maximum Mana",
+          "Effects are Doubled while you have High Mana"
+        ]
+      }
+    ],
+    "patch_diff": null
+  },
+  "ascendancies": [
+    {
+      "name": "Infernalist",
+      "class_name": "Witch",
+      "class_id": 1,
+      "internal_id": "Witch1",
+      "replaces_ascendancy": null,
+      "replaced_by_ascendancy": null,
+      "notable_count": 11,
+      "small_passive_count": 11,
+      "choice_option_count": 3,
+      "notable_names": [
+        "Altered Flesh",
+        "Beidat's Gaze",
+        "Beidat's Hand",
+        "Beidat's Will",
+        "Demonic Possession",
+        "Infernal Covenant",
+        "Loyal Hellhound",
+        "Loyal Pack",
+        "Mastered Darkness",
+        "Pyromantic Pact",
+        "Vassal of K'Tash"
+      ],
+      "granted_skills": [
+        "Summon Infernal Hound",
+        "Demon Form",
+        "Demon Magus",
+        "Covenant of Beidat",
+        "Covenant of Ghorr",
+        "Covenant of K'Tash",
+        "Pyromantic Pact"
+      ],
+      "archetype_summary": "1.0.0 overhauled Demonflame/Hound/Covenant Witch: 3-choice Infernal Covenant (Beidat/Ghorr/K'Tash), Loyal Hellhound (non-Companion) + Loyal Pack (+2 Hounds), Vassal of K'Tash (Demon Magus), reworked Pyromantic Pact, 33% Beidat Life reservations, and 15% Phys-as-Fire Altered Flesh (Bringer/Grinning/Seething removed).",
+      "base_str": 7,
+      "base_dex": 7,
+      "base_int": 15,
+      "meta_archetypes": [
+        "Loyal Pack + Vassal of K'Tash / Covenant of K'Tash Minion Army",
+        "Covenant of Ghorr Withering Bloatflies DoT Caster",
+        "Pyromantic Pact High-Mana Fire / Demon Form Caster"
+      ],
+      "notables": [
+        {
+          "node_id": 18348,
+          "name": "Altered Flesh",
+          "stats": [
+            "15% of Physical Damage taken as Fire Damage",
+            "20% of Cold Damage taken as Fire Damage",
+            "20% of Lightning Damage taken as Fire Damage"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        },
+        {
+          "node_id": 36564,
+          "name": "Beidat's Gaze",
+          "stats": [
+            "+1 to Maximum Mana per 6 Maximum Life",
+            "Reserves 33% of Life"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [
+            "Altered Flesh"
+          ],
+          "min_points": 4,
+          "flavour_text": []
+        },
+        {
+          "node_id": 24039,
+          "name": "Beidat's Hand",
+          "stats": [
+            "+1 to Maximum Energy Shield per 8 Maximum Life",
+            "Reserves 33% of Life"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [
+            "Altered Flesh"
+          ],
+          "min_points": 4,
+          "flavour_text": []
+        },
+        {
+          "node_id": 46644,
+          "name": "Beidat's Will",
+          "stats": [
+            "+1 to Maximum Spirit per 25 Maximum Life",
+            "Reserves 33% of Life"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [
+            "Altered Flesh"
+          ],
+          "min_points": 4,
+          "flavour_text": []
+        },
+        {
+          "node_id": 25239,
+          "name": "Demonic Possession",
+          "stats": [
+            "Maximum Demonflame@10",
+            "Grants Skill: Demon Form"
+          ],
+          "granted_skills": [
+            "Demon Form"
+          ],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        },
+        {
+          "node_id": 18158,
+          "name": "Infernal Covenant",
+          "stats": [
+            "Choose one: Surrender to Beidat, Surrender to Ghorr, Surrender to K'Tash"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": true,
+          "is_free_entry": false,
+          "choice_options": [
+            {
+              "node_id": 60556,
+              "name": "Surrender to Beidat",
+              "stats": [
+                "Grants Skill: Covenant of Beidat"
+              ],
+              "granted_skills": [
+                "Covenant of Beidat"
+              ]
+            },
+            {
+              "node_id": 14424,
+              "name": "Surrender to Ghorr",
+              "stats": [
+                "Grants Skill: Covenant of Ghorr"
+              ],
+              "granted_skills": [
+                "Covenant of Ghorr"
+              ]
+            },
+            {
+              "node_id": 10155,
+              "name": "Surrender to K'Tash",
+              "stats": [
+                "Grants Skill: Covenant of K'Tash"
+              ],
+              "granted_skills": [
+                "Covenant of K'Tash"
+              ]
+            }
+          ],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        },
+        {
+          "node_id": 17754,
+          "name": "Loyal Hellhound",
+          "stats": [
+            "Grants Skill: Summon Infernal Hound"
+          ],
+          "granted_skills": [
+            "Summon Infernal Hound"
+          ],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        },
+        {
+          "node_id": 10694,
+          "name": "Loyal Pack",
+          "stats": [
+            "Summon 2 additional Infernal Hounds"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [
+            "Loyal Hellhound"
+          ],
+          "min_points": 4,
+          "flavour_text": []
+        },
+        {
+          "node_id": 61267,
+          "name": "Mastered Darkness",
+          "stats": [
+            "Demonflame has no maximum"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [
+            "Demonic Possession"
+          ],
+          "min_points": 4,
+          "flavour_text": []
+        },
+        {
+          "node_id": 34419,
+          "name": "Pyromantic Pact",
+          "stats": [
+            "Gain 5% of Damage as Extra Fire Damage",
+            "Grants Skill: Pyromantic Pact"
+          ],
+          "granted_skills": [
+            "Pyromantic Pact"
+          ],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        },
+        {
+          "node_id": 13174,
+          "name": "Vassal of K'Tash",
+          "stats": [
+            "Grants Skill: Demon Magus"
+          ],
+          "granted_skills": [
+            "Demon Magus"
+          ],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        }
+      ],
+      "small_passives": [
+        {
+          "node_id": 63484,
+          "name": "Cooldown Recovery Rate",
+          "stats": [
+            "6% increased Cooldown Recovery Rate"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 7793,
+          "name": "Life",
+          "stats": [
+            "3% increased maximum Life"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 8854,
+          "name": "Life",
+          "stats": [
+            "3% increased maximum Life"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 19482,
+          "name": "Life",
+          "stats": [
+            "3% increased maximum Life"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 46016,
+          "name": "Life",
+          "stats": [
+            "3% increased maximum Life"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 24135,
+          "name": "Mana",
+          "stats": [
+            "3% increased maximum Mana"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 23880,
+          "name": "Minion Damage",
+          "stats": [
+            "Minions deal 15% increased Damage"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 39470,
+          "name": "Minion Life",
+          "stats": [
+            "Minions have 12% increased maximum Life"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 770,
+          "name": "Minion Revive Speed",
+          "stats": [
+            "Minions Revive 10% faster"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 63894,
+          "name": "Spell Damage",
+          "stats": [
+            "12% increased Spell Damage"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 64379,
+          "name": "Spell Damage",
+          "stats": [
+            "12% increased Spell Damage"
+          ],
+          "exclusive_entry_for": null
+        }
+      ],
+      "granted_skill_details": [
+        {
+          "name": "Summon Infernal Hound",
+          "skill_id": "SummonInfernalHoundPlayer",
+          "source": "other.lua",
+          "description": "Activate to summon a Reviving Infernal Hound which Ignites enemies near it.",
+          "base_effectiveness": null,
+          "base_multiplier_l20": null,
+          "cooldown": null,
+          "constant_stats": [
+            "display_minion_monster_type=8",
+            "infernal_familiar_minion_burns_for_%_max_life=20",
+            "infernal_familiar_minion_burn_radius=25"
+          ]
+        },
+        {
+          "name": "Demon Form",
+          "skill_id": "DemonFormPlayer",
+          "source": "other.lua",
+          "description": "Shapeshift into a demon, vastly boosting the power of your Spells. You gain Demonflame every second you remain in demon form, causing your Life to be lost at an ever-increasing rate. Maximum 10 Demonflame. Revert to human form if you reach 1 Life, use a Skill that isn't a Spell, or reactivate this Skill.",
+          "base_effectiveness": null,
+          "base_multiplier_l20": null,
+          "cooldown": 15.0,
+          "constant_stats": [
+            "demon_form_spell_damage_+%_final_per_stack=3"
+          ]
+        },
+        {
+          "name": "Demon Magus",
+          "skill_id": "ggg_tree:demon_magus",
+          "source": "ggg_tree",
+          "description": "Summon a Reviving Demon Magus which casts socketed Spells.",
+          "base_effectiveness": null,
+          "base_multiplier_l20": null,
+          "cooldown": null,
+          "constant_stats": [
+            "Tags: Minion, Companion, Persistent, Meta",
+            "Cost of Spells cast by Minion are paid by you",
+            "Spells cast by Minion cost 50% less",
+            "Minion deals 15% more Damage per different socketed Skill"
+          ]
+        },
+        {
+          "name": "Covenant of Beidat",
+          "skill_id": "ggg_tree:covenant_of_beidat",
+          "source": "ggg_tree",
+          "description": "Forms a Covenant of Beidat, draining your Mana while active and sacrificing all your Undead Minions on Cast to grant you Tribute of Beidat. You and Allies deal more Spell Damage and recover Mana on Kill while within the Covenant.",
+          "base_effectiveness": null,
+          "base_multiplier_l20": null,
+          "cooldown": 30.0,
+          "constant_stats": [
+            "Tags: Spell, AoE, Physical, Duration",
+            "Cost: 25% Mana, 5% Mana per second",
+            "Cooldown Time: 30.00s",
+            "Cast Time: 0.60s",
+            "Sacrifices your Undead Minions when Cast to grant Tribute of Beidat for 20.2 seconds",
+            "Covenant Buff grants 10% more Spell Damage",
+            "Covenant Buff grants Recover 1% of maximum Mana on Kill",
+            "Covenant radius is 4 metres",
+            "Covenant duration is 10 seconds",
+            "Limit 1 Covenant"
+          ]
+        },
+        {
+          "name": "Covenant of Ghorr",
+          "skill_id": "ggg_tree:covenant_of_ghorr",
+          "source": "ggg_tree",
+          "description": "Forms a Covenant of Ghorr that drains your Life while active to create a Swarm of Withering Bloatflies every few seconds. You and Allies deal more Damage over Time and recover Life on Kill while within the Covenant.",
+          "base_effectiveness": null,
+          "base_multiplier_l20": null,
+          "cooldown": 15.0,
+          "constant_stats": [
+            "Tags: Spell, Minion, AoE, Duration",
+            "Cost: 5% Life per second",
+            "Cooldown Time: 15.00s",
+            "Cast Time: 0.60s",
+            "Spawns a Swarm every 2 seconds",
+            "Modifiers to Cooldown Recovery Rate also apply to",
+            "Swarm spawn frequency",
+            "Swarm duration is 6 seconds",
+            "Covenant Buff grants 10% more Damage over Time",
+            "Covenant Buff grants Recover 1% of maximum Life on Kill",
+            "Covenant radius is 4 metres",
+            "Covenant duration is 10 seconds"
+          ]
+        },
+        {
+          "name": "Covenant of K'Tash",
+          "skill_id": "ggg_tree:covenant_of_k_tash",
+          "source": "ggg_tree",
+          "description": "Forms a Covenant of K'Tash that drains your Energy Shield and interrupts Energy Shield Recharge while it is active. You and Allies have more Minion Damage and recover Energy Shield on Kill while within the Covenant. All Allied Minions within the Covenant gain a Soul when any Ally within the Covenant Kills.",
+          "base_effectiveness": null,
+          "base_multiplier_l20": null,
+          "cooldown": 15.0,
+          "constant_stats": [
+            "Tags: Spell, AoE, Duration",
+            "Cost: 5% Energy Shield per second",
+            "Cooldown Time: 15.00s",
+            "Cast Time: 0.60s",
+            "Covenant Buff grants a Soul to all Minions within the Covenant on Kill",
+            "Covenant Buff grants 10% more Minion Damage",
+            "Covenant Buff grants Recover 1% of maximum Energy Shield on Kill",
+            "Covenant radius is 4 metres",
+            "Covenant duration is 10 seconds",
+            "Limit 1 Covenant"
+          ]
+        },
+        {
+          "name": "Pyromantic Pact",
+          "skill_id": "ggg_tree:pyromantic_pact",
+          "source": "ggg_tree",
+          "description": "Causes your Non-Channelling Spells to cost additional mana based on your maximum Mana and deal extra Fire damage based on your current Mana, both doubled while you have High Mana.",
+          "base_effectiveness": null,
+          "base_multiplier_l20": null,
+          "cooldown": null,
+          "constant_stats": [
+            "Tags: Buff, Persistent, Fire",
+            "Non-Channelling Spells Gain 4% of Damage as extra Fire damage for each 100 current Mana you have",
+            "Non-Channelling Spells cost an additional 8% of your maximum Mana",
+            "Effects are Doubled while you have High Mana"
+          ]
+        }
+      ],
+      "patch_diff": null
+    }
+  ],
+  "patch_1_0_delta": {
+    "id": "ascendancy:infernalist",
+    "entity_type": "ascendancy",
+    "name": "Infernalist",
+    "aliases": [
+      "驱炎使"
+    ],
+    "change_type": "reworked",
+    "renamed_from": null,
+    "summary": "Major overhaul: reworked Pyromantic Pact, added Loyal Pack (+2 Hounds), Vassal of K'Tash (Demon Magus), 3-choice Infernal Covenant (Beidat/Ghorr/K'Tash); Beidat nodes reserve 33% Life (was 25%); Altered Flesh 15% Phys as Fire (was 20%...",
+    "details": [
+      "The Pyromantic Pact Ascendancy Passive Skill has been reworked, it now grants the Pyromantic Pact Skill, and Gain 5% of Damage as Extra Fire Damage. The Skill causes your Non-Channelling Spells to cost additional Mana based on your maximum Mana and deal extra Fire damage based on your current Mana, both doubled while you have High Mana.",
+      "The Summoned Infernal Hound granted by the Loyal Hellhound Ascendancy Passive Skill is no longer considered a Companion, and now has a Command Skill to Command the Minion to charge at a target and explode dealing Fire damage.",
+      "Added a new Ascendancy Passive Skill, Loyal Pack, which grants Summon 2 additional Infernal Hounds. This requires Loyal Hellhound to allocate.",
+      "Added a new Ascendancy Passive Skill, Vassal of K'Tash, which grants the Summon Demon Magus Skill. This Skill Summons a Reviving Demon Magus which casts socketed Spells.",
+      "Added a new multi-choice Ascendancy Passive Skill, Infernal Covenant. These Covenant Skills are area Buffs which consume a percentage of a resource to Buff you and Allies in the area. The available choices are:",
+      "Grants Skill: Covenant of Beidat. Forms a Covenant of Beidat, draining your Mana while active and sacrificing all your Undead Minions on Cast to grant you Tribute of Beidat. You and Allies deal more Spell Damage and recover Mana on Kill while within the Covenant.",
+      "Grants Skill: Covenant of Ghorr. Forms a Covenant of Ghorr that drains your Life while active to create a Swarm of Withering Bloatflies every few seconds. You and Allies deal more Damage over Time and recover Life on Kill while within the Covenant.",
+      "Grants Skill: Covenant of K'Tash. Forms a Covenant of K'Tash that drains your Energy Shield and interrupts Energy Shield Recharge while it is active. You and Allies have more Minion Damage and recover Energy Shield on Kill while within the Covenant. All Allied Minions within the Covenant gain a Soul when any Ally within the Covenant Kills.",
+      "The Beidat's Gaze, Beidat's Hand, and Beidat's Will Ascendancy Passive Skills each now reserve 33% of Maximum Life (previously 25%).",
+      "The Altered Flesh Ascendancy Passive Skill now grants 15% of Physical Damage is taken as Fire Damage (previously 20% of Physical Damage is taken as Chaos Damage).",
+      "The Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills have been removed."
+    ],
+    "pob2_0_5_status": "stale_in_0_5",
+    "source_section": "Ascendancy Changes > Infernalist",
+    "source_url": "https://pathofexile2.com/community/post/683",
+    "patch": "1.0.0"
+  },
+  "patch_1_0_deltas": [
+    {
+      "id": "ascendancy:infernalist",
+      "entity_type": "ascendancy",
+      "name": "Infernalist",
+      "aliases": [
+        "驱炎使"
+      ],
+      "change_type": "reworked",
+      "renamed_from": null,
+      "summary": "Major overhaul: reworked Pyromantic Pact, added Loyal Pack (+2 Hounds), Vassal of K'Tash (Demon Magus), 3-choice Infernal Covenant (Beidat/Ghorr/K'Tash); Beidat nodes reserve 33% Life (was 25%); Altered Flesh 15% Phys as Fire (was 20%...",
+      "details": [
+        "The Pyromantic Pact Ascendancy Passive Skill has been reworked, it now grants the Pyromantic Pact Skill, and Gain 5% of Damage as Extra Fire Damage. The Skill causes your Non-Channelling Spells to cost additional Mana based on your maximum Mana and deal extra Fire damage based on your current Mana, both doubled while you have High Mana.",
+        "The Summoned Infernal Hound granted by the Loyal Hellhound Ascendancy Passive Skill is no longer considered a Companion, and now has a Command Skill to Command the Minion to charge at a target and explode dealing Fire damage.",
+        "Added a new Ascendancy Passive Skill, Loyal Pack, which grants Summon 2 additional Infernal Hounds. This requires Loyal Hellhound to allocate.",
+        "Added a new Ascendancy Passive Skill, Vassal of K'Tash, which grants the Summon Demon Magus Skill. This Skill Summons a Reviving Demon Magus which casts socketed Spells.",
+        "Added a new multi-choice Ascendancy Passive Skill, Infernal Covenant. These Covenant Skills are area Buffs which consume a percentage of a resource to Buff you and Allies in the area. The available choices are:",
+        "Grants Skill: Covenant of Beidat. Forms a Covenant of Beidat, draining your Mana while active and sacrificing all your Undead Minions on Cast to grant you Tribute of Beidat. You and Allies deal more Spell Damage and recover Mana on Kill while within the Covenant.",
+        "Grants Skill: Covenant of Ghorr. Forms a Covenant of Ghorr that drains your Life while active to create a Swarm of Withering Bloatflies every few seconds. You and Allies deal more Damage over Time and recover Life on Kill while within the Covenant.",
+        "Grants Skill: Covenant of K'Tash. Forms a Covenant of K'Tash that drains your Energy Shield and interrupts Energy Shield Recharge while it is active. You and Allies have more Minion Damage and recover Energy Shield on Kill while within the Covenant. All Allied Minions within the Covenant gain a Soul when any Ally within the Covenant Kills.",
+        "The Beidat's Gaze, Beidat's Hand, and Beidat's Will Ascendancy Passive Skills each now reserve 33% of Maximum Life (previously 25%).",
+        "The Altered Flesh Ascendancy Passive Skill now grants 15% of Physical Damage is taken as Fire Damage (previously 20% of Physical Damage is taken as Chaos Damage).",
+        "The Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills have been removed."
+      ],
+      "pob2_0_5_status": "stale_in_0_5",
+      "source_section": "Ascendancy Changes > Infernalist",
+      "source_url": "https://pathofexile2.com/community/post/683",
+      "patch": "1.0.0"
+    }
+  ]
+}

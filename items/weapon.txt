@@ -1,0 +1,19 @@
+Rarity: Rare
+Doom Whisper
+Runic Fork
+--------
+Quality: +20% (augmented)
+--------
+Requirements:
+Level: 65
+Int: 100
+--------
+Sockets: S
+--------
+Item Level: 82
+--------
++4 to Level of all Physical Spell Skills
+55% more Spell Damage
+Gain 30% of Damage as Extra Fire Damage
+30% increased Cast Speed
+70% increased Critical Hit Chance for Spells

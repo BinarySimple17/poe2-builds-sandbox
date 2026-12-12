@@ -1,0 +1,15 @@
+Rarity: Rare
+Doom Guard
+Sacred Focus
+--------
+Quality: +20% (augmented)
+--------
+Requirements:
+Level: 75
+--------
+Item Level: 82
+--------
++1 to Level of all Spell Skills
+27% increased Cast Speed
++95 to maximum Life
++45% to Fire Resistance

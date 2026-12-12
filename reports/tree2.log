@@ -1,0 +1,44 @@
+start dps=787452.56385781 level=100
+level100 dps=787452.56385781 level=100
+round 1: Acceleration path=8 perPoint=0.64 dps=827662.11538312
+round 2: Relentless Vindicator path=3 perPoint=0.35 dps=836364.50072431
+round 3: Arcane Intensity path=5 perPoint=0.31 dps=849422.61391826
+round 4: Encompassing Domain path=6 perPoint=0.26 dps=862482.33108699
+round 5: Desensitisation path=6 perPoint=0.23 dps=874566.945033
+round 6: Burning Strikes path=4 perPoint=0.22 dps=882347.41034147
+round 7: Pure Chaos path=7 perPoint=0.2 dps=894554.39734147
+round 8: Essence of the Storm path=2 perPoint=0.16 dps=897491.78247397
+round 9: Breath of Fire path=4 perPoint=0.12 dps=901951.20939397
+round 10: Volcanic Skin path=8 perPoint=0.14 dps=911823.48712365
+round 11: Cremation path=4 perPoint=0.13 dps=916745.99212464
+round 12: Bond of the Mamba path=4 perPoint=0.11 dps=920739.85862464
+round 13: Essence of the Mountain path=3 perPoint=0.11 dps=923677.24375714
+round 14: Dimensional Weakspot path=4 perPoint=0.11 dps=927903.73945752
+round 15: Molten Being path=8 perPoint=0.1 dps=935692.2282524
+round 16: Nature's Bite path=3 perPoint=0.11 dps=938886.61277791
+round 17: Burning Nature path=4 perPoint=0.1 dps=942752.61911913
+round 18: Bond of the Owl path=6 perPoint=0.1 dps=948315.21530032
+round 19: Reinvigoration path=7 perPoint=0.29 dps=967448.77773096
+round 20: Raw Mana path=2 perPoint=0.15 dps=970447.4089483
+round 21: Breath of Ice path=3 perPoint=0.1 dps=973283.98591705
+round 22: Pyromancer path=4 perPoint=0.09 dps=976673.30089022
+round 23: Flamekeeper path=5 perPoint=0.09 dps=980897.11265328
+round 24: Distant Dreamer path=7 perPoint=0.09 dps=986747.04065328
+round 25: Wild Storm path=6 perPoint=0.15 dps=995467.53568128
+round 26: Exposed to the Storm path=3 perPoint=0.09 dps=998234.04113628
+round 27: Breaking Point path=3 perPoint=0.08 dps=1000510.4183679
+round 28: Spiral into Insanity path=5 perPoint=0.08 dps=1004295.3953679
+round 29: Event Horizon path=6 perPoint=0.07 dps=1008595.4603679
+round 30: Spaghettification path=3 perPoint=0.08 dps=1011166.3013679
+round 31: Ingenuity path=3 perPoint=0.1 dps=1014266.2308097
+round 32: Cold Nature path=5 perPoint=0.07 dps=1017702.517288
+round 33: Lingering Horror path=4 perPoint=0.06 dps=1020038.809288
+round 34: Rhythm of Fire path=6 perPoint=0.06 dps=1023492.0079148
+round 35: Burnout path=4 perPoint=0.06 dps=1025865.532411
+round 36: Immolation path=6 perPoint=0.06 dps=1029286.8149296
+round 37: Blackfire Brew path=6 perPoint=0.06 dps=1032797.3779341
+round 38: Slow Burn path=4 perPoint=0.05 dps=1035057.7291431
+round 39: Electrifying Nature path=4 perPoint=0.05 dps=1036931.6648753
+round 40: Burn Away path=6 perPoint=0.04 dps=1039465.6177283
+FINAL dps=1039465.6177283 level=100
+{"final_dps": 1039465.6177283, "level": 100}

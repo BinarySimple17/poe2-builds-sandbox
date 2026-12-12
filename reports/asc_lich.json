@@ -1,0 +1,564 @@
+{
+  "query": "Lich",
+  "patch": "1.0.0",
+  "matched_kind": "ascendancy",
+  "class_name": "Witch",
+  "primary": {
+    "name": "Lich",
+    "class_name": "Witch",
+    "class_id": 1,
+    "internal_id": "Witch3",
+    "replaces_ascendancy": null,
+    "replaced_by_ascendancy": "Abyssal Lich",
+    "notable_count": 9,
+    "small_passive_count": 9,
+    "choice_option_count": 0,
+    "notable_names": [
+      "Blackened Heart",
+      "Crystalline Phylactery",
+      "Eldritch Empowerment",
+      "Eternal Life",
+      "Incessant Cacophony",
+      "Necromantic Conduit",
+      "Price of Power",
+      "Rupture the Soul",
+      "Soulless Form"
+    ],
+    "granted_skills": [],
+    "archetype_summary": "Chaos/ES powerhouse with Eternal Life (Life cannot change while ES > 0), Crystalline Phylactery (100% jewel effect), +1 Curse, and 30% more spell damage.",
+    "base_str": 7,
+    "base_dex": 7,
+    "base_int": 15,
+    "meta_archetypes": [
+      "Eternal Life Low-Life / Damage-Bypass Mitigation Tank",
+      "Decay / Essence Drain + Contagion + Soul Extraction Chaos DoT",
+      "Unholy Might Minion / Spell Hybrid"
+    ],
+    "notables": [
+      {
+        "node_id": 2877,
+        "name": "Blackened Heart",
+        "stats": [
+          "4% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Mana"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [
+          "Necromantic Conduit"
+        ],
+        "min_points": 4,
+        "flavour_text": []
+      },
+      {
+        "node_id": 17788,
+        "name": "Crystalline Phylactery",
+        "stats": [
+          "100% increased Effect of bonuses gained from Socketed Jewel",
+          "Can Socket a non-Unique Basic Jewel into the Phylactery",
+          "50% more Mana Cost of Skills if you have no Energy Shield"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      },
+      {
+        "node_id": 58932,
+        "name": "Eldritch Empowerment",
+        "stats": [
+          "Sacrifice 5% of maximum Energy Shield when you Cast a Spell",
+          "Spells for which this Sacrifice was fully made deal 30% more Damage",
+          "Sacrificing Energy Shield does not interrupt Recharge"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      },
+      {
+        "node_id": 28431,
+        "name": "Eternal Life",
+        "stats": [
+          "Your Life cannot change while you have Energy Shield"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [
+          "Soulless Form"
+        ],
+        "min_points": 4,
+        "flavour_text": []
+      },
+      {
+        "node_id": 59,
+        "name": "Incessant Cacophony",
+        "stats": [
+          "You can apply an additional Curse",
+          "Curses you inflict have infinite Duration"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [
+          "Rupture the Soul"
+        ],
+        "min_points": 4,
+        "flavour_text": []
+      },
+      {
+        "node_id": 26085,
+        "name": "Necromantic Conduit",
+        "stats": [
+          "While you are not on Low Mana, you and Allies in your Presence have Unholy Might",
+          "Lose 5% of maximum Mana per Second"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      },
+      {
+        "node_id": 2516,
+        "name": "Price of Power",
+        "stats": [
+          "Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      },
+      {
+        "node_id": 23352,
+        "name": "Rupture the Soul",
+        "stats": [
+          "Cursed Enemies killed by you, or by Allies in your Presence, have a 33% chance to explode, dealing a quarter of their maximum Life as Chaos damage"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      },
+      {
+        "node_id": 33570,
+        "name": "Soulless Form",
+        "stats": [
+          "Regenerate Mana equal to 6% of maximum Life per second",
+          "No inherent Mana Regeneration",
+          "10% of Damage taken bypasses Energy Shield"
+        ],
+        "granted_skills": [],
+        "is_multiple_choice": false,
+        "is_free_entry": false,
+        "choice_options": [],
+        "entry_small_choices": [],
+        "prereq_notables": [],
+        "min_points": 2,
+        "flavour_text": []
+      }
+    ],
+    "small_passives": [
+      {
+        "node_id": 8611,
+        "name": "Curse Area",
+        "stats": [
+          "15% increased Area of Effect of Curses"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 62797,
+        "name": "Curse Area",
+        "stats": [
+          "15% increased Area of Effect of Curses"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 39241,
+        "name": "Energy Shield",
+        "stats": [
+          "20% increased maximum Energy Shield"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 58751,
+        "name": "Energy Shield",
+        "stats": [
+          "20% increased maximum Energy Shield"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 2995,
+        "name": "Energy Shield if Consumed Power Charge",
+        "stats": [
+          "30% increased maximum Energy Shield if you've consumed a Power Charge Recently"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 33141,
+        "name": "Life",
+        "stats": [
+          "3% increased maximum Life"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 36696,
+        "name": "Life",
+        "stats": [
+          "3% increased maximum Life"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 20772,
+        "name": "Mana",
+        "stats": [
+          "3% increased maximum Mana"
+        ],
+        "exclusive_entry_for": null
+      },
+      {
+        "node_id": 51142,
+        "name": "Mana",
+        "stats": [
+          "3% increased maximum Mana"
+        ],
+        "exclusive_entry_for": null
+      }
+    ],
+    "granted_skill_details": [],
+    "patch_diff": null
+  },
+  "ascendancies": [
+    {
+      "name": "Lich",
+      "class_name": "Witch",
+      "class_id": 1,
+      "internal_id": "Witch3",
+      "replaces_ascendancy": null,
+      "replaced_by_ascendancy": "Abyssal Lich",
+      "notable_count": 9,
+      "small_passive_count": 9,
+      "choice_option_count": 0,
+      "notable_names": [
+        "Blackened Heart",
+        "Crystalline Phylactery",
+        "Eldritch Empowerment",
+        "Eternal Life",
+        "Incessant Cacophony",
+        "Necromantic Conduit",
+        "Price of Power",
+        "Rupture the Soul",
+        "Soulless Form"
+      ],
+      "granted_skills": [],
+      "archetype_summary": "Chaos/ES powerhouse with Eternal Life (Life cannot change while ES > 0), Crystalline Phylactery (100% jewel effect), +1 Curse, and 30% more spell damage.",
+      "base_str": 7,
+      "base_dex": 7,
+      "base_int": 15,
+      "meta_archetypes": [
+        "Eternal Life Low-Life / Damage-Bypass Mitigation Tank",
+        "Decay / Essence Drain + Contagion + Soul Extraction Chaos DoT",
+        "Unholy Might Minion / Spell Hybrid"
+      ],
+      "notables": [
+        {
+          "node_id": 2877,
+          "name": "Blackened Heart",
+          "stats": [
+            "4% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Mana"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [
+            "Necromantic Conduit"
+          ],
+          "min_points": 4,
+          "flavour_text": []
+        },
+        {
+          "node_id": 17788,
+          "name": "Crystalline Phylactery",
+          "stats": [
+            "100% increased Effect of bonuses gained from Socketed Jewel",
+            "Can Socket a non-Unique Basic Jewel into the Phylactery",
+            "50% more Mana Cost of Skills if you have no Energy Shield"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        },
+        {
+          "node_id": 58932,
+          "name": "Eldritch Empowerment",
+          "stats": [
+            "Sacrifice 5% of maximum Energy Shield when you Cast a Spell",
+            "Spells for which this Sacrifice was fully made deal 30% more Damage",
+            "Sacrificing Energy Shield does not interrupt Recharge"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        },
+        {
+          "node_id": 28431,
+          "name": "Eternal Life",
+          "stats": [
+            "Your Life cannot change while you have Energy Shield"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [
+            "Soulless Form"
+          ],
+          "min_points": 4,
+          "flavour_text": []
+        },
+        {
+          "node_id": 59,
+          "name": "Incessant Cacophony",
+          "stats": [
+            "You can apply an additional Curse",
+            "Curses you inflict have infinite Duration"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [
+            "Rupture the Soul"
+          ],
+          "min_points": 4,
+          "flavour_text": []
+        },
+        {
+          "node_id": 26085,
+          "name": "Necromantic Conduit",
+          "stats": [
+            "While you are not on Low Mana, you and Allies in your Presence have Unholy Might",
+            "Lose 5% of maximum Mana per Second"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        },
+        {
+          "node_id": 2516,
+          "name": "Price of Power",
+          "stats": [
+            "Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        },
+        {
+          "node_id": 23352,
+          "name": "Rupture the Soul",
+          "stats": [
+            "Cursed Enemies killed by you, or by Allies in your Presence, have a 33% chance to explode, dealing a quarter of their maximum Life as Chaos damage"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        },
+        {
+          "node_id": 33570,
+          "name": "Soulless Form",
+          "stats": [
+            "Regenerate Mana equal to 6% of maximum Life per second",
+            "No inherent Mana Regeneration",
+            "10% of Damage taken bypasses Energy Shield"
+          ],
+          "granted_skills": [],
+          "is_multiple_choice": false,
+          "is_free_entry": false,
+          "choice_options": [],
+          "entry_small_choices": [],
+          "prereq_notables": [],
+          "min_points": 2,
+          "flavour_text": []
+        }
+      ],
+      "small_passives": [
+        {
+          "node_id": 8611,
+          "name": "Curse Area",
+          "stats": [
+            "15% increased Area of Effect of Curses"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 62797,
+          "name": "Curse Area",
+          "stats": [
+            "15% increased Area of Effect of Curses"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 39241,
+          "name": "Energy Shield",
+          "stats": [
+            "20% increased maximum Energy Shield"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 58751,
+          "name": "Energy Shield",
+          "stats": [
+            "20% increased maximum Energy Shield"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 2995,
+          "name": "Energy Shield if Consumed Power Charge",
+          "stats": [
+            "30% increased maximum Energy Shield if you've consumed a Power Charge Recently"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 33141,
+          "name": "Life",
+          "stats": [
+            "3% increased maximum Life"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 36696,
+          "name": "Life",
+          "stats": [
+            "3% increased maximum Life"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 20772,
+          "name": "Mana",
+          "stats": [
+            "3% increased maximum Mana"
+          ],
+          "exclusive_entry_for": null
+        },
+        {
+          "node_id": 51142,
+          "name": "Mana",
+          "stats": [
+            "3% increased maximum Mana"
+          ],
+          "exclusive_entry_for": null
+        }
+      ],
+      "granted_skill_details": [],
+      "patch_diff": null
+    }
+  ],
+  "patch_1_0_delta": {
+    "id": "ascendancy:lich",
+    "entity_type": "ascendancy",
+    "name": "Lich",
+    "aliases": [
+      "巫妖"
+    ],
+    "change_type": "reworked",
+    "renamed_from": null,
+    "summary": "Price of Power description clarified (cannot add extra Power Charge consumption/damage to Spells that already consume Power Charges; 40% more Damage unchanged).",
+    "details": [
+      "The Price of Power Ascendancy Passive Skill now specifies that it cannot add additional Power Charge consumption or add damage to Spells that already consume Power Charges, now stating Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage. This is not a functional change."
+    ],
+    "pob2_0_5_status": "stale_in_0_5",
+    "source_section": "Ascendancy Changes > Lich",
+    "source_url": "https://pathofexile2.com/community/post/683",
+    "patch": "1.0.0"
+  },
+  "patch_1_0_deltas": [
+    {
+      "id": "ascendancy:lich",
+      "entity_type": "ascendancy",
+      "name": "Lich",
+      "aliases": [
+        "巫妖"
+      ],
+      "change_type": "reworked",
+      "renamed_from": null,
+      "summary": "Price of Power description clarified (cannot add extra Power Charge consumption/damage to Spells that already consume Power Charges; 40% more Damage unchanged).",
+      "details": [
+        "The Price of Power Ascendancy Passive Skill now specifies that it cannot add additional Power Charge consumption or add damage to Spells that already consume Power Charges, now stating Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage. This is not a functional change."
+      ],
+      "pob2_0_5_status": "stale_in_0_5",
+      "source_section": "Ascendancy Changes > Lich",
+      "source_url": "https://pathofexile2.com/community/post/683",
+      "patch": "1.0.0"
+    }
+  ]
+}

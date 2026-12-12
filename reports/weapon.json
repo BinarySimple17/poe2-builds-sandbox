@@ -1,0 +1,1157 @@
+{
+  "league": "Conquerors of Wraeclast",
+  "build_slot": "main",
+  "equipment_slot": "Weapon 1",
+  "metric": "FullDPS",
+  "max_price_exalted": 3000.0,
+  "securable_only": true,
+  "normalize_craft_topoff": true,
+  "query_id": "H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+  "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+  "total_market_matches": 127,
+  "slot_weights": {
+    "equipment_slot": "Weapon 1",
+    "objective": "FullDPS",
+    "equipped_physical_dps": null,
+    "weights": [
+      {
+        "stat_id": "explicit.stat_2768835289",
+        "stat_label": "#% increased Spell Physical Damage",
+        "weight": 11.2379,
+        "roll_min": 25.0,
+        "roll_max": 119.0,
+        "dps_per_unit": 206.339,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_2974417149",
+        "stat_label": "#% increased Spell Damage",
+        "weight": 11.3026,
+        "roll_min": 15.0,
+        "roll_max": 119.0,
+        "dps_per_unit": 207.528,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_4019237939",
+        "stat_label": "Gain #% of Damage as Extra Physical Damage",
+        "weight": 11.7759,
+        "roll_min": 21.0,
+        "roll_max": 25.0,
+        "dps_per_unit": 216.219,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_2891184298",
+        "stat_label": "#% increased Cast Speed",
+        "weight": 10.0004,
+        "roll_min": 9.0,
+        "roll_max": 35.0,
+        "dps_per_unit": 183.619,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_124131830",
+        "stat_label": "# to Level of all Spell Skills",
+        "weight": 32.016,
+        "roll_min": 1.0,
+        "roll_max": 4.0,
+        "dps_per_unit": 587.847,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_1600707273",
+        "stat_label": "# to Level of all Physical Spell Skills",
+        "weight": 32.016,
+        "roll_min": 1.0,
+        "roll_max": 5.0,
+        "dps_per_unit": 587.847,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_591105508",
+        "stat_label": "# to Level of all Fire Spell Skills",
+        "weight": 32.016,
+        "roll_min": 1.0,
+        "roll_max": 5.0,
+        "dps_per_unit": 587.847,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_737908626",
+        "stat_label": "#% increased Critical Hit Chance for Spells",
+        "weight": 0.8376,
+        "roll_min": 27.0,
+        "roll_max": 73.0,
+        "dps_per_unit": 15.378,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_3015669065",
+        "stat_label": "Gain #% of Damage as Extra Fire Damage",
+        "weight": 1.4126,
+        "roll_min": 13.0,
+        "roll_max": 30.0,
+        "dps_per_unit": 25.936,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_3278136794",
+        "stat_label": "Gain #% of Damage as Extra Lightning Damage",
+        "weight": 1.3636,
+        "roll_min": 13.0,
+        "roll_max": 30.0,
+        "dps_per_unit": 25.036,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_2505884597",
+        "stat_label": "Gain #% of Damage as Extra Cold Damage",
+        "weight": 1.3636,
+        "roll_min": 13.0,
+        "roll_max": 30.0,
+        "dps_per_unit": 25.036,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_274716455",
+        "stat_label": "#% increased Critical Spell Damage Bonus",
+        "weight": 0.842,
+        "roll_min": 10.0,
+        "roll_max": 39.0,
+        "dps_per_unit": 15.46,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_3141070085",
+        "stat_label": "#% increased Elemental Damage",
+        "weight": 0.0678,
+        "roll_min": 74.0,
+        "roll_max": 89.0,
+        "dps_per_unit": 1.246,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_3962278098",
+        "stat_label": "#% increased Fire Damage",
+        "weight": 0.0676,
+        "roll_min": 25.0,
+        "roll_max": 119.0,
+        "dps_per_unit": 1.242,
+        "ehp_per_unit": 0.0
+      },
+      {
+        "stat_id": "explicit.stat_2968503605",
+        "stat_label": "#% increased Flammability Magnitude",
+        "weight": 0.0004,
+        "roll_min": 51.0,
+        "roll_max": 100.0,
+        "dps_per_unit": 0.007,
+        "ehp_per_unit": 0.0
+      }
+    ],
+    "trade2_weighted_filter": {
+      "query": {
+        "status": {
+          "option": "securable"
+        },
+        "filters": {
+          "trade_filters": {
+            "filters": {
+              "price": {
+                "max": 3000
+              }
+            }
+          },
+          "type_filters": {
+            "filters": {
+              "category": {
+                "option": "weapon.wand"
+              },
+              "rarity": {
+                "option": "nonunique"
+              }
+            }
+          },
+          "req_filters": {
+            "filters": {
+              "lvl": {
+                "max": 85
+              }
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": "count",
+            "value": {
+              "min": 3
+            },
+            "filters": [
+              {
+                "id": "explicit.stat_2768835289",
+                "value": {
+                  "min": 40
+                }
+              },
+              {
+                "id": "explicit.stat_2974417149",
+                "value": {
+                  "min": 37
+                }
+              },
+              {
+                "id": "explicit.stat_4019237939",
+                "value": {
+                  "min": 13
+                }
+              },
+              {
+                "id": "explicit.stat_2891184298",
+                "value": {
+                  "min": 12
+                }
+              },
+              {
+                "id": "explicit.stat_124131830",
+                "value": {
+                  "min": 2
+                }
+              },
+              {
+                "id": "explicit.stat_1600707273",
+                "value": {
+                  "min": 2
+                }
+              },
+              {
+                "id": "explicit.stat_591105508",
+                "value": {
+                  "min": 2
+                }
+              },
+              {
+                "id": "explicit.stat_737908626",
+                "value": {
+                  "min": 27
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sort": {
+        "price": "desc"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "listing": {
+        "listing_id": "b8abd03a0f83a6f0d5acc9e716f7c62cdf02ab7602f95c04d942413f2b388ef6",
+        "item_name": "Plague Gnarl",
+        "base_type": "Withered Wand",
+        "item_level": 72,
+        "required_level": 48,
+        "corrupted": false,
+        "price_amount": 2.0,
+        "price_currency": "divine",
+        "price_exalted": 86.22,
+        "sale_type": "securable",
+        "fee": 23339,
+        "whisper": null,
+        "account_name": "VelvetMo#0196",
+        "online": false,
+        "indexed_at": "2026-12-12T10:15:36Z",
+        "pob_item_text": "Rarity: RARE\nPlague Gnarl\nWithered Wand\nLevelReq: 48\nItem Level: 72\nImplicits: 1\nGrants Skill: Level 16 Chaos Bolt\nGain 21% of Damage as Extra Fire Damage\n23% more Spell Damage\n+3 to Level of all Spell Skills\n48% increased Critical Hit Chance for Spells\n24% increased Critical Spell Damage Bonus\n21% increased Cast Speed",
+        "mod_lines": [
+          "Gain 21% of Damage as Extra Fire Damage",
+          "23% more Spell Damage",
+          "+3 to Level of all Spell Skills",
+          "48% increased Critical Hit Chance for Spells",
+          "24% increased Critical Spell Damage Bonus",
+          "21% increased Cast Speed",
+          "Grants Skill: Level 16 Chaos Bolt (skill)"
+        ]
+      },
+      "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+      "upgrade_diff": {
+        "equipment_slot": "Weapon 1",
+        "candidate_label": "Plague Gnarl Withered Wand (20% Qual + Runes)",
+        "candidate_item_text": "Rarity: RARE\nPlague Gnarl\nWithered Wand\nLevelReq: 48\nItem Level: 72\nSockets: S\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 16 Chaos Bolt\nGain 21% of Damage as Extra Fire Damage\n23% more Spell Damage\n+3 to Level of all Spell Skills\n48% increased Critical Hit Chance for Spells\n24% increased Critical Spell Damage Bonus\n21% increased Cast Speed",
+        "item_fit": null,
+        "price_exalted": 90.9006,
+        "full_dps_before": 18361.051136413,
+        "full_dps_after": 52060.110422664,
+        "full_dps_delta": 33699.059286251,
+        "full_dps_pct": 183.53556686861,
+        "total_dps_before": 7152.3949182424,
+        "total_dps_after": 19528.76681084,
+        "total_dps_pct": 173.03815063443,
+        "total_ehp_before": 825.84954496117,
+        "total_ehp_after": 825.84954496117,
+        "total_ehp_delta": 0.0,
+        "total_ehp_pct": 0.0,
+        "life_delta": 0.0,
+        "es_delta": 0.0,
+        "mana_delta": 0.0,
+        "spirit_unreserved_delta": 0,
+        "spirit_unreserved_after": 100,
+        "spirit_already_overflowing": false,
+        "breaks_spirit": false,
+        "breaks_attrs": false,
+        "uncaps_resists": false,
+        "is_brick": false,
+        "phys_max_hit_delta": 0.0,
+        "elemental_max_hit_delta": 0.0,
+        "chaos_max_hit_delta": 0.0,
+        "resist_deltas": {
+          "fire": 0.0,
+          "cold": 0.0,
+          "lightning": 0.0,
+          "chaos": 0.0
+        },
+        "dps_per_exalted": 370.7243,
+        "ehp_per_exalted": 0.0,
+        "warnings": [
+          "Fire Resistance uncapped (-50% < 75%)",
+          "Cold Resistance uncapped (-50% < 75%)",
+          "Lightning Resistance uncapped (-50% < 75%)"
+        ]
+      },
+      "raw_full_dps_delta": 15300.72,
+      "raw_total_ehp_delta": 0.0,
+      "top_off_applied": [
+        "+1x Artificer's Orb",
+        "+1x Greater Iron Rune (50% increased Spell Damage)"
+      ],
+      "top_off_cost_exalted": 4.6806,
+      "effective_total_cost_exalted": 90.9006,
+      "dps_gain_per_exalted": 370.7243,
+      "ehp_gain_per_exalted": 0.0,
+      "warnings": [
+        "Fire Resistance uncapped (-50% < 75%)",
+        "Cold Resistance uncapped (-50% < 75%)",
+        "Lightning Resistance uncapped (-50% < 75%)"
+      ]
+    },
+    {
+      "rank": 2,
+      "listing": {
+        "listing_id": "06af29067529e35e64f7685b1ca65304cc75c5fa23e4e7b81f964c38ab7f77d9",
+        "item_name": "Soul Spell",
+        "base_type": "Attuned Wand",
+        "item_level": 76,
+        "required_level": 60,
+        "corrupted": false,
+        "price_amount": 2.0,
+        "price_currency": "divine",
+        "price_exalted": 86.22,
+        "sale_type": "securable",
+        "fee": 30421,
+        "whisper": "@xiaorrr 你好，我想購買 靈魂 之術 調和法杖 標價 2 divine 在 Conquerors of Wraeclast (倉庫頁 \"8\"; 位置: 左 4, 上 5)",
+        "account_name": "bbrossy#4697",
+        "online": false,
+        "indexed_at": "2026-12-12T12:58:47Z",
+        "pob_item_text": "Rarity: RARE\nSoul Spell\nAttuned Wand\nLevelReq: 60\nItem Level: 76\nImplicits: 1\nGrants Skill: Level 17 Mana Drain\n12% more Spell Damage\n+187 to maximum Mana\n51% increased Critical Hit Chance for Spells\n16% increased Cast Speed\n63% increased chance to Shock\n+4 to Level of all Physical Spell Skills",
+        "mod_lines": [
+          "12% more Spell Damage",
+          "+187 to maximum Mana",
+          "51% increased Critical Hit Chance for Spells",
+          "16% increased Cast Speed",
+          "63% increased chance to Shock",
+          "+4 to Level of all Physical Spell Skills",
+          "Grants Skill: Level 17 Mana Drain (skill)"
+        ]
+      },
+      "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+      "upgrade_diff": {
+        "equipment_slot": "Weapon 1",
+        "candidate_label": "Soul Spell Attuned Wand (20% Qual + Runes)",
+        "candidate_item_text": "Rarity: RARE\nSoul Spell\nAttuned Wand\nLevelReq: 60\nItem Level: 76\nSockets: S\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 17 Mana Drain\n12% more Spell Damage\n+187 to maximum Mana\n51% increased Critical Hit Chance for Spells\n16% increased Cast Speed\n63% increased chance to Shock\n+4 to Level of all Physical Spell Skills",
+        "item_fit": null,
+        "price_exalted": 90.9006,
+        "full_dps_before": 18361.051136413,
+        "full_dps_after": 44011.883073104,
+        "full_dps_delta": 25650.831936691,
+        "full_dps_pct": 139.70241543427,
+        "total_dps_before": 7152.3949182424,
+        "total_dps_after": 17001.36237516,
+        "total_dps_pct": 137.70167292913,
+        "total_ehp_before": 825.84954496117,
+        "total_ehp_after": 825.84954496117,
+        "total_ehp_delta": 0.0,
+        "total_ehp_pct": 0.0,
+        "life_delta": 0.0,
+        "es_delta": 0.0,
+        "mana_delta": 196.0,
+        "spirit_unreserved_delta": 0,
+        "spirit_unreserved_after": 100,
+        "spirit_already_overflowing": false,
+        "breaks_spirit": false,
+        "breaks_attrs": false,
+        "uncaps_resists": false,
+        "is_brick": false,
+        "phys_max_hit_delta": 0.0,
+        "elemental_max_hit_delta": 0.0,
+        "chaos_max_hit_delta": 0.0,
+        "resist_deltas": {
+          "fire": 0.0,
+          "cold": 0.0,
+          "lightning": 0.0,
+          "chaos": 0.0
+        },
+        "dps_per_exalted": 282.1855,
+        "ehp_per_exalted": 0.0,
+        "warnings": [
+          "Fire Resistance uncapped (-50% < 75%)",
+          "Cold Resistance uncapped (-50% < 75%)",
+          "Lightning Resistance uncapped (-50% < 75%)"
+        ]
+      },
+      "raw_full_dps_delta": 10015.6,
+      "raw_total_ehp_delta": 0.0,
+      "top_off_applied": [
+        "+1x Artificer's Orb",
+        "+1x Greater Iron Rune (50% increased Spell Damage)"
+      ],
+      "top_off_cost_exalted": 4.6806,
+      "effective_total_cost_exalted": 90.9006,
+      "dps_gain_per_exalted": 282.1855,
+      "ehp_gain_per_exalted": 0.0,
+      "warnings": [
+        "Fire Resistance uncapped (-50% < 75%)",
+        "Cold Resistance uncapped (-50% < 75%)",
+        "Lightning Resistance uncapped (-50% < 75%)"
+      ]
+    },
+    {
+      "rank": 3,
+      "listing": {
+        "listing_id": "c27777a206220999f2a6b6017fed772d1559da40e1a5bc1c3db9c798e8b09dd5",
+        "item_name": "Sol Bite",
+        "base_type": "Withered Wand",
+        "item_level": 39,
+        "required_level": 28,
+        "corrupted": false,
+        "price_amount": 2.0,
+        "price_currency": "divine",
+        "price_exalted": 86.22,
+        "sale_type": "securable",
+        "fee": 6442,
+        "whisper": "@WitchhouseQueen Hi, I would like to buy your Sol Bite Withered Wand listed for 2 divine in Conquerors of Wraeclast (stash tab \"10\"; position: left 12, top 10)",
+        "account_name": "Renz57#6454",
+        "online": false,
+        "indexed_at": "2026-12-12T09:14:14Z",
+        "pob_item_text": "Rarity: RARE\nSol Bite\nWithered Wand\nSockets: S\nRune: Lesser Iron Rune\nLevelReq: 28\nItem Level: 39\nImplicits: 3\n{rune}25% increased Spell Damage\n{rune}Bonded: 15% increased Immobilisation Buildup\nGrants Skill: Level 10 Chaos Bolt\n{fractured}34% more Spell Damage\n{fractured}+20 to maximum Mana\n+2 to Level of all Spell Skills\n18% increased Critical Spell Damage Bonus\n13% increased Cast Speed\n{desecrated}43% increased Critical Hit Chance for Spells",
+        "mod_lines": [
+          "25% increased Spell Damage (rune)",
+          "Bonded: 15% increased Immobilisation Buildup (rune)",
+          "34% more Spell Damage (fractured)",
+          "+20 to maximum Mana (fractured)",
+          "+2 to Level of all Spell Skills",
+          "18% increased Critical Spell Damage Bonus",
+          "13% increased Cast Speed",
+          "43% increased Critical Hit Chance for Spells (desecrated)",
+          "Grants Skill: Level 10 Chaos Bolt (skill)"
+        ]
+      },
+      "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+      "upgrade_diff": {
+        "equipment_slot": "Weapon 1",
+        "candidate_label": "Sol Bite Withered Wand",
+        "candidate_item_text": "Rarity: RARE\nSol Bite\nWithered Wand\nSockets: S\nRune: Lesser Iron Rune\nLevelReq: 28\nItem Level: 39\nImplicits: 3\n{rune}25% increased Spell Damage\n{rune}Bonded: 15% increased Immobilisation Buildup\nGrants Skill: Level 10 Chaos Bolt\n{fractured}34% more Spell Damage\n{fractured}+20 to maximum Mana\n+2 to Level of all Spell Skills\n18% increased Critical Spell Damage Bonus\n13% increased Cast Speed\n{desecrated}43% increased Critical Hit Chance for Spells",
+        "item_fit": null,
+        "price_exalted": 86.22,
+        "full_dps_before": 18361.051136413,
+        "full_dps_after": 40951.70232349,
+        "full_dps_delta": 22590.651187076997,
+        "full_dps_pct": 123.03571848497,
+        "total_dps_before": 7152.3949182424,
+        "total_dps_after": 15837.862930398,
+        "total_dps_pct": 121.43440220287,
+        "total_ehp_before": 825.84954496117,
+        "total_ehp_after": 825.84954496117,
+        "total_ehp_delta": 0.0,
+        "total_ehp_pct": 0.0,
+        "life_delta": 0.0,
+        "es_delta": 0.0,
+        "mana_delta": 21.0,
+        "spirit_unreserved_delta": 0,
+        "spirit_unreserved_after": 100,
+        "spirit_already_overflowing": false,
+        "breaks_spirit": false,
+        "breaks_attrs": false,
+        "uncaps_resists": false,
+        "is_brick": false,
+        "phys_max_hit_delta": 0.0,
+        "elemental_max_hit_delta": 0.0,
+        "chaos_max_hit_delta": 0.0,
+        "resist_deltas": {
+          "fire": 0.0,
+          "cold": 0.0,
+          "lightning": 0.0,
+          "chaos": 0.0
+        },
+        "dps_per_exalted": 262.0117,
+        "ehp_per_exalted": 0.0,
+        "warnings": [
+          "Fire Resistance uncapped (-50% < 75%)",
+          "Cold Resistance uncapped (-50% < 75%)",
+          "Lightning Resistance uncapped (-50% < 75%)"
+        ]
+      },
+      "raw_full_dps_delta": 22590.65,
+      "raw_total_ehp_delta": 0.0,
+      "top_off_applied": [],
+      "top_off_cost_exalted": 0.0,
+      "effective_total_cost_exalted": 86.22,
+      "dps_gain_per_exalted": 262.0117,
+      "ehp_gain_per_exalted": 0.0,
+      "warnings": [
+        "Fire Resistance uncapped (-50% < 75%)",
+        "Cold Resistance uncapped (-50% < 75%)",
+        "Lightning Resistance uncapped (-50% < 75%)"
+      ]
+    },
+    {
+      "rank": 4,
+      "listing": {
+        "listing_id": "0dc8d5bba9cb3f1355edd6e95fd64815757b8d2ece0151a7d4ebcdc13d19d311",
+        "item_name": "Pain Scratch",
+        "base_type": "Siphoning Wand",
+        "item_level": 60,
+        "required_level": 48,
+        "corrupted": false,
+        "price_amount": 1.0,
+        "price_currency": "divine",
+        "price_exalted": 43.11,
+        "sale_type": "securable",
+        "fee": 18334,
+        "whisper": "@我来刷镜子了 你好，我想購買 劇痛 刃痕 虹吸法杖 標價 1 divine 在 Conquerors of Wraeclast (倉庫頁 \"1\"; 位置: 左 9, 上 1)",
+        "account_name": "1224344027#8167",
+        "online": false,
+        "indexed_at": "2026-12-12T10:51:53Z",
+        "pob_item_text": "Rarity: RARE\nPain Scratch\nSiphoning Wand\nSockets: S\nRune: Greater Iron Rune\nLevelReq: 48\nItem Level: 60\nImplicits: 3\n{rune}50% increased Spell Damage\n{rune}Bonded: 15% increased Immobilisation Buildup\nGrants Skill: Level 14 Power Siphon\n+80 to maximum Mana\n21% increased Cast Speed\nGain 45 Life per enemy killed\n+3 to Level of all Physical Spell Skills\n{desecrated}43% increased Critical Hit Chance for Spells\n{crafted}44% more Spell Damage",
+        "mod_lines": [
+          "50% increased Spell Damage (rune)",
+          "Bonded: 15% increased Immobilisation Buildup (rune)",
+          "+80 to maximum Mana",
+          "21% increased Cast Speed",
+          "Gain 45 Life per enemy killed",
+          "+3 to Level of all Physical Spell Skills",
+          "43% increased Critical Hit Chance for Spells (desecrated)",
+          "44% more Spell Damage (crafted)",
+          "Grants Skill: Level 14 Power Siphon (skill)"
+        ]
+      },
+      "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+      "upgrade_diff": {
+        "equipment_slot": "Weapon 1",
+        "candidate_label": "Pain Scratch Siphoning Wand",
+        "candidate_item_text": "Rarity: RARE\nPain Scratch\nSiphoning Wand\nSockets: S\nRune: Greater Iron Rune\nLevelReq: 48\nItem Level: 60\nImplicits: 3\n{rune}50% increased Spell Damage\n{rune}Bonded: 15% increased Immobilisation Buildup\nGrants Skill: Level 14 Power Siphon\n+80 to maximum Mana\n21% increased Cast Speed\nGain 45 Life per enemy killed\n+3 to Level of all Physical Spell Skills\n{desecrated}43% increased Critical Hit Chance for Spells\n{crafted}44% more Spell Damage",
+        "item_fit": null,
+        "price_exalted": 43.11,
+        "full_dps_before": 18361.051136413,
+        "full_dps_after": 57961.966831347,
+        "full_dps_delta": 39600.915694934,
+        "full_dps_pct": 215.67891402688,
+        "total_dps_before": 7152.3949182424,
+        "total_dps_after": 22364.952860698,
+        "total_dps_pct": 212.69180625997,
+        "total_ehp_before": 825.84954496117,
+        "total_ehp_after": 825.84954496117,
+        "total_ehp_delta": 0.0,
+        "total_ehp_pct": 0.0,
+        "life_delta": 0.0,
+        "es_delta": 0.0,
+        "mana_delta": 84.0,
+        "spirit_unreserved_delta": 0,
+        "spirit_unreserved_after": 100,
+        "spirit_already_overflowing": false,
+        "breaks_spirit": false,
+        "breaks_attrs": true,
+        "uncaps_resists": false,
+        "is_brick": true,
+        "phys_max_hit_delta": 0.0,
+        "elemental_max_hit_delta": 0.0,
+        "chaos_max_hit_delta": 0.0,
+        "resist_deltas": {
+          "fire": 0.0,
+          "cold": 0.0,
+          "lightning": 0.0,
+          "chaos": 0.0
+        },
+        "dps_per_exalted": 918.6016,
+        "ehp_per_exalted": 0.0,
+        "warnings": [
+          "Unmet Intelligence requirement for item (23 required, 15 available)",
+          "Fire Resistance uncapped (-50% < 75%)",
+          "Cold Resistance uncapped (-50% < 75%)",
+          "Lightning Resistance uncapped (-50% < 75%)"
+        ]
+      },
+      "raw_full_dps_delta": 39600.92,
+      "raw_total_ehp_delta": 0.0,
+      "top_off_applied": [],
+      "top_off_cost_exalted": 0.0,
+      "effective_total_cost_exalted": 43.11,
+      "dps_gain_per_exalted": 918.6016,
+      "ehp_gain_per_exalted": 0.0,
+      "warnings": [
+        "Unmet Intelligence requirement for item (23 required, 15 available)",
+        "Fire Resistance uncapped (-50% < 75%)",
+        "Cold Resistance uncapped (-50% < 75%)",
+        "Lightning Resistance uncapped (-50% < 75%)"
+      ]
+    },
+    {
+      "rank": 5,
+      "listing": {
+        "listing_id": "5b579dd09f36223a9e26999952dbc6d7925de739ed6a079c414fc3241173d6b4",
+        "item_name": "Doom Song",
+        "base_type": "Siphoning Wand",
+        "item_level": 67,
+        "required_level": 36,
+        "corrupted": false,
+        "price_amount": 1.0,
+        "price_currency": "divine",
+        "price_exalted": 43.11,
+        "sale_type": "securable",
+        "fee": 13719,
+        "whisper": "@扎扎你的啤 你好，我想購買 毀滅 之曲 虹吸法杖 標價 1 divine 在 Conquerors of Wraeclast (倉庫頁 \"2\"; 位置: 左 6, 上 3)",
+        "account_name": "Inori#5261",
+        "online": false,
+        "indexed_at": "2026-12-12T08:14:48Z",
+        "pob_item_text": "Rarity: RARE\nDoom Song\nSiphoning Wand\nSockets: S\nLevelReq: 36\nItem Level: 67\nImplicits: 1\nGrants Skill: Level 14 Power Siphon\n41% more Spell Damage\n47% increased Critical Hit Chance for Spells\n16% increased Cast Speed\nGain 5 Life per enemy killed\n+2 to Level of all Physical Spell Skills",
+        "mod_lines": [
+          "41% more Spell Damage",
+          "47% increased Critical Hit Chance for Spells",
+          "16% increased Cast Speed",
+          "Gain 5 Life per enemy killed",
+          "+2 to Level of all Physical Spell Skills",
+          "Grants Skill: Level 14 Power Siphon (skill)"
+        ]
+      },
+      "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+      "upgrade_diff": {
+        "equipment_slot": "Weapon 1",
+        "candidate_label": "Doom Song Siphoning Wand (20% Qual + Runes)",
+        "candidate_item_text": "Rarity: RARE\nDoom Song\nSiphoning Wand\nSockets: S\nRune: Greater Iron Rune\nLevelReq: 36\nItem Level: 67\nImplicits: 1\nGrants Skill: Level 14 Power Siphon\n41% more Spell Damage\n47% increased Critical Hit Chance for Spells\n16% increased Cast Speed\nGain 5 Life per enemy killed\n+2 to Level of all Physical Spell Skills",
+        "item_fit": null,
+        "price_exalted": 47.44,
+        "full_dps_before": 18361.051136413,
+        "full_dps_after": 52999.696254907,
+        "full_dps_delta": 34638.645118494,
+        "full_dps_pct": 188.65284378954,
+        "total_dps_before": 7152.3949182424,
+        "total_dps_after": 20464.570160487,
+        "total_dps_pct": 186.12192691278,
+        "total_ehp_before": 825.84954496117,
+        "total_ehp_after": 825.84954496117,
+        "total_ehp_delta": 0.0,
+        "total_ehp_pct": 0.0,
+        "life_delta": 0.0,
+        "es_delta": 0.0,
+        "mana_delta": 0.0,
+        "spirit_unreserved_delta": 0,
+        "spirit_unreserved_after": 100,
+        "spirit_already_overflowing": false,
+        "breaks_spirit": false,
+        "breaks_attrs": true,
+        "uncaps_resists": false,
+        "is_brick": true,
+        "phys_max_hit_delta": 0.0,
+        "elemental_max_hit_delta": 0.0,
+        "chaos_max_hit_delta": 0.0,
+        "resist_deltas": {
+          "fire": 0.0,
+          "cold": 0.0,
+          "lightning": 0.0,
+          "chaos": 0.0
+        },
+        "dps_per_exalted": 730.1569,
+        "ehp_per_exalted": 0.0,
+        "warnings": [
+          "Unmet Intelligence requirement for item (23 required, 15 available)",
+          "Fire Resistance uncapped (-50% < 75%)",
+          "Cold Resistance uncapped (-50% < 75%)",
+          "Lightning Resistance uncapped (-50% < 75%)"
+        ]
+      },
+      "raw_full_dps_delta": 15980.64,
+      "raw_total_ehp_delta": 0.0,
+      "top_off_applied": [
+        "+1x Greater Iron Rune (50% increased Spell Damage)"
+      ],
+      "top_off_cost_exalted": 4.33,
+      "effective_total_cost_exalted": 47.44,
+      "dps_gain_per_exalted": 730.1569,
+      "ehp_gain_per_exalted": 0.0,
+      "warnings": [
+        "Unmet Intelligence requirement for item (23 required, 15 available)",
+        "Fire Resistance uncapped (-50% < 75%)",
+        "Cold Resistance uncapped (-50% < 75%)",
+        "Lightning Resistance uncapped (-50% < 75%)"
+      ]
+    },
+    {
+      "rank": 6,
+      "listing": {
+        "listing_id": "090ea504ab133938d16b33bcbb2592d0db1f6ebec17c17bdfdc0b8a8a994a83a",
+        "item_name": "Eagle Spire",
+        "base_type": "Dueling Wand",
+        "item_level": 65,
+        "required_level": 61,
+        "corrupted": false,
+        "price_amount": 2.0,
+        "price_currency": "divine",
+        "price_exalted": 86.22,
+        "sale_type": "securable",
+        "fee": 16503,
+        "whisper": "@SSSMingHhh 你好，我想購買 鷹翼 術渦 單挑法杖 標價 2 divine 在 Conquerors of Wraeclast (倉庫頁 \"5\"; 位置: 左 5, 上 1)",
+        "account_name": "pppoe命小辉#5799",
+        "online": false,
+        "indexed_at": "2026-12-12T12:01:15Z",
+        "pob_item_text": "Rarity: RARE\nEagle Spire\nDueling Wand\nLevelReq: 61\nItem Level: 65\nImplicits: 1\nGrants Skill: Level 14 Spellslinger\nGain 26% of Damage as Extra Lightning Damage\n32% more Spell Damage\n34% increased Critical Hit Chance for Spells\n19% increased Cast Speed\nGain 24 Life per enemy killed\n+2 to Level of all Physical Spell Skills",
+        "mod_lines": [
+          "Gain 26% of Damage as Extra Lightning Damage",
+          "32% more Spell Damage",
+          "34% increased Critical Hit Chance for Spells",
+          "19% increased Cast Speed",
+          "Gain 24 Life per enemy killed",
+          "+2 to Level of all Physical Spell Skills",
+          "Grants Skill: Level 14 Spellslinger (skill)"
+        ]
+      },
+      "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+      "upgrade_diff": {
+        "equipment_slot": "Weapon 1",
+        "candidate_label": "Eagle Spire Dueling Wand (20% Qual + Runes)",
+        "candidate_item_text": "Rarity: RARE\nEagle Spire\nDueling Wand\nLevelReq: 61\nItem Level: 65\nSockets: S\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 14 Spellslinger\nGain 26% of Damage as Extra Lightning Damage\n32% more Spell Damage\n34% increased Critical Hit Chance for Spells\n19% increased Cast Speed\nGain 24 Life per enemy killed\n+2 to Level of all Physical Spell Skills",
+        "item_fit": null,
+        "price_exalted": 90.9006,
+        "full_dps_before": 18361.051136413,
+        "full_dps_after": 51867.644509918,
+        "full_dps_delta": 33506.593373505,
+        "full_dps_pct": 182.48733759614,
+        "total_dps_before": 7152.3949182424,
+        "total_dps_after": 19392.502811849,
+        "total_dps_pct": 171.1329985763,
+        "total_ehp_before": 825.84954496117,
+        "total_ehp_after": 825.84954496117,
+        "total_ehp_delta": 0.0,
+        "total_ehp_pct": 0.0,
+        "life_delta": 0.0,
+        "es_delta": 0.0,
+        "mana_delta": 0.0,
+        "spirit_unreserved_delta": 0,
+        "spirit_unreserved_after": 100,
+        "spirit_already_overflowing": false,
+        "breaks_spirit": false,
+        "breaks_attrs": true,
+        "uncaps_resists": false,
+        "is_brick": true,
+        "phys_max_hit_delta": 0.0,
+        "elemental_max_hit_delta": 0.0,
+        "chaos_max_hit_delta": 0.0,
+        "resist_deltas": {
+          "fire": 0.0,
+          "cold": 0.0,
+          "lightning": 0.0,
+          "chaos": 0.0
+        },
+        "dps_per_exalted": 368.607,
+        "ehp_per_exalted": 0.0,
+        "warnings": [
+          "Unmet Intelligence requirement for item (108 required, 15 available)",
+          "Fire Resistance uncapped (-50% < 75%)",
+          "Cold Resistance uncapped (-50% < 75%)",
+          "Lightning Resistance uncapped (-50% < 75%)"
+        ]
+      },
+      "raw_full_dps_delta": 15213.59,
+      "raw_total_ehp_delta": 0.0,
+      "top_off_applied": [
+        "+1x Artificer's Orb",
+        "+1x Greater Iron Rune (50% increased Spell Damage)"
+      ],
+      "top_off_cost_exalted": 4.6806,
+      "effective_total_cost_exalted": 90.9006,
+      "dps_gain_per_exalted": 368.607,
+      "ehp_gain_per_exalted": 0.0,
+      "warnings": [
+        "Unmet Intelligence requirement for item (108 required, 15 available)",
+        "Fire Resistance uncapped (-50% < 75%)",
+        "Cold Resistance uncapped (-50% < 75%)",
+        "Lightning Resistance uncapped (-50% < 75%)"
+      ]
+    },
+    {
+      "rank": 7,
+      "listing": {
+        "listing_id": "8111b12831a354a92530590d7fd29af8686503750c96c98e02e561e2bae46e79",
+        "item_name": "Empyrean Call",
+        "base_type": "Volatile Wand",
+        "item_level": 55,
+        "required_level": 38,
+        "corrupted": false,
+        "price_amount": 2.0,
+        "price_currency": "divine",
+        "price_exalted": 86.22,
+        "sale_type": "securable",
+        "fee": 11653,
+        "whisper": "@Joookit Hi, I would like to buy your Empyrean Call Volatile Wand listed for 2 divine in Conquerors of Wraeclast (stash tab \"7\"; position: left 2, top 1)",
+        "account_name": "O_Alucard_O#7593",
+        "online": false,
+        "indexed_at": "2026-12-12T12:31:16Z",
+        "pob_item_text": "Rarity: RARE\nEmpyrean Call\nVolatile Wand\nLevelReq: 38\nItem Level: 55\nImplicits: 1\nGrants Skill: Level 13 Volatile Dead\nGain 15% of Damage as Extra Fire Damage\n24% more Spell Damage\n20% reduced Attribute Requirements\n+3 to Level of all Fire Spell Skills\n30% increased Critical Hit Chance for Spells\n16% increased Cast Speed",
+        "mod_lines": [
+          "Gain 15% of Damage as Extra Fire Damage",
+          "24% more Spell Damage",
+          "20% reduced Attribute Requirements",
+          "+3 to Level of all Fire Spell Skills",
+          "30% increased Critical Hit Chance for Spells",
+          "16% increased Cast Speed",
+          "Grants Skill: Level 13 Volatile Dead (skill)"
+        ]
+      },
+      "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+      "upgrade_diff": {
+        "equipment_slot": "Weapon 1",
+        "candidate_label": "Empyrean Call Volatile Wand (20% Qual + Runes)",
+        "candidate_item_text": "Rarity: RARE\nEmpyrean Call\nVolatile Wand\nLevelReq: 38\nItem Level: 55\nSockets: S\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 13 Volatile Dead\nGain 15% of Damage as Extra Fire Damage\n24% more Spell Damage\n20% reduced Attribute Requirements\n+3 to Level of all Fire Spell Skills\n30% increased Critical Hit Chance for Spells\n16% increased Cast Speed",
+        "item_fit": null,
+        "price_exalted": 90.9006,
+        "full_dps_before": 18361.051136413,
+        "full_dps_after": 47924.516718802,
+        "full_dps_delta": 29563.465582389,
+        "full_dps_pct": 161.01183621106,
+        "total_dps_before": 7152.3949182424,
+        "total_dps_after": 18137.492583262,
+        "total_dps_pct": 153.58628530147,
+        "total_ehp_before": 825.84954496117,
+        "total_ehp_after": 825.84954496117,
+        "total_ehp_delta": 0.0,
+        "total_ehp_pct": 0.0,
+        "life_delta": 0.0,
+        "es_delta": 0.0,
+        "mana_delta": 0.0,
+        "spirit_unreserved_delta": 0,
+        "spirit_unreserved_after": 100,
+        "spirit_already_overflowing": false,
+        "breaks_spirit": false,
+        "breaks_attrs": true,
+        "uncaps_resists": false,
+        "is_brick": true,
+        "phys_max_hit_delta": 0.0,
+        "elemental_max_hit_delta": 0.0,
+        "chaos_max_hit_delta": 0.0,
+        "resist_deltas": {
+          "fire": 0.0,
+          "cold": 0.0,
+          "lightning": 0.0,
+          "chaos": 0.0
+        },
+        "dps_per_exalted": 325.2285,
+        "ehp_per_exalted": 0.0,
+        "warnings": [
+          "Unmet Intelligence requirement for item (24 required, 15 available)",
+          "Fire Resistance uncapped (-50% < 75%)",
+          "Cold Resistance uncapped (-50% < 75%)",
+          "Lightning Resistance uncapped (-50% < 75%)"
+        ]
+      },
+      "raw_full_dps_delta": 12598.28,
+      "raw_total_ehp_delta": 0.0,
+      "top_off_applied": [
+        "+1x Artificer's Orb",
+        "+1x Greater Iron Rune (50% increased Spell Damage)"
+      ],
+      "top_off_cost_exalted": 4.6806,
+      "effective_total_cost_exalted": 90.9006,
+      "dps_gain_per_exalted": 325.2285,
+      "ehp_gain_per_exalted": 0.0,
+      "warnings": [
+        "Unmet Intelligence requirement for item (24 required, 15 available)",
+        "Fire Resistance uncapped (-50% < 75%)",
+        "Cold Resistance uncapped (-50% < 75%)",
+        "Lightning Resistance uncapped (-50% < 75%)"
+      ]
+    },
+    {
+      "rank": 8,
+      "listing": {
+        "listing_id": "8c1246dc065d50e047def53105caa05a99bce38b0e2ec124707bd5f32ed8e75d",
+        "item_name": "Sol Call",
+        "base_type": "Siphoning Wand",
+        "item_level": 69,
+        "required_level": 38,
+        "corrupted": false,
+        "price_amount": 2.0,
+        "price_currency": "divine",
+        "price_exalted": 86.22,
+        "sale_type": "securable",
+        "fee": 16237,
+        "whisper": "@SBMH 你好，我想購買 日象 靈喚 虹吸法杖 標價 2 divine 在 Conquerors of Wraeclast (倉庫頁 \"13\"; 位置: 左 1, 上 5)",
+        "account_name": "LightBMH#7865",
+        "online": false,
+        "indexed_at": "2026-12-12T09:14:12Z",
+        "pob_item_text": "Rarity: RARE\nSol Call\nSiphoning Wand\nLevelReq: 38\nItem Level: 69\nImplicits: 1\nGrants Skill: Level 15 Power Siphon\nGain 16% of Damage as Extra Fire Damage\n11% more Spell Damage\n+21 to maximum Mana\n+3 to Level of all Fire Spell Skills\n30% increased Critical Hit Chance for Spells\n20% increased Cast Speed\nGain 7 Mana per enemy killed",
+        "mod_lines": [
+          "Gain 16% of Damage as Extra Fire Damage",
+          "11% more Spell Damage",
+          "+21 to maximum Mana",
+          "+3 to Level of all Fire Spell Skills",
+          "30% increased Critical Hit Chance for Spells",
+          "20% increased Cast Speed",
+          "Gain 7 Mana per enemy killed",
+          "Grants Skill: Level 15 Power Siphon (skill)"
+        ]
+      },
+      "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+      "upgrade_diff": {
+        "equipment_slot": "Weapon 1",
+        "candidate_label": "Sol Call Siphoning Wand (20% Qual + Runes)",
+        "candidate_item_text": "Rarity: RARE\nSol Call\nSiphoning Wand\nLevelReq: 38\nItem Level: 69\nSockets: S\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 15 Power Siphon\nGain 16% of Damage as Extra Fire Damage\n11% more Spell Damage\n+21 to maximum Mana\n+3 to Level of all Fire Spell Skills\n30% increased Critical Hit Chance for Spells\n20% increased Cast Speed\nGain 7 Mana per enemy killed",
+        "item_fit": null,
+        "price_exalted": 90.9006,
+        "full_dps_before": 18361.051136413,
+        "full_dps_after": 44110.595156135,
+        "full_dps_delta": 25749.544019722,
+        "full_dps_pct": 140.24003216601,
+        "total_dps_before": 7152.3949182424,
+        "total_dps_after": 16684.249065163,
+        "total_dps_pct": 133.26800681278,
+        "total_ehp_before": 825.84954496117,
+        "total_ehp_after": 825.84954496117,
+        "total_ehp_delta": 0.0,
+        "total_ehp_pct": 0.0,
+        "life_delta": 0.0,
+        "es_delta": 0.0,
+        "mana_delta": 22.0,
+        "spirit_unreserved_delta": 0,
+        "spirit_unreserved_after": 100,
+        "spirit_already_overflowing": false,
+        "breaks_spirit": false,
+        "breaks_attrs": true,
+        "uncaps_resists": false,
+        "is_brick": true,
+        "phys_max_hit_delta": 0.0,
+        "elemental_max_hit_delta": 0.0,
+        "chaos_max_hit_delta": 0.0,
+        "resist_deltas": {
+          "fire": 0.0,
+          "cold": 0.0,
+          "lightning": 0.0,
+          "chaos": 0.0
+        },
+        "dps_per_exalted": 283.2714,
+        "ehp_per_exalted": 0.0,
+        "warnings": [
+          "Unmet Intelligence requirement for item (23 required, 15 available)",
+          "Fire Resistance uncapped (-50% < 75%)",
+          "Cold Resistance uncapped (-50% < 75%)",
+          "Lightning Resistance uncapped (-50% < 75%)"
+        ]
+      },
+      "raw_full_dps_delta": 10043.17,
+      "raw_total_ehp_delta": 0.0,
+      "top_off_applied": [
+        "+1x Artificer's Orb",
+        "+1x Greater Iron Rune (50% increased Spell Damage)"
+      ],
+      "top_off_cost_exalted": 4.6806,
+      "effective_total_cost_exalted": 90.9006,
+      "dps_gain_per_exalted": 283.2714,
+      "ehp_gain_per_exalted": 0.0,
+      "warnings": [
+        "Unmet Intelligence requirement for item (23 required, 15 available)",
+        "Fire Resistance uncapped (-50% < 75%)",
+        "Cold Resistance uncapped (-50% < 75%)",
+        "Lightning Resistance uncapped (-50% < 75%)"
+      ]
+    },
+    {
+      "rank": 9,
+      "listing": {
+        "listing_id": "a5d38b3c2404ab0ae1a02862b8cebbac30fc2a06c35db328b13cf53c0e1c5661",
+        "item_name": "Dusk Spire",
+        "base_type": "Volatile Wand",
+        "item_level": 65,
+        "required_level": 52,
+        "corrupted": false,
+        "price_amount": 2.0,
+        "price_currency": "divine",
+        "price_exalted": 86.22,
+        "sale_type": "securable",
+        "fee": 15439,
+        "whisper": null,
+        "account_name": "Luc4s762#7742",
+        "online": false,
+        "indexed_at": "2026-12-12T10:20:09Z",
+        "pob_item_text": "Rarity: RARE\nDusk Spire\nVolatile Wand\nLevelReq: 52\nItem Level: 65\nImplicits: 1\nGrants Skill: Level 14 Volatile Dead\n+55 to maximum Mana\n+3 to Level of all Fire Spell Skills\n37% increased Critical Hit Chance for Spells\n18% increased Cast Speed\n+1 to maximum number of Elemental Infusions",
+        "mod_lines": [
+          "+55 to maximum Mana",
+          "+3 to Level of all Fire Spell Skills",
+          "37% increased Critical Hit Chance for Spells",
+          "18% increased Cast Speed",
+          "+1 to maximum number of Elemental Infusions",
+          "Grants Skill: Level 14 Volatile Dead (skill)"
+        ]
+      },
+      "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+      "upgrade_diff": {
+        "equipment_slot": "Weapon 1",
+        "candidate_label": "Dusk Spire Volatile Wand (20% Qual + Runes)",
+        "candidate_item_text": "Rarity: RARE\nDusk Spire\nVolatile Wand\nLevelReq: 52\nItem Level: 65\nSockets: S\nRune: Greater Iron Rune\nImplicits: 1\nGrants Skill: Level 14 Volatile Dead\n+55 to maximum Mana\n+3 to Level of all Fire Spell Skills\n37% increased Critical Hit Chance for Spells\n18% increased Cast Speed\n+1 to maximum number of Elemental Infusions",
+        "item_fit": null,
+        "price_exalted": 90.9006,
+        "full_dps_before": 18361.051136413,
+        "full_dps_after": 38139.956232458,
+        "full_dps_delta": 19778.905096044997,
+        "full_dps_pct": 107.72207402016,
+        "total_dps_before": 7152.3949182424,
+        "total_dps_after": 14758.123350151,
+        "total_dps_pct": 106.33820585759,
+        "total_ehp_before": 825.84954496117,
+        "total_ehp_after": 825.84954496117,
+        "total_ehp_delta": 0.0,
+        "total_ehp_pct": 0.0,
+        "life_delta": 0.0,
+        "es_delta": 0.0,
+        "mana_delta": 58.0,
+        "spirit_unreserved_delta": 0,
+        "spirit_unreserved_after": 100,
+        "spirit_already_overflowing": false,
+        "breaks_spirit": false,
+        "breaks_attrs": true,
+        "uncaps_resists": false,
+        "is_brick": true,
+        "phys_max_hit_delta": 0.0,
+        "elemental_max_hit_delta": 0.0,
+        "chaos_max_hit_delta": 0.0,
+        "resist_deltas": {
+          "fire": 0.0,
+          "cold": 0.0,
+          "lightning": 0.0,
+          "chaos": 0.0
+        },
+        "dps_per_exalted": 217.5883,
+        "ehp_per_exalted": 0.0,
+        "warnings": [
+          "Unmet Intelligence requirement for item (31 required, 15 available)",
+          "Fire Resistance uncapped (-50% < 75%)",
+          "Cold Resistance uncapped (-50% < 75%)",
+          "Lightning Resistance uncapped (-50% < 75%)"
+        ]
+      },
+      "raw_full_dps_delta": 6116.0,
+      "raw_total_ehp_delta": 0.0,
+      "top_off_applied": [
+        "+1x Artificer's Orb",
+        "+1x Greater Iron Rune (50% increased Spell Damage)"
+      ],
+      "top_off_cost_exalted": 4.6806,
+      "effective_total_cost_exalted": 90.9006,
+      "dps_gain_per_exalted": 217.5883,
+      "ehp_gain_per_exalted": 0.0,
+      "warnings": [
+        "Unmet Intelligence requirement for item (31 required, 15 available)",
+        "Fire Resistance uncapped (-50% < 75%)",
+        "Cold Resistance uncapped (-50% < 75%)",
+        "Lightning Resistance uncapped (-50% < 75%)"
+      ]
+    },
+    {
+      "rank": 10,
+      "listing": {
+        "listing_id": "4871620b6e21d38c038ccc5f140ba080a78322f927a2c723092a75a0dff84674",
+        "item_name": "Brimstone Chant",
+        "base_type": "Searing Wand",
+        "item_level": 75,
+        "required_level": 48,
+        "corrupted": false,
+        "price_amount": 1.0,
+        "price_currency": "divine",
+        "price_exalted": 43.11,
+        "sale_type": "securable",
+        "fee": 9130,
+        "whisper": "@MuMuMa 안녕하세요, 1 divine(으)로 올려놓은 Conquerors of Wraeclast 리그의 유황 노래 이글거리는 마법봉(을)를 구매하고 싶습니다 (보관함 탭 \"2\", 위치: 왼쪽 1, 상단 1)",
+        "account_name": "GimNarak#3695",
+        "online": false,
+        "indexed_at": "2026-12-12T13:13:09Z",
+        "pob_item_text": "Rarity: RARE\nBrimstone Chant\nSearing Wand\nLevelReq: 48\nItem Level: 75\nImplicits: 1\nGrants Skill: Level 17 Burning Effigy\nGain 19% of Damage as Extra Cold Damage\n+3 to Level of all Spell Skills\n28% increased Critical Hit Chance for Spells\n20% increased Cast Speed\nGain 19 Mana per enemy killed",
+        "mod_lines": [
+          "Gain 19% of Damage as Extra Cold Damage",
+          "+3 to Level of all Spell Skills",
+          "28% increased Critical Hit Chance for Spells",
+          "20% increased Cast Speed",
+          "Gain 19 Mana per enemy killed",
+          "Grants Skill: Level 17 Burning Effigy (skill)"
+        ]
+      },
+      "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q62rEIBSE38XfYfGWqHmVsiw2sUWwmjW6F0LevScplCxWKP456HxnZlzQnHTKM-oXFKZkg0c9ms2Qo353Bq0N-rAumbgLUtSjuRwuDuMU7WC24Us_UM8wxusKdHpONWLQyXyG-Hyxvhs9BX-6az9u5lFHm14VPvjs7TVDuM0gmmtlv7u53zyyXXf1VhYe35Y9GGwbQvYJNeimXf6Jb8GEHXuD2I4gNY_J2cGm07bkQkUnJWupVAXNoXrzN6QE50QQXkJM1CCOiaJMKFZChFWdpCJEcqpkCdEaRCgnjEiGC6aOdBgLLKhg_2daiIbbFpfRqoiA_lh2tCsR-LcznG8wHR4hyQIAAA",
+      "upgrade_diff": {
+        "equipment_slot": "Weapon 1",
+        "candidate_label": "Brimstone Chant Searing Wand",
+        "candidate_item_text": "Rarity: RARE\nBrimstone Chant\nSearing Wand\nLevelReq: 48\nItem Level: 75\nImplicits: 1\nGrants Skill: Level 17 Burning Effigy\nGain 19% of Damage as Extra Cold Damage\n+3 to Level of all Spell Skills\n28% increased Critical Hit Chance for Spells\n20% increased Cast Speed\nGain 19 Mana per enemy killed",
+        "item_fit": null,
+        "price_exalted": 43.11,
+        "full_dps_before": 18361.051136413,
+        "full_dps_after": 25348.469324967,
+        "full_dps_delta": 6987.418188554002,
+        "full_dps_pct": 38.055654530022,
+        "total_dps_before": 7152.3949182424,
+        "total_dps_after": 9602.180048945,
+        "total_dps_pct": 34.251256519049,
+        "total_ehp_before": 825.84954496117,
+        "total_ehp_after": 825.84954496117,
+        "total_ehp_delta": 0.0,
+        "total_ehp_pct": 0.0,
+        "life_delta": 0.0,
+        "es_delta": 0.0,
+        "mana_delta": 0.0,
+        "spirit_unreserved_delta": 0,
+        "spirit_unreserved_after": 100,
+        "spirit_already_overflowing": false,
+        "breaks_spirit": false,
+        "breaks_attrs": true,
+        "uncaps_resists": false,
+        "is_brick": true,
+        "phys_max_hit_delta": 0.0,
+        "elemental_max_hit_delta": 0.0,
+        "chaos_max_hit_delta": 0.0,
+        "resist_deltas": {
+          "fire": 0.0,
+          "cold": 0.0,
+          "lightning": 0.0,
+          "chaos": 0.0
+        },
+        "dps_per_exalted": 162.0835,
+        "ehp_per_exalted": 0.0,
+        "warnings": [
+          "Unmet Intelligence requirement for item (80 required, 15 available)",
+          "Fire Resistance uncapped (-50% < 75%)",
+          "Cold Resistance uncapped (-50% < 75%)",
+          "Lightning Resistance uncapped (-50% < 75%)"
+        ]
+      },
+      "raw_full_dps_delta": 6987.42,
+      "raw_total_ehp_delta": 0.0,
+      "top_off_applied": [],
+      "top_off_cost_exalted": 0.0,
+      "effective_total_cost_exalted": 43.11,
+      "dps_gain_per_exalted": 162.0835,
+      "ehp_gain_per_exalted": 0.0,
+      "warnings": [
+        "Unmet Intelligence requirement for item (80 required, 15 available)",
+        "Fire Resistance uncapped (-50% < 75%)",
+        "Cold Resistance uncapped (-50% < 75%)",
+        "Lightning Resistance uncapped (-50% < 75%)"
+      ]
+    }
+  ],
+  "warnings": []
+}

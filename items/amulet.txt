@@ -1,0 +1,16 @@
+Rarity: Rare
+Doom Beads
+Stellar Amulet
+--------
+Quality: +20% (augmented)
+--------
+Requirements:
+Level: 75
+--------
+Item Level: 82
+--------
++3 to Level of all Spell Skills
+30% increased Cast Speed
++33 to Intelligence
+45% increased Spell Damage
+8% increased maximum Life

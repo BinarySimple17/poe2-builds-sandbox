@@ -1,0 +1,15 @@
+Rarity: Rare
+Doom Grip
+Massive Mitts
+--------
+Quality: +20% (augmented)
+--------
+Requirements:
+Level: 80
+--------
+Item Level: 82
+--------
++33 to Intelligence
+15% increased Cast Speed when on Full Life
++95 to maximum Life
++45% to Fire Resistance

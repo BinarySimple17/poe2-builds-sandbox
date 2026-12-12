@@ -1,0 +1,27 @@
+start full=9065.0395659584 nodes=2 level=100 cap=123
+round 1: Jagged Shards +8 node(s) perPoint=8.05 full=14905.189200489 nodes=10
+round 2: Practiced Signs +2 node(s) perPoint=5.5 full=16545.010112037 nodes=12
+round 3: Potent Incantation +7 node(s) perPoint=4.97 full=22299.603955755 nodes=19
+round 4: Spiral into Mania +8 node(s) perPoint=2.6 full=26929.031495587 nodes=27
+round 5: Spiral into Insanity +5 node(s) perPoint=2.76 full=30639.911495587 nodes=32
+round 6: Entropy +2 node(s) perPoint=2.24 full=32013.671495587 nodes=34
+round 7: Lasting Incantations +8 node(s) perPoint=2.05 full=37253.57036118 nodes=42
+round 8: Hastening Barrier +5 node(s) perPoint=1.72 full=40456.00171846 nodes=47
+round 9: Ruin +8 node(s) perPoint=1.54 full=45439.313214435 nodes=55
+round 10: Madness in the Bones +2 node(s) perPoint=3.87 full=48957.463992446 nodes=57
+round 11: Critical Overload +3 node(s) perPoint=1.27 full=50820.172021578 nodes=60
+round 12: Arcane Intensity +7 node(s) perPoint=1.21 full=55137.933877562 nodes=67
+round 13: Mental Alacrity +6 node(s) perPoint=1.32 full=59502.996308941 nodes=73
+round 14: Turn the Clock Forward +5 node(s) perPoint=2.06 full=65625.26565145 nodes=78
+round 15: Turn the Clock Back +2 node(s) perPoint=2.98 full=69537.835110437 nodes=80
+round 16: Pure Chaos +7 node(s) perPoint=1.87 full=78616.135110437 nodes=87
+round 17: Event Horizon +7 node(s) perPoint=1.29 full=85737.235110437 nodes=94
+round 18: Spaghettification +3 node(s) perPoint=1.65 full=89993.935110437 nodes=97
+round 19: Spell Haste +5 node(s) perPoint=1.47 full=96596.042409767 nodes=102
+round 20: Stylebender +3 node(s) perPoint=1.31 full=100398.12741301 nodes=105
+round 21: Tempered Mind +4 node(s) perPoint=1.08 full=104743.59141817 nodes=109
+round 22: Cruel Fate +3 node(s) perPoint=1.09 full=108161.96762729 nodes=112
+round 23: Direct Approach +5 node(s) perPoint=0.98 full=113479.83789307 nodes=117
+round 24: Flow State +6 node(s) perPoint=0.98 full=121236.31147361 nodes=124
+cap reached at 124 nodes
+FINAL full=121236.31147361 total=121185.36752104 nodes=124 level=100
