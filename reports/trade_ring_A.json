@@ -1,0 +1,200 @@
+[
+ {
+  "name": "Wrath Spiral",
+  "base": "Ruby Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 20,
+  "ilvl": 41,
+  "mods": [
+   "+26% to Fire Resistance (implicit)",
+   "+29 to maximum Life",
+   "+11 to Strength",
+   "+16% to Lightning Resistance",
+   "4.2 Life Regeneration per second"
+  ],
+  "pob_text": "Rarity: RARE\nWrath Spiral\nRuby Ring\nLevelReq: 20\nItem Level: 41\nImplicits: 1\n+26% to Fire Resistance\n+29 to maximum Life\n+11 to Strength\n+16% to Lightning Resistance\n4.2 Life Regeneration per second",
+  "id": "11c907cbf74644eb31885276f436db7023ff2d1d78e3017aa8084cfbf4746a5e",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA"
+ },
+ {
+  "name": "Corruption Whorl",
+  "base": "Sapphire Ring",
+  "price": 2.0,
+  "currency": "exalted",
+  "ex": 2.0,
+  "req": 12,
+  "ilvl": 12,
+  "mods": [
+   "+28% to Cold Resistance (implicit)",
+   "9% increased Lightning Damage",
+   "+25 to maximum Life",
+   "9% increased Rarity of Items found",
+   "+8 to Strength",
+   "+13% to Fire Resistance",
+   "Gain 9 Life per enemy killed"
+  ],
+  "pob_text": "Rarity: RARE\nCorruption Whorl\nSapphire Ring\nLevelReq: 12\nItem Level: 12\nImplicits: 1\n+28% to Cold Resistance\n9% increased Lightning Damage\n+25 to maximum Life\n9% increased Rarity of Items found\n+8 to Strength\n+13% to Fire Resistance\nGain 9 Life per enemy killed",
+  "id": "625aa52862acec757fe707b5b067356c540db7c8e9b8cdea2d96564f9942d794",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA"
+ },
+ {
+  "name": "Corruption Eye",
+  "base": "Topaz Ring",
+  "price": 2.0,
+  "currency": "exalted",
+  "ex": 2.0,
+  "req": 20,
+  "ilvl": 28,
+  "mods": [
+   "+26% to Lightning Resistance (implicit)",
+   "Adds 5 to 8 Fire damage to Attacks",
+   "+17 to maximum Life",
+   "12% increased Cast Speed",
+   "+16 to Strength",
+   "+17% to Lightning Resistance"
+  ],
+  "pob_text": "Rarity: RARE\nCorruption Eye\nTopaz Ring\nLevelReq: 20\nItem Level: 28\nImplicits: 1\n+26% to Lightning Resistance\nAdds 5 to 8 Fire damage to Attacks\n+17 to maximum Life\n12% increased Cast Speed\n+16 to Strength\n+17% to Lightning Resistance",
+  "id": "8d2fdb0f705c0ff31e6fe4f874884854ed70c02016486e556321311ce5244e83",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA"
+ },
+ {
+  "name": "Fate Twirl",
+  "base": "Sapphire Ring",
+  "price": 3.0,
+  "currency": "exalted",
+  "ex": 3.0,
+  "req": 17,
+  "ilvl": 28,
+  "mods": [
+   "+28% to Cold Resistance (implicit)",
+   "Adds 4 to 5 Cold damage to Attacks",
+   "+34 to maximum Life",
+   "12% increased Cast Speed",
+   "+14 to Strength",
+   "+13% to Cold Resistance"
+  ],
+  "pob_text": "Rarity: RARE\nFate Twirl\nSapphire Ring\nLevelReq: 17\nItem Level: 28\nImplicits: 1\n+28% to Cold Resistance\nAdds 4 to 5 Cold damage to Attacks\n+34 to maximum Life\n12% increased Cast Speed\n+14 to Strength\n+13% to Cold Resistance",
+  "id": "9657130371c655bf9a3ef0560d3b4732d7788e374b15c77ad44086839b50e974",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA"
+ },
+ {
+  "name": "Mind Circle",
+  "base": "Topaz Ring",
+  "price": 3.0,
+  "currency": "exalted",
+  "ex": 3.0,
+  "req": 17,
+  "ilvl": 44,
+  "mods": [
+   "+28% to Lightning Resistance (implicit)",
+   "+33 to maximum Life",
+   "+13 to Strength",
+   "+14% to Lightning Resistance"
+  ],
+  "pob_text": "Rarity: RARE\nMind Circle\nTopaz Ring\nLevelReq: 17\nItem Level: 44\nImplicits: 1\n+28% to Lightning Resistance\n+33 to maximum Life\n+13 to Strength\n+14% to Lightning Resistance",
+  "id": "2350ded4ca9ace6937e805e3d3efc61097951bddb4a1d74d13f689ce029c3347",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA"
+ },
+ {
+  "name": "Tempest Twirl",
+  "base": "Ruby Ring",
+  "price": 3.0,
+  "currency": "exalted",
+  "ex": 3.0,
+  "req": 17,
+  "ilvl": 35,
+  "mods": [
+   "+30% to Fire Resistance (implicit)",
+   "+15 to maximum Life",
+   "+14 to Strength",
+   "+13% to Fire Resistance",
+   "2.9 Life Regeneration per second"
+  ],
+  "pob_text": "Rarity: RARE\nTempest Twirl\nRuby Ring\nLevelReq: 17\nItem Level: 35\nImplicits: 1\n+30% to Fire Resistance\n+15 to maximum Life\n+14 to Strength\n+13% to Fire Resistance\n2.9 Life Regeneration per second",
+  "id": "6ccb14798abb7dfc900e220b62911b77245321a712441d065cc88d7b59801c26",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA"
+ },
+ {
+  "name": "Apocalypse Hold",
+  "base": "Ruby Ring",
+  "price": 3.0,
+  "currency": "exalted",
+  "ex": 3.0,
+  "req": 12,
+  "ilvl": 41,
+  "mods": [
+   "+23% to Fire Resistance (implicit)",
+   "Adds 6 to 9 Cold damage to Attacks",
+   "+30 to maximum Life",
+   "+13 to maximum Mana",
+   "+8 to Strength",
+   "+12% to Fire Resistance",
+   "+9% to Cold Resistance"
+  ],
+  "pob_text": "Rarity: RARE\nApocalypse Hold\nRuby Ring\nLevelReq: 12\nItem Level: 41\nImplicits: 1\n+23% to Fire Resistance\nAdds 6 to 9 Cold damage to Attacks\n+30 to maximum Life\n+13 to maximum Mana\n+8 to Strength\n+12% to Fire Resistance\n+9% to Cold Resistance",
+  "id": "c805631cebbee645bbe6bbf829fbee7fc1a772f8c9fd36794fa77fe1eb790bac",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA"
+ },
+ {
+  "name": "Blood Spiral",
+  "base": "Ruby Ring",
+  "price": 4.0,
+  "currency": "exalted",
+  "ex": 4.0,
+  "req": 14,
+  "ilvl": 28,
+  "mods": [
+   "+29% to Fire Resistance (implicit)",
+   "+34 to maximum Life",
+   "+8 to Strength",
+   "+5% to all Elemental Resistances",
+   "23% increased Mana Regeneration Rate"
+  ],
+  "pob_text": "Rarity: RARE\nBlood Spiral\nRuby Ring\nLevelReq: 14\nItem Level: 28\nImplicits: 1\n+29% to Fire Resistance\n+34 to maximum Life\n+8 to Strength\n+5% to all Elemental Resistances\n23% increased Mana Regeneration Rate",
+  "id": "209e3d527957d8cfa66892ac328e16987d2f5ccb0ec0bc1ac2e3fe2b5b0aef3f",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA"
+ },
+ {
+  "name": "Gale Knuckle",
+  "base": "Topaz Ring",
+  "price": 5.0,
+  "currency": "exalted",
+  "ex": 5.0,
+  "req": 17,
+  "ilvl": 28,
+  "mods": [
+   "+28% to Lightning Resistance (implicit)",
+   "13% increased Chaos Damage (fractured)",
+   "8% increased Lightning Damage",
+   "+22 to maximum Life",
+   "+14 to Strength",
+   "+12% to Fire Resistance",
+   "9% increased Mana Regeneration Rate",
+   "5% increased Light Radius"
+  ],
+  "pob_text": "Rarity: RARE\nGale Knuckle\nTopaz Ring\nLevelReq: 17\nItem Level: 28\nImplicits: 1\n+28% to Lightning Resistance\n{fractured}13% increased Chaos Damage\n8% increased Lightning Damage\n+22 to maximum Life\n+14 to Strength\n+12% to Fire Resistance\n9% increased Mana Regeneration Rate\n5% increased Light Radius",
+  "id": "7603b2c3ef9d58384bed69d2f2640d5cd9f83ae6af8d9261fc46ba84735ba5d2",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA"
+ },
+ {
+  "name": "Pandemonium Circle",
+  "base": "Topaz Ring",
+  "price": 5.0,
+  "currency": "exalted",
+  "ex": 5.0,
+  "req": 16,
+  "ilvl": 17,
+  "mods": [
+   "+28% to Lightning Resistance (implicit)",
+   "11% increased Lightning Damage",
+   "+25 to maximum Life",
+   "+12 to Strength",
+   "+13% to Cold Resistance"
+  ],
+  "pob_text": "Rarity: RARE\nPandemonium Circle\nTopaz Ring\nLevelReq: 16\nItem Level: 17\nImplicits: 1\n+28% to Lightning Resistance\n11% increased Lightning Damage\n+25 to maximum Life\n+12 to Strength\n+13% to Cold Resistance",
+  "id": "5890f9bbf75cb2d6c56612a86a3a0e970a98c70df1ec754f301f9e995d2c35d1",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA"
+ }
+]

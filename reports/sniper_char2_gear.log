@@ -1,0 +1,31 @@
+base: dps=210 ehp=526 life=359 res=10/0/0
+bow +1-15 lightning        dps None%  ehp None%  -> dps 257 ehp 526
+bow +3-10 phys             dps None%  ehp None%  -> dps 259 ehp 526
+quiver +1-8 lightning      dps None%  ehp None%  -> dps 236 ehp 526
+body +150 evasion          dps None%  ehp None%  -> dps 210 ehp 891
+body +60 life              dps None%  ehp None%  -> dps 210 ehp 598
+gloves +1-8 lightning      dps None%  ehp None%  -> dps 236 ehp 526
+belt +60 life              dps None%  ehp None%  -> dps 210 ehp 598
+amulet +40% all res        dps None%  ehp None%  -> dps 210 ehp 755
+ring1 +30 fire res         dps None%  ehp None%  -> dps 210 ehp 569
+ring2 +30 light res        dps None%  ehp None%  -> dps 210 ehp 569
+-- warnings:
+   Configured DPS is inflated by +166.6% above sustainable Pinnacle Boss baseline.
+   Configured EHP is inflated by +25.7% above sustainable Pinnacle Boss baseline.
+   PoB2 skill group #4 (Lightning Arrow), Weapon Set 1: 30/1 Spirit reserved (-29 free). Active reservations: Herald of Thunder (30). Check which set and persistent buffs are toggled on in game.
+   Uncapped Fire Resistance (10% / 75%)
+   Uncapped Cold Resistance (0% / 75%)
+   Uncapped Lightning Resistance (0% / 75%)
+   3 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: None) — Equipped items (Weapon 1 (Loath Siege, Shortbow: Lesser Mind Rune), Helmet (The Devouring Diadem, Wicker Tiara: Lesser Iron Rune), Body Armour (Apron of Emiran, Hermit Garb: Lesser Storm Rune, Lesser Robust Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).
+   [CRITICAL] Chaos Hits Deal 2x ES Damage (Chaos Max Hit 507 @ 19% Res)
+   1.0: Corrupted Blood 2x Stored Burst Risk (Cap 180 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 180 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]
+   1.0: 1/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]
+   Multi-part skill (Lightning Arrow: Projectile: 80, Beam: 80) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher.
+-- bottlenecks:
+   "Razor-thin attribute margin (STR +10) — swapping jewelry/weapons may silently disable gems or armour."
+   "Cap Elemental Resistances first (Fire 10% / 75%, Cold 0% / 75%, Lightning 0% / 75%) via equipment or runes."
+   "Unsustainable Mana (8/s vs 15/s cost) — check `poe2 pob calc-breakdown ManaCost` or Mana Remnants / Efficiency support."
+   "High PoB inflation (+167%, top culprit: enemyIsBoss) — evaluate upgrades against sustainable Pinnacle DPS rather than padded tooltip."
+-- attribute_margins: {"str": 10, "dex": 54, "int": 12}
+-- spirit: {}
+-- spirit stats: {'spirit_calculated': True, 'spirit_total': 1, 'spirit_reserved': 30, 'spirit_unreserved': -29}

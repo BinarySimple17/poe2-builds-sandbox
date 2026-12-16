@@ -1,0 +1,21 @@
+base (act2 + act1 quests)        dps=   210 ehp=  564 life=379 res=10/10/0 ev%=9 cost=10.0 aps=1.47 mana/s=-6.57 spirit=30
+-- per-group main-skill dps:
+   g1 Herald of Thunder      dps=      0 sockets=5 full=False
+   g2 Lightning Rod          dps=    116 sockets=5 full=False
+   g4 Lightning Arrow        dps=    212 sockets=5 full=False
+   body +150 evasion        dps   +0.0% ehp  +69.5%
+   body +80 life            dps   +0.0% ehp  +17.6%
+   amulet +40% all res      dps   +0.0% ehp  +40.9%
+   ring1 +60 res            dps   +0.0% ehp  +18.4%
+   bow +1-15 lightning      dps  +22.0% ehp   +0.0%
+   quiver +1-8 lightning    dps  +12.4% ehp   +0.0%
+   gloves +1-8 lightning    dps  +12.4% ehp   +0.0%
+-- candidate nodes (measured by allocating the path):
+   Harness the Elements         5pt dps   +0.0%  (+0.0%/pt)
+   Stand and Deliver            6pt dps   +0.0%  (+0.0%/pt)
+   Imbibed Power                5pt dps   +0.0%  (+0.0%/pt)
+   Coming Calamity              10pt dps   +0.0%  (+0.0%/pt)
+   Careful Aim                  8pt dps   +0.0%  (+0.0%/pt)
+   Exploit                      9pt dps   +0.0%  (+0.0%/pt)
+   Maiming Strike               7pt dps   +0.0%  (+0.0%/pt)
+   Blinding Strike              7pt dps   +0.0%  (+0.0%/pt)

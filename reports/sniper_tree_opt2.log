@@ -1,0 +1,25 @@
+start: used=7 budget=111 phase1_end=80 r1=0.7 r2=0.45
+  9/111 [off] Vile Wounds                      +2pt dps+16.85% ehp+0.0% -> full=   14,950 ehp=  5,792 ev=13.0% (2s)
+ 16/111 [def] Catlike Agility                  +7pt dps+1.28% ehp+6.18% -> full=   15,142 ehp=  6,150 ev=18.0% (5s)
+ 21/111 [off] Careful Aim                      +5pt dps+28.17% ehp+0.0% -> full=   19,407 ehp=  6,150 ev=18.0% (10s)
+ 23/111 [off] Heavy Ammunition                 +2pt dps+10.02% ehp+0.0% -> full=   21,351 ehp=  6,150 ev=18.0% (16s)
+ 32/111 [off] Primal Sundering                 +9pt dps+39.66% ehp+0.0% -> full=   29,818 ehp=  6,150 ev=18.0% (20s)
+ 41/111 [def] Careful Consideration            +9pt dps+0.0% ehp+15.68% -> full=   29,818 ehp=  7,114 ev=29.0% (26s)
+ 47/111 [off] Surging Currents                 +6pt dps+47.06% ehp+0.0% -> full=   43,850 ehp=  7,114 ev=29.0% (38s)
+ 51/111 [off] Locked On                        +4pt dps+17.05% ehp+0.0% -> full=   51,326 ehp=  7,114 ev=29.0% (50s)
+ 55/111 [off] Precision Salvo                  +4pt dps+14.66% ehp+0.0% -> full=   58,850 ehp=  7,114 ev=29.0% (60s)
+ 60/111 [off] Death from Afar                  +5pt dps+15.37% ehp+0.0% -> full=   67,892 ehp=  7,114 ev=29.0% (71s)
+ 62/111 [off] Catalysis                        +2pt dps+6.86% ehp+1.69% -> full=   72,549 ehp=  7,235 ev=29.0% (81s)
+ 64/111 [def] Escape Velocity                  +2pt dps+0.0% ehp+4.46% -> full=   72,549 ehp=  7,557 ev=32.0% (94s)
+ 69/111 [off] Forces of Nature                 +5pt dps+12.63% ehp+0.0% -> full=   81,710 ehp=  7,557 ev=32.0% (105s)
+ 74/111 [def] Staunch Deflection               +5pt dps+0.0% ehp+5.3% -> full=   81,710 ehp=  7,958 ev=33.0% (117s)
+ 78/111 [off] Frazzled                         +4pt dps+12.5% ehp+0.0% -> full=   91,923 ehp=  7,958 ev=33.0% (128s)
+ 81/111 [off] Maiming Strike                   +3pt dps+8.57% ehp+0.0% -> full=   99,804 ehp=  7,958 ev=33.0% (139s)
+ 88/111 [def] Battle-hardened                  +7pt dps+2.75% ehp+7.95% -> full=  102,552 ehp=  8,591 ev=37.0% (150s)
+ 94/111 [def] Enduring Deflection              +6pt dps+0.0% ehp+6.99% -> full=  102,552 ehp=  9,191 ev=39.0% (161s)
+ 96/111 [def] Freedom of Movement              +2pt dps+0.0% ehp+2.15% -> full=  102,552 ehp=  9,389 ev=40.0% (172s)
+105/111 [def] Afterimage                       +9pt dps+0.0% ehp+9.23% -> full=  102,552 ehp= 10,256 ev=44.0% (183s)
+110/111 [def] The Wild Cat                     +5pt dps+1.07% ehp+6.77% -> full=  103,650 ehp= 10,950 ev=46.0% (189s)
+pool 'def' has no positive candidate left
+pool 'off' has no positive candidate left
+FINAL full=  103,650 main=   41,245 ehp=  10,950 life=2527 ev%=46 nodes=120 attrs_ok=True res=75/75/75/20 mana/s=-111

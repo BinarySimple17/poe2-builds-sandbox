@@ -1,0 +1,38 @@
+   [stat] 'spirit>=25' -> explicit.stat_3981240776 (# to Spirit); other matches: explicit.stat_2704225257 (# to Spirit); implicit.stat_3981240776 (# to Spirit); crafted.stat_3981240776 (# to Spirit)
+stat 'spirit>=25' -> explicit.stat_3981240776 (# to Spirit) min=25.0 max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "explicit.stat_3981240776", "value": {"min": 25}}]}], "type": "Bone Raiment", "filters": {"type_filters": {"filters": {"rarity": {"option": "rare"}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 20}}}}}
+matches=233 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPTQ6CQAyFr2K6JgbxB3XpEdwaQirUpMkwTIZiIGTubkdiAgtn1enX9_o6QScofQfXCVon3Fq4QkdV7_FpCELy5YofE8joSCnaGhJ4sRHyM-Ba2zQ4wxXLNgrK_eW8yw5pnp909o2mp7ihYbXPjiEUoUh-frfW0uaO3JCVpfG8sFz8F6VHzzKuUmtLAweNLB7rf0LnuaKVjgZUGm9qcNB4aYjvA7e_60kZAQAA
+-- results (40 shown of 233 matches):
+#0  Rune Mantle                Bone Raiment     1 exalted ~1.0ex ilvl=40 req=26
+      +40 to maximum Energy Shield
+      +13 to maximum Life
+      +32 to Spirit
+      +20 to Intelligence
+#1  Horror Cloak               Bone Raiment     1 exalted ~1.0ex ilvl=23 req=16
+      +18 to maximum Energy Shield
+      +30 to Spirit
+      +11% to Cold Resistance
+      2.5 Life Regeneration per second
+#2  Mind Curtain               Bone Raiment     1 exalted ~1.0ex ilvl=35 req=28
+      +34 to maximum Energy Shield
+      +35 to Spirit
+      +10% to Chaos Resistance
+      9.9 Life Regeneration per second
+#3  Hypnotic Jack              Bone Raiment     1 exalted ~1.0ex ilvl=27 req=19
+      +10% to Fire Resistance (rune)
+      Bonded: +20 to maximum Life (rune)
+      Bonded: +20 to maximum Mana (rune)
+      +52 to maximum Life
+      +30 to Spirit
+      +12 to Intelligence
+      4.2 Life Regeneration per second
+      15 to 23 Physical Thorns damage
+#4  Horror Shell               Bone Raiment     1 exalted ~1.0ex ilvl=25 req=20
+      +4 to maximum Energy Shield
+      11% increased Energy Shield
+      +35 to Spirit
+      +14% to Fire Resistance
+      +15% to Lightning Resistance
+      +50 to Stun Threshold
+      13 to 17 Physical Thorns damage
+saved F:/JAVA/POE2/reports\trade_find_search_any.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPTQ6CQAyFr2K6JgbxB3XpEdwaQirUpMkwTIZiIGTubkdiAgtn1enX9_o6QScofQfXCVon3Fq4QkdV7_FpCELy5YofE8joSCnaGhJ4sRHyM-Ba2zQ4wxXLNgrK_eW8yw5pnp909o2mp7ihYbXPjiEUoUh-frfW0uaO3JCVpfG8sFz8F6VHzzKuUmtLAweNLB7rf0LnuaKVjgZUGm9qcNB4aYjvA7e_60kZAQAA

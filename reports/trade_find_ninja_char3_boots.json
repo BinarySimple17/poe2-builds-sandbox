@@ -1,0 +1,252 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": "ninja_char3",
+ "equip": "Boots",
+ "category": "armour.boots",
+ "budget_ex": 5.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31QQY4CIRD8S58nZtXsxa9sDGmh3ZAwgE0z0Uz4-_YwlzGucqGhqCqqZiiCUgucZkhZfIpwgkK2Ml4CQRs6rvDPDPLIpChGBwNcfRDiFfBOr3Oh6tJu3YyPlgkLOTOmiUaKYkomWpgThkqL3-jVbP_d2vCvhCTBYIK_0gvp8PWZRKFb6sRUvCaI9lVkryLndt5EWSOazXkzWhT6Tfx4agp5TJV3l5S0o6afAqbbG4Ewhe6Ndw1w7I-F0b3zy-wtPZnRHRVdKuwaWpyuP86ZaojBAQAA",
+ "total_matches": 246,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": [
+     {
+      "id": "pseudo.pseudo_increased_movement_speed",
+      "value": {
+       "min": 15
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_life",
+      "value": {
+       "min": 20
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_elemental_resistance",
+      "value": {
+       "min": 10
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "armour.boots"
+     }
+    }
+   },
+   "req_filters": {
+    "filters": {
+     "lvl": {
+      "max": 23
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 5
+     }
+    }
+   }
+  }
+ },
+ "base": {
+  "level": 23,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 8,
+  "skill_groups": {
+   "1": "Guillotine",
+   "2": "Herald of Thunder",
+   "3": "Barrage",
+   "4": "Voltaic Mark",
+   "5": "Lightning Rod",
+   "6": "Frost Bomb",
+   "7": "Lightning Arrow",
+   "8": "Electrocuting Arrow",
+   "9": "Guillotine",
+   "10": "Thorns"
+  },
+  "full_dps": 0.0,
+  "total_dps": 984.57396644535,
+  "combined_dps": 989.88469649072,
+  "total_ehp": 772.23010808091,
+  "life": 468.0,
+  "energy_shield": 141.0,
+  "mana": 284.0,
+  "mana_cost": 14.0,
+  "mana_net_sustain": -8.04,
+  "mana_sustainable": false,
+  "spirit_total": 30,
+  "spirit_reserved": 30,
+  "fire_resist": 14.0,
+  "cold_resist": 14.0,
+  "lightning_resist": 38.0,
+  "chaos_resist": 19.0,
+  "evade_chance": 10.0,
+  "deflect_chance": 0.0,
+  "evasion": 79.0,
+  "armour": 16.0,
+  "str_total": 18,
+  "dex_total": 88,
+  "int_total": 33,
+  "req_str": 21,
+  "req_dex": 41,
+  "req_int": 17,
+  "attributes_met": false,
+  "attack_cast_speed": 1.3886,
+  "crit_chance": 5.0,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 27,
+  "notables": [
+   "Harness the Elements",
+   "Honed Instincts",
+   "Catalysis",
+   "Clean Shot",
+   "Primal Sundering"
+  ],
+  "ascendancy_notables": [],
+  "keystones": [],
+  "active_skills": [
+   "Guillotine",
+   "Herald of Thunder",
+   "Barrage",
+   "Voltaic Mark",
+   "Lightning Rod",
+   "Frost Bomb",
+   "Lightning Arrow",
+   "Electrocuting Arrow",
+   "Thorns"
+  ],
+  "import_warnings": [
+   "Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).",
+   "skill_group_mismatch: Saved build selected skill group #8 (Electrocuting Arrow), while PoB2 calculated group #7 (Lightning Arrow). Confirm the intended skill with skill_group=<N>.",
+   "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
+  ],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 1.116,
+  "phys_max_hit": 617.0,
+  "fire_max_hit": 708.0,
+  "cold_max_hit": 708.0,
+  "lightning_max_hit": 982.0,
+  "chaos_max_hit": 665.0
+ },
+ "results": [
+  {
+   "name": "Grim Urge",
+   "base": "Braced Sabatons",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 16,
+   "ilvl": 20,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "ef6c51134f07fe22eaabb956b08c82f5f04b4c407b6bee4542d4ea4baabb7033",
+   "account": "Wkatio#8530",
+   "mods": [
+    "15% increased Movement Speed",
+    "+33 to maximum Life",
+    "+10 to Strength",
+    "+10% to Fire Resistance",
+    "2.3 Life Regeneration per second"
+   ],
+   "pob_text": "Rarity: RARE\nGrim Urge\nBraced Sabatons\nLevelReq: 16\nItem Level: 20\nImplicits: 0\n15% increased Movement Speed\n+33 to maximum Life\n+10 to Strength\n+10% to Fire Resistance\n2.3 Life Regeneration per second",
+   "attrs_met": true,
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 860,
+   "ehp_pct": 11.3,
+   "life": 499,
+   "res": [
+    24,
+    14,
+    38
+   ],
+   "mana_s": -9.64,
+   "score": 6.78
+  },
+  {
+   "name": "Nemesis Road",
+   "base": "Bronze Greaves",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 16,
+   "ilvl": 17,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "7a7d4b7785309a371683ad2032eb846ce5c63dc8ac175f597e939afc0e66815e",
+   "account": "qwersaqwer#6521",
+   "mods": [
+    "+14% to Lightning Resistance (rune)",
+    "Bonded: +20 to maximum Life (rune)",
+    "Bonded: +20 to maximum Mana (rune)",
+    "15% increased Movement Speed",
+    "+20 to maximum Life",
+    "+12 to maximum Mana",
+    "+7 to Strength",
+    "+6% to Lightning Resistance",
+    "+4% to Chaos Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nNemesis Road\nBronze Greaves\nSockets: S\nRune: Storm Rune\nLevelReq: 16\nItem Level: 17\nImplicits: 3\n{rune}+14% to Lightning Resistance\n{rune}Bonded: +20 to maximum Life\n{rune}Bonded: +20 to maximum Mana\n15% increased Movement Speed\n+20 to maximum Life\n+12 to maximum Mana\n+7 to Strength\n+6% to Lightning Resistance\n+4% to Chaos Resistance",
+   "attrs_met": true,
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 854,
+   "ehp_pct": 10.6,
+   "life": 480,
+   "res": [
+    14,
+    14,
+    58
+   ],
+   "mana_s": -9.14,
+   "score": 6.36
+  },
+  {
+   "name": "Sorrow Slippers",
+   "base": "Secured Leggings",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 16,
+   "ilvl": 21,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "9b204b9cef9a1ba7f3dda223dae63db58bf2f1199dac70af1efb74b16afadc28",
+   "account": "Digital#2631",
+   "mods": [
+    "15% increased Movement Speed",
+    "+12 to maximum Life",
+    "+11 to Strength",
+    "+14% to Lightning Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nSorrow Slippers\nSecured Leggings\nLevelReq: 16\nItem Level: 21\nImplicits: 0\n15% increased Movement Speed\n+12 to maximum Life\n+11 to Strength\n+14% to Lightning Resistance",
+   "attrs_met": true,
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 827,
+   "ehp_pct": 7.1,
+   "life": 480,
+   "res": [
+    14,
+    14,
+    52
+   ],
+   "mana_s": -9.64,
+   "score": 4.26
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+Rarity: Rare
+Sinew Belt
+Sinew Belt
+Has 1 Charm Slot
++(15-20) to Strength
+--------
+Quality: +0
+--------
+Item Level: 60
+--------
++140 to maximum Life
++31% to Fire Resistance
++20% to Chaos Resistance

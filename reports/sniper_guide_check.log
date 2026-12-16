@@ -1,0 +1,28 @@
+baseline: full=199,168 main=61,174 ehp=11,306 life=2548 res=75/75/75 attrs_ok=True str/dex/int=45/179/37 mana/s=-122
+-- Medallion
+   30% increased Charm Charges Gained                     full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-122
+   30% increased Charm Effect Duration                    full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-122
+-- Venom Draught
+   25% increased Stun Threshold                           full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-127
+   25% increased Mana Regeneration Rate                   full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-122
+-- Tribal Medicine
+   30% increased Global Armour, Evasion and Energy Shie   full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-122
+   +15% of Armour also applies to Elemental Damage        full=199,168 ehp=11,318 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-122
+-- Tawhoa
+   +5 to Dexterity                                        full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-122
+   +5% to Lightning Resistance                            full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/11/12 mana/s=-122
+-- Tasalio
+   +5 to Intelligence                                     full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-122
+   +5% to Cold Resistance                                 full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/7 mana/s=-123
+-- Ngamahu
+   +5 to Strength                                         full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-122
+   +5% to Fire Resistance                                 full=199,168 ehp=11,262 life=2538 res=75/75/75 attrs=True margin 25/16/12 mana/s=-122
+-- Goddess of Justice
+   30% increased Mana Recovery from Flasks                full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-122
+   30% increased Life Recovery from Flasks                full=199,168 ehp=11,306 life=2548 res=75/75/75 attrs=True margin 30/16/12 mana/s=-122
+-- Lightning Arrow support sets (lvl 88, Pinnacle/shock/d60):
+   ours: Fork+Longshot II+EleFocus+EA II            full=199,168 la= 61,174 ehp=11,306 mana/s=-122 cost=80.0
+   guide campaign: Innervate+EA I+ConcArea+Fork     full=175,777 la= 37,783 ehp=11,306 mana/s=-98 cost=67.0
+   guide maps: Fork+EA II+ConcArea+Innervate        full=177,312 la= 39,318 ehp=11,306 mana/s=-98 cost=67.0
+   ours minus Longshot (Fork+EleFocus+EA II+Conc)   full=186,828 la= 48,834 ehp=11,306 mana/s=-98 cost=67.0
+   ours + Innervate instead of Longshot             full=186,828 la= 48,834 ehp=11,306 mana/s=-98 cost=67.0

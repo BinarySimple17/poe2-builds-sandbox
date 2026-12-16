@@ -1,0 +1,542 @@
+[
+ {
+  "q": "D",
+  "name": "Spirit Gyre",
+  "base": "Ruby Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 961,
+  "life": 510,
+  "res": [
+   32,
+   14,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+28% to Fire Resistance (implicit); +78 to Evasion Rating; +20 to maximum Life; +11 to Strength; 5.2 Life Regeneration per second; Gain 4 Mana per enemy killed",
+  "id": "4f52b6e4f9941b23c0c706bf1afce8abef811b7f3f8dc29a9354e9bf8514002f"
+ },
+ {
+  "q": "B",
+  "name": "Onslaught Band",
+  "base": "Ruby Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 995,
+  "ehp": 946,
+  "life": 498,
+  "res": [
+   37,
+   20,
+   44
+  ],
+  "mana_s": -6.34,
+  "mods": "+27% to Fire Resistance (implicit); Adds 1 to 5 Lightning damage to Attacks; +33 to Evasion Rating; +15 to Strength; +6% to all Elemental Resistances; 15% increased Mana Regeneration Rate; 10% increased Light Radius",
+  "id": "def46042b1c972b6ef267ba49f55feb1618f4b8ee06e221b2be5f4d2de607db2"
+ },
+ {
+  "q": "A",
+  "name": "Fate Twirl",
+  "base": "Sapphire Ring",
+  "ex": 3.0,
+  "attrs": true,
+  "dps": 1018,
+  "ehp": 940,
+  "life": 530,
+  "res": [
+   4,
+   55,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+28% to Cold Resistance (implicit); Adds 4 to 5 Cold damage to Attacks; +34 to maximum Life; 12% increased Cast Speed; +14 to Strength; +13% to Cold Resistance",
+  "id": "9657130371c655bf9a3ef0560d3b4732d7788e374b15c77ad44086839b50e974"
+ },
+ {
+  "q": "A",
+  "name": "Blood Spiral",
+  "base": "Ruby Ring",
+  "ex": 4.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 930,
+  "life": 518,
+  "res": [
+   38,
+   19,
+   43
+  ],
+  "mana_s": -5.44,
+  "mods": "+29% to Fire Resistance (implicit); +34 to maximum Life; +8 to Strength; +5% to all Elemental Resistances; 23% increased Mana Regeneration Rate",
+  "id": "209e3d527957d8cfa66892ac328e16987d2f5ccb0ec0bc1ac2e3fe2b5b0aef3f"
+ },
+ {
+  "q": "A",
+  "name": "Wrath Spiral",
+  "base": "Ruby Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 926,
+  "life": 519,
+  "res": [
+   30,
+   14,
+   54
+  ],
+  "mana_s": -8.04,
+  "mods": "+26% to Fire Resistance (implicit); +29 to maximum Life; +11 to Strength; +16% to Lightning Resistance; 4.2 Life Regeneration per second",
+  "id": "11c907cbf74644eb31885276f436db7023ff2d1d78e3017aa8084cfbf4746a5e"
+ },
+ {
+  "q": "A",
+  "name": "Apocalypse Hold",
+  "base": "Ruby Ring",
+  "ex": 3.0,
+  "attrs": true,
+  "dps": 1065,
+  "ehp": 924,
+  "life": 514,
+  "res": [
+   39,
+   23,
+   38
+  ],
+  "mana_s": -7.54,
+  "mods": "+23% to Fire Resistance (implicit); Adds 6 to 9 Cold damage to Attacks; +30 to maximum Life; +13 to maximum Mana; +8 to Strength; +12% to Fire Resistance; +9% to Cold Resistance",
+  "id": "c805631cebbee645bbe6bbf829fbee7fc1a772f8c9fd36794fa77fe1eb790bac"
+ },
+ {
+  "q": "A",
+  "name": "Mind Circle",
+  "base": "Topaz Ring",
+  "ex": 3.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 923,
+  "life": 527,
+  "res": [
+   4,
+   14,
+   75
+  ],
+  "mana_s": -8.04,
+  "mods": "+28% to Lightning Resistance (implicit); +33 to maximum Life; +13 to Strength; +14% to Lightning Resistance",
+  "id": "2350ded4ca9ace6937e805e3d3efc61097951bddb4a1d74d13f689ce029c3347"
+ },
+ {
+  "q": "A",
+  "name": "Pandemonium Circle",
+  "base": "Topaz Ring",
+  "ex": 5.0,
+  "attrs": true,
+  "dps": 975,
+  "ehp": 920,
+  "life": 517,
+  "res": [
+   4,
+   27,
+   66
+  ],
+  "mana_s": -8.04,
+  "mods": "+28% to Lightning Resistance (implicit); 11% increased Lightning Damage; +25 to maximum Life; +12 to Strength; +13% to Cold Resistance",
+  "id": "5890f9bbf75cb2d6c56612a86a3a0e970a98c70df1ec754f301f9e995d2c35d1"
+ },
+ {
+  "q": "A",
+  "name": "Gale Knuckle",
+  "base": "Topaz Ring",
+  "ex": 5.0,
+  "attrs": true,
+  "dps": 969,
+  "ehp": 919,
+  "life": 518,
+  "res": [
+   16,
+   14,
+   66
+  ],
+  "mana_s": -7.04,
+  "mods": "+28% to Lightning Resistance (implicit); 13% increased Chaos Damage (fractured); 8% increased Lightning Damage; +22 to maximum Life; +14 to Strength; +12% to Fire Resistance; 9% increased Mana Regeneration Rate; 5% increased Light Radius",
+  "id": "7603b2c3ef9d58384bed69d2f2640d5cd9f83ae6af8d9261fc46ba84735ba5d2"
+ },
+ {
+  "q": "A",
+  "name": "Tempest Twirl",
+  "base": "Ruby Ring",
+  "ex": 3.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 917,
+  "life": 511,
+  "res": [
+   47,
+   14,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+30% to Fire Resistance (implicit); +15 to maximum Life; +14 to Strength; +13% to Fire Resistance; 2.9 Life Regeneration per second",
+  "id": "6ccb14798abb7dfc900e220b62911b77245321a712441d065cc88d7b59801c26"
+ },
+ {
+  "q": "A",
+  "name": "Corruption Eye",
+  "base": "Topaz Ring",
+  "ex": 2.0,
+  "attrs": true,
+  "dps": 1048,
+  "ehp": 909,
+  "life": 517,
+  "res": [
+   4,
+   14,
+   75
+  ],
+  "mana_s": -8.04,
+  "mods": "+26% to Lightning Resistance (implicit); Adds 5 to 8 Fire damage to Attacks; +17 to maximum Life; 12% increased Cast Speed; +16 to Strength; +17% to Lightning Resistance",
+  "id": "8d2fdb0f705c0ff31e6fe4f874884854ed70c02016486e556321311ce5244e83"
+ },
+ {
+  "q": "A",
+  "name": "Corruption Whorl",
+  "base": "Sapphire Ring",
+  "ex": 2.0,
+  "attrs": true,
+  "dps": 971,
+  "ehp": 908,
+  "life": 509,
+  "res": [
+   17,
+   42,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+28% to Cold Resistance (implicit); 9% increased Lightning Damage; +25 to maximum Life; 9% increased Rarity of Items found; +8 to Strength; +13% to Fire Resistance; Gain 9 Life per enemy killed",
+  "id": "625aa52862acec757fe707b5b067356c540db7c8e9b8cdea2d96564f9942d794"
+ },
+ {
+  "q": "B",
+  "name": "Brood Whorl",
+  "base": "Sapphire Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 901,
+  "life": 511,
+  "res": [
+   4,
+   40,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+26% to Cold Resistance (implicit); +29 to Evasion Rating; +13 to maximum Life; +15 to Strength",
+  "id": "dc2756d275cd8446463473c601080ad893ec4056dce0907907918d79904d2f6c"
+ },
+ {
+  "q": "D",
+  "name": "Foe Circle",
+  "base": "Ruby Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 1094,
+  "ehp": 901,
+  "life": 500,
+  "res": [
+   34,
+   14,
+   51
+  ],
+  "mana_s": -6.44,
+  "mods": "+30% to Fire Resistance (implicit); Adds 8 to 11 Fire damage to Attacks; +16 to Strength; +13% to Lightning Resistance; 14% increased Mana Regeneration Rate",
+  "id": "8d94930d3068cf33c14958afad2450e331efb4489b09b61394ed5ee5fecca724"
+ },
+ {
+  "q": "B",
+  "name": "Skull Grip",
+  "base": "Ruby Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 898,
+  "life": 498,
+  "res": [
+   29,
+   32,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+25% to Fire Resistance (implicit); +61 to Accuracy Rating; +15 to Strength; +18% to Cold Resistance; 4.8 Life Regeneration per second",
+  "id": "eaa1d9eb96d5cd4acc00c2fd4bb0a0c8576fac97563e31ac60024ff61226a287"
+ },
+ {
+  "q": "D",
+  "name": "Oblivion Nail",
+  "base": "Topaz Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 895,
+  "life": 516,
+  "res": [
+   4,
+   14,
+   63
+  ],
+  "mana_s": -3.84,
+  "mods": "+25% to Lightning Resistance (implicit); +16 to Evasion Rating; +30 to maximum Life; +23 to maximum Mana; +9 to Strength; Leech 6.4% of Physical Attack Damage as Life; 27% increased Mana Regeneration Rate",
+  "id": "d1a36792ab599203353d44a11840a647dc5721829210350f11331c59528712dd"
+ },
+ {
+  "q": "B",
+  "name": "Honour Knot",
+  "base": "Topaz Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 893,
+  "life": 516,
+  "res": [
+   12,
+   14,
+   62
+  ],
+  "mana_s": -7.34,
+  "mods": "+24% to Lightning Resistance (implicit); +32 to maximum Life; +19 to maximum Mana; +8 to Strength; +8% to Fire Resistance",
+  "id": "454286a6786bf1fbd697061957a1ac6734e3b13e315f615258fdb2b85b36139b"
+ },
+ {
+  "q": "B",
+  "name": "Corruption Whorl",
+  "base": "Topaz Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 956,
+  "ehp": 884,
+  "life": 500,
+  "res": [
+   4,
+   14,
+   75
+  ],
+  "mana_s": -8.04,
+  "mods": "+26% to Lightning Resistance (implicit); 12% increased Cold Damage; 6% increased Rarity of Items found; +16 to Strength; +17% to Lightning Resistance",
+  "id": "2bf963aa01a0cc980818c6d52742351249f670a11a068465d3a3dd5f8a086e5b"
+ },
+ {
+  "q": "B",
+  "name": "(unnamed)",
+  "base": "Topaz Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 880,
+  "life": 514,
+  "res": [
+   4,
+   14,
+   66
+  ],
+  "mana_s": -8.04,
+  "mods": "+28% to Lightning Resistance (implicit); +22 to maximum Life; +12 to Strength",
+  "id": "2a343a3ef41c835bb09d8f3a15f7a85cf803af5e77d3f74c5b63c990ee9c5dc9"
+ },
+ {
+  "q": "B",
+  "name": "Miracle Band",
+  "base": "Sapphire Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 973,
+  "ehp": 879,
+  "life": 515,
+  "res": [
+   4,
+   41,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+27% to Cold Resistance (implicit); Adds 1 to 2 Cold damage to Attacks; +23 to maximum Life; +12 to Strength",
+  "id": "f59c0b1111ec30eb20d429da7592434296eb85e70d21ccb6824382ace00e6320"
+ },
+ {
+  "q": "B",
+  "name": "Mind Grasp",
+  "base": "Topaz Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 875,
+  "life": 500,
+  "res": [
+   4,
+   14,
+   68
+  ],
+  "mana_s": -8.04,
+  "mods": "+30% to Lightning Resistance (implicit); +11 to Evasion Rating; +16 to Strength; 5.6 Life Regeneration per second",
+  "id": "c541a0bab0453355c3b971154442d06430533cb9478bc39f250c0c43c138f808"
+ },
+ {
+  "q": "B",
+  "name": "(unnamed)",
+  "base": "Ruby Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 870,
+  "life": 500,
+  "res": [
+   32,
+   14,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+28% to Fire Resistance (implicit); +13 to Evasion Rating; +16 to Strength",
+  "id": "78065452fa2b7128076c69acf566ba34d9e7be50a54664849cffba27089a75ec"
+ },
+ {
+  "q": "D",
+  "name": "Plague Grasp",
+  "base": "Topaz Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 1078,
+  "ehp": 866,
+  "life": 506,
+  "res": [
+   4,
+   14,
+   65
+  ],
+  "mana_s": -7.44,
+  "mods": "+20% to Lightning Resistance (implicit); Adds 1 to 16 Lightning damage to Attacks; +22 to maximum Life; +8 to all Attributes; +7% to Lightning Resistance",
+  "id": "4d768aaeb4a1a2271905e2d25d971978ce3b1247e1339590a9c8fb2cde3db68a"
+ },
+ {
+  "q": "D",
+  "name": "(unnamed)",
+  "base": "Sapphire Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 953,
+  "ehp": 862,
+  "life": 500,
+  "res": [
+   4,
+   43,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+29% to Cold Resistance (implicit); 15% increased Fire Damage; +16 to Strength",
+  "id": "d5115a0f3b5efb1729ba0657883061805e4f0e532d7ae38ce63eaec121856085"
+ },
+ {
+  "q": "D",
+  "name": "(unnamed)",
+  "base": "Ruby Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 862,
+  "life": 500,
+  "res": [
+   33,
+   14,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+29% to Fire Resistance (implicit); 13% increased Chaos Damage; +16 to Strength",
+  "id": "7a8d61793dda9743e6455d8e4ac964ea77db896e223e18f3433c46ce1f4bd65c"
+ },
+ {
+  "q": "D",
+  "name": "(unnamed)",
+  "base": "Topaz Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 860,
+  "life": 498,
+  "res": [
+   4,
+   14,
+   67
+  ],
+  "mana_s": -8.04,
+  "mods": "+29% to Lightning Resistance (implicit); +15 to Strength",
+  "id": "b5c92fdb6239598003431990d5f93f28f0ce17be82099158add6185998b51299"
+ },
+ {
+  "q": "D",
+  "name": "Rift Grip",
+  "base": "Ruby Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 955,
+  "ehp": 859,
+  "life": 501,
+  "res": [
+   31,
+   14,
+   38
+  ],
+  "mana_s": -3.84,
+  "mods": "+27% to Fire Resistance (implicit); 10% increased Cold Damage; +23 to maximum Life; +51 to maximum Mana; +5 to all Attributes; +8 to Dexterity; 13% increased Mana Regeneration Rate",
+  "id": "0e13c990e37aa0112f432ca28e286dda3fdca9c2e22ce7eb48e1fed041c696c2"
+ },
+ {
+  "q": "D",
+  "name": "Golem Finger",
+  "base": "Ruby Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 950,
+  "ehp": 856,
+  "life": 499,
+  "res": [
+   31,
+   14,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+27% to Fire Resistance (implicit); +64 to Accuracy Rating; +13 to maximum Life; +9 to Strength",
+  "id": "d6999a07df3d888e24deaed6e5368656654d18510c40f44de4f6420e626ea4bf"
+ },
+ {
+  "q": "B",
+  "name": "(unnamed)",
+  "base": "Sapphire Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 983,
+  "ehp": 854,
+  "life": 498,
+  "res": [
+   4,
+   41,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+27% to Cold Resistance (implicit); 14% increased Lightning Damage; +15 to Strength",
+  "id": "c06b21376cc9080e2cd025fabecace5a4e11066fa5ae52fb2f0302adf077a87f"
+ },
+ {
+  "q": "D",
+  "name": "(unnamed)",
+  "base": "Ruby Ring",
+  "ex": 1.0,
+  "attrs": true,
+  "dps": 987,
+  "ehp": 852,
+  "life": 500,
+  "res": [
+   29,
+   14,
+   38
+  ],
+  "mana_s": -8.04,
+  "mods": "+25% to Fire Resistance (implicit); Adds 1 to 4 Lightning damage to Attacks; +16 to Strength",
+  "id": "d6c9500e0e7fbecb2ca60b7f96e70780459b0f60932284d88a571c31f5eec76c"
+ }
+]

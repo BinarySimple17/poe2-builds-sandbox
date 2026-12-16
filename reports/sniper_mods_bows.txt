@@ -1,0 +1,773 @@
+
+== [AbyssTargetMod] Abyssal
+  T1 ilvl1   w=1000 Bears the Mark of the Abyssal Lord
+
+== [AbyssTargetMod] of the Abyss
+  T1 ilvl1   w=1000 Bears the Mark of the Abyssal Lord
+
+== [AbyssTargetMod] Abyssal
+  T1 ilvl1   w=1000 Bears the Mark of the Abyssal Lord
+
+== [AbyssTargetMod] of the Abyss
+  T1 ilvl1   w=1000 Bears the Mark of the Abyssal Lord
+
+== [AccuracyCritChanceHybrid] Verisium
+  T1 ilvl65  w=1000 +(327-427) to Accuracy Rating; (5-8)% increased Critical Hit Chance
+  T1 ilvl65  w=1000 +(327-427) to Accuracy Rating; (5-8)% increased Critical Hit Chance
+
+== [AdditionalAmmo] CorruptionAdditionalAmmo1
+  T1 ilvl1   w=1000 Loads an additional bolt
+
+== [AdditionalAmmo] CorruptionUpgradeAdditionalAmmo1
+  T1 ilvl1   w=1000 Loads 2 additional bolts
+
+== [AdditionalArrowChanceCanExceed100%] of Many
+  T1 ilvl82  w=125 Bow Attacks have +(175-200)% Surpassing chance to fire an additional Projectile
+
+== [AdditionalArrowChanceCanExceed100%] of Shards
+  T2 ilvl66  w=200 Bow Attacks have +(125-150)% Surpassing chance to fire an additional Projectile
+
+== [AdditionalArrowChanceCanExceed100%] of Splintering
+  T3 ilvl55  w=300 Bow Attacks have +(75-100)% Surpassing chance to fire an additional Projectile
+
+== [AdditionalArrows] CorruptionAdditionalArrows1
+  T1 ilvl1   w=1000 Bow Attacks fire an additional Arrow
+
+== [AdditionalArrows] CorruptionUpgradeAdditionalArrows1
+  T1 ilvl1   w=1000 Bow Attacks fire 2 additional Arrows
+
+== [AdditionalBallistaTotem] of the Stars
+  T1 ilvl65  w=1000 +2 to Ballista Totem Limit
+
+== [AdditionalBallistaTotem] Ulaman's
+  T1 ilvl65  w=2500 +1 to Ballista Totem Limit
+
+== [AdditionalFrenzyChargeChance] of Frenzy
+  T1 ilvl50  w=1000 (30-50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge
+
+== [AilmentEffect] of the Stars
+  T1 ilvl45  w=1000 (20-30)% increased Magnitude of Ailments you inflict
+  T1 ilvl45  w=1000 (20-30)% increased Magnitude of Ailments you inflict
+
+== [AttackSkillCostEfficiency] of Kurgal
+  T1 ilvl65  w=2500 (8-15)% increased Cost Efficiency of Attacks
+  T1 ilvl65  w=2500 (8-15)% increased Cost Efficiency of Attacks
+
+== [AttacksChainAdditionalTimes] of Ulaman
+  T1 ilvl65  w=2500 Attacks Chain an additional time
+
+== [AttributeIncreasedLocalPhysicalDamageHybrid] of the Stars
+  T1 ilvl65  w=1000 +(7-10) to all Attributes; (15-20)% increased Physical Damage
+  T1 ilvl65  w=1000 +(7-10) to all Attributes; (15-20)% increased Physical Damage
+
+== [BlindingHit] CorruptionLocalChanceToBlind1
+  T1 ilvl1   w=1000 (5-10)% chance to Blind Enemies on hit
+
+== [BlindingHit] CorruptionUpgradeLocalChanceToBlind1
+  T1 ilvl1   w=1000 (25-50)% chance to Blind Enemies on hit
+
+== [BlindingHit] CorruptionLocalChanceToBlind1
+  T1 ilvl1   w=1000 (5-10)% chance to Blind Enemies on hit
+
+== [BlindingHit] CorruptionUpgradeLocalChanceToBlind1
+  T1 ilvl1   w=1000 (25-50)% chance to Blind Enemies on hit
+
+== [ChainFromTerrain] Kurgal's
+  T1 ilvl65  w=2500 Projectiles have (25-35)% chance to Chain an additional time from terrain
+
+== [ChanceAttackFiresAdditionalProjectilesWhileMoving] of Ulaman
+  T1 ilvl65  w=2500 Projectile Attacks have a (10-18)% chance to fire two additional Projectiles while moving
+
+== [ChanceForInstantReload] of Kurgal
+  T2 ilvl65  w=2500 (15-20)% chance when you Reload a Crossbow to be immediate
+
+== [ChanceToPierce] of Amanamu
+  T1 ilvl65  w=2500 +(40-60)% Surpassing chance to Pierce a target
+
+== [ChaosResistance] CorruptionUpgradeJewelChaosResist1
+  T1 ilvl1   w=1000 +(10-13)% to Chaos Resistance
+  T1 ilvl1   w=1000 +(10-13)% to Chaos Resistance
+
+== [ColdResistance] CorruptionUpgradeJewelColdResist1
+  T1 ilvl1   w=1000 +(15-20)% to Cold Resistance
+  T1 ilvl1   w=1000 +(15-20)% to Cold Resistance
+
+== [CompanionAndLocalAttackSpeed] of Amanamu
+  T1 ilvl65  w=2500 (12-18)% increased Attack Speed; Companions have (12-18)% increased Attack Speed
+
+== [CompanionDamageAndDamageWithCompanion] Amanamu's
+  T1 ilvl65  w=2500 Companions deal (40-59)% increased Damage; (40-59)% increased Damage while your Companion is in your Presence
+
+== [DamageasExtraFire] Essences
+  T3 ilvl72  w=1000 Gain (15-20)% of Damage as Extra Fire Damage
+  T3 ilvl72  w=1000 Gain (25-33)% of Damage as Extra Fire Damage
+
+== [DamageasExtraLightning] Essences
+  T2 ilvl72  w=1000 Gain (15-20)% of Damage as Extra Lightning Damage
+  T2 ilvl72  w=1000 Gain (25-33)% of Damage as Extra Lightning Damage
+
+== [DamageasExtraPhysical] Essences
+  T1 ilvl72  w=1000 Gain (15-20)% of Damage as Extra Physical Damage
+  T1 ilvl72  w=1000 Gain (25-33)% of Damage as Extra Physical Damage
+
+== [DamagingAilmentEffect] of Degeneration
+  T1 ilvl70  w=1000 (31-45)% increased Magnitude of Damaging Ailments you inflict
+  T1 ilvl70  w=1000 (31-45)% increased Magnitude of Damaging Ailments you inflict
+
+== [DamagingAilmentEffect] of Slow Demise
+  T2 ilvl55  w=1000 (20-30)% increased Magnitude of Damaging Ailments you inflict
+  T2 ilvl55  w=1000 (20-30)% increased Magnitude of Damaging Ailments you inflict
+
+== [DestructionInfluenceChaosModifierEffect] of Destruction
+  T1 ilvl65  w=1000 (15-20)% increased Explicit Chaos Modifier magnitudes
+  T1 ilvl65  w=1000 (15-20)% increased Explicit Chaos Modifier magnitudes
+
+== [DestructionInfluenceCriticalModifierEffect] Thrud's
+  T1 ilvl65  w=1000 (20-30)% increased Explicit Critical Modifier magnitudes
+  T1 ilvl65  w=1000 (20-30)% increased Explicit Critical Modifier magnitudes
+
+== [DestructionInfluenceElementalModifierEffect] of Destruction
+  T3 ilvl65  w=1000 (15-20)% increased Explicit Elemental Damage Modifier magnitudes
+  T3 ilvl65  w=1000 (15-20)% increased Explicit Elemental Damage Modifier magnitudes
+
+== [DestructionInfluenceFireModifierEffect] of Destruction
+  T2 ilvl65  w=1000 (15-20)% increased Explicit Fire Modifier magnitudes
+  T2 ilvl65  w=1000 (15-20)% increased Explicit Fire Modifier magnitudes
+
+== [DestructionInfluenceLightningModifierEffect] of Destruction
+  T1 ilvl65  w=1000 (15-20)% increased Explicit Lightning Modifier magnitudes
+  T1 ilvl65  w=1000 (15-20)% increased Explicit Lightning Modifier magnitudes
+
+== [DestructionInfluenceManaModifierEffect] of Destruction
+  T1 ilvl65  w=1000 (25-30)% increased Explicit Mana Modifier magnitudes
+  T1 ilvl65  w=1000 (25-30)% increased Explicit Mana Modifier magnitudes
+
+== [DestructionInfluencePhysicalModifierEffect] of Destruction
+  T1 ilvl65  w=1000 (10-15)% increased Explicit Physical Modifier magnitudes
+  T1 ilvl65  w=1000 (10-15)% increased Explicit Physical Modifier magnitudes
+
+== [DestructionInfluenceSpeedModifierEffect] Thrud's
+  T1 ilvl65  w=1000 (25-30)% increased Explicit Speed Modifier magnitudes
+  T1 ilvl65  w=1000 (25-30)% increased Explicit Speed Modifier magnitudes
+
+== [Dexterity] of the Phantom
+  T1 ilvl74  w=1000 +(31-33) to Dexterity
+  T1 ilvl74  w=500 +(31-33) to Dexterity
+
+== [Dexterity] of the Leopard
+  T1 ilvl55  w=1000 +(25-27) to Dexterity
+
+== [Dexterity] CorruptionUpgradeJewelDexterity1
+  T1 ilvl1   w=1000 +(14-16) to Dexterity
+
+== [Dexterity] of the Leopard
+  T1 ilvl55  w=1000 +(25-27) to Dexterity
+
+== [Dexterity] CorruptionUpgradeJewelDexterity1
+  T1 ilvl1   w=1000 +(14-16) to Dexterity
+
+== [Dexterity] of the Jaguar
+  T2 ilvl66  w=1000 +(28-30) to Dexterity
+  T2 ilvl66  w=500 +(28-30) to Dexterity
+
+== [Dexterity] of the Falcon
+  T2 ilvl33  w=1000 +(17-20) to Dexterity
+  T2 ilvl33  w=1000 +(17-20) to Dexterity
+
+== [Dexterity] of the Leopard
+  T3 ilvl55  w=1000 +(25-27) to Dexterity
+  T3 ilvl55  w=500 +(25-27) to Dexterity
+
+== [Dexterity] of the Lynx
+  T3 ilvl11  w=1000 +(9-12) to Dexterity
+  T3 ilvl11  w=1000 +(9-12) to Dexterity
+
+== [EssenceAttackSkillLevel] of the Essence
+  T1 ilvl72  w=1000 +2 to Level of all Attack Skills
+  T1 ilvl72  w=1000 +3 to Level of all Attack Skills
+
+== [EssenceOnslaughtonKill] of the Essence
+  T1 ilvl72  w=1000 (20-25)% chance to gain Onslaught on Killing Hits with this Weapon
+  T1 ilvl72  w=1000 (20-25)% chance to gain Onslaught on Killing Hits with this Weapon
+
+== [FireResistance] CorruptionUpgradeJewelFireResist1
+  T1 ilvl1   w=1000 +(15-20)% to Fire Resistance
+  T1 ilvl1   w=1000 +(15-20)% to Fire Resistance
+
+== [GlobalIncreaseProjectileSkillGemLevelWeapon] of the Sniper
+  T1 ilvl81  w=100 +4 to Level of all Projectile Skills
+  T1 ilvl81  w=100 +5 to Level of all Projectile Skills
+
+== [GlobalIncreaseProjectileSkillGemLevelWeapon] of the Marksman
+  T2 ilvl55  w=250 +3 to Level of all Projectile Skills
+  T2 ilvl55  w=250 +4 to Level of all Projectile Skills
+
+== [GlobalIncreaseProjectileSkillGemLevelWeapon] of the Sharpshooter
+  T3 ilvl36  w=500 +2 to Level of all Projectile Skills
+  T3 ilvl36  w=500 +3 to Level of all Projectile Skills
+
+== [GlobalMaximumRunicWard] of the Stars
+  T1 ilvl25  w=1000 +(51-74) to maximum Runic Ward
+  T1 ilvl25  w=1000 +(51-74) to maximum Runic Ward
+
+== [GrenadeAdditionalTriggerChance] of Amanamu
+  T1 ilvl65  w=2500 Grenades have (15-25)% chance to activate a second time
+
+== [GrenadeCooldownUse] of Amassing
+  T1 ilvl81  w=1000 Grenade Skills have +3 Cooldown Uses
+
+== [GrenadeCooldownUse] Amanamu's
+  T1 ilvl65  w=2500 Grenade Skills have +1 Cooldown Use
+
+== [GrenadeCooldownUse] of Ordnance
+  T2 ilvl72  w=1000 Grenade Skills have +2 Cooldown Uses
+
+== [GrenadeCooldownUse] of Stockpiling
+  T3 ilvl65  w=1000 Grenade Skills have +1 Cooldown Use
+
+== [GrenadeDamageLongFuse] Amanamu's
+  T1 ilvl65  w=2500 (101-121)% increased Grenade Damage; (20-30)% increased Skill Effect Duration for Grenade Skills
+
+== [GrenadeProjectiles] of Bombarding
+  T1 ilvl81  w=1000 Grenade Skills Fire 2 additional Projectiles
+
+== [GrenadeProjectiles] of Blasting
+  T2 ilvl72  w=1000 Grenade Skills Fire an additional Projectile
+
+== [GrenadeSkillCooldownSpeed] of Alacrity
+  T1 ilvl81  w=1000 (33-40)% increased Cooldown Recovery Rate for Grenade Skills
+
+== [GrenadeSkillCooldownSpeed] of Fleetness
+  T2 ilvl60  w=1000 (27-32)% increased Cooldown Recovery Rate for Grenade Skills
+
+== [GrenadeSkillCooldownSpeed] of Swiftness
+  T3 ilvl46  w=1000 (22-26)% increased Cooldown Recovery Rate for Grenade Skills
+
+== [ImmobilisationBuildup] of Kurgal
+  T1 ilvl65  w=2500 (25-34)% increased Immobilisation Buildup
+
+== [IncreasedAccuracy] Hunter's
+  T2 ilvl58  w=1000 +(237-346) to Accuracy Rating
+  T2 ilvl58  w=1000 +(237-346) to Accuracy Rating
+
+== [IncreasedAttackAreaOfEffect] Amanamu's
+  T1 ilvl65  w=2500 (12-23)% increased Area of Effect for Attacks
+
+== [IncreasedWeaponElementalDamagePercent] Devastating
+  T1 ilvl81  w=500 (87-100)% increased Elemental Damage with Attacks
+  T1 ilvl81  w=500 (120-139)% increased Elemental Damage with Attacks
+
+== [IncreasedWeaponElementalDamagePercent] CorruptionWeaponElementalDamage1
+  T1 ilvl1   w=1000 (20-30)% increased Elemental Damage with Attacks
+
+== [IncreasedWeaponElementalDamagePercent] CorruptionUpgradeWeaponElementalDamage1
+  T1 ilvl1   w=1000 (60-90)% increased Elemental Damage with Attacks
+
+== [IncreasedWeaponElementalDamagePercent] CorruptionWeaponElementalDamageTwoHand1
+  T1 ilvl1   w=1000 (40-50)% increased Elemental Damage with Attacks
+
+== [IncreasedWeaponElementalDamagePercent] CorruptionUpgradeWeaponElementalDamageTwoHand1
+  T1 ilvl1   w=1000 (120-150)% increased Elemental Damage with Attacks
+
+== [IncreasedWeaponElementalDamagePercent] Overpowering
+  T2 ilvl60  w=500 (73-86)% increased Elemental Damage with Attacks
+  T2 ilvl60  w=500 (100-119)% increased Elemental Damage with Attacks
+
+== [IncreasedWeaponElementalDamagePercent] Unleashed
+  T3 ilvl46  w=500 (63-72)% increased Elemental Damage with Attacks
+  T3 ilvl46  w=500 (86-99)% increased Elemental Damage with Attacks
+
+== [Intelligence] of the Sage
+  T1 ilvl55  w=1000 +(25-27) to Intelligence
+
+== [Intelligence] CorruptionUpgradeJewelIntelligence1
+  T1 ilvl1   w=1000 +(14-16) to Intelligence
+
+== [Intelligence] of the Sage
+  T1 ilvl55  w=1000 +(25-27) to Intelligence
+
+== [Intelligence] CorruptionUpgradeJewelIntelligence1
+  T1 ilvl1   w=1000 +(14-16) to Intelligence
+
+== [Intelligence] of the Augur
+  T2 ilvl33  w=1000 +(17-20) to Intelligence
+  T2 ilvl33  w=1000 +(17-20) to Intelligence
+
+== [Intelligence] of the Student
+  T3 ilvl11  w=1000 +(9-12) to Intelligence
+  T3 ilvl11  w=1000 +(9-12) to Intelligence
+
+== [LifeCost] of Ulaman
+  T1 ilvl65  w=2500 (15-20)% of Skill Mana Costs Converted to Life Costs
+  T1 ilvl65  w=2500 (15-20)% of Skill Mana Costs Converted to Life Costs
+
+== [LifeGainPerTargetLocal] of Nourishment
+  T1 ilvl40  w=1000 Grants 5 Life per Enemy Hit
+  T1 ilvl40  w=1000 Grants 5 Life per Enemy Hit
+
+== [LifeGainPerTargetLocal] of Regrowth
+  T2 ilvl30  w=1000 Grants 4 Life per Enemy Hit
+  T2 ilvl30  w=1000 Grants 4 Life per Enemy Hit
+
+== [LifeGainPerTargetLocal] of Restoration
+  T3 ilvl20  w=1000 Grants 3 Life per Enemy Hit
+  T3 ilvl20  w=1000 Grants 3 Life per Enemy Hit
+
+== [LifeGainedFromEnemyDeath] of Legend
+  T1 ilvl77  w=750 Gain (69-84) Life per enemy killed
+  T1 ilvl77  w=750 Gain (69-84) Life per enemy killed
+
+== [LifeGainedFromEnemyDeath] of Glory
+  T2 ilvl66  w=750 Gain (54-68) Life per enemy killed
+  T2 ilvl66  w=750 Gain (54-68) Life per enemy killed
+
+== [LifeGainedFromEnemyDeath] of Valour
+  T3 ilvl55  w=750 Gain (41-53) Life per enemy killed
+  T3 ilvl55  w=750 Gain (41-53) Life per enemy killed
+
+== [LifeLeechLocalPermyriad] of the Vampire
+  T1 ilvl65  w=1 Leeches (9-9.9)% of Physical Damage as Life
+  T1 ilvl65  w=1 Leeches (9-9.9)% of Physical Damage as Life
+
+== [LifeLeechLocalPermyriad] of the Lamprey
+  T2 ilvl54  w=1000 Leeches (8-8.9)% of Physical Damage as Life
+  T2 ilvl54  w=1000 Leeches (8-8.9)% of Physical Damage as Life
+
+== [LifeLeechLocalPermyriad] of the Remora
+  T3 ilvl38  w=1000 Leeches (7-7.9)% of Physical Damage as Life
+  T3 ilvl38  w=1000 Leeches (7-7.9)% of Physical Damage as Life
+
+== [LightningResistance] CorruptionUpgradeJewelLightningResist1
+  T1 ilvl1   w=1000 +(15-20)% to Lightning Resistance
+  T1 ilvl1   w=1000 +(15-20)% to Lightning Resistance
+
+== [LocalAccuracyRating] Valkyrie's
+  T1 ilvl82  w=100 +(551-650) to Accuracy Rating
+  T1 ilvl82  w=100 +(551-650) to Accuracy Rating
+
+== [LocalAccuracyRating] Hunter's
+  T1 ilvl58  w=1000 +(237-346) to Accuracy Rating
+  T1 ilvl58  w=1000 +(237-346) to Accuracy Rating
+
+== [LocalAccuracyRating] Amazon's
+  T2 ilvl76  w=200 +(451-550) to Accuracy Rating
+  T2 ilvl76  w=200 +(451-550) to Accuracy Rating
+
+== [LocalAccuracyRating] Ranger's
+  T3 ilvl67  w=300 +(347-450) to Accuracy Rating
+  T3 ilvl67  w=300 +(347-450) to Accuracy Rating
+
+== [LocalAccuracyRating] Consistent
+  T3 ilvl36  w=1000 +(124-167) to Accuracy Rating
+  T3 ilvl36  w=1000 +(124-167) to Accuracy Rating
+
+== [LocalAttackSpeedAndAttackSpeedWithCompanion] of Ulaman
+  T1 ilvl65  w=2500 (8-13)% increased Attack Speed; (8-13)% increased Attack Speed while your Companion is in your Presence
+
+== [LocalAttributeRequirements] of the Proficient
+  T1 ilvl60  w=1000 35% reduced Attribute Requirements
+  T1 ilvl60  w=1000 35% reduced Attribute Requirements
+
+== [LocalAttributeRequirements] CorruptionReducedLocalAttributeRequirements1
+  T1 ilvl1   w=1000 (10-20)% reduced Attribute Requirements
+
+== [LocalAttributeRequirements] CorruptionUpgradeReducedLocalAttributeRequirements1
+  T1 ilvl1   w=1000 (30-50)% reduced Attribute Requirements
+
+== [LocalAttributeRequirements] CorruptionReducedLocalAttributeRequirements1
+  T1 ilvl1   w=1000 (10-20)% reduced Attribute Requirements
+
+== [LocalAttributeRequirements] CorruptionUpgradeReducedLocalAttributeRequirements1
+  T1 ilvl1   w=1000 (30-50)% reduced Attribute Requirements
+
+== [LocalAttributeRequirements] of the Skilled
+  T2 ilvl52  w=1000 30% reduced Attribute Requirements
+  T2 ilvl52  w=1000 30% reduced Attribute Requirements
+
+== [LocalAttributeRequirements] of the Talented
+  T3 ilvl40  w=1000 25% reduced Attribute Requirements
+  T3 ilvl40  w=1000 25% reduced Attribute Requirements
+
+== [LocalChanceToMaim] CorruptionLocalChanceToMaim1
+  T1 ilvl1   w=1000 (10-15)% chance to Maim on Hit
+
+== [LocalChanceToMaim] CorruptionUpgradeLocalChanceToMaim1
+  T1 ilvl1   w=1000 (25-50)% chance to Maim on Hit
+
+== [LocalChanceToMaim] CorruptionLocalChanceToMaim1
+  T1 ilvl1   w=1000 (10-15)% chance to Maim on Hit
+
+== [LocalChanceToMaim] CorruptionUpgradeLocalChanceToMaim1
+  T1 ilvl1   w=1000 (25-50)% chance to Maim on Hit
+
+== [LocalChaosDamage] CorruptionLocalAddedChaosDamage1
+  T1 ilvl1   w=1000 Adds (7-11) to (12-18) Chaos damage
+
+== [LocalChaosDamage] CorruptionUpgradeLocalAddedChaosDamage1
+  T1 ilvl1   w=1000 Adds (27-31) to (42-48) Chaos damage
+
+== [LocalChaosDamage] CorruptionLocalAddedChaosDamageTwoHand1
+  T1 ilvl1   w=1000 Adds (10-16) to (17-25) Chaos damage
+
+== [LocalChaosDamage] CorruptionUpgradeLocalAddedChaosDamageTwoHand1
+  T1 ilvl1   w=1000 Adds (40-46) to (67-75) Chaos damage
+
+== [LocalColdDamage] Crystalising
+  T1 ilvl81  w=80 Adds (72-81) to (110-123) Cold Damage
+  T1 ilvl81  w=80 Adds (102-114) to (154-173) Cold Damage
+
+== [LocalColdDamage] Glaciated
+  T1 ilvl60  w=1000 Adds (31-38) to (47-59) Cold Damage
+  T1 ilvl60  w=1000 Adds (42-53) to (64-81) Cold Damage
+
+== [LocalColdDamage] CorruptionLocalAddedColdDamage1
+  T1 ilvl1   w=1000 Adds (8-12) to (13-19) Cold Damage
+
+== [LocalColdDamage] CorruptionUpgradeLocalAddedColdDamage1
+  T1 ilvl1   w=1000 Adds (28-42) to (53-69) Cold Damage
+
+== [LocalColdDamage] CorruptionLocalAddedColdDamageTwoHand1
+  T1 ilvl1   w=1000 Adds (11-17) to (18-26) Cold Damage
+
+== [LocalColdDamage] CorruptionUpgradeLocalAddedColdDamageTwoHand1
+  T1 ilvl1   w=1000 Adds (51-57) to (88-96) Cold Damage
+
+== [LocalColdDamage] Entombing
+  T2 ilvl75  w=200 Adds (55-69) to (83-106) Cold Damage
+  T2 ilvl75  w=200 Adds (77-98) to (115-148) Cold Damage
+
+== [LocalColdDamage] Freezing
+  T2 ilvl46  w=1000 Adds (17-20) to (26-32) Cold Damage
+  T2 ilvl46  w=1000 Adds (23-28) to (35-43) Cold Damage
+
+== [LocalColdDamage] Polar
+  T3 ilvl65  w=320 Adds (40-53) to (62-80) Cold Damage
+  T3 ilvl65  w=320 Adds (55-74) to (84-111) Cold Damage
+
+== [LocalColdDamage] Chilled
+  T3 ilvl8   w=1000 Adds (3-5) to (6-9) Cold Damage
+  T3 ilvl8   w=1000 Adds (5-8) to (8-13) Cold Damage
+
+== [LocalColdPenetration] Kurgal's
+  T1 ilvl65  w=2500 Hits with this Weapon Penetrate (15-25)% Cold Resistance
+  T1 ilvl65  w=2500 Hits with this Weapon Penetrate (15-25)% Cold Resistance
+
+== [LocalCriticalStrikeChance] of Unmaking
+  T1 ilvl73  w=1000 (57-66)% increased Critical Hit Chance
+  T1 ilvl73  w=1000 (57-66)% increased Critical Hit Chance
+
+== [LocalCriticalStrikeChance] of Calamity
+  T1 ilvl44  w=1000 (37-46)% increased Critical Hit Chance
+  T1 ilvl44  w=1000 (37-46)% increased Critical Hit Chance
+
+== [LocalCriticalStrikeChance] of Ruin
+  T2 ilvl59  w=1000 (47-56)% increased Critical Hit Chance
+  T2 ilvl59  w=1000 (47-56)% increased Critical Hit Chance
+
+== [LocalCriticalStrikeChance] of Disaster
+  T2 ilvl30  w=1000 (27-36)% increased Critical Hit Chance
+  T2 ilvl30  w=1000 (27-36)% increased Critical Hit Chance
+
+== [LocalCriticalStrikeChance] of Calamity
+  T3 ilvl44  w=1000 (37-46)% increased Critical Hit Chance
+  T3 ilvl44  w=1000 (37-46)% increased Critical Hit Chance
+
+== [LocalCriticalStrikeChance] of Havoc
+  T3 ilvl20  w=1000 (17-26)% increased Critical Hit Chance
+  T3 ilvl20  w=1000 (17-26)% increased Critical Hit Chance
+
+== [LocalCriticalStrikeMultiplier] of Destruction
+  T1 ilvl73  w=125 +(23-25)% to Critical Damage Bonus
+  T1 ilvl73  w=125 +(23-25)% to Critical Damage Bonus
+
+== [LocalCriticalStrikeMultiplier] CorruptionLocalCriticalStrikeMultiplier1
+  T1 ilvl1   w=1000 +(5-10)% to Critical Damage Bonus
+
+== [LocalCriticalStrikeMultiplier] CorruptionUpgradeLocalCriticalStrikeMultiplier1
+  T1 ilvl1   w=1000 +(15-25)% to Critical Damage Bonus
+
+== [LocalCriticalStrikeMultiplier] CorruptionLocalCriticalStrikeMultiplier1
+  T1 ilvl1   w=1000 +(5-10)% to Critical Damage Bonus
+
+== [LocalCriticalStrikeMultiplier] CorruptionUpgradeLocalCriticalStrikeMultiplier1
+  T1 ilvl1   w=1000 +(15-25)% to Critical Damage Bonus
+
+== [LocalCriticalStrikeMultiplier] of Ferocity
+  T2 ilvl59  w=250 +(20-22)% to Critical Damage Bonus
+  T2 ilvl59  w=250 +(20-22)% to Critical Damage Bonus
+
+== [LocalCriticalStrikeMultiplier] of Fury
+  T3 ilvl44  w=500 +(17-19)% to Critical Damage Bonus
+  T3 ilvl44  w=500 +(17-19)% to Critical Damage Bonus
+
+== [LocalFireDamage] Carbonising
+  T1 ilvl81  w=80 Adds (88-101) to (133-154) Fire Damage
+  T1 ilvl81  w=100 Adds (123-143) to (187-216) Fire Damage
+
+== [LocalFireDamage] Incinerating
+  T1 ilvl60  w=1000 Adds (35-44) to (56-71) Fire Damage
+  T1 ilvl60  w=1000 Adds (51-64) to (77-98) Fire Damage
+
+== [LocalFireDamage] CorruptionLocalAddedFireDamage1
+  T1 ilvl1   w=1000 Adds (9-14) to (15-22) Fire Damage
+
+== [LocalFireDamage] CorruptionUpgradeLocalAddedFireDamage1
+  T1 ilvl1   w=1000 Adds (30-44) to (55-72) Fire Damage
+
+== [LocalFireDamage] CorruptionLocalAddedFireDamageTwoHand1
+  T1 ilvl1   w=1000 Adds (13-20) to (21-31) Fire Damage
+
+== [LocalFireDamage] CorruptionUpgradeLocalAddedFireDamageTwoHand1
+  T1 ilvl1   w=1000 Adds (73-80) to (91-101) Fire Damage
+
+== [LocalFireDamage] Cremating
+  T2 ilvl75  w=200 Adds (62-85) to (101-129) Fire Damage
+  T2 ilvl75  w=250 Adds (93-119) to (142-182) Fire Damage
+
+== [LocalFireDamage] Flaming
+  T2 ilvl46  w=1000 Adds (20-24) to (32-37) Fire Damage
+  T2 ilvl46  w=1000 Adds (27-34) to (41-52) Fire Damage
+
+== [LocalFireDamage] Blasting
+  T3 ilvl65  w=320 Adds (47-59) to (74-97) Fire Damage
+  T3 ilvl65  w=400 Adds (67-89) to (102-137) Fire Damage
+
+== [LocalFireDamage] Smouldering
+  T3 ilvl8   w=1000 Adds (4-6) to (7-10) Fire Damage
+  T3 ilvl8   w=1000 Adds (5-9) to (9-15) Fire Damage
+
+== [LocalFirePenetration] Amanamu's
+  T1 ilvl65  w=2500 Hits with this Weapon Penetrate (15-25)% Fire Resistance
+  T1 ilvl65  w=2500 Hits with this Weapon Penetrate (15-25)% Fire Resistance
+
+== [LocalIncreasedAttackSpeed] of Acclaim
+  T1 ilvl37  w=400 (17-19)% increased Attack Speed
+  T1 ilvl37  w=400 (17-19)% increased Attack Speed
+
+== [LocalIncreasedAttackSpeed] of Renown
+  T1 ilvl30  w=1000 (14-16)% increased Attack Speed
+  T1 ilvl30  w=1000 (14-16)% increased Attack Speed
+
+== [LocalIncreasedAttackSpeed] CorruptionLocalIncreasedAttackSpeed1
+  T1 ilvl1   w=1000 (6-8)% increased Attack Speed
+
+== [LocalIncreasedAttackSpeed] CorruptionUpgradeLocalIncreasedAttackSpeed1
+  T1 ilvl1   w=1000 (12-16)% increased Attack Speed
+
+== [LocalIncreasedAttackSpeed] CorruptionLocalIncreasedAttackSpeed1
+  T1 ilvl1   w=1000 (6-8)% increased Attack Speed
+
+== [LocalIncreasedAttackSpeed] CorruptionUpgradeLocalIncreasedAttackSpeed1
+  T1 ilvl1   w=1000 (12-16)% increased Attack Speed
+
+== [LocalIncreasedAttackSpeed] of Renown
+  T2 ilvl30  w=500 (14-16)% increased Attack Speed
+  T2 ilvl30  w=500 (14-16)% increased Attack Speed
+
+== [LocalIncreasedAttackSpeed] of Mastery
+  T2 ilvl22  w=1000 (11-13)% increased Attack Speed
+  T2 ilvl22  w=1000 (11-13)% increased Attack Speed
+  T3 ilvl22  w=1000 (11-13)% increased Attack Speed
+  T3 ilvl22  w=1000 (11-13)% increased Attack Speed
+
+== [LocalIncreasedAttackSpeed] of Ease
+  T3 ilvl11  w=1000 (8-10)% increased Attack Speed
+  T3 ilvl11  w=1000 (8-10)% increased Attack Speed
+
+== [LocalIncreasedPhysicalDamagePercentAndAccuracyRating] Dictator's
+  T1 ilvl81  w=100 (75-79)% increased Physical Damage; +(175-200) to Accuracy Rating
+  T1 ilvl81  w=100 (75-79)% increased Physical Damage; +(175-200) to Accuracy Rating
+
+== [LocalIncreasedPhysicalDamagePercentAndAccuracyRating] Emperor's
+  T2 ilvl70  w=200 (65-74)% increased Physical Damage; +(150-174) to Accuracy Rating
+  T2 ilvl70  w=200 (65-74)% increased Physical Damage; +(150-174) to Accuracy Rating
+
+== [LocalIncreasedPhysicalDamagePercentAndAccuracyRating] Conqueror's
+  T3 ilvl65  w=400 (55-64)% increased Physical Damage; +(124-149) to Accuracy Rating
+  T3 ilvl65  w=400 (55-64)% increased Physical Damage; +(124-149) to Accuracy Rating
+
+== [LocalLightRadiusAndAccuracy] of Radiance
+  T1 ilvl30  w=1000 15% increased Light Radius; +(41-60) to Accuracy Rating
+  T1 ilvl30  w=1000 15% increased Light Radius; +(41-60) to Accuracy Rating
+
+== [LocalLightRadiusAndAccuracy] of Light
+  T2 ilvl15  w=1000 10% increased Light Radius; +(21-40) to Accuracy Rating
+  T2 ilvl15  w=1000 10% increased Light Radius; +(21-40) to Accuracy Rating
+
+== [LocalLightRadiusAndAccuracy] of Shining
+  T3 ilvl8   w=1000 5% increased Light Radius; +(10-20) to Accuracy Rating
+  T3 ilvl8   w=1000 5% increased Light Radius; +(10-20) to Accuracy Rating
+
+== [LocalLightningDamage] Vapourising
+  T1 ilvl81  w=120 Adds (1-12) to (202-234) Lightning Damage
+  T1 ilvl81  w=100 Adds (1-18) to (283-328) Lightning Damage
+
+== [LocalLightningDamage] Shocking
+  T1 ilvl60  w=1000 Adds (1-6) to (85-107) Lightning Damage
+  T1 ilvl60  w=1000 Adds (1-8) to (117-149) Lightning Damage
+
+== [LocalLightningDamage] CorruptionLocalAddedLightningDamage1
+  T1 ilvl1   w=1000 Adds (1-2) to (29-43) Lightning Damage
+
+== [LocalLightningDamage] CorruptionUpgradeLocalAddedLightningDamage1
+  T1 ilvl1   w=1000 Adds (1-2) to (79-103) Lightning Damage
+
+== [LocalLightningDamage] CorruptionLocalAddedLightningDamageTwoHand1
+  T1 ilvl1   w=1000 Adds (1-3) to (41-61) Lightning Damage
+
+== [LocalLightningDamage] CorruptionUpgradeLocalAddedLightningDamageTwoHand1
+  T1 ilvl1   w=1000 Adds (1-3) to (131-141) Lightning Damage
+
+== [LocalLightningDamage] Electrocuting
+  T2 ilvl75  w=300 Adds (1-10) to (157-196) Lightning Damage
+  T2 ilvl75  w=250 Adds (1-15) to (219-275) Lightning Damage
+
+== [LocalLightningDamage] Sparking
+  T2 ilvl46  w=1000 Adds (1-3) to (55-60) Lightning Damage
+  T2 ilvl46  w=1000 Adds (1-4) to (73-81) Lightning Damage
+
+== [LocalLightningDamage] Discharging
+  T3 ilvl65  w=480 Adds (1-8) to (111-152) Lightning Damage
+  T3 ilvl65  w=400 Adds (1-12) to (154-212) Lightning Damage
+
+== [LocalLightningDamage] Buzzing
+  T3 ilvl8   w=1000 Adds 1 to (13-19) Lightning Damage
+  T3 ilvl8   w=1000 Adds (1-2) to (17-25) Lightning Damage
+
+== [LocalLightningPenetration] Ulaman's
+  T1 ilvl65  w=2500 Hits with this Weapon Penetrate (15-25)% Lightning Resistance
+  T1 ilvl65  w=2500 Hits with this Weapon Penetrate (15-25)% Lightning Resistance
+
+== [LocalPhysicalDamage] Flaring
+  T1 ilvl75  w=100 Adds (26-39) to (44-66) Physical Damage
+  T1 ilvl75  w=100 Adds (34-51) to (58-86) Physical Damage
+
+== [LocalPhysicalDamage] Razor-sharp
+  T1 ilvl60  w=1000 Adds (16-24) to (28-42) Physical Damage
+  T1 ilvl60  w=1000 Adds (21-32) to (36-54) Physical Damage
+
+== [LocalPhysicalDamage] Tempered
+  T2 ilvl65  w=200 Adds (21-31) to (36-53) Physical Damage
+  T2 ilvl65  w=200 Adds (27-41) to (46-69) Physical Damage
+
+== [LocalPhysicalDamage] Gleaming
+  T2 ilvl46  w=1000 Adds (10-15) to (18-26) Physical Damage
+  T2 ilvl46  w=1000 Adds (13-20) to (23-34) Physical Damage
+
+== [LocalPhysicalDamage] Razor-sharp
+  T3 ilvl60  w=400 Adds (16-24) to (28-42) Physical Damage
+  T3 ilvl60  w=400 Adds (21-32) to (36-54) Physical Damage
+
+== [LocalPhysicalDamage] Burnished
+  T3 ilvl8   w=1000 Adds (4-6) to (7-11) Physical Damage
+  T3 ilvl8   w=1000 Adds (5-8) to (9-14) Physical Damage
+
+== [LocalPhysicalDamagePercent] Merciless
+  T1 ilvl82  w=25 (170-179)% increased Physical Damage
+  T1 ilvl82  w=25 (170-179)% increased Physical Damage
+
+== [LocalPhysicalDamagePercent] CorruptionLocalIncreasedPhysicalDamagePercent1
+  T1 ilvl1   w=1000 (15-25)% increased Physical Damage
+
+== [LocalPhysicalDamagePercent] CorruptionUpgradeLocalIncreasedPhysicalDamagePercent1
+  T1 ilvl1   w=1000 (40-60)% increased Physical Damage
+
+== [LocalPhysicalDamagePercent] CorruptionLocalIncreasedPhysicalDamagePercent1
+  T1 ilvl1   w=1000 (15-25)% increased Physical Damage
+
+== [LocalPhysicalDamagePercent] CorruptionUpgradeLocalIncreasedPhysicalDamagePercent1
+  T1 ilvl1   w=1000 (40-60)% increased Physical Damage
+
+== [LocalPhysicalDamagePercent] Tyrannical
+  T2 ilvl75  w=50 (155-169)% increased Physical Damage
+  T2 ilvl75  w=50 (155-169)% increased Physical Damage
+
+== [LocalPhysicalDamagePercent] Cruel
+  T3 ilvl60  w=100 (135-154)% increased Physical Damage
+  T3 ilvl60  w=100 (135-154)% increased Physical Damage
+
+== [LocalReloadSpeed] of Kurgal
+  T1 ilvl65  w=2500 (17-25)% increased Reload speed
+
+== [LocalSocketItemsEffect] of the Stars
+  T1 ilvl65  w=1000 (20-30)% increased effect of Socketed Augment Items
+  T1 ilvl65  w=1000 (20-30)% increased effect of Socketed Augment Items
+
+== [ManaGainedFromEnemyDeath] of Assimilation
+  T1 ilvl78  w=750 Gain (36-45) Mana per enemy killed
+  T1 ilvl78  w=750 Gain (36-45) Mana per enemy killed
+
+== [ManaGainedFromEnemyDeath] of Devouring
+  T2 ilvl67  w=750 Gain (28-35) Mana per enemy killed
+  T2 ilvl67  w=750 Gain (28-35) Mana per enemy killed
+
+== [ManaGainedFromEnemyDeath] of Siphoning
+  T3 ilvl56  w=750 Gain (21-27) Mana per enemy killed
+  T3 ilvl56  w=750 Gain (21-27) Mana per enemy killed
+
+== [ManaLeechLocalPermyriad] of the Desperate
+  T1 ilvl65  w=1 Leeches (8-8.9)% of Physical Damage as Mana
+  T1 ilvl65  w=1 Leeches (8-8.9)% of Physical Damage as Mana
+
+== [ManaLeechLocalPermyriad] of the Drought
+  T2 ilvl54  w=1000 Leeches (7-7.9)% of Physical Damage as Mana
+  T2 ilvl54  w=1000 Leeches (7-7.9)% of Physical Damage as Mana
+
+== [ManaLeechLocalPermyriad] of the Arid
+  T3 ilvl38  w=1000 Leeches (6-6.9)% of Physical Damage as Mana
+  T3 ilvl38  w=1000 Leeches (6-6.9)% of Physical Damage as Mana
+
+== [MarkEffect] of the Stars
+  T1 ilvl65  w=1000 (40-50)% increased Effect of your Mark Skills
+
+== [MovementVelocityPenaltyWhilePerformingAction] of Unencumbrance
+  T1 ilvl55  w=1000 (10-20)% reduced Movement Speed Penalty from using Skills while moving
+  T1 ilvl55  w=1000 (10-20)% reduced Movement Speed Penalty from using Skills while moving
+
+== [ProjectileCriticalDamageCloseRange] of Ulaman
+  T1 ilvl65  w=2500 Projectiles have (27-38)% increased Critical Damage Bonus against Enemies within 2m
+
+== [ProjectileCriticalHitChanceFar] of Kurgal
+  T1 ilvl65  w=2500 Projectiles have (25-34)% increased Critical Hit Chance against Enemies further than 6m
+
+== [ProjectileDamageCloseRange] Kurgal's
+  T1 ilvl65  w=2500 Projectiles deal (85-109)% increased Damage with Hits against Enemies within 2m
+
+== [ProjectileDamageFar] Ulaman's
+  T1 ilvl65  w=2500 Projectiles deal (60-79)% increased Damage with Hits against Enemies further than 6m
+
+== [QuiverModifierEffect] Kurgal's
+  T1 ilvl65  w=2500 (30-40)% increased bonuses gained from Equipped Quiver
+
+== [SpiritReservationEfficiency] of Amanamu
+  T1 ilvl65  w=2500 (5-10)% increased Spirit Reservation Efficiency
+  T1 ilvl65  w=2500 (5-10)% increased Spirit Reservation Efficiency
+
+== [Strength] of the Titan
+  T1 ilvl74  w=500 +(31-33) to Strength
+
+== [Strength] of the Goliath
+  T1 ilvl55  w=1000 +(25-27) to Strength
+
+== [Strength] CorruptionUpgradeJewelStrength1
+  T1 ilvl1   w=1000 +(14-16) to Strength
+
+== [Strength] of the Goliath
+  T1 ilvl55  w=1000 +(25-27) to Strength
+
+== [Strength] CorruptionUpgradeJewelStrength1
+  T1 ilvl1   w=1000 +(14-16) to Strength
+
+== [Strength] of the Leviathan
+  T2 ilvl66  w=500 +(28-30) to Strength
+
+== [Strength] of the Lion
+  T2 ilvl33  w=1000 +(17-20) to Strength
+  T2 ilvl33  w=1000 +(17-20) to Strength
+
+== [Strength] of the Goliath
+  T3 ilvl55  w=500 +(25-27) to Strength
+
+== [Strength] of the Wrestler
+  T3 ilvl11  w=1000 +(9-12) to Strength
+  T3 ilvl11  w=1000 +(9-12) to Strength

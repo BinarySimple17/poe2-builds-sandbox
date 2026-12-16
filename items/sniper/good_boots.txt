@@ -1,0 +1,18 @@
+Rarity: Rare
+Dragonscale Boots
+Dragonscale Boots
+--------
+Quality: +20
+Evasion Rating: 293
+--------
+Requirements:
+Dex: 101
+--------
+Sockets: S
+--------
+Item Level: 82
+--------
+30% increased Movement Speed
++140 to maximum Life
++36% to Lightning Resistance
++36% to Fire Resistance

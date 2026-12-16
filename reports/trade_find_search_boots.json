@@ -1,0 +1,136 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": null,
+ "equip": null,
+ "category": "boots",
+ "budget_ex": 10.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrCMAxF_yXPQ1TwZb8iUuKaSaFtSpvKxui_m7mXidqXNDnc5N4FiqDUAv0CnMRxhB4KDTXj3RO07s0VXxeQOZFSjBY6GJ0XyhtwVsepULV82IpxcciEhawJ_KRAUUxJRKvyib7Sei84PXY-ttb9XCEs6I13I32JLiq6tdvOxebO7Prdd0ChB-f5IyTmwDUf7swar6kJkIz234qU3UAfeppQ6Roo4AT9SS3pewEdvQdvUAEAAA",
+ "total_matches": 10000,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": [
+     {
+      "id": "pseudo.pseudo_increased_movement_speed",
+      "value": {
+       "min": 20
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_life",
+      "value": {
+       "min": 50
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "armour.boots"
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 10
+     }
+    }
+   }
+  }
+ },
+ "base": null,
+ "results": [
+  {
+   "name": "Agony Road",
+   "base": "Weaver Leggings",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 45,
+   "ilvl": 68,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "d530abc839559ce98809feb0d84afd25cf2bf56cda8f5dbbcae341b35c8f9115",
+   "account": "ByPaxi#1696",
+   "mods": [
+    "20% increased Movement Speed",
+    "+108 to maximum Life",
+    "15% increased Rarity of Items found",
+    "+31% of Armour also applies to Elemental Damage",
+    "+161 to Stun Threshold"
+   ],
+   "pob_text": "Rarity: RARE\nAgony Road\nWeaver Leggings\nLevelReq: 45\nItem Level: 68\nImplicits: 0\n20% increased Movement Speed\n+108 to maximum Life\n15% increased Rarity of Items found\n+31% of Armour also applies to Elemental Damage\n+161 to Stun Threshold"
+  },
+  {
+   "name": "Doom Trail",
+   "base": "Pious Leggings",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 61,
+   "ilvl": 65,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "92157b3d6843caa3d8adb31c988915adcd10c08daadda13119fe4a8d9dab28e6",
+   "account": "xxdear22#4768",
+   "mods": [
+    "20% increased Movement Speed",
+    "+150 to maximum Life",
+    "+14 to Stun Threshold"
+   ],
+   "pob_text": "Rarity: RARE\nDoom Trail\nPious Leggings\nLevelReq: 61\nItem Level: 65\nImplicits: 0\n20% increased Movement Speed\n+150 to maximum Life\n+14 to Stun Threshold"
+  },
+  {
+   "name": "Loath March",
+   "base": "Flared Boots",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 45,
+   "ilvl": 56,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "bb20d914dedcc8d9e086058d75f8ddcb02bd5b4174d6c0a696eb31f915fdeeb8",
+   "account": "JuiCEw#6032",
+   "mods": [
+    "20% increased Movement Speed",
+    "16% increased Evasion Rating",
+    "+86 to maximum Life",
+    "+22 to Dexterity",
+    "+205 to Stun Threshold",
+    "42% reduced Freeze Duration on you"
+   ],
+   "pob_text": "Rarity: RARE\nLoath March\nFlared Boots\nLevelReq: 45\nItem Level: 56\nImplicits: 0\n20% increased Movement Speed\n16% increased Evasion Rating\n+86 to maximum Life\n+22 to Dexterity\n+205 to Stun Threshold\n42% reduced Freeze Duration on you"
+  },
+  {
+   "name": "Entropy Goad",
+   "base": "Pious Leggings",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 61,
+   "ilvl": 71,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "365ca1f095c55358e1637c3856dd6d31abcabd543b692cc4b05da81d64a9b571",
+   "account": "nicholasrv#2961",
+   "mods": [
+    "25% increased Movement Speed",
+    "+82 to maximum Life",
+    "+81 to maximum Mana",
+    "+22% to Fire Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nEntropy Goad\nPious Leggings\nLevelReq: 61\nItem Level: 71\nImplicits: 0\n25% increased Movement Speed\n+82 to maximum Life\n+81 to maximum Mana\n+22% to Fire Resistance"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+Rarity: Rare
+Leatherplate Boots
+Leatherplate Boots
+--------
+Quality: +0
+Evasion Rating: 186
+--------
+Requirements:
+Dex: 72
+--------
+Sockets: S
+--------
+Item Level: 65
+--------
+30% increased Movement Speed
++100 to maximum Life
++36% to Lightning Resistance
++36% to Fire Resistance

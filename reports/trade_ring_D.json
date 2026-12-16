@@ -1,0 +1,187 @@
+[
+ {
+  "name": "Rift Grip",
+  "base": "Ruby Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 20,
+  "ilvl": 28,
+  "mods": [
+   "+27% to Fire Resistance (implicit)",
+   "10% increased Cold Damage",
+   "+23 to maximum Life",
+   "+51 to maximum Mana",
+   "+5 to all Attributes",
+   "+8 to Dexterity",
+   "13% increased Mana Regeneration Rate"
+  ],
+  "pob_text": "Rarity: RARE\nRift Grip\nRuby Ring\nLevelReq: 20\nItem Level: 28\nImplicits: 1\n+27% to Fire Resistance\n10% increased Cold Damage\n+23 to maximum Life\n+51 to maximum Mana\n+5 to all Attributes\n+8 to Dexterity\n13% increased Mana Regeneration Rate",
+  "id": "0e13c990e37aa0112f432ca28e286dda3fdca9c2e22ce7eb48e1fed041c696c2",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P2wrCMAz9lzwPEUWQ_YrIiF2UQNfONJWJ7N9NNxDHUPqQNDmXnBckRc0J6hfEXjkGqCGRy4IXTzBWcGWvJBNAnz01X_-v1qHSLcpzoYPOUUo23QiHWxETFNYlKMSQA9-zmY0FQfcfFv7hS-lwgHq3n8Aq2P66qBd2tHCiAW3bQjVrHMZJo-Q3wmmOV64OBfJRsgW3Nu4T5TZu5tJoVPQNqgpfslIyxgN9ngw7Nrejaf9her7SirPf_ieRp45C6YQS2-HBrUV2luts7w0SiA7Q2gEAAA"
+ },
+ {
+  "name": null,
+  "base": "Sapphire Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 17,
+  "ilvl": 60,
+  "mods": [
+   "+29% to Cold Resistance (implicit)",
+   "15% increased Fire Damage",
+   "+16 to Strength"
+  ],
+  "pob_text": "Rarity: MAGIC\nSapphire Ring\nLevelReq: 17\nItem Level: 60\nImplicits: 1\n+29% to Cold Resistance\n15% increased Fire Damage\n+16 to Strength",
+  "id": "d5115a0f3b5efb1729ba0657883061805e4f0e532d7ae38ce63eaec121856085",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P2wrCMAz9lzwPEUWQ_YrIiF2UQNfONJWJ7N9NNxDHUPqQNDmXnBckRc0J6hfEXjkGqCGRy4IXTzBWcGWvJBNAnz01X_-v1qHSLcpzoYPOUUo23QiHWxETFNYlKMSQA9-zmY0FQfcfFv7hS-lwgHq3n8Aq2P66qBd2tHCiAW3bQjVrHMZJo-Q3wmmOV64OBfJRsgW3Nu4T5TZu5tJoVPQNqgpfslIyxgN9ngw7Nrejaf9her7SirPf_ieRp45C6YQS2-HBrUV2luts7w0SiA7Q2gEAAA"
+ },
+ {
+  "name": "Spirit Gyre",
+  "base": "Ruby Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 20,
+  "ilvl": 28,
+  "mods": [
+   "+28% to Fire Resistance (implicit)",
+   "+78 to Evasion Rating",
+   "+20 to maximum Life",
+   "+11 to Strength",
+   "5.2 Life Regeneration per second",
+   "Gain 4 Mana per enemy killed"
+  ],
+  "pob_text": "Rarity: RARE\nSpirit Gyre\nRuby Ring\nLevelReq: 20\nItem Level: 28\nImplicits: 1\n+28% to Fire Resistance\n+78 to Evasion Rating\n+20 to maximum Life\n+11 to Strength\n5.2 Life Regeneration per second\nGain 4 Mana per enemy killed",
+  "id": "4f52b6e4f9941b23c0c706bf1afce8abef811b7f3f8dc29a9354e9bf8514002f",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P2wrCMAz9lzwPEUWQ_YrIiF2UQNfONJWJ7N9NNxDHUPqQNDmXnBckRc0J6hfEXjkGqCGRy4IXTzBWcGWvJBNAnz01X_-v1qHSLcpzoYPOUUo23QiHWxETFNYlKMSQA9-zmY0FQfcfFv7hS-lwgHq3n8Aq2P66qBd2tHCiAW3bQjVrHMZJo-Q3wmmOV64OBfJRsgW3Nu4T5TZu5tJoVPQNqgpfslIyxgN9ngw7Nrejaf9her7SirPf_ieRp45C6YQS2-HBrUV2luts7w0SiA7Q2gEAAA"
+ },
+ {
+  "name": "Oblivion Nail",
+  "base": "Topaz Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 16,
+  "ilvl": 23,
+  "mods": [
+   "+25% to Lightning Resistance (implicit)",
+   "+16 to Evasion Rating",
+   "+30 to maximum Life",
+   "+23 to maximum Mana",
+   "+9 to Strength",
+   "Leech 6.4% of Physical Attack Damage as Life",
+   "27% increased Mana Regeneration Rate"
+  ],
+  "pob_text": "Rarity: RARE\nOblivion Nail\nTopaz Ring\nLevelReq: 16\nItem Level: 23\nImplicits: 1\n+25% to Lightning Resistance\n+16 to Evasion Rating\n+30 to maximum Life\n+23 to maximum Mana\n+9 to Strength\nLeech 6.4% of Physical Attack Damage as Life\n27% increased Mana Regeneration Rate",
+  "id": "d1a36792ab599203353d44a11840a647dc5721829210350f11331c59528712dd",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P2wrCMAz9lzwPEUWQ_YrIiF2UQNfONJWJ7N9NNxDHUPqQNDmXnBckRc0J6hfEXjkGqCGRy4IXTzBWcGWvJBNAnz01X_-v1qHSLcpzoYPOUUo23QiHWxETFNYlKMSQA9-zmY0FQfcfFv7hS-lwgHq3n8Aq2P66qBd2tHCiAW3bQjVrHMZJo-Q3wmmOV64OBfJRsgW3Nu4T5TZu5tJoVPQNqgpfslIyxgN9ngw7Nrejaf9her7SirPf_ieRp45C6YQS2-HBrUV2luts7w0SiA7Q2gEAAA"
+ },
+ {
+  "name": "Foe Circle",
+  "base": "Ruby Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 17,
+  "ilvl": 28,
+  "mods": [
+   "+30% to Fire Resistance (implicit)",
+   "Adds 8 to 11 Fire damage to Attacks",
+   "+16 to Strength",
+   "+13% to Lightning Resistance",
+   "14% increased Mana Regeneration Rate"
+  ],
+  "pob_text": "Rarity: RARE\nFoe Circle\nRuby Ring\nLevelReq: 17\nItem Level: 28\nImplicits: 1\n+30% to Fire Resistance\nAdds 8 to 11 Fire damage to Attacks\n+16 to Strength\n+13% to Lightning Resistance\n14% increased Mana Regeneration Rate",
+  "id": "8d94930d3068cf33c14958afad2450e331efb4489b09b61394ed5ee5fecca724",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P2wrCMAz9lzwPEUWQ_YrIiF2UQNfONJWJ7N9NNxDHUPqQNDmXnBckRc0J6hfEXjkGqCGRy4IXTzBWcGWvJBNAnz01X_-v1qHSLcpzoYPOUUo23QiHWxETFNYlKMSQA9-zmY0FQfcfFv7hS-lwgHq3n8Aq2P66qBd2tHCiAW3bQjVrHMZJo-Q3wmmOV64OBfJRsgW3Nu4T5TZu5tJoVPQNqgpfslIyxgN9ngw7Nrejaf9her7SirPf_ieRp45C6YQS2-HBrUV2luts7w0SiA7Q2gEAAA"
+ },
+ {
+  "name": null,
+  "base": "Ruby Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 17,
+  "ilvl": 67,
+  "mods": [
+   "+25% to Fire Resistance (implicit)",
+   "Adds 1 to 4 Lightning damage to Attacks",
+   "+16 to Strength"
+  ],
+  "pob_text": "Rarity: MAGIC\nRuby Ring\nLevelReq: 17\nItem Level: 67\nImplicits: 1\n+25% to Fire Resistance\nAdds 1 to 4 Lightning damage to Attacks\n+16 to Strength",
+  "id": "d6c9500e0e7fbecb2ca60b7f96e70780459b0f60932284d88a571c31f5eec76c",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P2wrCMAz9lzwPEUWQ_YrIiF2UQNfONJWJ7N9NNxDHUPqQNDmXnBckRc0J6hfEXjkGqCGRy4IXTzBWcGWvJBNAnz01X_-v1qHSLcpzoYPOUUo23QiHWxETFNYlKMSQA9-zmY0FQfcfFv7hS-lwgHq3n8Aq2P66qBd2tHCiAW3bQjVrHMZJo-Q3wmmOV64OBfJRsgW3Nu4T5TZu5tJoVPQNqgpfslIyxgN9ngw7Nrejaf9her7SirPf_ieRp45C6YQS2-HBrUV2luts7w0SiA7Q2gEAAA"
+ },
+ {
+  "name": null,
+  "base": "Topaz Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 17,
+  "ilvl": 44,
+  "mods": [
+   "+29% to Lightning Resistance (implicit)",
+   "+15 to Strength"
+  ],
+  "pob_text": "Rarity: MAGIC\nTopaz Ring\nLevelReq: 17\nItem Level: 44\nImplicits: 1\n+29% to Lightning Resistance\n+15 to Strength",
+  "id": "b5c92fdb6239598003431990d5f93f28f0ce17be82099158add6185998b51299",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P2wrCMAz9lzwPEUWQ_YrIiF2UQNfONJWJ7N9NNxDHUPqQNDmXnBckRc0J6hfEXjkGqCGRy4IXTzBWcGWvJBNAnz01X_-v1qHSLcpzoYPOUUo23QiHWxETFNYlKMSQA9-zmY0FQfcfFv7hS-lwgHq3n8Aq2P66qBd2tHCiAW3bQjVrHMZJo-Q3wmmOV64OBfJRsgW3Nu4T5TZu5tJoVPQNqgpfslIyxgN9ngw7Nrejaf9her7SirPf_ieRp45C6YQS2-HBrUV2luts7w0SiA7Q2gEAAA"
+ },
+ {
+  "name": null,
+  "base": "Ruby Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 17,
+  "ilvl": 23,
+  "mods": [
+   "+29% to Fire Resistance (implicit)",
+   "13% increased Chaos Damage",
+   "+16 to Strength"
+  ],
+  "pob_text": "Rarity: MAGIC\nRuby Ring\nLevelReq: 17\nItem Level: 23\nImplicits: 1\n+29% to Fire Resistance\n13% increased Chaos Damage\n+16 to Strength",
+  "id": "7a8d61793dda9743e6455d8e4ac964ea77db896e223e18f3433c46ce1f4bd65c",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P2wrCMAz9lzwPEUWQ_YrIiF2UQNfONJWJ7N9NNxDHUPqQNDmXnBckRc0J6hfEXjkGqCGRy4IXTzBWcGWvJBNAnz01X_-v1qHSLcpzoYPOUUo23QiHWxETFNYlKMSQA9-zmY0FQfcfFv7hS-lwgHq3n8Aq2P66qBd2tHCiAW3bQjVrHMZJo-Q3wmmOV64OBfJRsgW3Nu4T5TZu5tJoVPQNqgpfslIyxgN9ngw7Nrejaf9her7SirPf_ieRp45C6YQS2-HBrUV2luts7w0SiA7Q2gEAAA"
+ },
+ {
+  "name": "Golem Finger",
+  "base": "Ruby Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 14,
+  "ilvl": 20,
+  "mods": [
+   "+27% to Fire Resistance (implicit)",
+   "+64 to Accuracy Rating",
+   "+13 to maximum Life",
+   "+9 to Strength"
+  ],
+  "pob_text": "Rarity: RARE\nGolem Finger\nRuby Ring\nLevelReq: 14\nItem Level: 20\nImplicits: 1\n+27% to Fire Resistance\n+64 to Accuracy Rating\n+13 to maximum Life\n+9 to Strength",
+  "id": "d6999a07df3d888e24deaed6e5368656654d18510c40f44de4f6420e626ea4bf",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P2wrCMAz9lzwPEUWQ_YrIiF2UQNfONJWJ7N9NNxDHUPqQNDmXnBckRc0J6hfEXjkGqCGRy4IXTzBWcGWvJBNAnz01X_-v1qHSLcpzoYPOUUo23QiHWxETFNYlKMSQA9-zmY0FQfcfFv7hS-lwgHq3n8Aq2P66qBd2tHCiAW3bQjVrHMZJo-Q3wmmOV64OBfJRsgW3Nu4T5TZu5tJoVPQNqgpfslIyxgN9ngw7Nrejaf9her7SirPf_ieRp45C6YQS2-HBrUV2luts7w0SiA7Q2gEAAA"
+ },
+ {
+  "name": "Plague Grasp",
+  "base": "Topaz Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 17,
+  "ilvl": 28,
+  "mods": [
+   "+20% to Lightning Resistance (implicit)",
+   "Adds 1 to 16 Lightning damage to Attacks",
+   "+22 to maximum Life",
+   "+8 to all Attributes",
+   "+7% to Lightning Resistance"
+  ],
+  "pob_text": "Rarity: RARE\nPlague Grasp\nTopaz Ring\nLevelReq: 17\nItem Level: 28\nImplicits: 1\n+20% to Lightning Resistance\nAdds 1 to 16 Lightning damage to Attacks\n+22 to maximum Life\n+8 to all Attributes\n+7% to Lightning Resistance",
+  "id": "4d768aaeb4a1a2271905e2d25d971978ce3b1247e1339590a9c8fb2cde3db68a",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P2wrCMAz9lzwPEUWQ_YrIiF2UQNfONJWJ7N9NNxDHUPqQNDmXnBckRc0J6hfEXjkGqCGRy4IXTzBWcGWvJBNAnz01X_-v1qHSLcpzoYPOUUo23QiHWxETFNYlKMSQA9-zmY0FQfcfFv7hS-lwgHq3n8Aq2P66qBd2tHCiAW3bQjVrHMZJo-Q3wmmOV64OBfJRsgW3Nu4T5TZu5tJoVPQNqgpfslIyxgN9ngw7Nrejaf9her7SirPf_ieRp45C6YQS2-HBrUV2luts7w0SiA7Q2gEAAA"
+ }
+]

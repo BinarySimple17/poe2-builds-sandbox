@@ -1,0 +1,7 @@
+exported sniper_la_a1_l12: full=       68 main=       44 ehp=     682 life=390 ev%=3 nodes=17 attrs_ok=True res=70/65/50/0 mana/s=-8
+exported sniper_la_a2_l24: full=      795 main=      302 ehp=   1,588 life=788 ev%=6 nodes=29 attrs_ok=True res=70/75/75/0 mana/s=-12
+exported sniper_la_a3_l35: full=    5,469 main=    1,662 ehp=   2,346 life=1062 ev%=16 nodes=50 attrs_ok=True res=65/70/75/12 mana/s=-31
+exported sniper_la_a4_l50: full=   22,175 main=    6,570 ehp=   3,341 life=1340 ev%=20 nodes=69 attrs_ok=True res=75/75/75/15 mana/s=-52
+exported sniper_la_a6_l62: full=   60,589 main=   16,027 ehp=   4,922 life=1699 ev%=29 nodes=91 attrs_ok=True res=76/76/64/18 mana/s=-60
+exported sniper_la_maps_l75: full=  111,073 main=   29,113 ehp=   7,152 life=2158 ev%=37 nodes=108 attrs_ok=True res=76/76/61/20 mana/s=-68
+exported sniper_la_endgame: full=  199,168 main=   61,174 ehp=  11,306 life=2548 ev%=47 nodes=120 attrs_ok=True res=75/75/75/20 mana/s=-122

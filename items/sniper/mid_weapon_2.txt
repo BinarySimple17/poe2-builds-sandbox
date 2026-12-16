@@ -1,0 +1,19 @@
+Rarity: Rare
+Two-Point Quiver
+Two-Point Quiver
+(20-30)% increased Accuracy Rating
+--------
+Quality: +0
+Physical Damage: 0-0
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.00
+--------
+Sockets: S
+--------
+Item Level: 60
+--------
++1 to Level of all Projectile Skills
+35% increased Damage with Bow Skills
+Adds 14 to 22 Cold Damage to Attacks
++90 to maximum Life
++31% to Lightning Resistance

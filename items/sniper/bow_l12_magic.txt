@@ -1,0 +1,22 @@
+Rarity: Magic
+Heavy Shortbow of Skill
+Shortbow
+--------
+Quality: +0%
+Physical Damage: 10-19
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.31
+--------
+Requirements:
+Level: 5
+Dex: 12
+--------
+Sockets: S
+--------
+Item Level: 11
+--------
+{prefix}Heavy
+{suffix}of Skill
+--------
+40% increased Physical Damage
+5% increased Attack Speed

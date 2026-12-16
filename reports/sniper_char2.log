@@ -1,0 +1,70 @@
+default cfg            full=        0 main=       80 ehp=     311 life=359 ev%=0 nodes=17 attrs_ok=True res=-40/-50/-50/19 mana/s=-7
+act1 (d10,noshock)     full=        0 main=      210 ehp=     569 life=359 ev%=9 nodes=17 attrs_ok=True res=20/10/10/19 mana/s=-7
+act2 (-10 res)         full=        0 main=      210 ehp=     526 life=359 ev%=9 nodes=17 attrs_ok=True res=10/0/0/19 mana/s=-7
+boss cfg               full=        0 main=       90 ehp=     418 life=359 ev%=0 nodes=17 attrs_ok=True res=10/0/0/19 mana/s=-7
+   main_skill: Lightning Arrow
+   mana_cost: 10.0
+   mana_net_sustain: -6.57
+   mana_sustainable: False
+   evasion: 44.0
+   evade_chance: 9.0
+   movement_speed_mod: 0.97
+   crit_chance: 5.5
+character: {"ascendClassId": 0, "ascendancyName": "None", "ascendancyPointsUsed": 0, "ascendancyRespecPerPoint": 910, "classId": 2, "className": "Ranger", "goldRespecPerPoint": 182, "level": 15, "name": "ninja_char2", "passivePointsUsed": 16, "treeVersion": "1_0"}
+   g1 Herald of Thunder: [('Herald of Thunder', 4), ('Concentrated Area', 1), ('Magnified Area I', 1)] sockets=None
+   g2 Lightning Rod: [('Lightning Rod', 4), ('Concentrated Area', 1), ('Elemental Armament I', 1)] sockets=None
+   g3 Frost Bomb: [('Frost Bomb', 1)] sockets=None
+   g4 Lightning Arrow: [('Lightning Arrow', 4), ('Innervate', 1), ('Elemental Armament I', 1)] sockets=None
+   g5 Thorns: [('ThornsPlayer', 1)] sockets=None
+   g6 Guillotine: [('Guillotine', 3)] sockets=None
+items: [{"active": false, "baseName": "Shortbow", "corrupted": false, "itemId": 12, "name": "Loath Siege, Shortbow", "rarity": "RARE", "runeSockets": 1, "runes": ["Lesser Mind Rune"], "slot": "Weapon 1", "title": "Loath Siege", "type": "Bow"}, {"active": false, "baseName": "Broadhead Quiver", "corrupted": false, "itemId": 7, "name": "Humming Broadhead Quiver of Skill", "rarity": "MAGIC", "runeSockets": 0, "runes": [], "slot": "Weapon 2", "title": "", "type": "Quiver"}, {"active": false, "baseName": "Wicker Tiara", "corrupted": false, "itemId": 3, "name": "The Devouring Diadem, Wicker Tiara", "rarity": "UNIQUE", "runeSockets": 1, "runes": ["Lesser Iron Rune"], "slot": "Helmet", "title": "The Devouring Diadem", "type": "Helmet"}, {"active": false, "baseName": "Hermit Garb", "corrupted": false, "itemId": 1, "name": "Apron of Emiran, Hermit Garb", "rarity": "UNIQUE", "runeSockets": 2, "runes": ["Lesser Storm Rune", "Lesser Robust Rune"], "slot": "Body Armour", "title": "Apron of Emiran", "type": "Body Armour"}, {"active": false, "baseName": "Stocky Mitts", "corrupted": false, "itemId": 2, "name": "Loath Nails, Stocky Mitts", "rarity": "RARE", "runeSockets": 0, "runes": [], "slot": "Gloves", "title": "Loath Nails", "type": "Gloves"}, {"active": false, "baseName": "Rough Greaves", "corrupted": false, "itemId": 13, "name": "Victory Slippers, Rough Greaves", "rarity": "RARE", "runeSockets": 0, "runes": [], "slot": "Boots", "title": "Victory Slippers", "type": "Boots"}, {"active": false, "baseName": "Azure Amulet", "corrupted": false, "itemId": 5, "name": "Beast Collar, Azure Amulet", "rarity": "RARE", "runeSockets": 0, "runes": [], "slot": "Amulet", "title": "Beast Collar", "type": "Amulet"}, {"active": false, "baseName": "Iron Ring", "corrupted": false, "itemId": 10, "name": "Precise
+-- baseline LA dps 210
+-- LA supports, uncut tier <= 1:
+   Lightning Attunement       t1   +14.5% replaces=None
+   Rapid Attacks I            t1   +13.4% replaces=None
+   Ignite I                   t1    +0.3% replaces=None
+   Eternal Flame I            t1    +0.1% replaces=None
+   Armour Demolisher I        t1    +0.0% replaces=None
+   Armour Explosion           t1    +0.0% replaces=None
+   Breaking Pin               t1    +0.0% replaces=None
+   Brutality I                t1    +0.0% replaces=None
+   Chain I                    t1    +0.0% replaces=None
+   Compressed Duration I      t1    +0.0% replaces=None
+   Concentrated Area          t1    +0.0% replaces=None
+   Corrosion                  t1    +0.0% replaces=None
+-- LA supports, uncut tier <= 2:
+   Ambrosia I                 t2   +19.4% replaces=None
+   Lightning Attunement       t1   +14.5% replaces=None
+   Rapid Attacks I            t1   +13.4% replaces=None
+   Elemental Armament II      t2    +4.3% replaces=Elemental Armament I
+   Ignite I                   t1    +0.3% replaces=None
+   Eternal Flame I            t1    +0.1% replaces=None
+   Amplification              t2    +0.0% replaces=None
+   Armour Demolisher I        t1    +0.0% replaces=None
+   Armour Explosion           t1    +0.0% replaces=None
+   Bone Shrapnel              t2    +0.0% replaces=None
+   Bounty                     t2    +0.0% replaces=None
+   Breaking Pin               t1    +0.0% replaces=None
+-- nodes by FullDPS (total path):
+   Harness the Elements           5pt perPt=5.69 total=0
+   Stand and Deliver              6pt perPt=4.43 total=0
+   Imbibed Power                  5pt perPt=4.88 total=0
+   Coming Calamity                10pt perPt=2.37 total=0
+   Careful Aim                    8pt perPt=2.87 total=0
+   Exploit                        9pt perPt=2.5 total=0
+   Maiming Strike                 7pt perPt=2.82 total=0
+   Blinding Strike                7pt perPt=2.62 total=0
+   Heavy Ammunition               7pt perPt=2.5 total=0
+   Crashing Wave                  10pt perPt=1.74 total=0
+   Vile Wounds                    2pt perPt=7.65 total=0
+   Bond of the Owl                7pt perPt=2.18 total=0
+-- nodes by TotalEHP (total path):
+   Subterfuge Mask                7pt perPt=3.61 total=0
+   Mindful Awareness              8pt perPt=1.53 total=0
+   The Raging Ox                  7pt perPt=1.74 total=0
+   Escape Strategy                10pt perPt=1.11 total=0
+   Saqawal's Talon                9pt perPt=0.91 total=0
+   Saqawal's Hide                 9pt perPt=0.84 total=0
+   Feel no Pain                   10pt perPt=0.75 total=0
+   Heavy Weaponry                 9pt perPt=0.77 total=0
+-- audit: {"dps_inflation_pct": 166.57, "ehp_inflation_pct": 25.66, "unparsed_modifiers": [{"source": "Helmet", "item_name": "The Devouring Diadem, Wicker Tiara", "line": "Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life"}, {"source": "Flask 1", "item_name": "Prudent Greater Life Flask of the Medic", "line": "23% Chance to gain a charge when you kill an enemy"}, {"source": "Flask 2", "item_name": "Simmering Greater Mana Flask of the Medic", "line": "23% Chance to gain a charge when you kill an enemy"}], "unmodeled_mechanics": [], "warnings": ["Configured DPS is inflated by +166.6% above sustainable Pinnacle Boss baseline.", "Configured EHP is inflated by +25.7% above sustainable Pinnacle Boss baseline.", "PoB2 skill group #4 (Lightning Arrow), Weapon Set 1: 30/1 Spirit reserved (-29 free). Active reservations: Herald of Thunder (30). Check which set and persistent buffs are toggled on in game.", "Uncapped Fire Resistance (10% / 75%)", "Uncapped Cold Resistance (0% / 75%)", "Uncapped Lightning Resistance (0% / 75%)", "3 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: None) — Equipped items (Weapon 1 (Loath Siege, Shortbow: Lesser Mind Rune), Helmet (The Devouring Diadem, Wicker Tiara: Lesser Iron Rune), Body Armour (Apron of Emiran, Hermit Garb: Lesser Storm Rune, Lesser Robust Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).", "[CRITICAL] Chaos Hi

@@ -1,0 +1,351 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": "ninja_char3",
+ "equip": "Ring 1",
+ "category": "accessory.ring",
+ "budget_ex": 5.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31Q0QrCMAz8lzwPEUUQf0VkxO6chdrONBNl9N_NtpeJaF-a5HJ3SQbKytpnOgyUOvUp0oEyXC98DqBSTbjBx4H01cFQjg1VdPFBITPgGyt3GX2TVvNXa1IOdVZBbPVq_Q8OPUaXmzeLfSnVH17wF3xxtuv_JATcEMdIkL2NHd23yGZXyqmcFvPPe9WLfBE6VrRJXh_nYeeQs1VX4mNLxcYiwf2HRHiEyZ2f5r6dmlW4-eXYiXf4sMOTDR1vPmnYAvbeclEes7gBAAA",
+ "total_matches": 366,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": [
+     {
+      "id": "pseudo.pseudo_total_strength",
+      "value": {
+       "min": 8
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_life",
+      "value": {
+       "min": 30
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_elemental_resistance",
+      "value": {
+       "min": 25
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "accessory.ring"
+     }
+    }
+   },
+   "req_filters": {
+    "filters": {
+     "lvl": {
+      "max": 23
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 5
+     }
+    }
+   }
+  }
+ },
+ "base": {
+  "level": 23,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 8,
+  "skill_groups": {
+   "1": "Guillotine",
+   "2": "Herald of Thunder",
+   "3": "Barrage",
+   "4": "Voltaic Mark",
+   "5": "Lightning Rod",
+   "6": "Frost Bomb",
+   "7": "Lightning Arrow",
+   "8": "Electrocuting Arrow",
+   "9": "Guillotine",
+   "10": "Thorns"
+  },
+  "full_dps": 0.0,
+  "total_dps": 984.57396644535,
+  "combined_dps": 989.88469649072,
+  "total_ehp": 772.23010808091,
+  "life": 468.0,
+  "energy_shield": 141.0,
+  "mana": 284.0,
+  "mana_cost": 14.0,
+  "mana_net_sustain": -8.04,
+  "mana_sustainable": false,
+  "spirit_total": 30,
+  "spirit_reserved": 30,
+  "fire_resist": 14.0,
+  "cold_resist": 14.0,
+  "lightning_resist": 38.0,
+  "chaos_resist": 19.0,
+  "evade_chance": 10.0,
+  "deflect_chance": 0.0,
+  "evasion": 79.0,
+  "armour": 16.0,
+  "str_total": 18,
+  "dex_total": 88,
+  "int_total": 33,
+  "req_str": 21,
+  "req_dex": 41,
+  "req_int": 17,
+  "attributes_met": false,
+  "attack_cast_speed": 1.3886,
+  "crit_chance": 5.0,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 27,
+  "notables": [
+   "Harness the Elements",
+   "Honed Instincts",
+   "Catalysis",
+   "Clean Shot",
+   "Primal Sundering"
+  ],
+  "ascendancy_notables": [],
+  "keystones": [],
+  "active_skills": [
+   "Guillotine",
+   "Herald of Thunder",
+   "Barrage",
+   "Voltaic Mark",
+   "Lightning Rod",
+   "Frost Bomb",
+   "Lightning Arrow",
+   "Electrocuting Arrow",
+   "Thorns"
+  ],
+  "import_warnings": [
+   "Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).",
+   "skill_group_mismatch: Saved build selected skill group #8 (Electrocuting Arrow), while PoB2 calculated group #7 (Lightning Arrow). Confirm the intended skill with skill_group=<N>.",
+   "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
+  ],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 1.116,
+  "phys_max_hit": 617.0,
+  "fire_max_hit": 708.0,
+  "cold_max_hit": 708.0,
+  "lightning_max_hit": 982.0,
+  "chaos_max_hit": 665.0
+ },
+ "results": [
+  {
+   "name": "Vortex Gyre",
+   "base": "Topaz Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 17,
+   "ilvl": 28,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "56b3a79a20126dd3c0176a9918602362e4176d9b2e9b09649c530a2781c1f076",
+   "account": "Mellowautomata#3296",
+   "mods": [
+    "+27% to Lightning Resistance (implicit)",
+    "Adds 4 to 7 Fire damage to Attacks",
+    "+8 to Evasion Rating",
+    "+29 to maximum Life",
+    "7% increased Rarity of Items found",
+    "+14 to Strength"
+   ],
+   "pob_text": "Rarity: RARE\nVortex Gyre\nTopaz Ring\nLevelReq: 17\nItem Level: 28\nImplicits: 1\n+27% to Lightning Resistance\nAdds 4 to 7 Fire damage to Attacks\n+8 to Evasion Rating\n+29 to maximum Life\n7% increased Rarity of Items found\n+14 to Strength",
+   "attrs_met": true,
+   "dps": 1032,
+   "dps_pct": 4.9,
+   "ehp": 903,
+   "ehp_pct": 16.9,
+   "life": 525,
+   "res": [
+    4,
+    14,
+    65
+   ],
+   "mana_s": -8.04,
+   "score": 12.1
+  },
+  {
+   "name": "Brood Spiral",
+   "base": "Topaz Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 20,
+   "ilvl": 38,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "8ccbe1d6194ac6a404377c9dbc1c04fedd5b053ba5c542760231181702d0c8a9",
+   "account": "flask1313#6552",
+   "mods": [
+    "+27% to Lightning Resistance (implicit)",
+    "+64 to Evasion Rating",
+    "14% increased Cast Speed",
+    "+16 to Strength",
+    "+6% to Chaos Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nBrood Spiral\nTopaz Ring\nLevelReq: 20\nItem Level: 38\nImplicits: 1\n+27% to Lightning Resistance\n+64 to Evasion Rating\n14% increased Cast Speed\n+16 to Strength\n+6% to Chaos Resistance",
+   "attrs_met": true,
+   "dps": 950,
+   "dps_pct": -3.5,
+   "ehp": 942,
+   "ehp_pct": 22.0,
+   "life": 500,
+   "res": [
+    4,
+    14,
+    65
+   ],
+   "mana_s": -8.04,
+   "score": 11.8
+  },
+  {
+   "name": "Sorrow Grip",
+   "base": "Topaz Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 17,
+   "ilvl": 38,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "85635821ac9296535d9f3c41de0ae3345675e826add8b2b494c53e1a56877d83",
+   "account": "BOMBUSSY#0522",
+   "mods": [
+    "+20% to Lightning Resistance (implicit)",
+    "Adds 1 to 3 Physical Damage to Attacks",
+    "15% increased Fire Damage",
+    "+23 to Evasion Rating",
+    "+15 to Strength",
+    "+13% to Lightning Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nSorrow Grip\nTopaz Ring\nLevelReq: 17\nItem Level: 38\nImplicits: 1\n+20% to Lightning Resistance\nAdds 1 to 3 Physical Damage to Attacks\n15% increased Fire Damage\n+23 to Evasion Rating\n+15 to Strength\n+13% to Lightning Resistance",
+   "attrs_met": true,
+   "dps": 980,
+   "dps_pct": -0.5,
+   "ehp": 901,
+   "ehp_pct": 16.6,
+   "life": 498,
+   "res": [
+    4,
+    14,
+    71
+   ],
+   "mana_s": -8.04,
+   "score": 9.76
+  },
+  {
+   "name": "Apocalypse Whorl",
+   "base": "Sapphire Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 17,
+   "ilvl": 28,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "31b63eff08cfbf52f0772d91f20cc2ec1762f5edac17be03392b4fae8afefd40",
+   "account": "Crimzerker#3124",
+   "mods": [
+    "+26% to Cold Resistance (implicit)",
+    "17% increased Lightning Damage",
+    "+16 to Strength",
+    "+9 to Intelligence",
+    "+4% to all Elemental Resistances"
+   ],
+   "pob_text": "Rarity: RARE\nApocalypse Whorl\nSapphire Ring\nLevelReq: 17\nItem Level: 28\nImplicits: 1\n+26% to Cold Resistance\n17% increased Lightning Damage\n+16 to Strength\n+9 to Intelligence\n+4% to all Elemental Resistances",
+   "attrs_met": true,
+   "dps": 990,
+   "dps_pct": 0.6,
+   "ehp": 887,
+   "ehp_pct": 14.8,
+   "life": 500,
+   "res": [
+    8,
+    44,
+    42
+   ],
+   "mana_s": -7.34,
+   "score": 9.12
+  },
+  {
+   "name": "Pain Gyre",
+   "base": "Ruby Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 24,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "2f272ac74f334c3d5405b3998bdbec31c2a1564707829d6bda48d7c44475baa5",
+   "account": "Muaddib05#3844",
+   "mods": [
+    "+27% to Fire Resistance (implicit)",
+    "12% increased Lightning Damage",
+    "+32 to maximum Life",
+    "+8 to Strength",
+    "2.6 Life Regeneration per second"
+   ],
+   "pob_text": "Rarity: RARE\nPain Gyre\nRuby Ring\nLevelReq: 12\nItem Level: 24\nImplicits: 1\n+27% to Fire Resistance\n12% increased Lightning Damage\n+32 to maximum Life\n+8 to Strength\n2.6 Life Regeneration per second",
+   "attrs_met": true,
+   "dps": 978,
+   "dps_pct": -0.7,
+   "ehp": 880,
+   "ehp_pct": 14.0,
+   "life": 516,
+   "res": [
+    31,
+    14,
+    38
+   ],
+   "mana_s": -8.04,
+   "score": 8.12
+  },
+  {
+   "name": "(no name)",
+   "base": "Ruby Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 36,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "3b7b2d20b233b5fb6c80e8e7349af40021789853d3794cb9995293fe7e7b4403",
+   "account": "erosive_profit2#4886",
+   "mods": [
+    "+26% to Fire Resistance (implicit)",
+    "+34 to maximum Life",
+    "+9 to Strength"
+   ],
+   "pob_text": "Rarity: MAGIC\nRuby Ring\nLevelReq: 12\nItem Level: 36\nImplicits: 1\n+26% to Fire Resistance\n+34 to maximum Life\n+9 to Strength",
+   "attrs_met": true,
+   "dps": 950,
+   "dps_pct": -3.5,
+   "ehp": 883,
+   "ehp_pct": 14.4,
+   "life": 520,
+   "res": [
+    30,
+    14,
+    38
+   ],
+   "mana_s": -8.04,
+   "score": 7.24
+  }
+ ]
+}

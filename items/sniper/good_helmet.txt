@@ -1,0 +1,18 @@
+Rarity: Rare
+Corsair Cap
+Corsair Cap
+--------
+Quality: +20
+Evasion Rating: 252
+--------
+Requirements:
+Dex: 64
+--------
+Sockets: S
+--------
+Item Level: 82
+--------
++150 to maximum Life
++36% to Fire Resistance
++36% to Cold Resistance
++30 to Dexterity

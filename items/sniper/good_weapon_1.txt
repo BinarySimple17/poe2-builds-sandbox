@@ -1,0 +1,22 @@
+Rarity: Rare
+Warmonger Bow
+Warmonger Bow
+--------
+Quality: +20
+Physical Damage: 181-272
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.38
+--------
+Requirements:
+Dex: 163
+--------
+Sockets: S
+--------
+Item Level: 82
+--------
+170% increased Physical Damage
+Adds 1 to 160 Lightning Damage
+Adds 55 to 83 Cold Damage
++3 to Level of all Projectile Skills
+15% increased Attack Speed
+Gain 35 Mana per enemy killed

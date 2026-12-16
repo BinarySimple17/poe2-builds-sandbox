@@ -1,0 +1,12 @@
+Rarity: Rare
+Topaz Ring
+Topaz Ring
++(20-30)% to Lightning Resistance
+--------
+Quality: +0
+--------
+Item Level: 50
+--------
+Adds 1 to 25 Lightning Damage to Attacks
++70 to maximum Life
++31% to Lightning Resistance

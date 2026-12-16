@@ -1,0 +1,106 @@
+plan nodes=120 non-asc non-start=110
+STATS full=  199,168 main=   61,174 ehp=  11,306 life=2548 ev%=47 nodes=120 attrs_ok=True res=75/75/75/20 mana/s=-122
+{
+ "allocated_nodes": 120,
+ "attributes_met": true,
+ "str_total": 45,
+ "dex_total": 179,
+ "int_total": 37,
+ "req_str": 15,
+ "req_dex": 163,
+ "req_int": 25,
+ "fire_resist": 75.0,
+ "cold_resist": 75.0,
+ "lightning_resist": 75.0,
+ "chaos_resist": 20.0,
+ "phys_max_hit": 2644.0,
+ "fire_max_hit": 9100.0,
+ "cold_max_hit": 9100.0,
+ "lightning_max_hit": 9100.0,
+ "chaos_max_hit": 3185.0,
+ "evade_chance": 47.0,
+ "deflect_chance": 29.0,
+ "evasion": 8182.0,
+ "armour": 0.0,
+ "spirit_total": 140,
+ "spirit_reserved": 60,
+ "mana": 479.0,
+ "mana_cost": 80.0,
+ "mana_net_sustain": -122.24,
+ "mana_sustainable": false,
+ "attack_cast_speed": 1.863,
+ "crit_chance": 5.0,
+ "crit_multiplier": 2.25
+}
+  group 1: ['Lightning Arrow', 'Fork', 'Longshot II', 'Elemental Focus', 'Elemental Armament II'] include=True main=Lightning Arrow
+  group 2: ['Lightning Rod', 'Concentrated Area', 'Longshot II', 'Elemental Focus', 'Deliberation'] include=True main=Lightning Rod
+  group 3: ['Electrocuting Arrow', 'Longshot II', 'Elemental Focus', 'Deliberation', 'Elemental Armament II'] include=True main=Electrocuting Arrow
+  group 4: ['Magnetic Salvo', 'Longshot II', 'Elemental Focus', 'Deliberation', 'Elemental Armament II'] include=True main=Magnetic Salvo
+  group 5: ['Voltaic Mark'] include=True main=Voltaic Mark
+  group 6: ['Herald of Thunder'] include=False main=Herald of Thunder
+  group 7: ['Wind Dancer'] include=False main=Wind Dancer
+  group 8: ['Mirage Deadeye'] include=False main=Mirage Deadeye
+AUDIT {"dps_inflation_pct": 131.41, "ehp_inflation_pct": 0.0, "stripped_flags": [{"flag": "enemyDistance", "raw_value": 60, "sustainable_value": null, "dps_inflation_pct": 60.28, "ehp_inflation_pct": 0.0, "backed_by": [], "reason": "Distance to enemy:"}, {"flag": "conditionEnemyShocked", "raw_value": true, "sustainable_value": null, "dps_inflation_pct": 43.42, "ehp_inflation_pct": 0.0, "backed_by": [], "reason": "Is the enemy Shocked?"}], "unmodeled_mechanics": [], "unmodeled_1_0_elements": [], "warnings": ["Configured DPS is inflated by +131.4% above sustainable Pinnacle Boss baseline.", "Thin Elemental Resist Overcap (< +30%: Cold +24%) — Capped elemental resistance overcap (Cold +24%) is below the +30% target. Overcap buffers resistance reductions from Exposure (-30%) and curses. Penetration applies separately to Hits after the cap.", "[CRITICAL] Pinnacle Physical Slam One-Shot Risk (Phys Max Hit 2,644)", "1.0: Corrupted Blood 2x Stored Burst Risk (Cap 1,274 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 1,274 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]", "1.0: 0/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]", "Low Player Item Rarity (0% IIR) — for endgame mapping (Breach/Wildwood/Expedition), targeting ~100–125% IIR on rings/helm gives the steepest drop-tier gain.", "Multi-part skill (Lightning Arrow: Projectile: 26,404, Beam: 26,404) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher."], "warning_codes": ["dps_inflated", "thin_resist_overcap", "corrupted_blood_1_0_burst_doubler", "charm_slots_1_0_capacity", "low_player_iir", "multi_part_skill_dps"], "bottlenecks": ["Low Chaos Resistance (20%) — Chaos deals 2x to ES; prioritize Chaos Res on Amethyst Ring / Belt / Soul Cores.", "Unsustainable Mana (27/s vs 149/s cost) — check `poe2 pob calc-breakdown ManaCost` or Mana Remnants / Efficiency support.", "Low Pinnacle Physical Max Hit (2,644 < 6,000) — run `poe2 pob hc-audit` for highest-EHP defensive passives/gear.", "High PoB inflation (+131%, top culprit: enemyDistance) — evaluate upgrades against sustainable Pinnacle DPS rather than padded tooltip."], "bottleneck_codes": ["low_chaos_resist", "unsustainable_mana", "low_phys_max_hit", "high_pob_inflation"], "attribute_margins": {"str": 30, "dex": 16, "int": 12}, "pinnacle_ready": false}
+-- supports g1 (Lightning Arrow) sockets=5 full=False dps=199168
+   Armour Implosion           t3 +29.4% replaces=None
+   Armour Explosion           t1 +9.7% replaces=None
+   Deliberation               t3 +6.2% replaces=None
+   Rapid Attacks I            t1 +3.4% replaces=None
+   Lightning Attunement       t1 +3.1% replaces=None
+   Chaos Attunement           t3 +2.3% replaces=None
+   Charged Shots I            t3 +2.1% replaces=None
+   Amplification              t2 +1.4% replaces=None
+-- supports g2 (Lightning Rod) sockets=5 full=False dps=38037
+   Elemental Armament II      t2 +24.8% replaces=None
+   Elemental Armament I       t1 +20.0% replaces=None
+   Rapid Attacks I            t1 +11.1% replaces=None
+   Lightning Attunement       t1 +9.5% replaces=None
+   Chaos Attunement           t3 +8.8% replaces=None
+   Charged Shots I            t3 +6.5% replaces=None
+   Amplification              t2 +4.4% replaces=None
+   Elemental Penetration      t2 +4.1% replaces=None
+-- supports g3 (Electrocuting Arrow) sockets=5 full=False dps=80888
+   Rapid Attacks I            t1 +11.1% replaces=None
+   Lightning Attunement       t1 +9.9% replaces=None
+   Chaos Attunement           t3 +7.4% replaces=None
+   Charged Shots I            t3 +6.8% replaces=None
+   Amplification              t2 +4.4% replaces=None
+   Elemental Penetration      t2 +4.3% replaces=None
+   Supercritical              t3 +1.7% replaces=None
+   Ambrosia I                 t2 +0% replaces=None
+-- supports g4 (Magnetic Salvo) sockets=5 full=False dps=19070
+   Rapid Attacks I            t1 +11.1% replaces=None
+   Lightning Attunement       t1 +10.0% replaces=None
+   Chaos Attunement           t3 +7.4% replaces=None
+   Charged Shots I            t3 +6.9% replaces=None
+   Amplification              t2 +4.4% replaces=None
+   Elemental Penetration      t2 +4.3% replaces=None
+   Supercritical              t3 +1.7% replaces=None
+   Ambrosia I                 t2 +0% replaces=None
+-- supports g5 (Voltaic Mark) sockets=5 full=False dps=0
+   Compressed Duration I      t1 +0% replaces=None
+   Compressed Duration II     t3 +0% replaces=None
+   Cooldown Recovery I        t3 +0% replaces=None
+   Deliberation               t3 +0% replaces=None
+   Efficiency I               t1 +0% replaces=None
+   Eternal Mark               t3 +0% replaces=None
+   Lifetap                    t2 +0% replaces=None
+   Mark for Death I           t2 +0% replaces=None
+-- supports g6 (Herald of Thunder) sockets=5 full=False dps=0
+   Fire Attunement            t1 +0% replaces=None
+   Amplification              t2 +0% replaces=None
+   Armour Demolisher I        t1 +0% replaces=None
+   Armour Demolisher II       t3 +0% replaces=None
+   Armour Explosion           t1 +0% replaces=None
+   Armour Implosion           t3 +0% replaces=None
+   Biting Frost I             t3 +0% replaces=None
+   Bone Shrapnel              t2 +0% replaces=None
+-- supports g7 (Wind Dancer) sockets=5 full=False dps=0
+   Cannibalism I              t3 +0% replaces=None
+   Clarity I                  t1 +0% replaces=None
+   Cool Headed                t3 +0% replaces=None
+   Direstrike I               t2 +0% replaces=None
+   Herbalism I                t2 +0% replaces=None
+   Mysticism I                t2 +0% replaces=None
+   Precision I                t1 +0% replaces=None
+   Puppet Master I            t2 +0% replaces=None

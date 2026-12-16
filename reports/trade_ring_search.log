@@ -1,0 +1,166 @@
+-- Strength:
+   pseudo.pseudo_total_strength                 +# total to Strength
+   explicit.stat_4080418644                     # to Strength
+   explicit.stat_734614379                      #% increased Strength
+   explicit.stat_1791136590                     #% increased Weapon Damage per 10 Strength
+   explicit.stat_2230687504                     Strength can satisfy other Attribute Requirements of Melee Weapons and Melee Skills
+   explicit.stat_295075366                      #% increased Strength Requirement
+   explicit.stat_1535626285                     # to Strength and Intelligence
+   explicit.stat_538848803                      # to Strength and Dexterity
+-- maximum Life:
+   pseudo.pseudo_total_life                     +# total maximum Life
+   explicit.stat_3299347043                     # to maximum Life
+   explicit.stat_770672621                      Minions have #% increased maximum Life
+   explicit.stat_2023107756                     Recover #% of maximum Life on Kill
+   explicit.stat_983749596                      #% increased maximum Life
+   explicit.stat_2887760183                     Monsters gain #% of maximum Life as Extra maximum Energy Shield
+   explicit.stat_3787460122                     Offerings have #% increased Maximum Life
+   explicit.stat_1228337241                     Gain #% of maximum Life as Extra maximum Energy Shield
+-- Elemental Resistance:
+   pseudo.pseudo_total_elemental_resistance     +#% total Elemental Resistance
+   pseudo.pseudo_count_elemental_resistances    # total Elemental Resistances
+   pseudo.pseudo_total_all_elemental_resistances +#% total to all Elemental Resistances
+   explicit.stat_2901986750                     #% to all Elemental Resistances
+   explicit.stat_1423639565                     Minions have #% to all Elemental Resistances
+   explicit.stat_1054098949                     +#% Monster Elemental Resistances
+   explicit.stat_1898978455                     Monster Damage Penetrates #% Elemental Resistances
+   explicit.stat_3850614073                     Allies in your Presence have #% to all Elemental Resistances
+-- all Attributes:
+   pseudo.pseudo_total_all_attributes           +# total to all Attributes
+   explicit.stat_1379411836                     # to all Attributes
+   explicit.stat_2333085568                     # to all Attributes per Level
+   explicit.stat_3474271079                     # to all Attributes per Socket filled
+   explicit.stat_2552484522                     Conquered Attribute Passive Skills also grant # to all Attributes
+   explicit.stat_2897413282                     # to all Attributes
+   implicit.stat_1379411836                     # to all Attributes
+== A str8+life40+res40: total=12 shown=12
+   url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P22rDMAz9Fz2XMroNRn6ljKA5aiZw5FSWS0vJv09OYDT0gh8kS-emK2RDKxmaK6TROAk0kCkUxZ9IMG3gwNFIZ4BdRmpv_jdtQKM-6WWlgyFQzj7dKktfxRSVbQ2SJEX4WNxsqgg6PrGIp1jLgGdodu8z2BS7Z4lG5UArJzqjbzvYLBqf06xR73fCfjmvppYK-VfyBXc-HjOVLm2X0loyjG02Jent1_EnjGW2G9i9vlz5BS_yge44H2-vSRRpIKmdUmaPLeGxyLe_P9I8QIzYAQAA
+   #0 Wrath Spiral (Ruby Ring) 1.0 exalted ~1.0 ex  ilvl=41 req=20 online=False id=11c907cbf74644eb31885276f436db7023ff2d1d78e3017aa8084cfbf4746a5e
+         +26% to Fire Resistance (implicit)
+         +29 to maximum Life
+         +11 to Strength
+         +16% to Lightning Resistance
+         4.2 Life Regeneration per second
+   #1 Corruption Whorl (Sapphire Ring) 2.0 exalted ~2.0 ex  ilvl=12 req=12 online=False id=625aa52862acec757fe707b5b067356c540db7c8e9b8cdea2d96564f9942d794
+         +28% to Cold Resistance (implicit)
+         9% increased Lightning Damage
+         +25 to maximum Life
+         9% increased Rarity of Items found
+         +8 to Strength
+         +13% to Fire Resistance
+         Gain 9 Life per enemy killed
+   #2 Corruption Eye (Topaz Ring) 2.0 exalted ~2.0 ex  ilvl=28 req=20 online=False id=8d2fdb0f705c0ff31e6fe4f874884854ed70c02016486e556321311ce5244e83
+         +26% to Lightning Resistance (implicit)
+         Adds 5 to 8 Fire damage to Attacks
+         +17 to maximum Life
+         12% increased Cast Speed
+         +16 to Strength
+         +17% to Lightning Resistance
+   #3 Fate Twirl (Sapphire Ring) 3.0 exalted ~3.0 ex  ilvl=28 req=17 online=False id=9657130371c655bf9a3ef0560d3b4732d7788e374b15c77ad44086839b50e974
+         +28% to Cold Resistance (implicit)
+         Adds 4 to 5 Cold damage to Attacks
+         +34 to maximum Life
+         12% increased Cast Speed
+         +14 to Strength
+         +13% to Cold Resistance
+   #4 Mind Circle (Topaz Ring) 3.0 exalted ~3.0 ex  ilvl=44 req=17 online=False id=2350ded4ca9ace6937e805e3d3efc61097951bddb4a1d74d13f689ce029c3347
+         +28% to Lightning Resistance (implicit)
+         +33 to maximum Life
+         +13 to Strength
+         +14% to Lightning Resistance
+   #5 Tempest Twirl (Ruby Ring) 3.0 exalted ~3.0 ex  ilvl=35 req=17 online=False id=6ccb14798abb7dfc900e220b62911b77245321a712441d065cc88d7b59801c26
+         +30% to Fire Resistance (implicit)
+         +15 to maximum Life
+         +14 to Strength
+         +13% to Fire Resistance
+         2.9 Life Regeneration per second
+   #6 Apocalypse Hold (Ruby Ring) 3.0 exalted ~3.0 ex  ilvl=41 req=12 online=False id=c805631cebbee645bbe6bbf829fbee7fc1a772f8c9fd36794fa77fe1eb790bac
+         +23% to Fire Resistance (implicit)
+         Adds 6 to 9 Cold damage to Attacks
+         +30 to maximum Life
+         +13 to maximum Mana
+         +8 to Strength
+         +12% to Fire Resistance
+         +9% to Cold Resistance
+   #7 Blood Spiral (Ruby Ring) 4.0 exalted ~4.0 ex  ilvl=28 req=14 online=False id=209e3d527957d8cfa66892ac328e16987d2f5ccb0ec0bc1ac2e3fe2b5b0aef3f
+         +29% to Fire Resistance (implicit)
+         +34 to maximum Life
+         +8 to Strength
+         +5% to all Elemental Resistances
+         23% increased Mana Regeneration Rate
+   #8 Gale Knuckle (Topaz Ring) 5.0 exalted ~5.0 ex  ilvl=28 req=17 online=False id=7603b2c3ef9d58384bed69d2f2640d5cd9f83ae6af8d9261fc46ba84735ba5d2
+         +28% to Lightning Resistance (implicit)
+         13% increased Chaos Damage (fractured)
+         8% increased Lightning Damage
+         +22 to maximum Life
+         +14 to Strength
+         +12% to Fire Resistance
+         9% increased Mana Regeneration Rate
+         5% increased Light Radius
+   #9 Pandemonium Circle (Topaz Ring) 5.0 exalted ~5.0 ex  ilvl=17 req=16 online=False id=5890f9bbf75cb2d6c56612a86a3a0e970a98c70df1ec754f301f9e995d2c35d1
+         +28% to Lightning Resistance (implicit)
+         11% increased Lightning Damage
+         +25 to maximum Life
+         +12 to Strength
+         +13% to Cold Resistance
+== B str8+life30+res25: total=278 shown=100
+   url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA
+   #0 None (Topaz Ring) 1.0 exalted ~1.0 ex  ilvl=51 req=16 online=False id=e08dd9a622b0be3054b5662a835f0270baffb5f8beff08aa93b5d5721b8c33aa
+         +28% to Lightning Resistance (implicit)
+         +13 to maximum Life
+         +9 to Strength
+   #1 Brimstone Circle (Ruby Ring) 1.0 exalted ~1.0 ex  ilvl=28 req=17 online=False id=e6e0ca8ee91eb83f9313e2dc92730d6afad5a6a3dd3f7c0beeb5d0633dc1d900
+         +28% to Fire Resistance (implicit)
+         Adds 2 to 3 Physical Damage to Attacks
+         +14 to Evasion Rating
+         +11 to maximum Life
+         6% increased Rarity of Items found
+         +14 to Strength
+         Gain 8 Life per enemy killed
+   #2 Mind Grasp (Topaz Ring) 1.0 exalted ~1.0 ex  ilvl=32 req=17 online=False id=c541a0bab0453355c3b971154442d06430533cb9478bc39f250c0c43c138f808
+         +30% to Lightning Resistance (implicit)
+         +11 to Evasion Rating
+         +16 to Strength
+         5.6 Life Regeneration per second
+   #3 Miracle Band (Sapphire Ring) 1.0 exalted ~1.0 ex  ilvl=12 req=12 online=False id=f59c0b1111ec30eb20d429da7592434296eb85e70d21ccb6824382ace00e6320
+         +27% to Cold Resistance (implicit)
+         Adds 1 to 2 Cold damage to Attacks
+         +23 to maximum Life
+         +12 to Strength
+   #4 Brood Whorl (Topaz Ring) 1.0 exalted ~1.0 ex  ilvl=23 req=17 online=False id=1f20c9fb055a072cf6e0ddd2937c73a341313e6bf923a792d02fd039f0492fa6
+         +29% to Lightning Resistance (implicit)
+         Adds 1 to 16 Lightning damage to Attacks
+         8% increased Fire Damage
+         +12 to Evasion Rating
+         +15 to Strength
+   #5 Wrath Spiral (Ruby Ring) 1.0 exalted ~1.0 ex  ilvl=41 req=20 online=False id=11c907cbf74644eb31885276f436db7023ff2d1d78e3017aa8084cfbf4746a5e
+         +26% to Fire Resistance (implicit)
+         +29 to maximum Life
+         +11 to Strength
+         +16% to Lightning Resistance
+         4.2 Life Regeneration per second
+   #6 Gloom Knot (Sapphire Ring) 1.0 exalted ~1.0 ex  ilvl=28 req=17 online=False id=7b3a4b04fbbce0996304831913b1e998c9b14af4d3e80d1e4e550d1d34772575
+         +26% to Cold Resistance (implicit)
+         Adds 2 to 3 Physical Damage to Attacks
+         8% increased Rarity of Items found
+         +15 to Strength
+         +8% to Fire Resistance
+   #7 None (Sapphire Ring) 1.0 exalted ~1.0 ex  ilvl=25 req=17 online=False id=c6164ce6140be1cc550acd78e7cbfbdcc273dfff129e5d406d0681605fbaec32
+         +28% to Cold Resistance (implicit)
+         +28 to maximum Life
+         +14 to Strength
+Traceback (most recent call last):
+  File "F:\JAVA\POE2\scripts\trade_ring_search.py", line 95, in <module>
+    main()
+    ~~~~^^
+  File "F:\JAVA\POE2\scripts\trade_ring_search.py", line 80, in main
+    print(f"   #{i} {l.item_name} ({l.base_type}) {l.price_amount} {l.price_currency} "
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          f"~{l.price_exalted:.1f} ex  ilvl={l.item_level} req={l.required_level} "
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          f"online={l.online} id={l.listing_id}")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python\Python313\Lib\encodings\cp1251.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\xf6' in position 13: character maps to <undefined>

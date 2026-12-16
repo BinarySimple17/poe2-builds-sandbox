@@ -1,0 +1,5 @@
+d60 shock        g1 dps=  199,168 full=  199,168 mana/s= -123 cost=80.0 :: None
+d10 shock        g1 dps=  124,265 full=  124,265 mana/s= -123 cost=80.0 :: None
+d10 noshock      g1 dps=   86,068 full=   86,068 mana/s= -123 cost=80.0 :: None
+d60 noshock      g1 dps=  138,876 full=  138,876 mana/s= -123 cost=80.0 :: None
+d10 noShock+eff2 g1 dps=   80,904 full=   80,904 mana/s=  -63 cost=48.0 :: ['Fork', 'Longshot II', 'Efficiency II', 'Elemental Armament II']

@@ -1,0 +1,495 @@
+######## UNCut SUPPORT TIER 1
+Arcane Surge                   s1 Supports Spells you cast yourself, tracking the mana you spend to cast them. Spending enough mana grants a burst of Ma
+Armour Demolisher I            s1 Supports any Skill that Hits, causing Armour Break it inflicts to be stronger.
+Armour Explosion               s1 Supports Attacks and Warcries that Hit, causing them to Trigger a Fiery Explosion when they Fully Break an enemy's Arm
+Battershout                    s1 Supports Warcry Skills. Supported Skills Consume Fully Broken Armour to trigger Physical damage explosions on targets 
+Blade Eruption                 s1 Supports Melee Attacks you use yourself that Hit, causing them to Trigger Buried Blade on Hit. Does not support Skills
+Breaking Pin                   s1 Supports any Skill that Hits, causing targets Pinned by Supported Skills to also have their Armour Broken when Hit.
+Brink I                        s1 Supports Melee Attacks that Hit. Supported Skills build up Heavy Stun more quickly, but cannot themselves Heavy Stun.
+Brutality I                    s1 Supports any Skill that deals damage, boosting its Physical damage at the expense of all other Damage Types.
+Burgeon I                      s1 Supports Channelling Skills you use yourself, causing them to deal more damage the longer they have been Channelled.
+Chain I                        s1 Supports Projectile Skills and any other Skills that Chain, causing them to Chain additional times.
+Charge Profusion I             s1 Supports Skills that can generate Charges, giving them a chance to generate an additional Charge when they do so.
+Clarity I                      s1 Supports Persistent Buff Skills, causing you to gain increased Mana Regeneration while the Skill is active.
+Cold Attunement                s1 Supports any Skill that Hits, causing it to Gain Cold damage but deal less Fire and Lightning damage.
+Combo Finisher I               s1 Supports Melee Attacks you use yourself. Supported Skills cannot be used until enough Combo has been built up, but dea
+Compressed Duration I          s1 Supports any Skill with a duration, making that duration shorter.
+Conceal                        s1 Supports Skills which can put you into Stealth, causing them to grant you Darkness when they do.
+Concentrated Area              s1 Supports any Skill with an area of effect, causing that area to be smaller but any area damage it deals to be higher.
+Controlled Destruction         s1 Supports Spells that Hit, boosting their damage but preventing them from dealing Critical Hits.
+Corrosion                      s1 Supports any Skill that Hits, causing Poison it applies to also Break target Armour. Cannot Support Skills that Consum
+Coursing Current               s1 Supports Skills which Hit. Shocking or Electrocuting a target with Supported Skills Triggers Coursing Current, which s
+Creeping Chill                 s1 Supports any Skill that creates Ice Crystals, causing that Skill to consume a Power Charge if possible to create Chill
+Crescendo I                    s1 Supports Strikes that perform a Final Strike at the end of a combination of attacks, allowing you to use the Final Str
+Crystalline Shards             s1 Supports Skills which create Ice Crystals. Damaging Explosions caused by Ice Crystals from Supported Skills will Impal
+Deep Freeze                    s1 Supports any Skill that Hits, causing Freeze it inflicts to last longer.
+Dismember I                    s1 Supports Attacks you use yourself that Hit, causing them to carve Flesh Chunks from targets they Dismember.
+Double Barrel I                s1 Supports Crossbow Ammunition Skills, causing them to load an extra bolt at the cost of Reload speed.
+Efficiency I                   s1 Supports any Skill with a cost, making it cost less to use. Cannot Support Skills which reserve Spirit.
+Elemental Armament I           s1 Supports Attacks that Hit, causing them to deal more Elemental damage.
+Elemental Army                 s1 Supports Skills which create damageable Minions, bolstering the Elemental Resistances of those Minions.
+Elemental Penetration          s1 Supports any Skill that Hits, making those Hits Penetrate target Elemental resistances.
+Enduring Impact I              s1 Supports any Skill that Hits, giving it a chance to grant an Endurance Charge when causing a Heavy Stun.
+Eroding Sands                  s1 Supports Skills which create Sand Disks, causing those Sand Disks to Break Armour on Hit.
+Escalating Poison              s1 Supports any Skill that Hits, allowing it to inflict an extra Poison on targets but shortening the duration of those P
+Eternal Flame I                s1 Supports any Skill that Hits, causing its Ignites to last longer.
+Execute I                      s1 Supports any Skill that Hits, causing it to deal more damage against targets on Low Life.
+Expanse                        s1 Supports any Skill that you use yourself, granting it significantly larger area of effect but causing it to gain a lon
+Find Weakness                  s1 Supports any Skill that Hits, causing them to apply Critical Weakness to targets on full life.
+Fire Attunement                s1 Supports any Skill that Hits, causing it to Gain Fire damage but deal less Cold and Lightning damage.
+Fist of War I                  s1 Supports Slams you use yourself, providing a powerful Ancestral Boost every few seconds.
+Font of Anger                  s1 Supports Skills which create Totems. Totems created by Supported Skills generate a Font of Anger which grants extra Fi
+Fortress I                     s1 Supports Skills that create walls in a line, causing them to be created in a circle instead but deal less Hit damage.
+Galvanising Blades I           s1 Supports Buried Blade skills, causing you and Allies to gain damage from neaby supported  Buried Blades.
+Glorious Carnage               s1 Supports Skills which can require Glory, causing them to generate Glory when you kill a target.
+Heavy Projectiles I            s1 Supports Projectile Skills, making those Projectiles travel more slowly but deal more damage.
+Heightened Accuracy I          s1 Supports Attacks that Hit, causing them to gain Accuracy.
+Hourglass                      s1 Supports any damaging Skill that you use yourself, causing it to deal significantly more damage but gain a long Cooldo
+Ice Bite I                     s1 Supports damaging Skills and Warcries you use or Trigger yourself. Freezing a target with Supported Skills grants a Bu
+Ignite I                       s1 Supports any Skill that Hits, making it more likely to Ignite and causing inflicted Ignites to deal their damage more 
+Imminent Doom                  s1 Supports Curse Skills you cast yourself, causing them to trigger Doom Blast shortly after their Curses are removed fro
+Impact Shockwave               s1 Supports Melee Strikes and Wind Attacks that Hit, causing them to create a damaging Aftershock when they Heavy Stun a 
+Impaling Blade I               s1 Supports Strikes you use yourself, causing a gigantic sword to periodically erupt from the earth on Hitting a target i
+Impending Doom                 s1 Supports Curse Skills you cast yourself, causing them to trigger Doom Blast when Cursed targets die.
+Infernal Empowerment           s1 Supports Skills that can Empower Skills other than themselves. Melee Attacks Empowered by Supported Skills will cause 
+Innervate                      s1 Supports damaging Skills you use or Trigger yourself. Shocking or Electrocuting targets with Supported Skills imbues y
+Last Gasp                      s1 Supports Skills that create Reviving Minions, causing those Minions to fight on when they are fatally wounded, dying a
+Life Drain                     s1 Supports any Skill that Hits, causing you to recover Life when it Culls a target.
+Lightning Attunement           s1 Supports any Skill that Hits, causing it to Gain Lightning damage but deal less Cold and Fire damage.
+Magnified Area I               s1 Supports any Skill with an area of effect, making it larger.
+Mark of Siphoning I            s1 Supports Mark Skills, causing targets they Mark to Leech Mana to you when you Hit them with Attacks.
+Meat Shield I                  s1 Supports Skills which create damageable Minions, making those Minions both take and deal less damage.
+Minion Pact I                  s1 Supports damaging Skills you use yourself, draining the life from one of your Minions on use in order to boost the Ski
+Multishot I                    s1 Supports Projectile Skills, making them fire extra Projectiles. Also lowers Attack and Cast speed of Supported Skills,
+Open Wound                     s1 Supports Attacks that Hit, causing targets to take increased Physical damage from all sources while inflicted with Ble
+Opening Move                   s1 Supports Travel Skills which Hit. Hits with Supported Skills against targets on full life will Daze.
+Overabundance I                s1 Supports Skills which have a Limit, increasing that Limit at the cost of their duration..
+Perpetual Charge               s1 Supports Skills that consume Power, Frenzy or Endurance Charges on use, giving them a chance not to remove each Charge
+Pierce I                       s1 Supports Projectile Skills, making their Projectiles Pierce a target but deal less damage after doing so.
+Pin                            s1 Supports any Skill that Hits, allowing its Physical damage to Pin targets but making it unable to Stun.
+Precision I                    s1 Supports Persistent Buff Skills, causing you to gain increased Accuracy while the Skill is active.
+Profanity                      s1 Supports Skills you use yourself. Supported Skills consume a Corpse on use, dealing more Chaos damage if they do.
+Projectile Acceleration        s1 Supports Projectile Skills, making those Projectiles travel faster.
+Prolonged Duration I           s1 Supports any Skill with a duration, making that duration longer.
+Pursuit I                      s1 Supports Melee Attacks that Hit. Supported Skills deal more Melee damage if you have struck with a Projectile Attack H
+Quench                         s1 Supports both Buried Blade and skills which Trigger it, causing the Triggering Skill to consume a Frenzy Charge if pos
+Rage I                         s1 Supports Melee Attacks that Hit, causing them to grant Rage on Hit.
+Rapid Attacks I                s1 Supports Attacks, causing them to Attack faster.
+Rapid Casting I                s1 Supports Spells, causing them to cast faster.
+Rearm I                        s1 Supports Skills which create Hazards. Hazards created by Supported Skills have a chance to be rearmed a short duration
+Retreat I                      s1 Supports Skills which create Projectiles. Supported Skills deal more damage with Projectiles if you have struck with a
+Sacrificial Lamb I             s1 Supports Skills which create Minions, causing your Skills which can target Minions to prioritise targeting Minions fro
+Shattering Parry               s1 Supports Skills which inflict Parried, causing them to Break Armour when they do so.
+Shock                          s1 Supports any Skill that Hits, making it more likely to Shock.
+Slow Potency                   s1 Supports any Skill, causing Slows it inflicts to be more powerful.
+Spell Cascade                  s1 Supports Cascadable Spells, causing them to Cascade to either side of the target area, along a randomly chosen axis.
+Splintering Ice                s1 Supports Skills which create Ice Crystals, causing the Ice Crystals to Trigger the Matching Ice Fragments skill when t
+Steadfast I                    s1 Supports Channelling Skills you use yourself, granting you higher Stun Threshold while Channelling them.
+Stomping Ground                s1 Supports Travel Skills, causing your footsteps to crack the earth and emit damaging shockwaves while using the Skill.
+Stunforged                     s1 Supports Strikes you use yourself, cvausing enemies Heavily Stunned bythose Strikes to grant Forged in Flame when Stru
+Swift Affliction I             s1 Supports any Skill that deals damage, causing it to deal more damage over time but have a shorter duration.
+Thrill of the Kill I           s1 Supports any Skill you use yourself that Hits. Culling a Shocked or Electrocuted target with Supported Skills grants y
+Tireless                       s1 Supports Skills that can Empower a specific number of other Skills. Attacks Empowered by Supported Skills have a chanc
+Unleash                        s1 Supports Repeatable Spells you cast yourself, Sealing them over time. The Seals are broken when cast, each causing the
+Unstable Ground                s1 Supports Slams, causing Jagged Ground they create to increase the damage taken by enemies standing on it.
+Upheaval                       s1 Supports Skills which create fissures in the ground, causing them to create an additional fissure at the cost of damag
+Vampirism                      s1 Supports Strikes you use yourself, providing a powerful Vampiric Boost every few seconds. Cannot Support Skills used b
+Vanguard I                     s1 Supports Shield Skills, causing you to gain Guard on Stunning targets with the Supported Skill.
+Vitality I                     s1 Supports Persistent Buff Skills, causing you to gain Life Regeneration while the Skill is active.
+Volatile Shades                s1 Supports Skills which create Shades, causing them to Trigger an explosion on death.
+Window of Opportunity I        s1 Supports Channelling Skills that have special effects if released with Perfect Timing, causing them to deal much more 
+Withering Touch                s1 Supports any Skill that Hits, giving it a chance to Wither targets on Hit.
+Zenith I                       s1 Supports Spell Skills. Supported Skills deal more damage while you are above 90% of your maximum Mana. Cannot Support 
+######## UNCut SUPPORT TIER 2
+Abiding Hex                    s2 Supports Curse Skills you cast yourself. Supported Skills will consume a Power Charge on use, gaining significant Curs
+Abundant Remnants I            s1 Supports Skills which create Remnants, causing those Skills to create additional Remnants.
+Accelerated Growth             s2 Supports Plant Skills, causing them to Trigger an explosive blooming flower when they Overgrow.
+Acrimony                       s2 Supports Skills which deal damage. Non-Ailment damage over time from Supported Skills deals more damage and cause targ
+Adhesive Grenades I            s1 Supports Grenade Skills. Grenades from Supported Skills do not bounce, instead halting movement where they initially l
+Aftershock I                   s1 Supports Slams you use yourself, giving them a chance to create an Aftershock.
+Ambrosia I                     s1 Supports Skills you use yourself which Hit. Supported Skills consume a percentage of your maximum Mana Flask charges, 
+Ammo Conservation I            s1 Supports Crossbow Ammunition Skills, granting a chance to not consume a bolt when firing.
+Amplification                  s2 Supports any Skill that Hits, making its Shocks more effective.
+Behead I                       s1 Supports Strike Skills, causing them to steal a Modifier from Rare monsters they kill.
+Bidding I                      s1 Supports Minion Skills. Supported Minions deal more damage and have increased Cooldown Recovery Rate with Command Skil
+Bloodthirst                    s2 Supports Melee Attacks that Hit, causing them to generate Rage on Hitting a Bleeding target.
+Bone Shrapnel                  s2 Supports Skills which Hit targets. Supported Skills trigger Bone Shrapnel explosions with Killing Blows against Pinned
+Boundless Energy I             s1 Supports Meta Skills. Supported Skills generate Energy significantly faster.
+Bounty                         s2 Supports any Skill that Hits, causing enemies it kills to grant Flask and Charm charges.
+Break Endurance                s2 Supports Skills that Hit, causing the Skill to have a chance based on the target's Power to grant an Endurance Charge 
+Brutality II                   s2 Supports any Skill that deals damage, boosting its Physical damage at the expense of all other Damage Types.
+Bursting Plague                s2 Supports any Skill that Hits, causing enemies it Poisons to gain Plague over time and explode in a Plague Burst on dea
+Cadence                        s2 Supports Attacks you use yourself. Supported Skills gain more Attack speed each time you use them, but will become unu
+Chain II                       s2 Supports Projectile Skills and any other Skills that Chain, causing them to Chain additional times.
+Charge Inhibitor               s2 Supports any Skill you use or Trigger yourself, causing it to deal more Damage if you have a Charge but prevents it fr
+Charged Sparks                 s2 Supports Skills which generate Charges. Generating a Power Charge with Supported Skills provides a Buff that causes yo
+Concoct I                      s1 Supports Skills you use yourself which Hit. Supported Skills consume a percentage of your maximum Life Flask charges, 
+Considered Casting             s2 Supports Spell Skills that Hit and you cast yourself, boosting damage at the cost of Cast Speed.
+Crater                         s2 Supports Melee Attacks you use yourself that leap into the air, causing them to Trigger Crater when you land.
+Danse Macabre                  s2 Supports Offering Skills. Supported Skills have increased Buff effect and deal more damage, but will target an additio
+Deadly Poison I                s1 Supports any Skill that Hits, causing it to deal less damage but inflict more potent Poison.
+Deathmarch                     s2 Supports Skills which summon Reviving Minions. Supported Minions will restore Life to nearby Allied Minions on death, 
+Defensive Stance               s2 Supports Skills which place you in Ready Stance, causing you to gain Guard on doing so.
+Defy I                         s1 Supports Attacks you use yourself that Hit. Hit damage from Supported Skills is Lucky if you are Surrounded.
+Delayed Gratification          s2 Supports Skills with a Usage Condition. Supported Skills can be used an additional time after their Condition has been
+Direstrike I                   s1 Supports Persistent Buff Skills, causing you to deal increased Attack damage while on Low Life while the Supported Ski
+Double Barrel II               s2 Supports Crossbow Ammunition Skills, causing them to load an extra bolt at the cost of Reload speed.
+Durability I                   s1 Supports Skills which create objects that are destroyed after a set number of Hits, allowing for them to last for addi
+Electrocute                    s2 Supports any Skill that Hits, causing its Lightning damage to Electrocute targets.
+Elemental Armament II          s2 Supports Attacks that Hit, causing them to deal more Elemental damage.
+Elemental Penetration          s2 Supports any Skill that Hits, making those Hits Penetrate target Elemental resistances.
+Elemental Penetration          s2 Supports any Skill that Hits, making those Hits Penetrate target Elemental resistances.
+Elemental Penetration          s2 Supports any Skill that Hits, making those Hits Penetrate target Elemental resistances.
+Embitter                       s2 Supports Skills which can damage targets with Hits, causing all sources of damage Gained to instead be treated as dama
+Encroaching Ground             s2 Supports Skills that create Ground Surfaces, causing those Surfaces to grow over time.
+Exploit Weakness               s2 Supports any Skill that Hits, causing it to deal more damage against targets with Broken Armour but preventing it from
+Explosive Retreat              s2 Supports Skills which can put you into Stealth, causing them to drop a Detonating bomb Projectile at your feet when th
+Fan The Flames I               s1 Supports Wind Skills which Hit. Hits with Supported Skills against Ignited targets Trigger a fiery explosion, dealing 
+Fiery Death                    s2 Supports any Skill that Hits, causing targets it Ignites to have a chance to explode on death.
+Focused Curse                  s2 Supports Curse Skills, causing them to Curse targets more quickly after being cast.
+Font of Blood                  s2 Supports Skills which create Totems. Totems created by Supported Skills generate a Font of Blood which will Leech Life
+Font of Mana                   s2 Supports Skills which create Totems. Totems created by Supported Skills generate a Font of Mana which will Leech Mana 
+Freeze                         s2 Supports any Skill that Hits, making it more effective at Freezing targets.
+Frenzied Riposte               s2 Supports Attacks you use or Trigger yourself that Hit, causing them to Consume the Parried Debuff on Hit to grant you 
+Fresh Clip                     s2 Supports Crossbow Skills, granting them more damage for each bolt Reloaded by that Skill in the last 8 seconds.
+Frost Nexus                    s2 Supports any Skill that Hits, causing it to create patches of Chilled Ground around Frozen targets.
+Frozen Spite                   s2 Supports Skills that Hit, causing Killing Blows on Frozen targets to Trigger Ice Fragments. Cannot Support Skills used
+Glacier                        s2 Supports any Skill which creates Ice Crystals, causing them to be created with higher Life.
+Gorge                          s2 Supports Skills that consume Corpses. Consuming Corpses with Supported Skills grants Flask charges.
+Gouge                          s2 Supports Attacks you use yourself that Hit, causing them to carve Flesh Chunks from targets when inflicting Bleeding.
+Haemocrystals                  s2 Supports Attacks you use yourself that Hit. Supported Skills cannot inflict Bleeding and Trigger Haemocrystals on Hitt
+Hardy Totems I                 s1 Supports Skills which create Totems, causing those Totems to have more Life.
+Harmonic Remnants I            s1 Supports Skills which create Remnants, allowing those Remnants to be collected from further away.
+Heightened Charges             s2 Supports any Skill that consume Charges, granting a chance for benefits of that consumption to be doubled.
+Herbalism I                    s1 Supports Persistent Buff Skills, causing you to gain increased Life recovery from Flasks while the Skill is active.
+Hex Bloom                      s2 Supports Curses, spreading their effects when a Cursed target dies.
+Icicle                         s2 Supports any Skill which creates Ice Crystals, causing them to be created with lower Life.
+Infernal Legion I              s1 Supports Skills which create damageable Minions, causing them and targets near them to Ignite. The damage of the Ignit
+Infusion Inhibitor             s2 Supports Infusible Spells you use or Trigger yourself, causing them to deal more Damage if you have an Infusion but pr
+Intense Agony                  s2 Supports Spells that deal non-Ailment damage over time, causing them to have a shorter duration but deal substantially
+Jagged Ground                  s2 Supports Slam Skills, causing them to consume Endurance Charges on use to create Jagged Ground. Cannot Support Skills 
+Lasting Shock                  s2 Supports any Skill that Hits or inflicts Shock, causing its Shocks to be inflicted less often but last longer.
+Life Leech I                   s1 Supports Attacks that Hit, causing their Physical damage to Leech Life.
+Lifetap                        s2 Supports any Skill, turning its Mana cost into a Life cost. Cannot Support Skills which reserve Spirit.
+Living Lightning I             s1 Supports Skills which Hit. When those skills deal Lightning damage with Hits they will Trigger Living Lightning to sum
+Longshot I                     s1 Supports Attacks that Hit, causing them to deal more damage from farther away.
+Loyalty                        s2 Supports Skills that create damageable Companions. Minions created by Supported Skills take a portion of Hit damage yo
+Lunar Bombardment              s2 Supports Skills which generate Charges. Generating a Frenzy Charge with Supported Skills provides a Buff that causes y
+Maim                           s2 Supports Attacks that Hit, causing them to Maim targets.
+Mana Flare                     s2 Supports Skills you use yourself that Hit, causing them to trigger a Mana Flare on Critical Hit. The Mana Flare consum
+Mana Leech                     s2 Supports Attacks that Hit, causing their Physical damage to Leech Mana.
+Mark for Death I               s1 Supports Mark Skills. Armour Break applied to targets affected by Supported Marks is more effective.
+Minion Instability             s2 Supports Skills which create damageable Minions, causing them to violently explode when reduced to Low Life.
+Minion Splash I                s1 Supports Skills which create Minions which Strike, causing those Minions' Strikes to have Melee Splash.
+Momentum                       s2 Supports any damaging Skill that you use yourself, causing it to deal more damage if you move a sufficient distance wh
+Multishot II                   s2 Supports Projectile Skills, making them fire extra Projectiles. Also lowers Attack and Cast speed of Supported Skills,
+Mysticism I                    s1 Supports Persistent Buff Skills, causing you to deal more Spell damage while on full Energy Shield while the Supported
+Nova Projectiles               s2 Supports Projectile Skills, making them fire Projectiles in a circle. Does not Support Skills which rain down Projecti
+Overchannel                    s2 Supports Channelling Skills. Channelling a Supported Skill for long enough causes it to deal more damage. Using a non-
+Persistent Ground I            s1 Supports Skills which create Ground Surfaces, causing created Surfaces to last much longer.
+Pinned                         s2 Supports any Skill that Hits, causing any Pin it inflicts to last longer.
+Potent Exposure                s2 Supports Skills which can inflict Exposure on targets, increasing the effect of that Exposure.
+Puppet Master I                s1 Supports Persistent Buff Skills, granting you a chance to gain a Puppet Master stack when one of your Minions is Reviv
+Raging Cry                     s2 Supports Warcry Skills, causing them to grant you Rage on use depending on counted monster Power.
+Refraction I                   s1 Supports Banner Skills, causing those affected by Auras they create to gain Refractive Plating, a Buff which grants De
+Resilient Shades I             s1 Supports Skills which create Shades, bolstering the maximum life of the Shades created.
+Retaliate I                    s1 Supports Melee Attack Skills you use yourself that Hit, causing them to deal more damage while you have Heavy Stun bui
+Ricochet I                     s1 Supports any Skill which creates Projectiles, giving those Projectiles a chance to Chain when impacting terrain.
+Rising Tempest                 s2 Supports Skills which deal damage, raising Elemental damage dealt for each Elemental Type of Skills used in the past 8
+Sandstorm                      s2 Supports Skills which create Sand Disks, causing those Sand Disks to deal extra Lightning damage.
+Searing Flame I                s1 Supports any Skill that Hits, causing inflicted Ignites to deal more damage but its Hits to deal less damage.
+Second Wind I                  s1 Supports non-instant Skills you use yourself which have a Cooldown, giving them extra uses of that Cooldown.
+Sharpened Blades               s2 Supports Melee Attacks that Hit and are made with Bladed weapons. When Supported Skills Dismember a target, you gain a
+Shock Conduction I             s1 Supports any Skill that Hits, giving it a chance to also Shock nearby targets when you Shock a target.
+Shocking Leap                  s2 Supports Skills you use yourself that leap into the air, causing them to create Shocked Ground the first time they Cri
+Short Fuse I                   s1 Supports Skills which Detonate after a delay, shortening the time before Detonation.
+Skittering Stone I             s1 Supports Skills which create Earthen Formations, causing formations created by Supported Skills to Trigger Skittering 
+Spell Echo                     s2 Supports Cascadable Spells you use yourself. Supported Spells Echo.
+Stun I                         s1 Supports any Skill that Hits, causing it to build up Stun more quickly.
+Surprise Attack                s2 Supports any Skill that Hits, causing it to Blind on Hit against targets on full life.
+Tectonic Slams                 s2 Supports Slams you use yourself, causing them to create simultaneous Aftershocks behind the Slam, but lowering Aftersh
+Thornskin I                    s1 Supports Persistent Buff Skills, causing you to deal increased Thorns damage while the Supported Skill is active.
+Urgent Totems I                s1 Supports Skills which create Totems, causing those Skills to place Totems much more quickly.
+Volcanic Eruption              s2 Supports Strikes you use yourself, causing them to trigger Volcanic Eruption on Hit against Ignited targets.
+Volt                           s2 Supports Projectile Attack Skills you use yourself that Hit. Supported Skills gain Voltaic Charge as you move, up to a
+Wildfire                       s2 Supports any Skill that Hits, Spreading Ignites it inflicts to nearby targets after a delay.
+######## UNCut SUPPORT TIER 3
+Adhesive Grenades II           s2 Supports Grenade Skills. Grenades from Supported Skills do not bounce, instead halting movement where they initially l
+Alignment I                    s1 Supports Bow Attacks that Hit. Supported Skills indicate one of four directions, changing indicated direction when an 
+Ambrosia II                    s2 Supports Skills you use yourself which Hit. Supported Skills consume a percentage of your maximum Mana Flask charges, 
+Ancestral Advantage            s3 Supports Skills which can Consume Parried, causing your next Strike or Slam after doing so to be Ancestrally Boosted.
+Armour Demolisher II           s2 Supports any Skill that Hits, causing Armour Break it inflicts to be stronger.
+Armour Implosion               s3 Supports Attacks and Warcries that Hit, causing them to Trigger an Implosion when they Hit an enemy with Fully Broken 
+Astral Projection              s3 Supports Nova Skills, causing those Skills to be centred on the target location instead of your location.
+Barbs I                        s1 Supports Strikes. After you Retaliate with Thorns damage, you also deal your Thorns damage to targets you Hit with Sup
+Beguiling Shades               s3 Supports Skills which can put you into Stealth, causing them to sacrifice your nearest Shade when you are about to be 
+Behead II                      s2 Supports Strike Skills, causing them to steal two Modifiers from Rare monsters they kill.
+Biting Frost I                 s1 Supports any Skill that Hits, causing it to deal more damage to Frozen targets but consume their Freeze. Cannot Suppor
+Break Posture                  s3 Supports Attacks that Hit, causing them to Daze targets when they fully Break Armour.
+Brink II                       s2 Supports Melee Attacks that Hit. Supported Skills build up Heavy Stun more quickly, but cannot themselves Heavy Stun.
+Brittle Armour                 s3 Supports any Skill that Hits. Freezing a target with Supported Skills causes Physical damage against them to Break Arm
+Caltrops                       s3 Supports ranged Spear Attacks. Supported Skills create Caltrops when Projectiles they create reach the end of their fl
+Cannibalism I                  s1 Supports Persistent Buff Skills, causing you to recover Life on kill while the Skill is active.
+Chain Reaction                 s3 Supports Trap Skills, causing them to deal more damage for each Trap Triggered in sequence when you Ambush.
+Chaos Attunement               s3 Supports any Skill that Hits, causing it to Gain Chaos damage but cost more Mana.
+Chaotic Freeze                 s3 Supports Spells that deal non-Ailment Chaos damage over time. targets taking damage over time from Debuffs caused by S
+Charged Shots I                s1 Supports Bow Attacks that Hit. Every third shot with Supported Skills restores a portion of its Mana cost and Gains da
+Clash                          s3 Supports Melee Attacks that Hit. Supported Skills deal more damage while you have a lower percentage of your Life rema
+Cleaving Stance                s3 Supports Skills which place you in Ready Stance, causing Skills you use while Readied to have increased area of effect
+Close Combat I                 s1 Supports Attacks that Hit, causing them to deal more damage to targets based on how close they are to you.
+Cloud Of Vipers                s3 Supports Skills that create Poisonous gas clouds, causing them to be riddled with vipers that periodically bite enemie
+Combo Finisher II              s2 Supports Melee Attacks you use yourself. Supported Skills cannot be used until enough Combo has been built up, but dea
+Combustion                     s3 Supports Attacks Skills. Killing an enemy Ignited by Supported Skills imbues your Attacks with Fire damage for a short
+Compound Fracture              s3 Supports Skills that Hit. Supported Skills Aggravate Bleeding on Hitting Heavily Stunned targets.
+Compressed Duration II         s2 Supports any Skill with a duration, making that duration shorter.
+Cool Headed                    s3 Supports Persistent Buff Skills, causing Ignite applied to you to last for a shorter duration while the Supported Skil
+Cooldown Recovery I            s3 Supports Skills with Cooldowns, increasing the rate at which those Cooldowns Recover. Cannot Support the Skills of Min
+Corpse Conservation            s3 Supports Skills that consume Corpses, giving them a chance to take effect without destroying the Corpse.
+Corrupting Cry I               s1 Supports Warcries, Triggering Corrupted Cry to inflict Corrupted Blood on targets in their area of effect.
+Culmination I                  s1 Supports Melee Attack Skills you use yourself that Hit. Supported Skills gain Combo when you successfully Strike targe
+Cursed Ground                  s3 Supports Curse Skills. Supported Curse Skills create areas which Curse targets so long as they are within them.
+Deadly Herald                  s3 Supports Herald Skills, causing them to deal more damage.
+Deadly Resolve                 s3 Supports Channelling Skills you use yourself. While Channelling Supported Skills, periodically gain stages of Deadly R
+Decay                          s3 Supports Skills that inflict Decay, causing the Skill to apply more Decay but deal less damage.
+Decaying Hex                   s3 Supports Curse Skills. Supported Skills Trigger Profane Decay on each target they curse to inflict a non-damaging Debu
+Deep Cuts I                    s1 Supports any Skill that Hits, causing it to deal less damage but inflict more potent Bleeding.
+Deliberation                   s3 Supports Skills that can be used while moving, causing you to move slower while using them, but granting more damage i
+Dismember II                   s2 Supports Attacks you use yourself that Hit, causing them to carve Flesh Chunks from targets they Dismember.
+Drain Ailments                 s3 Supports Spells that deal non-Ailment damage over time, causing them to consume Ailments on targets it applies damage 
+Electromagnetism               s3 Supports Skills that Hit. When Supported Skills Hit a target that is near Shocked or Electrocuted targets, trigger Sho
+Elemental Discharge            s3 Supports any Spell that Hits, causing it to Consume Elemental Ailments on hit to trigger an Elemental Discharge. Canno
+Elemental Focus                s3 Supports any Skill that Hits, causing it to deal more Elemental damage but be unable to inflict Elemental Ailments.
+Energy Capacitor               s3 Supports Invocation Skills which Trigger other Skills. Supported Skills have significantly higher Maximum Energy.
+Energy Retention               s3 Supports Meta Skills. Supported Skills gain a chance to refund a portion of Energy used when Triggering other Skills.
+Escalating Totems              s3 Supports Skills which create Totems, causing Totems they create to have increased duration and have their Skill Speed 
+Essence Harvest                s3 Supports Skills which create Reviving Persistent Minions. When those Minions die, you Recoup a percentage of your maxi
+Eternal Flame II               s2 Supports any Skill that Hits, causing its Ignites to last longer.
+Eternal Mark                   s3 Supports Mark Skills, causing them to not be Consumed the first time they are Activated.
+Excision                       s3 Supports Attacks that Hit, causing them to remove an additional Impale on Hit.
+Extraction                     s3 Supports Spells you cast yourself which cause Damaging Hits. Using Supported Spells will cause you to Sacrifice a port
+Feeding Frenzy I               s1 Supports Skills which create damageable Minions, making those Minions both deal and take more damage.
+Fist of War II                 s2 Supports Slams you use yourself, providing a powerful Ancestral Boost every few seconds.
+Fluke                          s3 Supports Skills which Trigger other Skills. Skills Triggered by Supported Skills have their damage randomly raised or 
+Fork                           s3 Supports Projectile Skills, making their Projectiles Fork.
+Fortress II                    s2 Supports Skills that create walls in a line, causing them to be created in a circle instead but deal less Hit damage a
+Frostfire                      s3 Supports any Skill that Hits, causing it to Consume Freeze completely on Igniting a Frozen target to boost the effect 
+Galvanising Blades II          s2 Supports Buried Blade skills, causing you and Allies to gain more damage the more supported  Buried Blades are nearby.
+Gambleshot                     s3 Supports Skills which fire Projectiles that are not ground targeted. Projectiles from Supported Skills randomly Fork, 
+Grounding Rod                  s3 Supports Attacks which Hit, applying the Grounding Rod Debuff to enemies you Electrocute with Supported Skills. Hittin
+Harmonic Remnants II           s2 Supports Skills which create Remnants, allowing those Remnants to be collected from further away.
+Heavy Projectiles II           s2 Supports Projectile Skills, making those Projectiles travel more slowly but deal more damage.
+Heightened Accuracy II         s2 Supports Attacks that Hit, causing them to gain Accuracy, and never miss against targets on full Life.
+Ice Bite II                    s2 Supports damaging Skills and Warcries you use or Trigger yourself. Freezing a target with Supported Skills grants a Bu
+Ignite II                      s2 Supports any Skill that Hits, making it more likely to Ignite and causing inflicted Ignites to deal their damage more 
+Immolate                       s3 Supports Attacks, granting them extra Fire Damage against Ignited enemies but making them unable to Ignite enemies the
+Impaling Blade II              s2 Supports Strikes you use yourself, causing a gigantic sword to periodically erupt from the earth on Hitting a target i
+Knockback                      s3 Supports any Skill that Hits, causing it to Knock Back targets.
+Life Leech II                  s2 Supports Attacks that Hit, causing their Physical damage to Leech Life.
+Longshot II                    s2 Supports Attacks that Hit, causing them to deal more damage from farther away.
+Magnified Area II              s2 Supports any Skill with an area of effect, making it larger.
+Meat Shield II                 s2 Supports Skills which create damageable Minions, making those Minions both take and deal less damage.
+Mobility                       s3 Supports Skills that can be used while moving, allowing you to move faster while using them.
+Muster                         s3 Supports Skills which summon Undead Minions, causing those Minions to deal more damage the more different kinds of Rev
+Neural Overload                s3 Supports any Skill that Hits. Nearby targets are marked when they are Primed for Electrocution, and hitting a marked t
+Overpowering Fury              s3 Supports damaging Skills and Warcries you use or Trigger yourself. Heavily Stunning a target with Supported Skills inf
+Pierce II                      s2 Supports Projectile Skills, making their Projectiles Pierce a target.
+Poison Spores                  s3 Supports Plant Skills which Hit, making them Trigger Poison Pustule.
+Practical Magic                s3 Supports Skills which Hit. Heavy Stunning a target with Supported Skills causes you to deal more Spell damage for a du
+Practiced Combo                s3 Supports Strike Skills. Supported Skills have a chance to build additional Combo on Hit. Cannot Support Skills used by
+Prolonged Duration II          s2 Supports any Skill with a duration, making that duration longer.
+Prolonged Electrocution        s3 Supports any Skill that Hits, causing Electrocution it inflicts to last longer and apply Jolt stacks on targets, incre
+Punch Through                  s3 Supports Melee Attacks that Hit. Supported Skills apply Easy Target when Knocking Back targets, causing the next Proje
+Pursuit II                     s2 Supports Melee Attacks that Hit. Supported Skills deal more Melee damage if you have struck with a Projectile Attack H
+Quill Burst                    s3 Supports Melee Attack Skills that Hit. Supported Skills trigger Quill Burst, which deals your Thorns damage in an Area
+Refraction II                  s2 Supports Banner Skills, causing those affected by Auras they create to gain Refractive Plating, a Buff which grants De
+Remnant Potency                s3 Supports Skills which create Remnants, making those Remnants more powerful.
+Reprieve                       s3 Supports Skills you use yourself, causing nearby targets to be briefly Slowed on Skill use.
+Retreat II                     s2 Supports Skills which create Projectiles. Supported Skills deal more damage with Projectiles if you have struck with a
+Ricochet III                   s3 Supports any Skill which creates Projectiles, causing those Projectiles to Chain when impacting terrain, at the cost o
+Rip                            s3 Supports Melee Attacks you use or Trigger yourself that Hit. Killing Blows with Supported Skills on Bleeding targets c
+Ritualistic Curse              s3 Supports Curse Skills, causing them to cover a larger area but take longer to Curse targets.
+Sacrificial Lamb II            s2 Supports Skills which create Minions, causing your Skills which can target Minions to prioritise targeting Minions fro
+Sacrificial Offering           s3 Supports Offering Skills, causing them to Sacrifice a portion of your life, but deal much more damage and grant more p
+Salvo                          s3 Supports Attack Skills you use yourself which fire Projectiles, Sealing them over time. The Seals are broken when used
+Searing Flame II               s2 Supports any Skill that Hits, causing inflicted Ignites to deal more damage but its Hits to deal less damage.
+Sitting Duck                   s3 Supports any Skill that Hits, causing targets Pinned by Supported Skills to also take increased Physical damage while 
+Soul Drain                     s3 Supports any Skill that Hits, causing you to recover Mana when it Culls a target.
+Splinter Totem I               s1 Supports Skills which create Totems, preventing having more than one active Totem but causing that Totem to splinter i
+Static Shocks                  s3 Supports Skills which Hit. Shocking or Electrocuting a target with Hits from Supported Skills Triggers Static Shocks, 
+Steadfast II                   s2 Supports Channelling Skills you use yourself, granting you higher Stun Threshold and Ailment Threshold while Channelli
+Stoicism I                     s1 Supports Attacks you use yourself that Hit. Supported Skills steadily gain more damage, up to a cap. This damage bonus
+Stormfire                      s3 Supports any Skill that Hits. Targets Shocked by Supported Skills take additional Lightning damage when taking Fire da
+Streamlined Rounds             s3 Supports Crossbow Ammunition Skills. Supported Skills have significantly higher Attack speed and bolt capacity, but de
+Strong Hearted                 s3 Supports Persistent Buff Skills, causing Shock applied to you to last for a shorter duration while the Supported Skill
+Supercritical                  s3 Supports any Skill that Hits, causing it to deal more damage with Critical Hits but have less Critical Hit chance.
+Swift Affliction II            s2 Supports any Skill that deals damage, causing it to deal more damage over time but have a shorter duration.
+Tear                           s3 Supports Melee Attacks you use or Trigger yourself that Hit. On-Kill effects caused by Killing Blows with Supported Sk
+Thrill of the Kill II          s2 Supports any Skill you use yourself that Hits. Culling a Shocked or Electrocuted target with Supported Skills grants y
+Urgent Totems II               s2 Supports Skills which create Totems, causing those Skills to place Totems much more quickly.
+Vanguard II                    s2 Supports Shield Skills, causing you to gain Guard on Stunning targets with the Supported Skill.
+Verglas                        s3 Supports Skills you use yourself which can Hit targets. Supported Skills Gain a percentage of their damage as Cold dam
+Warm Blooded                   s3 Supports Persistent Buff Skills, causing Freeze applied to you to last for a shorter duration while the Supported Skil
+Wasting Hex                    s3 Supports Curse Skills. Supported Skills Trigger Wasting Torment on each target they curse to inflict a damaging Debuff
+Wildshards I                   s1 Supports Projectile Spells. Supported Spells have a chance to fire many additional Projectiles in a circle.
+Zenith II                      s2 Supports Spell Skills. Supported Skills have increased Mana cost Efficiency and deal more damage while you are above 9
+######## UNCut SUPPORT TIER 4
+Abundant Remnants II           s2 Supports Skills which create Remnants, causing those Skills to create additional Remnants.
+Advancing Storm                s4 Supports Storm Skills, causing them to appear at the user's location and move towards the target location.
+Aftershock II                  s2 Supports Slams you use yourself, giving them a chance to create an Aftershock.
+Alignment II                   s2 Supports Bow Attacks that Hit. Supported Skills indicate one of four directions, changing indicated direction when an 
+Ammo Conservation II           s2 Supports Crossbow Ammunition Skills, granting a chance to not consume a bolt when firing.
+Ancestral Call I               s1 Supports Strikes you use yourself, providing a powerful Ancestral Boost every few seconds. Cannot Support Skills used 
+Ancestral Inferno              s4 Supports Fire Spells you cast yourself, providing a powerful Ancestral Boost every few seconds.
+Bidding II                     s2 Supports Minion Skills. Supported Minions deal more damage and have increased Cooldown Recovery Rate with Command Skil
+Blazing Critical               s4 Supports Skills you use yourself which Hit. Critical Hits with Supported Skills imbue all of your Attacks with Fire da
+Blood Reave                    s4 Supports Melee Attacks that Hit, causing you to gain Blood-Soaked when they kill a Bleeding target but preventing them
+Boundless Energy II            s2 Supports Meta Skills. Supported Skills generate Energy significantly faster.
+Burgeon II                     s2 Supports Channelling Skills you use yourself, causing them to deal more damage the longer they have been Channelled.
+Burning Inscription            s4 Supports any Skill which creates Runic Inscriptions when Cast, causing those Runic Inscriptions to trigger Burning Ins
+Burst Nova                     s4 Supports Projectile Skills, making them fire extra Projectiles in a circle, at the cost of damage and gaining a Cooldo
+Calculated Traps               s4 Supports Trap Skills, preventing them from being Triggered when enemies approach them, but instead allow them to be De
+Cannibalism II                 s2 Supports Persistent Buff Skills, causing you to recover Life on kill while the Skill is active.
+Clarity II                     s2 Supports Persistent Buff Skills, causing you to gain increased Mana Regeneration while the Skill is active.
+Cold Exposure                  s4 Supports any Skill that Hits, causing it to inflict Exposure when it inflicts Freeze.
+Cold Inhibitor                 s4 Supports Infusible Spells you use or Trigger yourself, causing them to deal more Fire and Lightning Damage if you have
+Concoct II                     s2 Supports Skills you use yourself which Hit. Supported Skills consume a percentage of your maximum Life Flask charges, 
+Concussive Spells              s4 Supports Spells which Hit. Supported Skills Daze on Critically Hitting with Physical damage.
+Controlled Hazard              s4 Supports Skills which create Hazards, causing those Hazards to be unable to be triggered for 3 seconds after being cre
+Cooldown Recovery II           s4 Supports Skills with Cooldowns, increasing the rate at which those Cooldowns Recover. Cannot Support the Skills of Min
+Crazed Minions                 s4 Supports Minion Skills which summon Reviving Minions. Supported Minions deal significantly more damage if they have Re
+Crescendo II                   s2 Supports Strikes that perform a Final Strike at the end of a combination of attacks, allowing you to use the Final Str
+Culling Strike I               s1 Supports Attack Skills that Hit, causing them to Cull Rare and Unique targets on Hit.
+Deadly Poison II               s2 Supports any Skill that Hits, causing it to deal less damage but inflict more potent Poison.
+Deatheater                     s4 Supports Skills that grant Stealth, causing them to consume nearby corpses when you enter Stealth to recover Life and 
+Delayed Reaction               s4 Supports Skills which create Hazards, causing those Hazards to only be able to trigger immediately after creation or a
+Derange                        s4 Supports Skills which you use yourself which can deal damage. Supported Skills gain an Energy Shield cost equal to the
+Direstrike II                  s2 Supports Persistent Buff Skills, causing you to deal increased Attack damage while on Low Life while the Supported Ski
+Durability II                  s2 Supports Skills which create objects that are destroyed after a set number of Hits, allowing for them to last for addi
+Echoing Cry                    s4 Supports Warcries. Supported Skills Echo twice, and their area grows larger each time, but are less effective and requ
+Efficiency II                  s2 Supports any Skill with a cost, making it cost less to use. Cannot Support Skills which reserve Spirit.
+Enduring Impact II             s2 Supports any Skill that Hits, giving it a chance to grant an Endurance Charge when causing a Heavy Stun.
+Enraged Warcry I               s1 Supports Warcries, causing them to spend Rage to bypass their Cooldown.
+Execute II                     s2 Supports any Skill that Hits, causing it to deal more damage against targets on Low Life.
+Exposing Cry                   s4 Supports Warcries, causing them to apply Exposure on Hit.
+Fan The Flames II              s2 Supports Wind Skills which Hit. Hits with Supported Skills against Ignited targets Trigger a fiery explosion, dealing 
+Feeding Frenzy II              s2 Supports Skills which create damageable Minions, making those Minions both deal and take more damage.
+Fire Exposure                  s4 Supports any Skill that Hits, causing it to inflict Exposure when it inflicts Ignite
+Fire Inhibitor                 s4 Supports Infusible Spells you use or Trigger yourself, causing them to deal more Cold and Lightning Damage if you have
+From the Icy Brink             s4 Supports Minion Skills which summon Reviving Minions. Supported Minions which have Revived Recently are empowered by t
+Growing Storm                  s4 Supports Storm Skills, causing them to increase in area every second.
+Hardy Totems II                s2 Supports Skills which create Totems, causing those Totems to have more Life.
+Heavy Swing                    s4 Supports Melee Attacks, boosting their Physical damage at the cost of Attack Speed.
+Herbalism II                   s2 Supports Persistent Buff Skills, causing you to gain increased Life recovery from Flasks while the Skill is active.
+Hit and Run                    s4 Supports Attack Skills you use yourself. Supported Skills can only be used after you have moved a certain distance, bu
+Hulking Minions                s4 Supports Skills which summon Reviving Minions. Supported Minions are larger, have more Life, and deal more damage, but
+Impale                         s4 Supports Attacks that Hit, causing them to Impale on Hit, but be unable to extract Impales.
+Inferno                        s4 Supports any Skill that Hits, causing it to refresh Ignites on Critical Hit.
+Lightning Exposure             s4 Supports any Skill that Hits, causing it to inflict Exposure when it inflicts Shock.
+Lightning Inhibitor            s4 Supports Infusible Spells you use or Trigger yourself, causing them to deal more Fire and Cold Damage if you have a Li
+Living Lightning II            s2 Supports Skills which Hit. When those skills deal Lightning damage with Hits they will Trigger Living Lightning to sum
+Long Fuse I                    s1 Supports Skills which have a Detonation Time, causing those Skills to have much higher Detonation Time and detonation 
+Mark for Death II              s2 Supports Mark Skills. Armour Break applied to targets affected by Supported Marks is more effective.
+Mark of Siphoning II           s2 Supports Mark Skills, causing targets they Mark to Leech Life and Mana to you when you Hit them with Attacks.
+Minion Pact II                 s2 Supports damaging Skills you use yourself, draining the life from one of your Minions on use in order to boost the Ski
+Multitrap                      s4 Supports Trap Skills, making them throw an additional Trap but deal less damage. Each Trap thrown spends a Cooldown us
+Mysticism II                   s2 Supports Persistent Buff Skills, causing you to deal more Spell damage while on full Energy Shield while the Supported
+Nimble Reload                  s4 Supports Crossbow Ammunition Skills, causing them to Reload bolts significantly faster.
+Overabundance II               s2 Supports Skills which have a Limit, increasing that Limit at the cost of their duration..
+Overamplification              s4 Supports any Skill that Hits, making its Shocks more effective but reflecting them back to you as well.
+Payload                        s4 Supports Skills which fire Grenades, giving fired Grenades a chance to activate again, but lengthening their Cooldowns
+Perfected Endurance            s4 Supports Skills which have a benefit for Perfect Timing. Supported Skills grant at least one Endurance Charge when Hit
+Perfection                     s4 Supports Skills which have a benefit for Perfectly Timing their use. On successfully executing Perfect Timing with Sup
+Phasing                        s4 Supports Projectile Skills, making those Projectiles travel faster, and causing them to not collide with nearby target
+Polar Sparks                   s4 Supports Skills which generate Charges. Generating a Power Charge with Supported Skills provides a Buff that causes yo
+Precision II                   s2 Supports Persistent Buff Skills, causing you to gain increased Accuracy while the Skill is active.
+Puppet Master II               s2 Supports Persistent Buff Skills, granting you a chance to gain a Puppet Master stack when one of your Minions is Reviv
+Rage II                        s2 Supports Melee Attacks that Hit, causing them to grant Rage on Hit.
+Rageforged I                   s1 Supports any damaging Skill that you use or Trigger yourself, causing it to spend Rage to deal more damage. If you don
+Rapid Attacks II               s2 Supports Attacks, causing them to Attack faster.
+Rapid Casting II               s2 Supports Spells, causing them to cast faster.
+Rapid Clip                     s4 Supports Crossbow Skills, granting them more damage for each bolt Reloaded by that Skill in the last 4 seconds.
+Retaliate II                   s2 Supports Melee Attack Skills you use yourself that Hit, causing them to deal more damage and inflict more Stun Buildup
+Ricochet II                    s2 Supports any Skill which creates Projectiles, giving those Projectiles a chance to Chain when impacting terrain.
+Sand and Death                 s4 Supports Melee Skills which Hit enemies. Grants Sand-Ingrained on Killing a Blinded enemy with a Hit from supported Sk
+Searing Flame III              s3 Supports any Skill that Hits, causing inflicted Ignites to deal more damage but its Hits to deal less damage.
+Second Wind II                 s2 Supports non-instant Skills you use yourself which have a Cooldown, giving them extra uses of that Cooldown.
+Short Fuse II                  s2 Supports Skills which Detonate after a delay, massively shortening the time before Detonation at the cost of damage.
+Skittering Stone II            s2 Supports Skills which create Earthen Formations, causing formations created by Supported Skills to Trigger Skittering 
+Spectral Volley                s4 Supports Bow or Spear Projectile Attacks you use yourself. Supported Skills generate Spectral Projectiles, which will 
+Stun II                        s2 Supports any Skill that Hits, causing it to build up Stun more quickly.
+Thornskin II                   s2 Supports Persistent Buff Skills, causing you to deal increased Thorns damage while the Supported Skill is active.
+Vitality II                    s2 Supports Persistent Buff Skills, causing you to gain Life Regeneration while the Skill is active.
+######## UNCut SUPPORT TIER 5
+Acute Affliction               s5 Supports any Skill that deals damage, causing effects with a duration of one second or less to deal more non-Ailment d
+Ancestral Call II              s2 Supports Strikes you use yourself, providing a powerful Ancestral Boost every few seconds. Cannot Support Skills used 
+Ancestral Crescendo            s5 Supports Strikes that perform a Final Strike at the end of a combination of attacks, causing the Final Strike to be An
+Atmospheric Mana               s5 Supports Persistent Buff Skills, causing reaching Low Mana to cause insufficient Mana to not prevent your Spell casts 
+Barbs II                       s2 Supports Strikes. After you Retaliate with Thorns damage, you also deal your Thorns damage to targets you Hit with Sup
+Biting Frost II                s2 Supports any Skill that Hits, causing it to deal more damage to Frozen targets but consume their Freeze, leaving them 
+Blinding Potency               s5 Supports any Skill that Hits, causing Blind it inflicts to have increased effect.
+Brambleslam                    s5 Supports Slams, making them Trigger Hazardous Brambles which damage and Maim targets. Cannot Support Skills used by Mi
+Catalysing Elements            s5 Supports Skills which are boosted by Elemental Ground Surfaces, Triggering Catalysing Discharge of the corresponding t
+Chain III                      s3 Supports Projectile Skills and any other Skills that Chain, causing them to Chain additional times.
+Chaos Mastery                  s5 Supports Chaos Skills, granting them an additional level. Cannot Support Skills which do not have levels.
+Charge Profusion II            s2 Supports Skills that can generate Charges, giving them a chance to generate an additional Charge when they do so, as w
+Charged Mark                   s5 Supports Mark Skills, causing them to Trigger Charged Mark when they are Activated. Charged Mark creates Shocked Groun
+Charged Shots II               s2 Supports Bow Attacks that Hit. Every third shot with Supported Skills Gains damage as extra Lightning damage.
+Close Combat II                s2 Supports Attacks that Hit, causing them to deal more damage to targets based on how close they are to you.
+Cold Mastery                   s5 Supports Cold Skills, granting them an additional level. Cannot Support Skills which do not have levels.
+Corrupting Cry II              s2 Supports Warcries, Triggering Corrupted Cry to inflict Corrupted Blood on targets in their area of effect.
+Culling Strike II              s2 Supports Attack Skills that Hit, causing them to Cull Rare and Unique targets on Hit, and increasing the threshold at 
+Culmination II                 s2 Supports Melee Attack Skills you use yourself that Hit. Supported Skills gain Combo when you successfully Strike targe
+Dark Torture                   s5 Supports Melee Attacks, causing them to spend Darkness to count as Attacking from Stealth.
+Deep Cuts II                   s2 Supports any Skill that Hits, causing it to deal less damage but inflict more potent Bleeding.
+Defy II                        s2 Supports Attacks you use yourself that Hit. Hit damage from Supported Skills is Lucky if you are Surrounded.
+Double Barrel III              s3 Supports Crossbow Ammunition Skills, causing them to load an extra bolt.
+Elemental Confluence           s5 Supports Attacks that Hit, causing them to deal more Elemental damage and to deal more damage for each Elemental Ailme
+Enraged Warcry II              s2 Supports Warcries, causing them to spend Rage to bypass their Cooldown.
+Execute III                    s3 Supports any Skill that Hits, causing it to deal more damage against targets on Low Life, as well as dealing more dama
+Expand                         s5 Supports Spells you cast yourself, Sealing them over time. The Seals are broken when cast, increasing area of effect. 
+Fire Mastery                   s5 Supports Fire Skills, granting them an additional level. Cannot Support Skills which do not have levels.
+Fist of War III                s5 Supports Slams you use yourself, providing a very powerful Ancestral Boost infrequently.
+Heft                           s5 Supports Skills which deal damage, increasing the maximum Physical damage of their Hits.
+Heightened Curse               s5 Supports Curse Skills, magnifying their power.
+Holy Descent                   s5 Supports Skills you use yourself that leap into the air, causing them to create Consecrated Ground when you land.
+Ignite III                     s3 Supports any Skill that Hits, making it more likely to Ignite and causing inflicted Ignites to deal their damage more 
+Impaling Blade III             s3 Supports Strikes you use yourself, causing a gigantic sword to periodically erupt from the earth on Hitting a target i
+Infernal Legion II             s2 Supports Skills which create damageable Minions, causing them and targets near them to Ignite. The damage of the Ignit
+Inner Rage                     s5 Supports Attacks, causing them to grant Rage when Consuming Darkness.
+Life Leech III                 s3 Supports Attacks that Hit, causing their Physical damage to Leech Life and preventing Leech gained this way from being
+Lightning Mastery              s5 Supports Lightning Skills, granting them an additional level. Cannot Support Skills which do not have levels.
+Long Fuse II                   s2 Supports Skills which have a Detonation Time, causing those Skills to have much higher Detonation Time and detonation 
+Malignant Growth               s5 Supports Plant Skills, causing them to Trigger a bundle of explosive blooming flowers after a delay when they Overgrow
+Master's Will                  s3 Supports Minion Skills. Supported Minions have significantly increased Cooldown Recovery Rate with Command Skills.
+Measured Ammo Conservation     s5 Supports Crossbow Ammunition Skills, granting a chance to not consume a bolt when firing, at the cost of Reload speed.
+Minion Mastery                 s5 Supports Minion Skills, granting them an additional level. Cannot Support Skills which do not have levels.
+Minion Splash II               s2 Supports Skills which create Minions which Strike, increasing their Area of Effect and causing those Minions' Strikes 
+Open Wound II                  s2 Supports Attacks that Hit, increasing the duration of Bleeding they inflict and making targets take increased Physical
+Persistent Ground II           s2 Supports Skills which create Ground Surfaces, causing created Surfaces to last much longer and only end when their dur
+Pervasive Profanity            s2 Supports Skills you use yourself. Supported Skills consume a Corpse on use, dealing more Chaos damage if they do.
+Physical Mastery               s5 Supports Physical Skills, granting them an additional level. Cannot Support Skills which do not have levels.
+Pierce III                     s3 Supports Projectile Skills, making their Projectiles Pierce an unlimited number of targets, losing damage as they do s
+Planned Fuse                   s5 Supports Grenade Skills, causing the grenades to be Detonatable and deal more damage when exploding, but preventing th
+Pure Brutality                 s5 Supports any Skill that deals damage, boosting its Physical damage at the expense of all other Damage Types.
+Pursuit III                    s3 Supports Melee Attacks that Hit. Supported Skills deal more Melee damage if you have struck with a Projectile Attack H
+Rage III                       s3 Supports Melee Attacks, causing them to grant Rage on Hit. Supported Skills have signficantly higher Attack speed whil
+Rageforged II                  s2 Supports any damaging Skill that you use or Trigger yourself, causing it to spend Rage to deal more damage, with a cha
+Rearm II                       s2 Supports Skills which create Hazards. Hazards created by Supported Skills have a chance to be rearmed a short duration
+Relentless Stun                s5 Supports any Skill that Hits, causing it to build up Stun significantly more quickly, at the cost of damage.
+Remnant Resonance              s5 Supports Skills which create Remnants, making those Remnants more powerful but delaying their effect.
+Resilient Shades II            s2 Supports Skills which create Shades, bolstering the Elemental Resistances and maximum life of the Shades created.
+Retreat III                    s3 Supports Skills which create Projectiles. Supported Skills deal more damage with Projectiles if you have struck with a
+Second Wind III                s3 Supports non-instant Skills you use yourself which have a Cooldown, giving them extra uses of that Cooldown and causin
+Seismic Upheaval               s5 Supports Skills which create fissures in the ground, causing them to create additional fissures at the cost of damage 
+Selfless Remnants              s5 Supports Skills that generate Remnants, causing those Remnants to affect Allies in your Presence when collected instea
+Shifting Rapid Casting         s5 Supports Spells, causing them to cast faster for each different Spell you've cast in the last eight seconds.
+Skitterbots                    s5 Supports Trap Skills, attaching mechanical legs that allow the Trap to run at enemies.
+Spectral Staggershot           s5 Supports Bow or Spear Projectile Attacks you use yourself. Supported Skills generate Spectral Projectiles, which will 
+Spectral Twinshot              s5 Supports Bow or Spear Projectile Attacks you use yourself. Supported Skills deal lower damage initially, but generate 
+Splinter Totem II              s2 Supports Skills which create Totems, preventing having more than one active Totem but causing that Totem to splinter i
+Stoicism II                    s2 Supports Attacks you use yourself that Hit. Supported Skills steadily gain more damage, up to a cap. This damage bonus
+Subjugation                    s5 Supports Banner Skills, causing enemies within their area to have lowered Elemental Resistances.
+Tectonic Ground                s5 Supports Slam Skills, causing their Aftershocks to create patches of Jagged Ground.
+Wildshards II                  s2 Supports Projectile Spells. Supported Spells have a chance to fire many additional Projectiles in a circle.
+Wind Blades                    s5 Supports Melee Attacks that Hit and are made with Bladed weapons, causing them to inflict Wind Blades on Hit.
+Window of Opportunity II       s2 Supports Channelling Skills that have special effects if released with Perfect Timing, causing them to deal much more 

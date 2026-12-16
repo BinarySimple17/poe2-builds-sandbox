@@ -1,0 +1,71 @@
+{
+ "base": {
+  "level": 15,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 4,
+  "skill_groups": {
+   "1": "Herald of Thunder",
+   "2": "Lightning Rod",
+   "3": "Frost Bomb",
+   "4": "Lightning Arrow",
+   "5": "Thorns",
+   "6": "Guillotine"
+  },
+  "full_dps": 0.0,
+  "total_dps": 210.25744911921,
+  "combined_dps": 212.21192944069,
+  "total_ehp": 564.04731820151,
+  "life": 379.0,
+  "energy_shield": 103.0,
+  "mana": 162.0,
+  "mana_cost": 10.0,
+  "mana_net_sustain": -6.57,
+  "mana_sustainable": false,
+  "spirit_total": 30,
+  "spirit_reserved": 30,
+  "fire_resist": 10.0,
+  "cold_resist": 10.0,
+  "lightning_resist": 0.0,
+  "chaos_resist": 19.0,
+  "evade_chance": 9.0,
+  "deflect_chance": 0.0,
+  "evasion": 44.0,
+  "armour": 37.0,
+  "str_total": 20,
+  "dex_total": 75,
+  "int_total": 29,
+  "req_str": 10,
+  "req_dex": 21,
+  "req_int": 17,
+  "attributes_met": true,
+  "attack_cast_speed": 1.4672,
+  "crit_chance": 5.5,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 17,
+  "notables": [
+   "Honed Instincts",
+   "Clean Shot"
+  ],
+  "ascendancy_notables": [],
+  "keystones": [],
+  "active_skills": [
+   "Herald of Thunder",
+   "Lightning Rod",
+   "Frost Bomb",
+   "Lightning Arrow",
+   "Thorns",
+   "Guillotine"
+  ],
+  "import_warnings": [
+   "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
+  ],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 0.97,
+  "phys_max_hit": 485.0,
+  "fire_max_hit": 536.0,
+  "cold_max_hit": 536.0,
+  "lightning_max_hit": 482.0,
+  "chaos_max_hit": 531.0
+ }
+}

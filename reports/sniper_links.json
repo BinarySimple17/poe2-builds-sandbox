@@ -1,0 +1,57 @@
+[
+ {
+  "variant": "d60 shock",
+  "group": 1,
+  "supports": null,
+  "group_dps": 199168,
+  "full_dps": 199168,
+  "mana_sustain": -123,
+  "mana_cost": 80.0,
+  "attrs_ok": true
+ },
+ {
+  "variant": "d10 shock",
+  "group": 1,
+  "supports": null,
+  "group_dps": 124265,
+  "full_dps": 124265,
+  "mana_sustain": -123,
+  "mana_cost": 80.0,
+  "attrs_ok": true
+ },
+ {
+  "variant": "d10 noshock",
+  "group": 1,
+  "supports": null,
+  "group_dps": 86068,
+  "full_dps": 86068,
+  "mana_sustain": -123,
+  "mana_cost": 80.0,
+  "attrs_ok": true
+ },
+ {
+  "variant": "d60 noshock",
+  "group": 1,
+  "supports": null,
+  "group_dps": 138876,
+  "full_dps": 138876,
+  "mana_sustain": -123,
+  "mana_cost": 80.0,
+  "attrs_ok": true
+ },
+ {
+  "variant": "d10 noShock+eff2",
+  "group": 1,
+  "supports": [
+   "Fork",
+   "Longshot II",
+   "Efficiency II",
+   "Elemental Armament II"
+  ],
+  "group_dps": 80904,
+  "full_dps": 80904,
+  "mana_sustain": -63,
+  "mana_cost": 48.0,
+  "attrs_ok": true
+ }
+]

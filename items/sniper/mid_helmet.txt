@@ -1,0 +1,18 @@
+Rarity: Rare
+Viper Cap
+Viper Cap
+--------
+Quality: +0
+Evasion Rating: 179
+--------
+Requirements:
+Dex: 54
+--------
+Sockets: S
+--------
+Item Level: 60
+--------
++100 to maximum Life
++31% to Fire Resistance
++31% to Cold Resistance
++30 to Dexterity

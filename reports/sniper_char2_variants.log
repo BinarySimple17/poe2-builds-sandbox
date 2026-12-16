@@ -1,0 +1,29 @@
+base                               dps=   210 ehp=  526 cost=10.0 aps=1.47 mana/s=-6.57
+LA gem 5 (max for lvl 15)          dps=   226 ehp=  526 cost=12.0 aps=1.47 mana/s=-9.51
+Innervate->Lightning Attunement    dps=   242 ehp=  526 cost=10.0 aps=1.47 mana/s=-6.57
+Innervate->Rapid Attacks I         dps=   238 ehp=  526 cost=10.0 aps=1.66 mana/s=-8.54
+Innervate->Ambrosia I              dps=   252 ehp=  526 cost=10.0 aps=1.47 mana/s=-6.57
+EA I->EA II                        dps=   219 ehp=  526 cost=10.0 aps=1.47 mana/s=-6.57
+Innerv->LAtt + EA I->EA II         dps=   252 ehp=  526 cost=10.0 aps=1.47 mana/s=-6.57
+Innervate->Efficiency I            dps=   210 ehp=  526 cost=7.0 aps=1.47 mana/s=-2.17
+EA I->Efficiency I                 dps=   178 ehp=  526 cost=7.0 aps=1.47 mana/s=-2.17
++Rapid Attacks as 3rd support      dps=   238 ehp=  526 cost=10.0 aps=1.66 mana/s=-8.54
++Lightning Attunement 3rd support  dps=   275 ehp=  526 cost=10.0 aps=1.66 mana/s=-8.54
+-- group 2 Herald of Thunder: full=False sockets=5
+   Ambrosia I                 t2   +18.7% replaces=None
+   Rapid Attacks I            t1   +13.5% replaces=None
+   Lightning Attunement       t1   +13.2% replaces=None
+   Elemental Armament II      t2    +3.1% replaces=Elemental Armament I
+   Eternal Flame I            t1    +0.3% replaces=None
+   Ignite I                   t1    +0.1% replaces=None
+   Amplification              t2    +0.0% replaces=None
+   Armour Demolisher I        t1    +0.0% replaces=None
+-- group 3 Lightning Rod: full=False sockets=5
+   Spell Echo                 t2  +100.0% replaces=None
+   Considered Casting         t2   +33.3% replaces=None
+   Cold Attunement            t1   +27.8% replaces=None
+   Concentrated Area          t1   +27.8% replaces=None
+   Ambrosia I                 t2   +16.7% replaces=None
+   Controlled Destruction     t1   +11.8% replaces=None
+   Overabundance I            t1    +0.1% replaces=None
+   Abundant Remnants I        t2    +0.0% replaces=None

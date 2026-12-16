@@ -1,0 +1,156 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": null,
+ "equip": null,
+ "category": null,
+ "budget_ex": 20.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPTQ6CQAyFr2K6JgbxB3XpEdwaQirUpMkwTIZiIGTubkdiAgtn1enX9_o6QScofQfXCVon3Fq4QkdV7_FpCELy5YofE8joSCnaGhJ4sRHyM-Ba2zQ4wxXLNgrK_eW8yw5pnp909o2mp7ihYbXPjiEUoUh-frfW0uaO3JCVpfG8sFz8F6VHzzKuUmtLAweNLB7rf0LnuaKVjgZUGm9qcNB4aYjvA7e_60kZAQAA",
+ "total_matches": 233,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": [
+     {
+      "id": "explicit.stat_3981240776",
+      "value": {
+       "min": 25
+      }
+     }
+    ]
+   }
+  ],
+  "type": "Bone Raiment",
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "rarity": {
+      "option": "rare"
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 20
+     }
+    }
+   }
+  }
+ },
+ "base": null,
+ "results": [
+  {
+   "name": "Rune Mantle",
+   "base": "Bone Raiment",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 26,
+   "ilvl": 40,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "7f6106552e8b2149d9775d8ba46ef6ecd8d5d46542098392cb0ec3bb0a6d5089",
+   "account": "xiaoyaodulang#3986",
+   "mods": [
+    "+40 to maximum Energy Shield",
+    "+13 to maximum Life",
+    "+32 to Spirit",
+    "+20 to Intelligence"
+   ],
+   "pob_text": "Rarity: RARE\nRune Mantle\nBone Raiment\nSockets: S S\nLevelReq: 26\nItem Level: 40\nImplicits: 0\n+40 to maximum Energy Shield\n+13 to maximum Life\n+32 to Spirit\n+20 to Intelligence"
+  },
+  {
+   "name": "Horror Cloak",
+   "base": "Bone Raiment",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 16,
+   "ilvl": 23,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "684983f14ee30683172cee58cd6e98e011f657a59ed396069b095b22ccda5db2",
+   "account": "Nizzeblixt#1381",
+   "mods": [
+    "+18 to maximum Energy Shield",
+    "+30 to Spirit",
+    "+11% to Cold Resistance",
+    "2.5 Life Regeneration per second"
+   ],
+   "pob_text": "Rarity: RARE\nHorror Cloak\nBone Raiment\nLevelReq: 16\nItem Level: 23\nImplicits: 0\n+18 to maximum Energy Shield\n+30 to Spirit\n+11% to Cold Resistance\n2.5 Life Regeneration per second"
+  },
+  {
+   "name": "Mind Curtain",
+   "base": "Bone Raiment",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 28,
+   "ilvl": 35,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "3cee90c1e1a84176c2c2c0ad1c151510ef81d62409462c58b82bf2418a7d77b9",
+   "account": "HWFatexjp#6326",
+   "mods": [
+    "+34 to maximum Energy Shield",
+    "+35 to Spirit",
+    "+10% to Chaos Resistance",
+    "9.9 Life Regeneration per second"
+   ],
+   "pob_text": "Rarity: RARE\nMind Curtain\nBone Raiment\nLevelReq: 28\nItem Level: 35\nImplicits: 0\n+34 to maximum Energy Shield\n+35 to Spirit\n+10% to Chaos Resistance\n9.9 Life Regeneration per second"
+  },
+  {
+   "name": "Hypnotic Jack",
+   "base": "Bone Raiment",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 19,
+   "ilvl": 27,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "45993d7434238f1de06c6462a3d6fc42d98e3a0c4f20c5a5b6b442576e90f56e",
+   "account": "Hokunda#6683",
+   "mods": [
+    "+10% to Fire Resistance (rune)",
+    "Bonded: +20 to maximum Life (rune)",
+    "Bonded: +20 to maximum Mana (rune)",
+    "+52 to maximum Life",
+    "+30 to Spirit",
+    "+12 to Intelligence",
+    "4.2 Life Regeneration per second",
+    "15 to 23 Physical Thorns damage"
+   ],
+   "pob_text": "Rarity: RARE\nHypnotic Jack\nBone Raiment\nSockets: S\nRune: Lesser Desert Rune\nLevelReq: 19\nItem Level: 27\nImplicits: 3\n{rune}+10% to Fire Resistance\n{rune}Bonded: +20 to maximum Life\n{rune}Bonded: +20 to maximum Mana\n+52 to maximum Life\n+30 to Spirit\n+12 to Intelligence\n4.2 Life Regeneration per second\n15 to 23 Physical Thorns damage"
+  },
+  {
+   "name": "Horror Shell",
+   "base": "Bone Raiment",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 20,
+   "ilvl": 25,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "1e74fa744cfa7dcb099eebbe3a4eb9c8c85c985081bf76ca36f879232c5a4844",
+   "account": "v6ix#4489",
+   "mods": [
+    "+4 to maximum Energy Shield",
+    "11% increased Energy Shield",
+    "+35 to Spirit",
+    "+14% to Fire Resistance",
+    "+15% to Lightning Resistance",
+    "+50 to Stun Threshold",
+    "13 to 17 Physical Thorns damage"
+   ],
+   "pob_text": "Rarity: RARE\nHorror Shell\nBone Raiment\nLevelReq: 20\nItem Level: 25\nImplicits: 0\n+4 to maximum Energy Shield\n11% increased Energy Shield\n+35 to Spirit\n+14% to Fire Resistance\n+15% to Lightning Resistance\n+50 to Stun Threshold\n13 to 17 Physical Thorns damage"
+  }
+ ]
+}

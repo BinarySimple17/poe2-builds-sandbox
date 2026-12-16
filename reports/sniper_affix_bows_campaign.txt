@@ -1,0 +1,170 @@
+[Add] of Surplus (Bows)
+     T4 ilvl46  Bow Attacks have +(25-50)% Surpassing chance to fire an additional Projectile
+[Add] of Frenzy (Bows)
+     T1 ilvl50  (30-50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge
+[Dex] of the Falcon (Bows)
+     T5 ilvl33  +(17-20) to Dexterity
+[Dex] of the Fox (Bows)
+     T6 ilvl22  +(13-16) to Dexterity
+[Dex] of the Lynx (Bows)
+     T7 ilvl11  +(9-12) to Dexterity
+[Dex] of the Mongoose (Bows)
+     T8 ilvl1   +(5-8) to Dexterity
+[Dex] of the Panther (Bows)
+     T4 ilvl44  +(21-24) to Dexterity
+[Glo] of the Fletcher (Bows)
+     T4 ilvl18  +1 to Level of all Projectile Skills
+[Glo] of the Sharpshooter (Bows)
+     T3 ilvl36  +2 to Level of all Projectile Skills
+[Inc] Catalysing (Bows)
+     T6 ilvl4   (19-35)% increased Elemental Damage with Attacks
+[Inc] Empowering (Bows)
+     T4 ilvl33  (53-62)% increased Elemental Damage with Attacks
+[Inc] Infusing (Bows)
+     T5 ilvl16  (36-52)% increased Elemental Damage with Attacks
+[Inc] Unleashed (Bows)
+     T3 ilvl46  (63-72)% increased Elemental Damage with Attacks
+[Lif] of Nourishment (Bows)
+     T1 ilvl40  Grants 5 Life per Enemy Hit
+[Lif] of Regrowth (Bows)
+     T2 ilvl30  Grants 4 Life per Enemy Hit
+[Lif] of Rejuvenation (Bows)
+     T4 ilvl8   Grants 2 Life per Enemy Hit
+[Lif] of Restoration (Bows)
+     T3 ilvl20  Grants 3 Life per Enemy Hit
+[Lif] of Conquest (Bows)
+     T5 ilvl33  Gain (19-28) Life per enemy killed
+[Lif] of Success (Bows)
+     T8 ilvl1   Gain (4-6) Life per enemy killed
+[Lif] of Triumph (Bows)
+     T6 ilvl22  Gain (10-18) Life per enemy killed
+[Lif] of Vanquishing (Bows)
+     T4 ilvl44  Gain (29-40) Life per enemy killed
+[Lif] of Victory (Bows)
+     T7 ilvl11  Gain (7-9) Life per enemy killed
+[Lif] of the Locust (Bows)
+     T4 ilvl21  Leeches (6-6.9)% of Physical Damage as Life
+[Lif] of the Remora (Bows)
+     T3 ilvl38  Leeches (7-7.9)% of Physical Damage as Life
+[Loc] Consistent (Bows)
+     T6 ilvl36  +(124-167) to Accuracy Rating
+[Loc] Deliberate (Bows)
+     T7 ilvl26  +(85-123) to Accuracy Rating
+[Loc] Focused (Bows)
+     T8 ilvl18  +(61-84) to Accuracy Rating
+[Loc] Precise (Bows)
+     T10 ilvl8   +(11-32) to Accuracy Rating
+[Loc] Reliable (Bows)
+     T9 ilvl13  +(33-60) to Accuracy Rating
+[Loc] Steady (Bows)
+     T5 ilvl48  +(168-236) to Accuracy Rating
+[Loc] of the Apt (Bows)
+     T4 ilvl32  20% reduced Attribute Requirements
+[Loc] of the Talented (Bows)
+     T3 ilvl40  25% reduced Attribute Requirements
+[Loc] of the Worthy (Bows)
+     T5 ilvl24  15% reduced Attribute Requirements
+[Loc] Chilled (Bows)
+     T9 ilvl8   Adds (3-5) to (6-9) Cold Damage
+[Loc] Freezing (Bows)
+     T6 ilvl46  Adds (17-20) to (26-32) Cold Damage
+[Loc] Frigid (Bows)
+     T7 ilvl33  Adds (11-15) to (17-24) Cold Damage
+[Loc] Frosted (Bows)
+     T10 ilvl1   Adds (1-2) to (3-4) Cold Damage
+[Loc] Icy (Bows)
+     T8 ilvl16  Adds (6-9) to (10-16) Cold Damage
+[Loc] of Calamity (Bows)
+     T3 ilvl44  (37-46)% increased Critical Hit Chance
+[Loc] of Disaster (Bows)
+     T4 ilvl30  (27-36)% increased Critical Hit Chance
+[Loc] of Havoc (Bows)
+     T5 ilvl20  (17-26)% increased Critical Hit Chance
+[Loc] of Menace (Bows)
+     T6 ilvl1   (10-16)% increased Critical Hit Chance
+[Loc] of Anger (Bows)
+     T5 ilvl21  +(12-13)% to Critical Damage Bonus
+[Loc] of Fury (Bows)
+     T3 ilvl44  +(17-19)% to Critical Damage Bonus
+[Loc] of Ire (Bows)
+     T6 ilvl8   +(10-11)% to Critical Damage Bonus
+[Loc] of Rage (Bows)
+     T4 ilvl30  +(14-16)% to Critical Damage Bonus
+[Loc] Burning (Bows)
+     T7 ilvl33  Adds (13-19) to (21-29) Fire Damage
+[Loc] Flaming (Bows)
+     T6 ilvl46  Adds (20-24) to (32-37) Fire Damage
+[Loc] Heated (Bows)
+     T10 ilvl1   Adds (1-2) to (3-5) Fire Damage
+[Loc] Smoking (Bows)
+     T8 ilvl16  Adds (7-11) to (13-19) Fire Damage
+[Loc] Smouldering (Bows)
+     T9 ilvl8   Adds (4-6) to (7-10) Fire Damage
+[Loc] of Acclaim (Bows)
+     T1 ilvl37  (17-19)% increased Attack Speed
+[Loc] of Ease (Bows)
+     T4 ilvl11  (8-10)% increased Attack Speed
+[Loc] of Mastery (Bows)
+     T3 ilvl22  (11-13)% increased Attack Speed
+[Loc] of Renown (Bows)
+     T2 ilvl30  (14-16)% increased Attack Speed
+[Loc] of Skill (Bows)
+     T5 ilvl1   (5-7)% increased Attack Speed
+[Loc] Journeyman's (Bows)
+     T7 ilvl14  (20-24)% increased Physical Damage; +(21-46) to Accuracy Rating
+[Loc] Mercenary's (Bows)
+     T5 ilvl38  (35-44)% increased Physical Damage; +(73-97) to Accuracy Rating
+[Loc] Reaver's (Bows)
+     T6 ilvl23  (25-34)% increased Physical Damage; +(47-72) to Accuracy Rating
+[Loc] Squire's (Bows)
+     T8 ilvl8   (15-19)% increased Physical Damage; +(16-20) to Accuracy Rating
+[Loc] of Light (Bows)
+     T2 ilvl15  10% increased Light Radius; +(21-40) to Accuracy Rating
+[Loc] of Radiance (Bows)
+     T1 ilvl30  15% increased Light Radius; +(41-60) to Accuracy Rating
+[Loc] of Shining (Bows)
+     T3 ilvl8   5% increased Light Radius; +(10-20) to Accuracy Rating
+[Loc] Buzzing (Bows)
+     T9 ilvl8   Adds 1 to (13-19) Lightning Damage
+[Loc] Crackling (Bows)
+     T7 ilvl33  Adds (1-2) to (36-52) Lightning Damage
+[Loc] Humming (Bows)
+     T10 ilvl1   Adds 1 to (4-6) Lightning Damage
+[Loc] Snapping (Bows)
+     T8 ilvl16  Adds (1-2) to (20-30) Lightning Damage
+[Loc] Sparking (Bows)
+     T6 ilvl46  Adds (1-3) to (55-60) Lightning Damage
+[Loc] Burnished (Bows)
+     T8 ilvl8   Adds (4-6) to (7-11) Physical Damage
+[Loc] Gleaming (Bows)
+     T5 ilvl46  Adds (10-15) to (18-26) Physical Damage
+[Loc] Glinting (Bows)
+     T9 ilvl1   Adds (1-2) to (4-5) Physical Damage
+[Loc] Honed (Bows)
+     T6 ilvl33  Adds (8-12) to (14-21) Physical Damage
+[Loc] Polished (Bows)
+     T7 ilvl16  Adds (6-9) to (11-16) Physical Damage
+[Loc] Bloodthirsty (Bows)
+     T4 ilvl46  (110-134)% increased Physical Damage
+[Loc] Heavy (Bows)
+     T8 ilvl1   (40-49)% increased Physical Damage
+[Loc] Serrated (Bows)
+     T7 ilvl8   (50-64)% increased Physical Damage
+[Loc] Vicious (Bows)
+     T5 ilvl33  (85-109)% increased Physical Damage
+[Loc] Wicked (Bows)
+     T6 ilvl16  (65-84)% increased Physical Damage
+[Man] of Absorption (Bows)
+     T8 ilvl1   Gain (2-3) Mana per enemy killed
+[Man] of Consumption (Bows)
+     T4 ilvl45  Gain (15-20) Mana per enemy killed
+[Man] of Enveloping (Bows)
+     T5 ilvl34  Gain (10-14) Mana per enemy killed
+[Man] of Infusion (Bows)
+     T6 ilvl23  Gain (6-9) Mana per enemy killed
+[Man] of Osmosis (Bows)
+     T7 ilvl12  Gain (4-5) Mana per enemy killed
+[Man] of the Arid (Bows)
+     T3 ilvl38  Leeches (6-6.9)% of Physical Damage as Mana
+[Man] of the Parched (Bows)
+     T4 ilvl21  Leeches (5-5.9)% of Physical Damage as Mana

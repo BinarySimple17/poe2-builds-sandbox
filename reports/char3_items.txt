@@ -1,0 +1,225 @@
+--- 1 
+
+			Rarity: UNIQUE
+Apron of Emiran
+Hermit Garb
+Evasion: 37
+Energy Shield: 37
+Unique ID: edd4b65d95407daaf3a81c2fb8c6f47fb096aa709c387447b25dec157edb3ba3
+Item Level: 12
+Quality: 13
+Sockets: S S
+Rune: Lesser Storm Rune
+Rune: Lesser Robust Rune
+LevelReq: 0
+Implicits: 5
+{enchant}{rune}Bonded: +40 to maximum Life
+{enchant}{rune}Bonded: +40 to maximum Mana
+{enchant}{rune}+6 to Strength
+{enchant}{rune}+10% to Lightning Resistance
+Grants Skill: Level 4 Guillotine
+103% increased Evasion and Energy Shield
++52 to maximum Life
++20 to Dexterity
+Bleeding you inflict is Aggravated
+			
+--- 2 
+
+			Rarity: MAGIC
+Dense Grand Mana Flask of the Practitioner
+Unique ID: f07b7eedfbfc3df107748b2c3eaf4fef93dd07c32ab22960b739e810713518e0
+Item Level: 17
+Quality: 0
+LevelReq: 16
+Implicits: 0
+42% increased Recovery rate
+20% reduced Charges per use
+			
+--- 3 
+
+			Rarity: UNIQUE
+The Devouring Diadem
+Wicker Tiara
+Energy Shield: 61
+Unique ID: ca55db63b018fb706e5d7ffd538953d23b13cefd76c2627e2e1b140f055e66ac
+Item Level: 11
+Quality: 8
+Sockets: S
+Rune: Lesser Iron Rune
+LevelReq: 10
+Implicits: 3
+{enchant}{rune}14% increased Armour, Evasion and Energy Shield
+{enchant}{rune}Bonded: +20 to maximum Life
+{enchant}{rune}Bonded: +20 to maximum Mana
+82% increased Energy Shield
++46 to maximum Life
++20 to Intelligence
++19% to Chaos Resistance
+Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life
+			
+--- 4 
+
+			Rarity: RARE
+Blood Knuckle
+Iron Ring
+Unique ID: 74a271d332d06db1f290540eda594fc89c4e9021cebd58736f5f9d608801d034
+Item Level: 5
+LevelReq: 4
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
+Adds 1 to 3 Physical Damage to Attacks
++16 to Accuracy Rating
++5 to Strength
++10% to Fire Resistance
+2.5 Life Regeneration per second
+			
+--- 5 
+
+			Rarity: RARE
+Hypnotic Nails
+Fire Quiver
+Unique ID: 6ea0f493b30fb2e2195d22634a62724278906ea8432a724adb8680f52ed304e5
+Item Level: 23
+LevelReq: 12
+Implicits: 1
+Adds 3 to 5 Fire damage to Attacks
+Adds 1 to 3 Physical Damage to Attacks
+Adds 5 to 9 Cold damage to Attacks
+Adds 1 to 10 Lightning damage to Attacks
+Gain 9 Life per enemy killed
+Gain 4 Mana per enemy killed
++14% Surpassing chance to Pierce a target
+			
+--- 6 
+
+			Rarity: MAGIC
+Compact Giant Life Flask of the Constant
+Unique ID: 6f65f9ad32b8a3230ce20a658976376322fec86dd3c97759e840a85bc9e6f3bf
+Item Level: 22
+Quality: 0
+LevelReq: 23
+Implicits: 0
+49% increased Amount Recovered
+30% increased Charges gained
+			
+--- 7 
+
+			Rarity: RARE
+Soul Lash
+Linen Belt
+Charm Slots: 1
+Unique ID: 3d59304b4ea09e089233fd0ec2b67174fc8a3ea2172f7a1edd7a665c53e31f78
+Item Level: 15
+LevelReq: 2
+Implicits: 2
+Has 1 Charm Slot
+36% increased Mana Recovery from Flasks
++14 to maximum Mana
++10% to Cold Resistance
+1.9 Life Regeneration per second
+10% reduced Charm Charges used
+1 to 3 Physical Thorns damage
+			
+--- 8 
+
+			Rarity: RARE
+Dragon Medallion
+Crimson Amulet
+Unique ID: a7c506eaa893a4a0f359c1e439cc26b9b9ca6d47c57a1c9bd233515585e8e68e
+Item Level: 18
+LevelReq: 12
+Implicits: 1
+3.9 Life Regeneration per second
++21 to maximum Energy Shield
++29 to maximum Mana
++1 to Level of all Spell Skills
++4% to all Elemental Resistances
+			
+--- 9 
+
+			Rarity: MAGIC
+Sunny Topaz Charm of the Wide
+Unique ID: 69aaa703d40436d0526e3411f2d2f6ae2c6aafb7ae879a92013b72aa8121ea8e
+Item Level: 11
+Quality: 0
+LevelReq: 8
+Implicits: 1
+Used when you take Lightning damage from a Hit
+Also grants 45 Guard
+24% increased maximum Charges
+			
+--- 10 
+
+			Rarity: MAGIC
+Precise Iron Ring of the Whelpling
+Unique ID: 37622ac923b7d2ade3d758e406898fce039892fb9a2af8b43831b99433a4e44a
+Item Level: 5
+LevelReq: 0
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
++18 to Accuracy Rating
++10% to Fire Resistance
+			
+--- 11 
+
+			Rarity: RARE
+Phoenix Pace
+Threaded Shoes
+Evasion: 35
+Energy Shield: 15
+Unique ID: e6153da8c133edeeaca8440978fa0b0b9ebe1f170740e0662d788d2c3448236b
+Item Level: 17
+Quality: 0
+Sockets: S
+Rune: None
+LevelReq: 16
+Implicits: 0
+15% increased Movement Speed
++22 to maximum Life
++27 to maximum Mana
++6 to Dexterity
++6 to Intelligence
+3.7 Life Regeneration per second
+			
+--- 12 
+
+			Rarity: RARE
+Loath Siege
+Shortbow
+Unique ID: 421705714d1668f5f2d6c2e9ad54f7a790214bb5bc08bf1a54c15e1a4ac80a1b
+Item Level: 8
+Quality: 20
+Sockets: S S
+Rune: Lesser Storm Rune
+Rune: Lesser Storm Rune
+LevelReq: 5
+Implicits: 2
+{enchant}{rune}Adds 2 to 20 Lightning Damage
+{enchant}{rune}Bonded: 60% increased Magnitude of Shock you inflict
+{fractured}Grants 3 Life per Enemy Hit
+48% increased Physical Damage
+Adds 2 to 4 Physical Damage
+Adds 4 to 8 Cold Damage
+5% increased Attack Speed
++7 to Dexterity
+			
+--- 13 
+
+			Rarity: RARE
+Dragon Grip
+Rope Cuffs
+Armour: 16
+Energy Shield: 7
+Unique ID: c31014de0d8fa975899d6eaff82ddf56208512b04a47e9eb40f862f6e01c10ff
+Item Level: 17
+Quality: 0
+LevelReq: 12
+Implicits: 0
+21% increased Armour and Energy Shield
+Adds 1 to 3 Physical Damage to Attacks
++26 to maximum Mana
++9% to Lightning Resistance
+			
+--- 1 
+
+			

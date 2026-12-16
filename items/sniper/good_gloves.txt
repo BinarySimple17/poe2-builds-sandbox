@@ -1,0 +1,18 @@
+Rarity: Rare
+Barbed Bracers
+Barbed Bracers
+--------
+Quality: +20
+Evasion Rating: 196
+--------
+Requirements:
+Dex: 94
+--------
+Sockets: S
+--------
+Item Level: 82
+--------
+Adds 1 to 4 Lightning Damage to Attacks
++130 to maximum Life
+12% increased Attack Speed
++36% to Cold Resistance

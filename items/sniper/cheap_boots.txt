@@ -1,0 +1,18 @@
+Rarity: Rare
+Flared Boots
+Flared Boots
+--------
+Quality: +0
+Evasion Rating: 157
+--------
+Requirements:
+Dex: 60
+--------
+Sockets: S
+--------
+Item Level: 60
+--------
+30% increased Movement Speed
++80 to maximum Life
++30% to Fire Resistance
++30% to Cold Resistance

@@ -1,0 +1,18 @@
+Rarity: Rare
+Fine Bracers
+Fine Bracers
+--------
+Quality: +0
+Evasion Rating: 105
+--------
+Requirements:
+Dex: 56
+--------
+Sockets: S
+--------
+Item Level: 60
+--------
+Adds 1 to 35 Lightning Damage to Attacks
+Adds 5 to 12 Physical Damage to Attacks
++70 to maximum Life
++30% to Cold Resistance

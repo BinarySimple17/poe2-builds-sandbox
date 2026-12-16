@@ -1,0 +1,537 @@
+
+== [AbyssTargetMod] Abyssal
+  T1 ilvl1   w=1000 Bears the Mark of the Abyssal Lord
+
+== [AbyssTargetMod] of the Abyss
+  T1 ilvl1   w=1000 Bears the Mark of the Abyssal Lord
+
+== [AllAttributes] of the Comet
+  T1 ilvl33  w=400 +(11-13) to all Attributes
+
+== [AllAttributes] of the Meteor
+  T2 ilvl22  w=400 +(8-10) to all Attributes
+
+== [AllAttributes] of the Sky
+  T3 ilvl11  w=400 +(5-7) to all Attributes
+
+== [AllDamage] CorruptionAllDamage1
+  T1 ilvl1   w=1000 (20-30)% increased Damage
+
+== [AllDamage] CorruptionUpgradeAllDamage1
+  T1 ilvl1   w=1000 (40-60)% increased Damage
+
+== [AllResistances] of the Rainbow
+  T1 ilvl68  w=800 +(15-16)% to all Elemental Resistances
+
+== [AllResistances] CorruptionAllResistances1
+  T1 ilvl1   w=1000 +(5-10)% to all Elemental Resistances
+
+== [AllResistances] CorruptionUpgradeAllResistances1
+  T1 ilvl1   w=1000 +(15-35)% to all Elemental Resistances
+
+== [AllResistances] of Variegation
+  T2 ilvl54  w=800 +(12-14)% to all Elemental Resistances
+
+== [AllResistances] of the Kaleidoscope
+  T3 ilvl40  w=800 +(9-11)% to all Elemental Resistances
+
+== [ArmourEnchantmentHeistResistanceModifierEffect] Verisium
+  T1 ilvl65  w=1000 (20-30)% increased Explicit Resistance Modifier magnitudes
+
+== [AttackDamageOnLowLife] Ulaman's
+  T1 ilvl65  w=2500 (15-25)% increased Attack Damage while on Low Life
+
+== [ChaosResistance] of Bameth
+  T1 ilvl81  w=250 +(24-27)% to Chaos Resistance
+
+== [ChaosResistance] of Expulsion
+  T1 ilvl56  w=1000 +(16-19)% to Chaos Resistance
+
+== [ChaosResistance] CorruptionChaosResistance1
+  T1 ilvl1   w=1000 +(13-19)% to Chaos Resistance
+
+== [ChaosResistance] CorruptionUpgradeJewelChaosResist1
+  T1 ilvl1   w=1000 +(10-13)% to Chaos Resistance
+
+== [ChaosResistance] of Exile
+  T2 ilvl68  w=250 +(20-23)% to Chaos Resistance
+
+== [ChaosResistance] of Banishment
+  T2 ilvl30  w=1000 +(8-11)% to Chaos Resistance
+
+== [ChaosResistance] CorruptionUpgradeChaosResistance1
+  T2 ilvl1   w=1000 +(31-47)% to Chaos Resistance
+
+== [ChaosResistance] of Expulsion
+  T3 ilvl56  w=250 +(16-19)% to Chaos Resistance
+
+== [ChaosResistance] of the Lost
+  T3 ilvl16  w=1000 +(4-7)% to Chaos Resistance
+
+== [ColdAndChaosDamageResistance] of Kurgal
+  T1 ilvl65  w=2500 +(13-17)% to Cold and Chaos Resistances
+
+== [ColdDamage] Entombing
+  T1 ilvl75  w=200 Adds (21-24) to (32-37) Cold damage to Attacks
+
+== [ColdDamage] Polar
+  T2 ilvl65  w=300 Adds (16-20) to (25-31) Cold damage to Attacks
+
+== [ColdDamage] Glaciated
+  T3 ilvl60  w=400 Adds (14-15) to (22-24) Cold damage to Attacks
+
+== [ColdDamagePercentage] Crystalline
+  T1 ilvl75  w=500 (35-40)% increased Cold Damage
+
+== [ColdDamagePercentage] Hailing
+  T2 ilvl65  w=500 (29-34)% increased Cold Damage
+
+== [ColdDamagePercentage] Snowy
+  T3 ilvl46  w=500 (23-28)% increased Cold Damage
+
+== [ColdResistance] of Haast
+  T1 ilvl82  w=1000 +(41-45)% to Cold Resistance
+
+== [ColdResistance] of the Polar Bear
+  T1 ilvl60  w=1000 +(31-35)% to Cold Resistance
+
+== [ColdResistance] CorruptionUpgradeJewelColdResist1
+  T1 ilvl1   w=1000 +(15-20)% to Cold Resistance
+
+== [ColdResistance] of the Ice
+  T2 ilvl71  w=1000 +(36-40)% to Cold Resistance
+
+== [ColdResistance] of the Yeti
+  T2 ilvl38  w=1000 +(21-25)% to Cold Resistance
+
+== [ColdResistance] of the Polar Bear
+  T3 ilvl60  w=1000 +(31-35)% to Cold Resistance
+
+== [ColdResistance] of the Penguin
+  T3 ilvl14  w=1000 +(11-15)% to Cold Resistance
+
+== [CriticalStrikeMultiplier] CorruptionCriticalStrikeMultiplier1
+  T1 ilvl1   w=1000 (15-20)% increased Critical Damage Bonus
+
+== [CriticalStrikeMultiplier] CorruptionUpgradeCriticalStrikeMultiplier1
+  T1 ilvl1   w=1000 (30-50)% increased Critical Damage Bonus
+
+== [Dexterity] of the Phantom
+  T1 ilvl74  w=1000 +(31-33) to Dexterity
+
+== [Dexterity] of the Leopard
+  T1 ilvl55  w=1000 +(25-27) to Dexterity
+
+== [Dexterity] CorruptionDexterity1
+  T1 ilvl1   w=1000 +(10-15) to Dexterity
+
+== [Dexterity] CorruptionUpgradeJewelDexterity1
+  T1 ilvl1   w=1000 +(14-16) to Dexterity
+
+== [Dexterity] of the Jaguar
+  T2 ilvl66  w=1000 +(28-30) to Dexterity
+
+== [Dexterity] of the Falcon
+  T2 ilvl33  w=1000 +(17-20) to Dexterity
+
+== [Dexterity] CorruptionUpgradeDexterity1
+  T2 ilvl1   w=1000 +(35-50) to Dexterity
+
+== [Dexterity] of the Leopard
+  T3 ilvl55  w=1000 +(25-27) to Dexterity
+
+== [Dexterity] of the Lynx
+  T3 ilvl11  w=1000 +(9-12) to Dexterity
+
+== [DexterityAndIntelligence] of Kurgal
+  T1 ilvl65  w=2500 +(9-15) to Dexterity and Intelligence
+
+== [ElementalExposureEffect] of Kurgal
+  T1 ilvl65  w=2500 (10-15)% increased Exposure Effect
+
+== [EvasionRating] Adroit
+  T1 ilvl70  w=1000 +(203-233) to Evasion Rating
+
+== [EvasionRating] Elusory
+  T2 ilvl65  w=1000 +(175-202) to Evasion Rating
+
+== [EvasionRating] Vaporous
+  T3 ilvl54  w=1000 +(142-174) to Evasion Rating
+
+== [FireAndChaosDamageResistance] of Amanamu
+  T1 ilvl65  w=2500 +(13-17)% to Fire and Chaos Resistances
+
+== [FireDamage] Cremating
+  T1 ilvl75  w=200 Adds (25-29) to (37-45) Fire damage to Attacks
+
+== [FireDamage] Blasting
+  T2 ilvl65  w=300 Adds (20-24) to (33-36) Fire damage to Attacks
+
+== [FireDamage] Incinerating
+  T3 ilvl60  w=400 Adds (13-19) to (27-32) Fire damage to Attacks
+
+== [FireDamagePercentage] Magmatic
+  T1 ilvl75  w=500 (35-40)% increased Fire Damage
+
+== [FireDamagePercentage] Volcanic
+  T2 ilvl65  w=500 (29-34)% increased Fire Damage
+
+== [FireDamagePercentage] Cauterising
+  T3 ilvl46  w=500 (23-28)% increased Fire Damage
+
+== [FireResistance] of Tzteosh
+  T1 ilvl82  w=1000 +(41-45)% to Fire Resistance
+
+== [FireResistance] of the Volcano
+  T1 ilvl60  w=1000 +(31-35)% to Fire Resistance
+
+== [FireResistance] CorruptionUpgradeJewelFireResist1
+  T1 ilvl1   w=1000 +(15-20)% to Fire Resistance
+
+== [FireResistance] of Magma
+  T2 ilvl71  w=1000 +(36-40)% to Fire Resistance
+
+== [FireResistance] of the Kiln
+  T2 ilvl36  w=1000 +(21-25)% to Fire Resistance
+
+== [FireResistance] of the Volcano
+  T3 ilvl60  w=1000 +(31-35)% to Fire Resistance
+
+== [FireResistance] of the Salamander
+  T3 ilvl12  w=1000 +(11-15)% to Fire Resistance
+
+== [FreezeBuildupIfConsumedPowerChargeRecently] Kurgal's
+  T2 ilvl65  w=2500 (20-30)% increased Freeze Buildup if you've consumed an Power Charge Recently
+
+== [GlobalCooldownRecovery] of Kurgal
+  T1 ilvl65  w=2500 (8-12)% increased Cooldown Recovery Rate
+
+== [GlobalMaximumRunicWard] Verisium
+  T1 ilvl13  w=1000 +(37-49) to maximum Runic Ward
+
+== [IgniteMagnitudeIfConsumedEnduranceChargeRecently] Amanamu's
+  T3 ilvl65  w=2500 (20-30)% increased Magnitude of Ignite if you've consumed an Endurance Charge Recently
+
+== [IncreasedAccuracy] Ranger's
+  T1 ilvl67  w=400 +(347-450) to Accuracy Rating
+
+== [IncreasedAccuracy] Hunter's
+  T2 ilvl58  w=800 +(237-346) to Accuracy Rating
+
+== [IncreasedAccuracy] Steady
+  T3 ilvl48  w=800 +(168-236) to Accuracy Rating
+
+== [IncreasedAttackSpeedNoCastSpeed] of the Stars
+  T1 ilvl45  w=1000 (7-9)% increased Attack Speed
+
+== [IncreasedCastSpeed] of Legerdemain
+  T1 ilvl60  w=1 (19-20)% increased Cast Speed
+
+== [IncreasedCastSpeed] of Sortilege
+  T2 ilvl51  w=1 (17-18)% increased Cast Speed
+
+== [IncreasedCastSpeed] of Expertise
+  T3 ilvl35  w=1 (15-16)% increased Cast Speed
+
+== [IncreasedChaosDamage] Vile
+  T1 ilvl75  w=500 (35-40)% increased Chaos Damage
+
+== [IncreasedChaosDamage] Malignant
+  T2 ilvl65  w=500 (29-34)% increased Chaos Damage
+
+== [IncreasedChaosDamage] Darkened
+  T3 ilvl46  w=500 (23-28)% increased Chaos Damage
+
+== [IncreasedLife] Virile
+  T1 ilvl54  w=1000 +(120-139) to maximum Life
+
+== [IncreasedLife] Robust
+  T1 ilvl38  w=1000 +(80-99) to maximum Life
+
+== [IncreasedLife] Rotund
+  T2 ilvl46  w=1000 +(100-119) to maximum Life
+
+== [IncreasedLife] Healthy
+  T2 ilvl6   w=1000 +(20-29) to maximum Life
+
+== [IncreasedLife] Robust
+  T3 ilvl38  w=1000 +(80-99) to maximum Life
+
+== [IncreasedMana] Zaffre
+  T1 ilvl75  w=1000 +(165-179) to maximum Mana
+
+== [IncreasedMana] Gentian
+  T1 ilvl54  w=1000 +(90-104) to maximum Mana
+
+== [IncreasedMana] CorruptionIncreasedMana1
+  T1 ilvl1   w=1000 +(20-25) to maximum Mana
+
+== [IncreasedMana] CorruptionUpgradeIncreasedMana1
+  T1 ilvl1   w=1000 +(80-100) to maximum Mana
+
+== [IncreasedMana] Blue
+  T2 ilvl70  w=1000 +(150-164) to maximum Mana
+
+== [IncreasedMana] Opalescent
+  T2 ilvl46  w=1000 +(80-89) to maximum Mana
+
+== [IncreasedMana] Mazarine
+  T3 ilvl65  w=1000 +(125-149) to maximum Mana
+
+== [IncreasedMana] Azure
+  T3 ilvl16  w=1000 +(25-34) to maximum Mana
+
+== [IncreasedMinionDamageIfYouHitEnemy] Amanamu's
+  T1 ilvl65  w=2500 Minions deal (15-25)% increased Damage if you've Hit Recently
+
+== [IncreasedSkillSpeed] of Ulaman
+  T1 ilvl65  w=2500 (3-6)% increased Skill Speed
+
+== [IncreasedSkillSpeed] CorruptionIncreasedSkillSpeed1
+  T1 ilvl1   w=1000 (4-6)% increased Skill Speed
+
+== [IncreasedSkillSpeed] CorruptionUpgradeIncreasedSkillSpeed1
+  T1 ilvl1   w=1000 (8-16)% increased Skill Speed
+
+== [IncreasedSpellDamageOnFullEnergyShield] Kurgal's
+  T1 ilvl65  w=2500 (15-25)% increased Spell Damage while on Full Energy Shield
+
+== [Intelligence] of the Virtuoso
+  T1 ilvl74  w=1000 +(31-33) to Intelligence
+
+== [Intelligence] of the Sage
+  T1 ilvl55  w=1000 +(25-27) to Intelligence
+
+== [Intelligence] CorruptionIntelligence1
+  T1 ilvl1   w=1000 +(10-15) to Intelligence
+
+== [Intelligence] CorruptionUpgradeJewelIntelligence1
+  T1 ilvl1   w=1000 +(14-16) to Intelligence
+
+== [Intelligence] of the Savant
+  T2 ilvl66  w=1000 +(28-30) to Intelligence
+
+== [Intelligence] of the Augur
+  T2 ilvl33  w=1000 +(17-20) to Intelligence
+
+== [Intelligence] CorruptionUpgradeIntelligence1
+  T2 ilvl1   w=1000 +(35-50) to Intelligence
+
+== [Intelligence] of the Sage
+  T3 ilvl55  w=1000 +(25-27) to Intelligence
+
+== [Intelligence] of the Student
+  T3 ilvl11  w=1000 +(9-12) to Intelligence
+
+== [ItemFoundRarityIncrease] of Archaeology
+  T1 ilvl40  w=1000 (15-18)% increased Rarity of Items found
+  T1 ilvl40  w=1000 (15-18)% increased Rarity of Items found
+
+== [ItemFoundRarityIncrease] CorruptionItemFoundRarityIncrease1
+  T1 ilvl1   w=1000 (10-15)% increased Rarity of Items found
+
+== [ItemFoundRarityIncrease] CorruptionUpgradeItemFoundRarityIncrease1
+  T1 ilvl1   w=1000 (25-35)% increased Rarity of Items found
+
+== [ItemFoundRarityIncrease] of Raiding
+  T2 ilvl24  w=1000 (11-14)% increased Rarity of Items found
+  T2 ilvl24  w=1000 (11-14)% increased Rarity of Items found
+
+== [ItemFoundRarityIncrease] of Plunder
+  T3 ilvl3   w=1000 (6-10)% increased Rarity of Items found
+  T3 ilvl3   w=1000 (6-10)% increased Rarity of Items found
+
+== [ItemFoundRarityIncreasePrefix] Hoarder's
+  T1 ilvl47  w=1000 (16-19)% increased Rarity of Items found
+
+== [ItemFoundRarityIncreasePrefix] Collector's
+  T2 ilvl29  w=1000 (12-15)% increased Rarity of Items found
+
+== [ItemFoundRarityIncreasePrefix] Magpie's
+  T3 ilvl10  w=1000 (8-11)% increased Rarity of Items found
+
+== [LifeGainedFromEnemyDeath] of Valour
+  T1 ilvl55  w=750 Gain (41-53) Life per enemy killed
+
+== [LifeGainedFromEnemyDeath] of Vanquishing
+  T2 ilvl44  w=750 Gain (29-40) Life per enemy killed
+
+== [LifeGainedFromEnemyDeath] of Conquest
+  T3 ilvl33  w=750 Gain (19-28) Life per enemy killed
+
+== [LifeLeechAmount] of Amanamu
+  T1 ilvl65  w=2500 (12-20)% increased amount of Life Leeched
+
+== [LifeLeechPermyriad] of the Remora
+  T1 ilvl38  w=1000 Leech (7-7.9)% of Physical Attack Damage as Life
+
+== [LifeLeechPermyriad] of the Locust
+  T2 ilvl21  w=1000 Leech (6-6.9)% of Physical Attack Damage as Life
+
+== [LifeRegeneration] of Convalescence
+  T1 ilvl47  w=1000 (13.1-18) Life Regeneration per second
+
+== [LifeRegeneration] of the Troll
+  T2 ilvl35  w=1000 (9.1-13) Life Regeneration per second
+
+== [LifeRegeneration] of the Hydra
+  T3 ilvl26  w=1000 (6.1-9) Life Regeneration per second
+
+== [LifeRegenerationRate] CorruptionLifeRegenerationRate1
+  T1 ilvl1   w=1000 (15-25)% increased Life Regeneration rate
+
+== [LifeRegenerationRate] CorruptionUpgradeLifeRegenerationRate1
+  T1 ilvl1   w=1000 (35-50)% increased Life Regeneration rate
+
+== [LightRadiusAndManaRegeneration] of the Hearth
+  T1 ilvl30  w=1000 15% increased Light Radius; (18-22)% increased Mana Regeneration Rate
+
+== [LightRadiusAndManaRegeneration] of Kindling
+  T2 ilvl15  w=1000 10% increased Light Radius; (13-17)% increased Mana Regeneration Rate
+
+== [LightRadiusAndManaRegeneration] of Warmth
+  T3 ilvl8   w=1000 5% increased Light Radius; (8-12)% increased Mana Regeneration Rate
+
+== [LightningAndChaosDamageResistance] of Ulaman
+  T1 ilvl65  w=2500 +(13-17)% to Lightning and Chaos Resistances
+
+== [LightningDamage] Electrocuting
+  T1 ilvl75  w=200 Adds (1-4) to (60-71) Lightning damage to Attacks
+
+== [LightningDamage] Discharging
+  T2 ilvl65  w=300 Adds (1-3) to (48-59) Lightning damage to Attacks
+
+== [LightningDamage] Shocking
+  T3 ilvl60  w=400 Adds (1-2) to (41-47) Lightning damage to Attacks
+
+== [LightningDamagePercentage] Smiting
+  T1 ilvl75  w=500 (35-40)% increased Lightning Damage
+
+== [LightningDamagePercentage] Striking
+  T2 ilvl65  w=500 (29-34)% increased Lightning Damage
+
+== [LightningDamagePercentage] Coursing
+  T3 ilvl46  w=500 (23-28)% increased Lightning Damage
+
+== [LightningResistance] of Ephij
+  T1 ilvl82  w=1000 +(41-45)% to Lightning Resistance
+
+== [LightningResistance] of the Maelstrom
+  T1 ilvl60  w=1000 +(31-35)% to Lightning Resistance
+
+== [LightningResistance] CorruptionUpgradeJewelLightningResist1
+  T1 ilvl1   w=1000 +(15-20)% to Lightning Resistance
+
+== [LightningResistance] of the Lightning
+  T2 ilvl71  w=1000 +(36-40)% to Lightning Resistance
+
+== [LightningResistance] of the Thunderhead
+  T2 ilvl37  w=1000 +(21-25)% to Lightning Resistance
+
+== [LightningResistance] of the Maelstrom
+  T3 ilvl60  w=1000 +(31-35)% to Lightning Resistance
+
+== [LightningResistance] of the Squall
+  T3 ilvl13  w=1000 +(11-15)% to Lightning Resistance
+
+== [LocalMaximumQuality] Breachlord's
+  T1 ilvl72  w=1000 +20% to Maximum Quality
+
+== [ManaGainedFromEnemyDeath] of Siphoning
+  T1 ilvl56  w=750 Gain (21-27) Mana per enemy killed
+
+== [ManaGainedFromEnemyDeath] of Consumption
+  T2 ilvl45  w=750 Gain (15-20) Mana per enemy killed
+
+== [ManaGainedFromEnemyDeath] of Enveloping
+  T3 ilvl34  w=750 Gain (10-14) Mana per enemy killed
+
+== [ManaGainedOnKillPercentage] of Kurgal
+  T1 ilvl65  w=2500 Recover (2-3)% of maximum Mana on Kill
+
+== [ManaLeechAmount] of Kurgal
+  T1 ilvl65  w=2500 (12-20)% increased amount of Mana Leeched
+
+== [ManaLeechPermyriad] of the Arid
+  T1 ilvl38  w=1000 Leech (6-6.9)% of Physical Attack Damage as Mana
+
+== [ManaLeechPermyriad] of the Parched
+  T2 ilvl21  w=1000 Leech (5-5.9)% of Physical Attack Damage as Mana
+
+== [ManaRegeneration] of Nirvana
+  T1 ilvl79  w=1000 (60-69)% increased Mana Regeneration Rate
+
+== [ManaRegeneration] of Euphoria
+  T1 ilvl55  w=1000 (50-59)% increased Mana Regeneration Rate
+
+== [ManaRegeneration] CorruptionManaRegeneration1
+  T1 ilvl1   w=1000 (20-30)% increased Mana Regeneration Rate
+
+== [ManaRegeneration] CorruptionUpgradeManaRegeneration1
+  T1 ilvl1   w=1000 (35-50)% increased Mana Regeneration Rate
+
+== [ManaRegeneration] of Euphoria
+  T2 ilvl55  w=1000 (50-59)% increased Mana Regeneration Rate
+
+== [ManaRegeneration] of Bliss
+  T3 ilvl42  w=1000 (40-49)% increased Mana Regeneration Rate
+
+== [MaximumManaIncreasePercent] Essences
+  T1 ilvl72  w=1000 (4-6)% increased maximum Mana
+
+== [PhysicalDamage] Flaring
+  T1 ilvl75  w=400 Adds (12-19) to (22-32) Physical Damage to Attacks
+
+== [PhysicalDamage] Tempered
+  T2 ilvl65  w=600 Adds (10-15) to (18-26) Physical Damage to Attacks
+
+== [PhysicalDamage] Razor-sharp
+  T3 ilvl60  w=800 Adds (7-11) to (14-20) Physical Damage to Attacks
+
+== [RecoverPercentMaxLifeOnKill] of Ulaman
+  T1 ilvl65  w=2500 Recover (2-3)% of maximum Life on Kill
+
+== [RemnantEffect] Amanamu's
+  T1 ilvl65  w=2500 Remnants you create have (8-15)% increased effect
+
+== [RemnantPickupRadiusIncrease] of Amanamu
+  T1 ilvl65  w=2500 Remnants can be collected from (20-30)% further away
+
+== [ShockMagnitudeIfConsumedFrenzyChargeRecently] Ulaman's
+  T1 ilvl65  w=2500 (20-30)% increased Magnitude of Shock if you've consumed a Frenzy Charge Recently
+
+== [SkillEffectDuration] of Amanamu
+  T1 ilvl65  w=2500 (8-12)% increased Skill Effect Duration
+
+== [Strength] of the Titan
+  T1 ilvl74  w=1000 +(31-33) to Strength
+
+== [Strength] of the Goliath
+  T1 ilvl55  w=1000 +(25-27) to Strength
+
+== [Strength] CorruptionStrength1
+  T1 ilvl1   w=1000 +(10-15) to Strength
+
+== [Strength] CorruptionUpgradeStrength1
+  T1 ilvl1   w=1000 +(35-50) to Strength
+
+== [Strength] of the Leviathan
+  T2 ilvl66  w=1000 +(28-30) to Strength
+
+== [Strength] of the Lion
+  T2 ilvl33  w=1000 +(17-20) to Strength
+
+== [Strength] CorruptionUpgradeJewelStrength1
+  T2 ilvl1   w=1000 +(14-16) to Strength
+
+== [Strength] of the Goliath
+  T3 ilvl55  w=1000 +(25-27) to Strength
+
+== [Strength] of the Wrestler
+  T3 ilvl11  w=1000 +(9-12) to Strength
+
+== [StrengthAndDexterity] of Ulaman
+  T1 ilvl65  w=2500 +(9-15) to Strength and Dexterity
+
+== [StrengthAndIntelligence] of Amanamu
+  T2 ilvl65  w=2500 +(9-15) to Strength and Intelligence

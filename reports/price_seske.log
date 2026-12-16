@@ -1,0 +1,34 @@
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": []}], "name": "Seske's Spoon", "filters": {"type_filters": {"filters": {"rarity": {"option": "unique"}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 200}}}}}
+matches=197 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOMQrDMAxFr1K0dPEQOuYaGUsoaqKCaWK7sgwJxneP3C7OUE0ST196GaKgpAh9Bh_Eegc9RJoS43MhKObLFd8zyB5IKboZDLzsIsQVjGU04HCtbKD4pmu8DMHrpWbrl340c9MyspX9pJCc_ST9X9RAGOd_0cB2olOSNlRaFVfcoL91Xal1ALIyFZLpAAAA
+-- results (40 shown of 197 matches):
+#0  Seske's Spoon              Crone Knife      5 exalted ~5.0ex ilvl=67 req=5
+      Adds 8 to 14 Physical Damage
+      +8% to Critical Hit Chance
+      100% increased Critical Hit chance with Ambushing Skills
+      Hits Daze enemies that are on full life
+      Recover 28 Mana when you Kill an Enemy with a Critical Hit
+#1  Seske's Spoon              Crone Knife      5 exalted ~5.0ex ilvl=73 req=5
+      Adds 6 to 12 Physical Damage
+      +8% to Critical Hit Chance
+      100% increased Critical Hit chance with Ambushing Skills
+      Hits Daze enemies that are on full life
+      Recover 29 Mana when you Kill an Enemy with a Critical Hit
+#2  Seske's Spoon              Crone Knife      5 exalted ~5.0ex ilvl=67 req=5
+      Adds 8 to 16 Physical Damage
+      +8% to Critical Hit Chance
+      100% increased Critical Hit chance with Ambushing Skills
+      Hits Daze enemies that are on full life
+      Recover 24 Mana when you Kill an Enemy with a Critical Hit
+#3  Seske's Spoon              Crone Knife      5 exalted ~5.0ex ilvl=26 req=5
+      Adds 7 to 16 Physical Damage
+      +8% to Critical Hit Chance
+      100% increased Critical Hit chance with Ambushing Skills
+      Hits Daze enemies that are on full life
+      Recover 33 Mana when you Kill an Enemy with a Critical Hit
+#4  Seske's Spoon              Crone Knife      5 exalted ~5.0ex ilvl=38 req=5
+      Adds 9 to 14 Physical Damage
+      +8% to Critical Hit Chance
+      100% increased Critical Hit chance with Ambushing Skills
+      Hits Daze enemies that are on full life
+      Recover 31 Mana when you Kill an Enemy with a Critical Hit
+saved F:/JAVA/POE2/reports\trade_find_search_any.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOMQrDMAxFr1K0dPEQOuYaGUsoaqKCaWK7sgwJxneP3C7OUE0ST196GaKgpAh9Bh_Eegc9RJoS43MhKObLFd8zyB5IKboZDLzsIsQVjGU04HCtbKD4pmu8DMHrpWbrl340c9MyspX9pJCc_ST9X9RAGOd_0cB2olOSNlRaFVfcoL91Xal1ALIyFZLpAAAA

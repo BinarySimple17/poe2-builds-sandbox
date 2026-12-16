@@ -1,0 +1,268 @@
+  5 N 35987  Blur                               20% increased Evasion Rating | 4% increased Movement Speed | +10 to Dexterity
+  5 N 28992  Honed Instincts                    6% increased Attack Speed | 10% increased Projectile Speed | +10 to Dexterity
+  7 N 20831  Catlike Agility                    25% increased Evasion Rating | 40% increased Evasion Rating if you've Dodge Rolled Recently | 3% reduced Movement Speed Penalty from using Skills while moving
+  7 N 44527  Cautious Concoctions               15% increased Flask Effect Duration | 15% increased Flask Charges gained
+  7 N 42781  Clean Shot                         +15% Surpassing chance to Pierce a target | 15% increased Projectile Damage
+  7 N 10053  Combat Alchemy                     30% increased Life and Mana Recovery from Flasks | 10% chance for Flasks you use to not consume Charges
+  7 N 19104  Eagle Eye                          10% increased Accuracy Rating | +30 to Accuracy Rating
+  7 N 37408  Staunching                         Life Flasks gain 0.25 charges per Second | +10 to Strength
+  7 N 30695  Vile Wounds                        33% increased Damage with Hits against Enemies affected by Ailments
+  8 N 46224  Arcane Alchemy                     Mana Flasks gain 0.25 charges per Second | +10 to Intelligence
+  8 N 11826  Heavy Ammunition                   40% increased Projectile Stun Buildup | 5% reduced Attack Speed | 40% increased Projectile Damage
+  8 N 60083  Pin and Run                        30% increased Pin Buildup | 5% increased Movement Speed if you've Pinned an Enemy Recently
+  8 N 63255  Savagery                           20% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge
+  8 N 15829  Siphon                             25% increased amount of Mana Leeched | Recover 2% of maximum Mana on Kill
+  9 N 50795  Careful Aim                        20% increased Projectile Damage | 15% increased Accuracy Rating
+  9 N 15030  Consistent Intake                  Cannot be Critically Hit while Parrying | 15% increased Parried Debuff Magnitude
+  9 N 64851  Flashy Parrying                    12% increased Block chance | 20% increased Parried Debuff Duration
+  9 N 44605  Remorseless                        15% increased Projectile Damage | 30% increased Stun Buildup against enemies within 2 metres | +5 to Strength and Dexterity
+  9 N 15644  Shedding Skin                      40% increased Elemental Ailment Threshold | 10% reduced duration of Ailments on you
+  9 N 48198  Step Like Mist                     15% increased Mana Regeneration Rate | 4% increased Movement Speed | +5 to Dexterity and Intelligence
+  9 N 38888  Unerring Impact                    20% increased Accuracy Rating with Melee Weapons | +0.3 metres to Melee Strike Range
+ 10 N 12822  Adaptable Assault                  Projectiles have 25% chance to Fork if you've dealt a Melee Hit in the past eight seconds | +0.4 metres to Melee Strike Range if you've dealt a Projectile Attack 
+ 10 N 27761  Counterstancing                    Successfully Parrying a Melee Hit grants 40% increased damage to your next Projectile Attack | Successfully Parrying a Projectile Hit grants 40% increased Damage 
+ 10 N 38459  Disorientation                     25% increased Damage with Hits against Blinded Enemies | 25% increased Blind Effect
+ 10 N 40213  Taste for Blood                    Gain 20 Life per enemy killed | 2% chance to Recover all Life when you Kill an Enemy
+ 11 N 56493  Agile Succession                   6% increased Attack Speed | 30% increased Evasion Rating if you have Hit an Enemy Recently
+ 11 K 55208  Arcane Archery                     Arcane Archery
+ 11 N 43677  Crippling Toxins                   25% increased Magnitude of Poison you inflict | 25% chance for Attacks to Maim on Hit against Poisoned Enemies
+ 11 N 4544   Distilled Power                    25% increased Mana Cost Efficiency of Attacks if you've
+used a Mana Flask in the past 8 seconds | +10 to Intelligence
+ 11 N 17854  Escape Velocity                    30% increased Evasion Rating | 3% increased Movement Speed
+ 11 N 32683  Essence of the Mountain            Gain 5% of Damage as Extra Cold Damage | 20% increased Freeze Buildup
+ 11 N 44836  Feel no Pain                       20% increased Armour and Evasion Rating | 20% increased Stun Threshold
+ 11 N 51606  Freedom of Movement                20% increased Evasion Rating | 5% reduced Movement Speed Penalty from using Skills while moving | 10% reduced Slowing Potency of Debuffs on You
+ 11 N 12611  Harness the Elements               20% increased Damage for each type of Elemental Ailment on Enemy
+ 11 N 50912  Imbibed Power                      6% increased Attack Speed if you've used a Flask in the past 8 seconds | 25% increased Damage if you've used a Life Flask in the past 8 seconds
+ 11 N 46182  Intense Dose                       20% increased chance to inflict Ailments | 15% increased Duration of Damaging Ailments on Enemies
+ 11 N 7344   Life from Death                    Recover 3% of maximum Life on Kill
+ 11 N 30341  Master Fletching                   20% increased bonuses gained from Equipped Quiver
+ 11 N 62984  Mindful Awareness                  24% increased Evasion Rating | 24% increased maximum Energy Shield
+ 11 N 63064  Mystic Stance                      12% faster start of Energy Shield Recharge | 30% increased Stun Threshold while on Full Life
+ 11 N 36630  Non Lethal                         20% increased Bleeding Duration | 10% chance for Attacks to Maim on Hit against Bleeding Enemies
+ 11 N 19442  Prolonged Assault                  16% increased Attack Damage | 16% increased Skill Effect Duration | Buffs on you expire 10% slower
+ 11 N 61104  Staggering Wounds                  50% chance to Knock Back Bleeding Enemies with Hits | 15% increased Magnitude of Bleeding you inflict
+ 11 N 11037  Volatile Catalyst                  10% increased Cooldown Recovery Rate | 8% increased Area of Effect
+ 12 N 33059  Back in Action                     80% increased Stun Recovery
+ 12 N 20916  Blinding Strike                    20% increased Attack Damage | 10% increased Blind Effect | 10% increased Stun Buildup
+ 12 K 9085   Crimson Assault                    Crimson Assault
+ 12 N 58939  Dispatch Foes                      50% increased Critical Damage Bonus against Enemies that are on Low Life
+ 12 N 40270  Frenetic                           35% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds
+ 12 N 27875  General Electric                   40% increased chance to Shock | 5% increased Attack and Cast Speed with Lightning Skills
+ 12 N 41512  Heavy Weaponry                     15% increased Melee Damage | +15 to Strength | 15% increased Stun Buildup with Melee Damage
+ 12 N 30456  High Alert                         50% increased Evasion Rating when on Full Life | 25% increased Stun Threshold while on Full Life
+ 12 N 61741  Lasting Toxins                     40% increased Poison Duration | 10% increased Skill Effect Duration
+ 12 N 24120  Mental Toughness                   18% increased Mana Regeneration Rate | 25% increased Mana Cost Efficiency while on Low Mana
+ 12 N 10499  Necromantic Ward                   30% reduced effect of Curses on you | 20% increased Life Regeneration rate | 30% increased damage against Undead enemies
+ 12 N 19337  Precision Salvo                    12% increased Accuracy Rating | 6% increased Attack Speed | 8% increased Projectile Speed
+ 12 N 21380  Preemptive Strike                  Opening Blows have 45% increased Critical Damage Bonus
+ 12 N 41210  Ricochet                           15% increased Projectile Damage | Projectiles have 10% chance to Chain an additional time from terrain
+ 12 N 55193  Subterfuge Mask                    +1 to Evasion Rating per 1 Item Energy Shield on Equipped Helmet
+ 12 N 19391  Sweeping Flame                     Damage Penetrates 15% Fire Resistance | +10 to Strength
+ 13 N 56910  Battle-hardened                    20% increased Armour and Evasion Rating | Hits against you have 20% reduced Critical Damage Bonus | +5 to Strength and Dexterity
+ 13 N 1448   Bond of the Cat                    Companions have 20% increased Movement Speed | 5% reduced Movement Speed Penalty from using Skills while moving
+ 13 N 31433  Catalysis                          20% increased Elemental Damage with Attacks | 5% of Physical Damage from Hits taken as Damage of a Random Element
+ 13 N 35356  Conjurer's Catalyst                30% increased Spell Damage while wielding a Martial Weapon | +10 to Intelligence
+ 13 N 44914  Eye for Trouble                    30% increased Damage against High Alert Enemies | 30% increased Flask Charges gained on kill from High Alert Enemies
+ 13 N 22532  Fearful Paralysis                  Enemies are Intimidated for 4 seconds when you Immobilise them
+ 13 N 49220  Flow Like Water                    8% increased Skill Speed | +5 to Dexterity and Intelligence
+ 13 N 20827  Full Counter                       30% increased Parried Debuff Duration | 20% increased Parry Hit Area of Effect
+ 13 N 14865  Grandstanding                      Warcry Skills have 20% increased Area of Effect | 20% increased effect of Intimidate
+ 13 N 52803  Hale Traveller                     25% increased Life Flask Charges gained | Life Flasks gain 0.25 charges per Second | 20% increased Evasion Rating if you've used a Life Flask in the past 8 second
+ 13 N 63365  Lasting Anguish                    25% Surpassing chance to extract an additional Impale | 20% reduced Life Regeneration Rate of targets per Impale you have Extracted from them in the past 8 second
+ 13 N 56999  Locked On                          15% increased Accuracy Rating | 25% increased Damage with Hits against Rare and Unique Enemies
+ 13 N 42959  Low Tolerance                      60% increased Magnitude of Poison you inflict on targets that are not Poisoned
+ 13 N 4447   Pin their Motivation               Enemies Pinned by you cannot deal Critical Hits | 20% increased Pin Duration
+ 13 N 45013  Press the Advantage                20% increased Area of Effect if you've Stunned an Enemy with a Two Handed Melee Weapon Recently
+ 13 N 50884  Primal Sundering                   Damage Penetrates 12% Elemental Resistances | 8% increased Area of Effect for Attacks
+ 13 N 35743  Saqawal's Hide                     25% increased Armour and Evasion Rating | +5% to Lightning Resistance
+ 13 N 62237  Saqawal's Talon                    25% increased Armour and Evasion Rating | +5% to Cold Resistance
+ 13 N 53941  Shimmering                         10% faster start of Energy Shield Recharge | 20% increased Evasion Rating if you haven't been Hit Recently | 3% increased Movement Speed while you have Energy Shi
+ 13 N 12906  Sitting Duck                       Enemies are Maimed for 4 seconds after becoming Unpinned | 40% increased Attack Damage against Maimed Enemies
+ 13 N 14602  Specialised Shots                  15% increased Bolt Speed | 20% increased Damage with Crossbows
+ 13 N 7449   Splinters                          Hits Break 50% increased Armour on targets with Ailments | 30% increased Stun Buildup
+ 13 N 11578  Spreading Shocks                   Shocking Hits have a 50% chance to also Shock enemies in a 1.5 metre radius
+ 13 N 63759  Stacking Toxins                    Targets can be affected by +1 of your Poisons at the same time | 20% reduced Magnitude of Poison you inflict
+ 13 N 56893  Thicket Warding                    Recover 5% of maximum Mana when a Charm is used | 20% chance for Charms you use to not consume Charges
+ 13 N 63585  Thunderstruck                      50% increased Electrocute Buildup against Shocked Enemies | 50% increased Shock Chance against Electrocuted Enemies
+ 13 N 20008  Unleash Fire                       Projectiles deal 75% increased Damage against Heavy Stunned Enemies
+ 13 N 12750  Vale Shelter                       Charms gain 0.2 charges per Second
+ 13 N 26363  Weary Traveller                    25% increased Life Recovery from Flasks | Life Flasks gain 0.25 charges per Second | 20% increased Deflection Rating if you've used a Life Flask in the past 8 sec
+ 14 N 17955  Careful Consideration              30% reduced Evasion Rating if you have been Hit Recently | 100% increased Evasion Rating if you haven't been Hit Recently
+ 14 N 9472   Catapult                           12% increased Area of Effect for Attacks | 15% increased Projectile Speed
+ 14 N 34168  Crashing Wave                      35% increased Damage if you've dealt a Critical Hit in the past 8 seconds
+ 14 N 8904   Death from Afar                    Projectiles have 25% increased Critical Damage Bonus against Enemies further than 6m | Projectiles deal 25% increased Damage with Hits against Enemies further tha
+ 14 N 43090  Electrotherapy                     30% increased Electrocute Buildup | 20% increased Electrocution Duration
+ 14 N 5227   Escape Strategy                    100% increased Evasion Rating if you have been Hit Recently | 30% reduced Evasion Rating if you haven't been Hit Recently
+ 14 N 36479  Essence of the Storm               Gain 5% of Damage as Extra Lightning Damage | 30% increased chance to Shock
+ 14 N 43383  Exposed Wounds                     15% increased chance to inflict Ailments | Hits Break 30% increased Armour on targets with Ailments
+ 14 N 10423  Exposed to the Inferno             Damage Penetrates 18% Fire Resistance | 15% increased duration of Ailments against enemies with Exposure
+ 14 N 34233  Flow State                         5% increased Skill Speed | 15% increased Mana Regeneration Rate
+ 14 K 19288  Glancing Blows                     Glancing Blows
+ 14 N 44974  Hail                               Empowered Attacks Gain 16% of Damage as Extra Cold Damage
+ 14 N 50609  Hard to Kill                       Regenerate 0.75% of maximum Life per second | 40% increased Flask Life Recovery rate
+ 14 K 25100  Oasis                              Oasis
+ 14 N 9421   Piercing Ice                       Damage Penetrates 15% Cold Resistance | +10 to Intelligence
+ 14 N 58397  Proficiency                        +25 to Dexterity
+ 14 N 33400  Reverberating Parry                20% increased Parry Hit Area of Effect | 15% increased Parried Debuff Magnitude
+ 14 N 5802   Stand and Deliver                  Projectiles deal 25% increased Damage with Hits against Enemies within 2m | Projectiles have 25% increased Critical Damage Bonus against Enemies within 2m
+ 14 N 336    Storm Swell                        Damage Penetrates 15% Cold Resistance | Damage Penetrates 8% Lightning Resistance
+ 14 N 63086  Strike Fast                        5% increased Magnitude of Bleeding for each time you have Hit an Enemy Recently, up to 50% | 3% increased Attack Speed
+ 14 N 19183  Strike True                        25% increased Magnitude of Bleeding you inflict if you have consumed Bleeding Recently | 10% increased Area of Effect for Attacks
+ 14 N 42065  Surging Currents                   Damage Penetrates 15% Lightning Resistance | +10 to Dexterity
+ 14 N 56806  Swift Blocking                     12% increased Block chance | 1% increased Movement Speed for each time you've Blocked in the past 10 seconds
+ 14 N 51213  Wasting                            15% increased Duration of Damaging Ailments on Enemies | 30% increased Damage with Hits against Enemies affected by Ailments
+ 15 N 17340  Adrenaline Rush                    4% increased Movement Speed if you've Killed Recently | 8% increased Attack Speed if you've killed Recently
+ 15 N 8896   Agile Sprinter                     100% increased Evasion Rating while Sprinting
+ 15 N 53853  Backup Plan                        20% increased Armour and Evasion Rating | 40% increased Armour if you haven't been Hit Recently | 40% increased Evasion Rating if you have been Hit Recently
+ 15 N 38329  Biting Frost                       20% reduced Freeze Duration on Enemies | Enemies Frozen by you take 20% increased Cold Damage
+ 15 N 2394   Blade Flurry                       8% increased Attack Speed while Dual Wielding
+ 15 N 52568  Bond of the Owl                    Companions gain 12% Damage as Extra Cold Damage | Gain 6% of Damage as Extra Cold Damage | +10 to Intelligence
+ 15 N 36931  Concussive Attack                  25% increased Attack Damage | 15% increased Stun Buildup
+ 15 N 34300  Conservative Casting               20% increased Mana Regeneration Rate | 15% increased Mana Cost Efficiency
+ 15 N 45488  Cross Strike                       20% increased Accuracy Rating while Dual Wielding | 3% increased Movement Speed while Dual Wielding
+ 15 N 38895  Crystal Elixir                     50% increased Elemental Damage with Attack Skills if you've used a Flask in the past 8 seconds
+ 15 N 43423  Emboldened Avatar                  25% increased chance to Shock | 50% increased Flammability Magnitude | 25% increased Freeze Buildup | 25% increased Electrocute Buildup
+ 15 N 60464  Fan the Flames                     40% increased Elemental Ailment Threshold | 25% reduced Ignite Duration on you
+ 15 N 35477  Far Sighted                        30% reduced penalty to Accuracy Rating at range
+ 15 N 9968   Feel the Earth                     40% increased Elemental Ailment Threshold | 25% reduced Shock duration on you
+ 15 N 38969  Finesse                            Gain Accuracy Rating equal to your Intelligence | 10% increased Accuracy Rating
+ 15 N 29527  First Approach                     Opening Blows deal 60% increased Damage | Cannot be Blinded while on Full Life
+ 15 N 40480  Harmonic Generator                 40% increased Magnitude of Shock you inflict with Critical Hits | 40% increased Power Charge Duration
+ 15 N 53150  Honed Blade                        50% increased Damage with Hits against Rare and Unique Enemies | 15% increased Accuracy Rating
+ 15 N 31745  Lockdown                           60% increased Damage against Immobilised Enemies
+ 15 N 31826  Long Distance Relationship         30% increased Presence Area of Effect | Minions have 15% increased Area of Effect
+ 15 N 41580  Maiming Strike                     25% increased Attack Damage | Attacks have 25% chance to Maim on Hit
+ 15 N 64050  Marathon Runner                    12% increased Movement Speed while Sprinting
+ 15 N 17548  Moment of Truth                    40% increased Critical Damage Bonus if you haven't dealt a Critical Hit Recently
+ 15 N 8810   Multitasking                       12% increased Cooldown Recovery Rate | 15% increased Skill Effect Duration
+ 15 N 934    Natural Immunity                   +2 to Ailment Threshold per Dexterity | +2 to Stun Threshold per Strength
+ 15 N 4709   Near Sighted                       30% increased penalty to Accuracy Rating at range | Projectiles have 50% increased Critical Damage Bonus against Enemies within 2m
+ 15 N 37266  Nourishing Ally                    20% increased Life Recovery Rate while your Companion is in your Presence | Companions have 20% increased maximum Life
+ 15 N 60992  Nurturing Guardian                 Life Recovery from your Flasks also applies to your Companions
+ 15 N 49661  Perfectly Placed Knife             30% increased Attack Damage against Bleeding Enemies | 30% increased Magnitude of Bleeding you inflict with Critical Hits
+ 15 N 58426  Pocket Sand                        50% increased Blind Effect
+ 15 N 31364  Primal Protection                  40% increased Charm Charges gained | 40% increased Charm Effect Duration
+ 15 N 56860  Resolute Reprisal                  Your Heavy Stun buildup empties 50% faster if you've successfully Parried Recently | 30% increased Parry Range
+ 15 N 46296  Short Shot                         10% reduced Projectile Speed | 20% increased Projectile Damage
+ 15 N 37742  Shuriken                           You can apply +2 Maximum Impales on targets | 25% Surpassing chance to extract an additional Impale
+ 15 N 47088  Sic 'Em                            Companions deal 60% increased damage against Immobilised enemies
+ 15 N 61921  Storm Surge                        Damage Penetrates 8% Cold Resistance | Damage Penetrates 15% Lightning Resistance
+ 15 N 44322  Substitution                       You Recoup 10% of damage taken by your Shades as Life | Shades have 25% increased maximum Life
+ 15 N 34543  The Frenzied Bear                  25% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds | 5% increased Skill Speed if you've consumed a Frenzy Charge in the past 8 seconds 
+ 15 N 45370  The Raging Ox                      25% reduced duration of Ailments on you | Hits against you have 30% reduced Critical Damage Bonus | +10 to Strength
+ 15 N 33585  Unspoken Bond                      Companions have +30% to all Elemental Resistances | Companions have +30% to Chaos Resistance
+ 15 N 64650  Wary Dodging                       Cannot be Light Stunned if you haven't been Hit Recently
+ 15 N 30132  Wrapped Quiver                     20% increased bonuses gained from Equipped Quiver
+ 16 N 48974  Altered Brain Chemistry            40% increased Mana Recovery from Flasks | 10% increased Mana Recovery Rate if you've used a Mana Flask in the past 8 seconds
+ 16 N 28272  Autumn Forest                      20% increased Global Physical Damage | Life Flasks gain 0.25 charges per Second | 20% increased Skill Effect Duration for Plant Skills
+ 16 N 9535   Brinerot Ferocity                  +30% of Armour also applies to Lightning Damage | +8% to Lightning Resistance | 4% increased Attack Speed
+ 16 N 53935  Briny Carapace                     100% increased Stun Threshold for each time you've been Stunned Recently
+ 16 N 38479  Close Confines                     50% chance for Projectiles to Pierce Enemies within 3m distance of you
+ 16 N 29514  Cluster Bombs                      Grenade Skills Fire an additional Projectile | 50% increased Grenade Detonation Time
+ 16 N 17664  Decisive Retreat                   35% increased Critical Damage Bonus against Enemies that have exited your Presence Recently
+ 16 N 4914   Deep Chalice                       Remove Chill on you when you use a Mana Flask | 15% increased Mana Flask Charges gained | +8% to Cold Resistance
+ 16 N 32354  Defiance                           20% increased Armour and Evasion Rating | 80% increased Armour and Evasion Rating when on Low Life
+ 16 N 56616  Desperate Times                    Regenerate 1.5% of maximum Life per second while on Low Life | 40% increased Life Recovery from Flasks used when on Low Life
+ 16 N 47514  Dizzying Hits                      35% increased Magnitude of Daze | 35% increased Daze Duration
+ 16 N 32858  Dread Engineer's Concoction        35% increased Magnitude of Ignite against Poisoned enemies
+ 16 N 23685  Emergency Cork                     40% of Life Flask Recovery applied Instantly when on Low Life | Remove Corrupted Blood from you when you use a Life Flask | Remove Bleeding on you when you use a 
+ 16 N 39050  Exploit                            25% increased Damage with Hits against Enemies affected by Elemental Ailments | 15% increased Duration of Ignite, Shock and Chill on Enemies
+ 16 N 31172  Falcon Technique                   1% increased Attack Speed per 20 Dexterity, up to a maximum of 12%
+ 16 N 55     Fast Acting Toxins                 Damaging Ailments deal damage 12% faster
+ 16 N 3985   Forces of Nature                   Attack Damage Penetrates 15% of Enemy Elemental Resistances
+ 16 N 35855  Fortifying Blood                   40% increased Armour and Evasion Rating while Leeching | 15% increased amount of Life Leeched
+ 16 N 32301  Frazzled                           30% increased Magnitude of Shock you inflict | 15% increased Mana Regeneration Rate
+ 16 N 48215  Headshot                           Projectiles have 50% increased Critical Damage Bonus against Enemies further than 6m | 30% increased Accuracy Rating
+ 16 K 34497  Heartstopper                       Heartstopper
+ 16 K 64601  Hollow Palm Technique              Hollow Palm Technique
+ 16 N 19156  Immaterial                         30% increased Evasion Rating while you have Energy Shield | 50% increased Evasion Rating if Energy Shield Recharge has started in the past 2 seconds
+ 16 N 36085  Infused Edge                       Recover 2% of maximum Mana on kill against enemies affected by Necrotic Poison | 15% increased Poison Duration
+ 16 N 56453  Killer Instinct                    40% increased Attack Damage while on Full Life | 60% increased Attack Damage while on Low Life
+ 16 N 53835  Lunaris' Despair                   Skills that have consumed a Frenzy Charge Gain 15% of Damage as Extra Cold Damage
+ 16 N 27513  Material Solidification            Gain 8% of Damage as Extra Physical Damage | 15% increased effect of Fully Broken Armour
+ 16 N 50239  Mutewind Agility                   +30% of Armour also applies to Cold Damage | +8% to Cold Resistance | 3% increased Movement Speed
+ 16 N 35809  Reinvigoration                     Regenerate 1% of maximum Life per Second if you've used a Life Flask in the past 10 seconds | 20% increased Flask Effect Duration | 5% increased Skill Speed
+ 16 N 53566  Run and Gun                        Projectile Attacks have a 12% chance to fire two additional Projectiles while moving | 5% reduced Movement Speed Penalty from using Skills while moving
+ 16 N 37244  Shield Expertise                   12% increased Block chance | 40% increased Block Recovery
+ 16 N 10201  Short Temper                       Gain 5 Rage on Melee Hit if you've spent a Frenzy Charge Recently
+ 16 N 17254  Spell Haste                        8% increased Cast Speed | 15% increased Evasion Rating
+ 16 N 49984  Spellblade                         40% increased Spell Damage while wielding a Martial Weapon | +10 to Dexterity
+ 16 N 36808  Spiked Shield                      50% increased Armour, Evasion and Energy Shield from Equipped Shield | 2% increased Attack Damage per 75 Item Armour and Evasion on Equipped Shield
+ 16 N 23736  Spray and Pray                     50% increased Attack Damage while moving | 20% reduced Accuracy Rating while moving | 5% reduced Movement Speed Penalty from using Skills while moving
+ 16 N 1594   Spring Forest                      Overgrow allied Plants in your Presence when you use a Flask | Mana Flasks gain 0.25 charges per Second
+ 16 N 50362  Spring Well                        30% increased Life Recovery from Flasks | 10% of Life Recovery from Flasks also applies to Mana
+ 16 N 34908  Staunch Deflection                 Deflected Hits cannot inflict Bleeding on you | Deflected Hits cannot inflict Maim on you | Gain Deflection Rating equal to 8% of Evasion Rating
+ 16 N 7163   Stimulants                         10% increased Attack Speed if you've used a Flask in the past 8 seconds
+ 16 N 38342  Stupefy                            40% increased Damage against Dazed Enemies
+ 16 N 65265  Swift Interruption                 6% increased Movement Speed if you've successfully Parried Recently | 12% increased Attack Speed if you've successfully Parried Recently
+ 16 N 25971  Tenfold Attacks                    4% increased Attack Speed | 6% increased Attack Speed if you've been Hit Recently | +10 to Strength
+ 16 N 27176  The Power Within                   40% increased Critical Damage Bonus if you've gained a Power Charge Recently
+ 16 N 261    Toxic Sludge                       40% increased Duration of Poisons you inflict against Slowed Enemies
+ 16 K 33420  Trarthan Ingenuity                 Trarthan Rebellion Technique
+ 16 K 41861  Trusted Kinship                    Trusted Kinship
+ 16 N 64543  Unbound Forces                     25% increased Magnitude of Shock you inflict | 25% increased Magnitude of Chill you inflict | 40% increased Shock Duration | 40% increased Chill Duration on Enemi
+ 16 N 12998  Warm the Heart                     60% increased Freeze Threshold | 25% reduced Freeze Duration on you
+ 16 N 2021   Wellspring                         40% increased Mana Recovery from Flasks | 30% of Mana Recovery from Flasks also applies to Life
+ 17 N 43082  Acceleration                       6% increased Skill Speed | 3% increased Movement Speed
+ 17 N 4716   Afterimage                         60% increased Evasion Rating if you have Hit an Enemy Recently | 5% reduced Movement Speed Penalty from using Skills while moving
+ 17 N 48549  Aspect of the Sisters              Exposure you inflict does not expire on Enemies affected by an Elemental Ailment | 20% increased Exposure Effect | 20% increased Magnitude of Non-Damaging Ailment
+ 17 N 59720  Beastial Skin                      100% increased Evasion Rating from Equipped Body Armour
+ 17 N 52684  Blistering Sandstorm               5% increased Physical Damage per Blinded Enemy in your Presence
+ 17 N 54990  Bloodletting                       20% increased Attack Damage against Bleeding Enemies | Bleeding you inflict deals damage 10% faster
+ 17 N 5191   Bond of the Wolf                   Companions have 50% chance to gain Onslaught on Kill | 6% increased Attack Speed
+ 17 N 32664  Chakra of Breathing                20% faster start of Energy Shield Recharge when not on Full Life | 20% increased Evasion Rating while you have Energy Shield
+ 17 N 44330  Coated Arms                        25% increased Damage with One Handed Weapons | Attacks with One-Handed Weapons have 20% increased Chance to inflict Ailments
+ 17 N 47363  Colossal Weapon                    12% increased Area of Effect for Attacks | +10 to Strength
+ 17 N 42981  Cruel Methods                      Break 40% increased Armour | 15% increased Global Physical Damage
+ 17 N 13708  Curved Weapon                      15% increased Accuracy Rating | +10 to Dexterity
+ 17 N 45329  Delayed Danger                     30% increased Hazard Duration
+ 17 N 32721  Distracted Target                  20% increased Damage with Hits against Blinded Enemies | 20% increased Damage with Ambushing Skills
+ 17 N 1420   Dizzying Sweep                     20% increased Attack Area Damage | 10% increased Area of Effect for Attacks
+ 17 N 57190  Doomsayer                          Herald Skills have 25% increased Area of Effect | Herald Skills deal 30% increased Damage
+ 17 N 46692  Efficient Alchemy                  60% increased Life and Mana Recovery from Flasks while you have an active Charm | 20% increased Flask and Charm Charges gained
+ 17 K 33255  Emergency Aid                      Emergency Aid
+ 17 N 34541  Energising Deflection              6% increased Deflection Rating | 12% faster start of Energy Shield Recharge
+ 17 N 51707  Enhanced Reflexes                  20% increased Evasion Rating | 8% increased Dexterity | Gain Deflection Rating equal to 5% of Evasion Rating
+ 17 K 33404  Eternal Youth                      Eternal Youth
+ 17 N 60764  Feathered Fletching                Increases and Reductions to Projectile Speed also apply to Damage with Bows
+ 17 N 59657  First Teachings of the Keeper      Gain Deflection Rating equal to 8% of Evasion Rating | 10% faster start of Energy Shield Recharge | +5% to Fire Resistance | +5% to Chaos Resistance
+ 17 N 12337  Flash Storm                        Damage Penetrates 15% Lightning Resistance | 30% increased chance to Shock
+ 17 N 5780   Forager                            Life Flasks gain 0.25 charges per Second | Mana Flasks gain 0.25 charges per Second | 50% increased Accuracy Rating if you've used a Life Flask in the past 8 seco
+ 17 N 28441  Frantic Swings                     Enemies Blinded by you have 30% reduced Critical Hit Chance | 20% increased Blind Effect
+ 17 N 56488  Glancing Deflection                10% increased Deflection Rating
+ 17 N 19195  Grounded Chalice                   Remove Shock on you when you use a Mana Flask | 15% increased Mana Flask Charges gained | +8% to Lightning Resistance
+ 17 N 33099  Hunter's Talisman                  +1 Charm Slot
+ 17 N 32655  Hunting Companion                  Culling Strike against Beasts while your Companion is in your Presence | 20% increased Culling Strike Threshold
+ 17 N 53265  Nature's Bite                      15% increased chance to inflict Ailments | 20% increased Elemental Damage
+ 17 N 42036  Off-Balancing Retort               30% increased Parried Debuff Duration
+ 17 N 51850  Path of the Renegade               +20% of Armour also applies to Chaos Damage | +8% to Chaos Resistance
+ 17 N 65256  Pefected Priming                   Hazards gain 25% Critical Damage Bonus per second while armed, up to 100%
+ 17 N 4534   Piercing Shot                      +50% Surpassing chance to Pierce a target
+ 17 N 37872  Presence Present                   35% increased Attack Damage while you have an Ally in your Presence | Allies in your Presence have +100 to Accuracy Rating
+ 17 N 7604   Rapid Strike                       8% increased Melee Attack Speed | +30 to Accuracy Rating
+ 17 N 62185  Rattled                            50% increased Shock Duration | +20 to maximum Mana
+ 17 N 17372  Reaching Strike                    25% increased Melee Damage | +0.2 metres to Melee Strike Range
+ 17 N 20414  Reprisal                           25% increased Parried Debuff Magnitude
+ 17 K 25520  Resonance                          Affinity
+ 17 N 54148  Smoke Inhalation                   Ignites you inflict deal Damage 12% faster | 15% increased Duration of Damaging Ailments on Enemies
+ 17 N 11526  Sniper                             Arrows gain Critical Damage Bonus as they travel farther, up to
+50% increased Critical Damage Bonus after 7 metres
+ 17 N 29530  Solaris' Wrath                     Skills that have consumed a Frenzy Charge Gain 15% of Damage as Extra Fire Damage
+ 17 N 42302  Split Shot                         Projectiles have 75% chance for an additional Projectile when Forking
+ 17 N 29274  Strong Brew                        30% increased Life Recovery from Flasks | 20% increased Damage if you've used a Life Flask in the past 8 seconds
+ 17 N 56156  Tempered Chalice                   Remove Ignite on you when you use a Mana Flask | 15% increased Mana Flask Charges gained | +8% to Fire Resistance
+ 17 N 60267  The Cup Runneth Over               Mana Flask Effects are not removed when Unreserved Mana is Filled if used while on Low Mana | Mana Flasks gain 0.5 charges per Second while they have less than 10
+ 17 N 7847   The Fabled Stag                    Skills have 10% chance to not remove Charges but still count as consuming them | 40% increased Endurance, Frenzy and Power Charge Duration | +10 to Dexterity
+ 17 N 2745   The Noble Wolf                     25% increased Magnitude of Ailments you inflict against Marked Enemies | 5% increased Spirit Reservation Efficiency | +10 to Dexterity
+ 17 N 21349  The Quick Fox                      20% increased Deflection Rating while moving | 3% increased Movement Speed
+ 17 N 22811  The Wild Cat                       Gain Deflection Rating equal to 12% of Evasion Rating | 40% increased Evasion Rating while moving | +10 to Dexterity
+ 17 N 24240  Time Manipulation                  Debuffs you inflict have 10% increased Slow Magnitude | Debuffs on you expire 20% faster
+ 17 N 57785  Trained Turrets                    30% increased Ballista Critical Damage Bonus | 20% increased Totem Duration
+ 17 N 23221  Trick Shot                         Projectiles have 15% chance to Chain an additional time from terrain
+ 17 N 51602  Unsight                            Enemies you Mark cannot deal Critical Hits | Enemies near Enemies you Mark are Blinded
+ 17 K 33369  Vaal Pact                          Vaal Pact
+ 17 N 4238   Versatile Arms                     6% increased Attack Speed with One Handed Melee Weapons | 15% increased Accuracy Rating with One Handed Melee Weapons | +10 to Strength and Dexterity
+ 17 N 27512  Viridi's Boon                      Remove Poison on you when you use a Life Flask | Gain Onslaught when you use a Flask
+ 17 N 47418  Warding Potions                    10% reduced Flask Charges used from Mana Flasks | Remove a Curse on you when you use a Mana Flask
+ 17 N 51509  Waters of Life                     Recover 3% of maximum Life when you use a Mana Flask | Mana Flasks gain 0.25 charges per Second

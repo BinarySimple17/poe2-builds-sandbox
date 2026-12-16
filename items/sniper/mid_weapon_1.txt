@@ -1,0 +1,22 @@
+Rarity: Rare
+Rider Bow
+Rider Bow
+--------
+Quality: +20
+Physical Damage: 102-172
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.37
+--------
+Requirements:
+Dex: 91
+--------
+Sockets: S
+--------
+Item Level: 60
+--------
+135% increased Physical Damage
+Adds 1 to 90 Lightning Damage
+Adds 40 to 62 Cold Damage
++3 to Level of all Projectile Skills
+14% increased Attack Speed
+Gain 28 Mana per enemy killed

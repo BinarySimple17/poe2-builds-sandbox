@@ -1,0 +1,14 @@
+Rarity: Rare
+Jade Amulet
+Jade Amulet
++(10-15) to Dexterity
+--------
+Quality: +0
+--------
+Item Level: 82
+--------
++120 to maximum Life
++30 to Dexterity
++20 to Intelligence
++16% to all Elemental Resistances
++40 to Spirit

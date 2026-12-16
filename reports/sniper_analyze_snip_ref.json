@@ -1,0 +1,1507 @@
+{
+ "slot": "snip_ref",
+ "brief": {
+  "level": 88,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 1,
+  "skill_groups": {
+   "1": "Lightning Arrow",
+   "2": "Lightning Rod",
+   "3": "Electrocuting Arrow",
+   "4": "Magnetic Salvo",
+   "5": "Voltaic Mark",
+   "6": "Herald of Thunder",
+   "7": "Wind Dancer",
+   "8": "Mirage Deadeye"
+  },
+  "full_dps": 135707.54416936,
+  "total_dps": 54014.724445254,
+  "combined_dps": 54014.724445254,
+  "total_ehp": 9494.7286469433,
+  "life": 2540.0,
+  "energy_shield": 0.0,
+  "mana": 437.0,
+  "mana_cost": 72.0,
+  "mana_net_sustain": -141.24,
+  "mana_sustainable": false,
+  "spirit_total": 140,
+  "spirit_reserved": 60,
+  "fire_resist": 75.0,
+  "cold_resist": 75.0,
+  "lightning_resist": 75.0,
+  "chaos_resist": 20.0,
+  "evade_chance": 43.0,
+  "deflect_chance": 9.0,
+  "evasion": 6857.0,
+  "armour": 0.0,
+  "str_total": 25,
+  "dex_total": 227,
+  "int_total": 17,
+  "req_str": 15,
+  "req_dex": 163,
+  "req_int": 0,
+  "attributes_met": true,
+  "attack_cast_speed": 2.277,
+  "crit_chance": 5.0,
+  "crit_multiplier": 2.25,
+  "allocated_nodes": 159,
+  "notables": [
+   "Death from Afar",
+   "Heavy Ammunition",
+   "Harness the Elements",
+   "Escape Velocity",
+   "Precision Salvo",
+   "Catlike Agility",
+   "The Quick Fox",
+   "The Wild Cat",
+   "Time Manipulation",
+   "General Electric",
+   "Honed Instincts",
+   "Master Fletching",
+   "High Alert",
+   "Vile Wounds",
+   "Catalysis",
+   "Flow State",
+   "Blur",
+   "Essence of the Storm",
+   "Exploit",
+   "Surging Currents",
+   "Clean Shot",
+   "Step Like Mist",
+   "Flow Like Water",
+   "Careful Aim",
+   "Primal Sundering",
+   "Freedom of Movement",
+   "Enhanced Reflexes",
+   "Shimmering",
+   "Subterfuge Mask",
+   "Agile Succession",
+   "Locked On",
+   "Proficiency",
+   "Beastial Skin",
+   "Feathered Fletching",
+   "Storm Surge",
+   "Mindful Awareness"
+  ],
+  "ascendancy_notables": [
+   "Gathering Winds",
+   "Mirage Deadeye",
+   "Endless Munitions",
+   "Far Shot"
+  ],
+  "keystones": [],
+  "active_skills": [
+   "Lightning Arrow",
+   "Lightning Rod",
+   "Electrocuting Arrow",
+   "Magnetic Salvo",
+   "Voltaic Mark",
+   "Herald of Thunder",
+   "Wind Dancer",
+   "Mirage Deadeye"
+  ],
+  "import_warnings": [],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 1.397,
+  "phys_max_hit": 2636.0,
+  "fire_max_hit": 9071.0,
+  "cold_max_hit": 9071.0,
+  "lightning_max_hit": 9071.0,
+  "chaos_max_hit": 3175.0
+ },
+ "groups": [
+  {
+   "index": 1,
+   "gems": [
+    "Lightning Arrow",
+    "Innervate",
+    "Elemental Armament II",
+    "Fork",
+    "Chain I"
+   ],
+   "include": true,
+   "main": "Lightning Arrow",
+   "dps": 135707.54416936
+  },
+  {
+   "index": 2,
+   "gems": [
+    "Lightning Rod",
+    "Multishot I",
+    "Elemental Armament II",
+    "Deliberation",
+    "Alignment I"
+   ],
+   "include": true,
+   "main": "Lightning Rod",
+   "dps": 17015.3460972
+  },
+  {
+   "index": 3,
+   "gems": [
+    "Electrocuting Arrow",
+    "Salvo"
+   ],
+   "include": true,
+   "main": "Electrocuting Arrow",
+   "dps": 47831.48349678
+  },
+  {
+   "index": 4,
+   "gems": [
+    "Magnetic Salvo",
+    "Innervate",
+    "Elemental Armament II"
+   ],
+   "include": true,
+   "main": "Magnetic Salvo",
+   "dps": 16845.990130126
+  },
+  {
+   "index": 5,
+   "gems": [
+    "Voltaic Mark"
+   ],
+   "include": true,
+   "main": "Voltaic Mark"
+  },
+  {
+   "index": 6,
+   "gems": [
+    "Herald of Thunder"
+   ],
+   "include": false,
+   "main": "Herald of Thunder"
+  },
+  {
+   "index": 7,
+   "gems": [
+    "Wind Dancer"
+   ],
+   "include": false,
+   "main": "Wind Dancer"
+  },
+  {
+   "index": 8,
+   "gems": [
+    "Mirage Deadeye"
+   ],
+   "include": false,
+   "main": "Mirage Deadeye"
+  }
+ ],
+ "supports": {
+  "1": [
+   {
+    "name": "Hit and Run",
+    "tier": 4,
+    "pct": 15.92,
+    "replaces": null
+   },
+   {
+    "name": "Longshot II",
+    "tier": 3,
+    "pct": 10.08,
+    "replaces": null
+   },
+   {
+    "name": "Elemental Focus",
+    "tier": 3,
+    "pct": 9.62,
+    "replaces": null
+   },
+   {
+    "name": "Deliberation",
+    "tier": 3,
+    "pct": 8.06,
+    "replaces": null
+   },
+   {
+    "name": "Longshot I",
+    "tier": 2,
+    "pct": 7.25,
+    "replaces": null
+   },
+   {
+    "name": "Charged Shots II",
+    "tier": 5,
+    "pct": 5.34,
+    "replaces": null
+   },
+   {
+    "name": "Rapid Attacks II",
+    "tier": 4,
+    "pct": 4.82,
+    "replaces": null
+   },
+   {
+    "name": "Lightning Attunement",
+    "tier": 1,
+    "pct": 4.13,
+    "replaces": null
+   },
+   {
+    "name": "Rapid Attacks I",
+    "tier": 1,
+    "pct": 3.62,
+    "replaces": null
+   },
+   {
+    "name": "Chaos Attunement",
+    "tier": 3,
+    "pct": 3.55,
+    "replaces": null
+   },
+   {
+    "name": "Charged Shots I",
+    "tier": 3,
+    "pct": 2.67,
+    "replaces": null
+   },
+   {
+    "name": "Phasing",
+    "tier": 4,
+    "pct": 2.45,
+    "replaces": null
+   },
+   {
+    "name": "Projectile Acceleration",
+    "tier": 1,
+    "pct": 2.45,
+    "replaces": null
+   },
+   {
+    "name": "Elemental Penetration",
+    "tier": 2,
+    "pct": 2.18,
+    "replaces": null
+   }
+  ],
+  "2": [
+   {
+    "name": "Hit and Run",
+    "tier": 4,
+    "pct": 40.15,
+    "replaces": null
+   },
+   {
+    "name": "Concentrated Area",
+    "tier": 1,
+    "pct": 29.5,
+    "replaces": null
+   },
+   {
+    "name": "Longshot II",
+    "tier": 3,
+    "pct": 25.64,
+    "replaces": null
+   },
+   {
+    "name": "Elemental Focus",
+    "tier": 3,
+    "pct": 24.8,
+    "replaces": null
+   },
+   {
+    "name": "Longshot I",
+    "tier": 2,
+    "pct": 17.96,
+    "replaces": null
+   },
+   {
+    "name": "Multishot II",
+    "tier": 2,
+    "pct": 15.39,
+    "replaces": "Multishot I"
+   },
+   {
+    "name": "Charged Shots II",
+    "tier": 5,
+    "pct": 12.84,
+    "replaces": null
+   },
+   {
+    "name": "Rapid Attacks II",
+    "tier": 4,
+    "pct": 12.12,
+    "replaces": null
+   },
+   {
+    "name": "Lightning Attunement",
+    "tier": 1,
+    "pct": 9.95,
+    "replaces": null
+   },
+   {
+    "name": "Rapid Attacks I",
+    "tier": 1,
+    "pct": 9.09,
+    "replaces": null
+   },
+   {
+    "name": "Chaos Attunement",
+    "tier": 3,
+    "pct": 8.53,
+    "replaces": null
+   },
+   {
+    "name": "Lightning Mastery",
+    "tier": 5,
+    "pct": 6.56,
+    "replaces": null
+   },
+   {
+    "name": "Charged Shots I",
+    "tier": 3,
+    "pct": 6.43,
+    "replaces": null
+   },
+   {
+    "name": "Phasing",
+    "tier": 4,
+    "pct": 6.05,
+    "replaces": null
+   }
+  ],
+  "3": [
+   {
+    "name": "Hit and Run",
+    "tier": 4,
+    "pct": 40.0,
+    "replaces": null
+   },
+   {
+    "name": "Longshot II",
+    "tier": 3,
+    "pct": 25.39,
+    "replaces": null
+   },
+   {
+    "name": "Elemental Armament II",
+    "tier": 2,
+    "pct": 24.22,
+    "replaces": null
+   },
+   {
+    "name": "Elemental Focus",
+    "tier": 3,
+    "pct": 24.22,
+    "replaces": null
+   },
+   {
+    "name": "Deliberation",
+    "tier": 3,
+    "pct": 20.31,
+    "replaces": null
+   },
+   {
+    "name": "Elemental Armament I",
+    "tier": 1,
+    "pct": 19.37,
+    "replaces": null
+   },
+   {
+    "name": "Longshot I",
+    "tier": 2,
+    "pct": 18.27,
+    "replaces": null
+   },
+   {
+    "name": "Charged Shots II",
+    "tier": 5,
+    "pct": 13.33,
+    "replaces": null
+   },
+   {
+    "name": "Rapid Attacks II",
+    "tier": 4,
+    "pct": 12.12,
+    "replaces": null
+   },
+   {
+    "name": "Chaos Attunement",
+    "tier": 3,
+    "pct": 11.08,
+    "replaces": null
+   },
+   {
+    "name": "Lightning Attunement",
+    "tier": 1,
+    "pct": 10.31,
+    "replaces": null
+   },
+   {
+    "name": "Rapid Attacks I",
+    "tier": 1,
+    "pct": 9.09,
+    "replaces": null
+   },
+   {
+    "name": "Charged Shots I",
+    "tier": 3,
+    "pct": 6.66,
+    "replaces": null
+   },
+   {
+    "name": "Phasing",
+    "tier": 4,
+    "pct": 6.18,
+    "replaces": null
+   }
+  ],
+  "4": [
+   {
+    "name": "Hit and Run",
+    "tier": 4,
+    "pct": 40.0,
+    "replaces": null
+   },
+   {
+    "name": "Longshot II",
+    "tier": 3,
+    "pct": 25.31,
+    "replaces": null
+   },
+   {
+    "name": "Elemental Focus",
+    "tier": 3,
+    "pct": 24.31,
+    "replaces": null
+   },
+   {
+    "name": "Longshot I",
+    "tier": 2,
+    "pct": 18.22,
+    "replaces": null
+   },
+   {
+    "name": "Charged Shots II",
+    "tier": 5,
+    "pct": 13.49,
+    "replaces": null
+   },
+   {
+    "name": "Rapid Attacks II",
+    "tier": 4,
+    "pct": 12.12,
+    "replaces": null
+   },
+   {
+    "name": "Lightning Attunement",
+    "tier": 1,
+    "pct": 10.44,
+    "replaces": null
+   },
+   {
+    "name": "Rapid Attacks I",
+    "tier": 1,
+    "pct": 9.09,
+    "replaces": null
+   },
+   {
+    "name": "Chaos Attunement",
+    "tier": 3,
+    "pct": 8.97,
+    "replaces": null
+   },
+   {
+    "name": "Charged Shots I",
+    "tier": 3,
+    "pct": 6.74,
+    "replaces": null
+   },
+   {
+    "name": "Phasing",
+    "tier": 4,
+    "pct": 6.15,
+    "replaces": null
+   },
+   {
+    "name": "Projectile Acceleration",
+    "tier": 1,
+    "pct": 6.15,
+    "replaces": null
+   },
+   {
+    "name": "Elemental Penetration",
+    "tier": 2,
+    "pct": 5.5,
+    "replaces": null
+   },
+   {
+    "name": "Amplification",
+    "tier": 2,
+    "pct": 5.0,
+    "replaces": null
+   }
+  ]
+ },
+ "nodes": [
+  {
+   "stat": "FullDPS",
+   "name": "Frazzled",
+   "id": 32301,
+   "path": [
+    32301,
+    50277,
+    50701,
+    44932
+   ],
+   "per_point": 3.125,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Giantslayer",
+   "id": 9020,
+   "path": [
+    9020,
+    37767,
+    63731,
+    244,
+    58814,
+    51048,
+    17702,
+    20952
+   ],
+   "per_point": 1.5220110014289,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Chakra of Thought",
+   "id": 29306,
+   "path": [
+    29306,
+    17668,
+    17215,
+    4552,
+    42379,
+    16705,
+    16387,
+    17088,
+    11604
+   ],
+   "per_point": 1.2773504635906,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Falcon Technique",
+   "id": 31172,
+   "path": [
+    31172,
+    35671,
+    30839,
+    11504
+   ],
+   "per_point": 2.7177740558548,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Sand in the Eyes",
+   "id": 25619,
+   "path": [
+    25619,
+    43562,
+    63445,
+    23702,
+    55802,
+    58814,
+    51048,
+    17702,
+    20952
+   ],
+   "per_point": 1.2078995803799,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Honed Blade",
+   "id": 53150,
+   "path": [
+    53150,
+    64462,
+    45012,
+    41017
+   ],
+   "per_point": 2.6930613857071,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Headshot",
+   "id": 48215,
+   "path": [
+    48215,
+    47157,
+    516,
+    7201
+   ],
+   "per_point": 2.3710026082914,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Lightning Rod",
+   "id": 44566,
+   "path": [
+    44566,
+    48846,
+    11315,
+    5961,
+    54675,
+    58814,
+    51048,
+    17702,
+    20952
+   ],
+   "per_point": 1.0239927093816,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Coming Calamity",
+   "id": 28044,
+   "path": [
+    28044,
+    28835,
+    56847,
+    2582
+   ],
+   "per_point": 2.2012017501648,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Kite Runner",
+   "id": 26107,
+   "path": [
+    26107,
+    33713,
+    57462,
+    12078,
+    41877,
+    33463
+   ],
+   "per_point": 1.4363309560185,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Deep Trance",
+   "id": 40166,
+   "path": [
+    40166,
+    20820,
+    44628,
+    4328,
+    3463,
+    42379,
+    16705,
+    16387,
+    17088,
+    11604
+   ],
+   "per_point": 0.84658511420126,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Concussive Attack",
+   "id": 36931,
+   "path": [
+    36931,
+    53938,
+    27910,
+    38676
+   ],
+   "per_point": 2.1151048788688,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Alternating Current",
+   "id": 23764,
+   "path": [
+    23764,
+    35503,
+    4850,
+    7405,
+    8569,
+    31950,
+    58329
+   ],
+   "per_point": 1.1904761904762,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Marked for Sickness",
+   "id": 63830,
+   "path": [
+    63830,
+    13624,
+    28258,
+    59064,
+    30657,
+    24786
+   ],
+   "per_point": 1.3888888888889,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Wasting",
+   "id": 51213,
+   "path": [
+    51213,
+    1773,
+    40918,
+    36298
+   ],
+   "per_point": 2.0255149985062,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Acceleration",
+   "id": 43082,
+   "path": [
+    43082,
+    3431,
+    5305
+   ],
+   "per_point": 2.4369073194663,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Chakra of Impact",
+   "id": 25362,
+   "path": [
+    25362,
+    17101,
+    17724,
+    3640,
+    14267,
+    15671,
+    14262,
+    41017
+   ],
+   "per_point": 0.86555786431455,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Unexpected Finesse",
+   "id": 31189,
+   "path": [
+    31189,
+    33974,
+    51847,
+    64665,
+    56978,
+    21274,
+    39298,
+    38814,
+    17118
+   ],
+   "per_point": 0.75245409919855,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Bond of the Wolf",
+   "id": 5191,
+   "path": [
+    5191,
+    46961,
+    28142,
+    20952
+   ],
+   "per_point": 1.6714160023756,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Piercing Ice",
+   "id": 9421,
+   "path": [
+    9421,
+    54557,
+    57088,
+    28086,
+    144
+   ],
+   "per_point": 1.3352069875892,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Maiming Strike",
+   "id": 41580,
+   "path": [
+    41580,
+    25055,
+    36576
+   ],
+   "per_point": 2.2052033008043,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Forces of Nature",
+   "id": 3985,
+   "path": [
+    3985,
+    64140,
+    30905
+   ],
+   "per_point": 2.1200724070999,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Blinding Strike",
+   "id": 20916,
+   "path": [
+    20916,
+    53698,
+    46782,
+    21746
+   ],
+   "per_point": 1.5383895151664,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Blurred Motion",
+   "id": 42177,
+   "path": [
+    42177,
+    11153,
+    5049,
+    49231,
+    51048,
+    17702,
+    20952
+   ],
+   "per_point": 0.86580086580086,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Nature's Bite",
+   "id": 53265,
+   "path": [
+    53265,
+    45382,
+    28859,
+    15671,
+    14262,
+    41017
+   ],
+   "per_point": 0.9839044755656,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Tenfold Attacks",
+   "id": 25971,
+   "path": [
+    25971,
+    50635,
+    42750,
+    17088,
+    11604
+   ],
+   "per_point": 1.1770672376472,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Unbound Forces",
+   "id": 64543,
+   "path": [
+    64543,
+    37304
+   ],
+   "per_point": 2.9166666666667,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Bond of the Owl",
+   "id": 52568,
+   "path": [
+    52568,
+    3665,
+    32185,
+    20766,
+    26432
+   ],
+   "per_point": 1.108301657926,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Catapult",
+   "id": 9472,
+   "path": [
+    9472,
+    31991,
+    36070,
+    14045,
+    65176
+   ],
+   "per_point": 1.0768529409691,
+   "total": null
+  },
+  {
+   "stat": "FullDPS",
+   "name": "Marked for Death",
+   "id": 36976,
+   "path": [
+    36976,
+    28258,
+    59064,
+    30657,
+    24786
+   ],
+   "per_point": 1.0526315789474,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Careful Consideration",
+   "id": 17955,
+   "path": [
+    17955,
+    37220,
+    46402
+   ],
+   "per_point": 3.5383086860797,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Chakra of Thought",
+   "id": 29306,
+   "path": [
+    29306,
+    17668,
+    17215,
+    4552,
+    42379,
+    16705,
+    16387,
+    17088,
+    11604
+   ],
+   "per_point": 0.96618357487923,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Afterimage",
+   "id": 4716,
+   "path": [
+    4716,
+    24748,
+    16744,
+    24009,
+    21755,
+    11410,
+    61487,
+    63679,
+    64345,
+    22976
+   ],
+   "per_point": 0.85117012025652,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Trained Deflection",
+   "id": 52180,
+   "path": [
+    52180,
+    30736,
+    20044,
+    2560,
+    53272,
+    2582
+   ],
+   "per_point": 1.3938848920863,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Tolerant Equipment",
+   "id": 2843,
+   "path": [
+    2843,
+    61396,
+    10998,
+    21438,
+    1019,
+    21274,
+    39298,
+    38814,
+    17118
+   ],
+   "per_point": 0.72070869789613,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Glancing Deflection",
+   "id": 56488,
+   "path": [
+    56488,
+    48889,
+    40632,
+    49993
+   ],
+   "per_point": 1.4254385964912,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Staunch Deflection",
+   "id": 34908,
+   "path": [
+    34908,
+    9089,
+    3994,
+    37951
+   ],
+   "per_point": 1.3100436681223,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Battle-hardened",
+   "id": 56910,
+   "path": [
+    56910,
+    47150,
+    44836,
+    38779,
+    44605,
+    59881,
+    28556
+   ],
+   "per_point": 0.73312245942553,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Spectral Ward",
+   "id": 34324,
+   "path": [
+    34324,
+    56838,
+    42805,
+    26034,
+    57821,
+    51741,
+    16387,
+    17088,
+    11604
+   ],
+   "per_point": 0.46857842213439,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Distant Dreamer",
+   "id": 52245,
+   "path": [
+    52245,
+    19359,
+    9663,
+    41886,
+    31765,
+    57821,
+    51741,
+    16387,
+    17088,
+    11604
+   ],
+   "per_point": 0.41176470588236,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Strong Chin",
+   "id": 10998,
+   "path": [
+    10998,
+    21438,
+    1019,
+    21274,
+    39298,
+    38814,
+    17118
+   ],
+   "per_point": 0.58559240164745,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "First Principle of the Hollow",
+   "id": 49356,
+   "path": [
+    49356,
+    60239,
+    18314,
+    58593,
+    33463
+   ],
+   "per_point": 0.81982936230643,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Marked for Sickness",
+   "id": 63830,
+   "path": [
+    63830,
+    13624,
+    28258,
+    59064,
+    30657,
+    24786
+   ],
+   "per_point": 0.68319113525535,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Saqawal's Talon",
+   "id": 62237,
+   "path": [
+    62237,
+    1221,
+    59281,
+    58109,
+    14340
+   ],
+   "per_point": 0.81982936230643,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Insulated Treads",
+   "id": 9736,
+   "path": [
+    9736,
+    45037,
+    1019,
+    21274,
+    39298,
+    38814,
+    17118
+   ],
+   "per_point": 0.58559240164745,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "First Teachings of the Keeper",
+   "id": 59657,
+   "path": [
+    59657,
+    26556,
+    58593,
+    33463
+   ],
+   "per_point": 0.99261479964902,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Chakra of Life",
+   "id": 35031,
+   "path": [
+    35031,
+    33830,
+    1499,
+    57821,
+    51741,
+    16387,
+    17088,
+    11604
+   ],
+   "per_point": 0.35925196850394,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "The Great Boar",
+   "id": 54031,
+   "path": [
+    54031,
+    37242,
+    61215,
+    59368
+   ],
+   "per_point": 0.67913385826772,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "General's Bindings",
+   "id": 17150,
+   "path": [
+    17150,
+    7390,
+    23888,
+    54099,
+    2847,
+    55802,
+    58814,
+    51048,
+    17702,
+    20952
+   ],
+   "per_point": 0.26843005457364,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Feel no Pain",
+   "id": 44836,
+   "path": [
+    44836,
+    38779,
+    44605,
+    59881,
+    28556
+   ],
+   "per_point": 0.52549718385667,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "The Raging Ox",
+   "id": 45370,
+   "path": [
+    45370,
+    34853,
+    25458,
+    37568,
+    42658
+   ],
+   "per_point": 0.48760663609299,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Saqawal's Hide",
+   "id": 35743,
+   "path": [
+    35743,
+    14394,
+    59281,
+    58109,
+    14340
+   ],
+   "per_point": 0.44500503803763,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Defiance",
+   "id": 32354,
+   "path": [
+    32354,
+    34433,
+    24009,
+    21755,
+    11410,
+    61487,
+    63679,
+    64345,
+    22976
+   ],
+   "per_point": 0.24722502113201,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Inner Faith",
+   "id": 30562,
+   "path": [
+    30562,
+    13711,
+    8908,
+    24165,
+    25557,
+    41029,
+    46034,
+    8569,
+    31950,
+    58329
+   ],
+   "per_point": 0.22250251901881,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Backup Plan",
+   "id": 53853,
+   "path": [
+    53853,
+    36170,
+    7628,
+    28370,
+    63526,
+    49657,
+    58109,
+    14340
+   ],
+   "per_point": 0.27812814877352,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Wrapped Quiver",
+   "id": 30132,
+   "path": [
+    30132,
+    54631,
+    1020
+   ],
+   "per_point": 0.44619422572179,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Energising Deflection",
+   "id": 34541,
+   "path": [
+    34541,
+    52743,
+    8734,
+    47831
+   ],
+   "per_point": 0.31512605042017,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Sturdy Ally",
+   "id": 8791,
+   "path": [
+    8791,
+    59647,
+    30910,
+    51048,
+    17702,
+    20952
+   ],
+   "per_point": 0.20341207349081,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Heavy Weaponry",
+   "id": 41512,
+   "path": [
+    41512,
+    43575,
+    17686,
+    58109,
+    14340
+   ],
+   "per_point": 0.24409448818898,
+   "total": null
+  },
+  {
+   "stat": "TotalEHP",
+   "name": "Conductive Embrace",
+   "id": 52257,
+   "path": [
+    52257,
+    57069,
+    65290,
+    20649,
+    2582
+   ],
+   "per_point": 0.19331326255745,
+   "total": null
+  }
+ ],
+ "audit": {
+  "configured_boss": "Pinnacle",
+  "audited_boss": "Pinnacle",
+  "dps_inflation_pct": 82.65,
+  "ehp_inflation_pct": 0.0,
+  "stripped_flags": [
+   {
+    "flag": "conditionEnemyShocked",
+    "raw_value": true,
+    "sustainable_value": null,
+    "dps_inflation_pct": 42.29,
+    "ehp_inflation_pct": 0.0,
+    "backed_by": [],
+    "reason": "Is the enemy Shocked?"
+   },
+   {
+    "flag": "enemyDistance",
+    "raw_value": 60,
+    "sustainable_value": null,
+    "dps_inflation_pct": 26.21,
+    "ehp_inflation_pct": 0.0,
+    "backed_by": [],
+    "reason": "Distance to enemy:"
+   }
+  ],
+  "unparsed_modifiers": [],
+  "unmodeled_mechanics": [],
+  "unmodeled_1_0_elements": [],
+  "warnings": [
+   "7 permanent campaign quest reward(s) are unselected in this export (Act 2: Valley of the Titans, Act 3: Venom Crypts, Act 4: Eye of Hinekora, Act 4: Halls Of The Dead (+3 more)) — exported resistances, attributes, or Spirit may be lower than in-game.",
+   "Configured DPS is inflated by +82.6% above sustainable Pinnacle Boss baseline.",
+   "Thin Elemental Resist Overcap (< +30%: Cold +24%) — Capped elemental resistance overcap (Cold +24%) is below the +30% target. Overcap buffers resistance reductions from Exposure (-30%) and curses. Penetration applies separately to Hits after the cap.",
+   "[CRITICAL] Pinnacle Physical Slam One-Shot Risk (Phys Max Hit 2,636)",
+   "1.0: Corrupted Blood 2x Stored Burst Risk (Cap 1,270 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 1,270 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]",
+   "1.0: 0/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]",
+   "Low Player Item Rarity (0% IIR) — for endgame mapping (Breach/Wildwood/Expedition), targeting ~100–125% IIR on rings/helm gives the steepest drop-tier gain.",
+   "Multi-part skill (Lightning Arrow: Projectile: 29,563, Beam: 29,563) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher."
+  ],
+  "warning_codes": [
+   "unselected_quest_rewards",
+   "dps_inflated",
+   "thin_resist_overcap",
+   "corrupted_blood_1_0_burst_doubler",
+   "charm_slots_1_0_capacity",
+   "low_player_iir",
+   "multi_part_skill_dps"
+  ],
+  "bottlenecks": [
+   "Razor-thin attribute margin (STR +10) — swapping jewelry/weapons may silently disable gems or armour.",
+   "Low Chaos Resistance (20%) — Chaos deals 2x to ES; prioritize Chaos Res on Amethyst Ring / Belt / Soul Cores.",
+   "Unsustainable Mana (23/s vs 164/s cost) — check `poe2 pob calc-breakdown ManaCost` or Mana Remnants / Efficiency support.",
+   "Low Pinnacle Physical Max Hit (2,636 < 6,000) — run `poe2 pob hc-audit` for highest-EHP defensive passives/gear.",
+   "High PoB inflation (+83%, top culprit: conditionEnemyShocked) — evaluate upgrades against sustainable Pinnacle DPS rather than padded tooltip."
+  ],
+  "bottleneck_codes": [
+   "thin_attribute_margin",
+   "low_chaos_resist",
+   "unsustainable_mana",
+   "low_phys_max_hit",
+   "high_pob_inflation"
+  ],
+  "attribute_margins": {
+   "str": 10,
+   "dex": 64
+  },
+  "pinnacle_ready": false
+ }
+}

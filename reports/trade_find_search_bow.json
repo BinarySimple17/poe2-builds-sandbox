@@ -1,0 +1,89 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": null,
+ "equip": null,
+ "category": "bow",
+ "budget_ex": 5.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPMQrDMAxF76I5lHbIkquUUBRHLYbEVm2ZJBjfvba7OEO0SJ-nr48ieEEJHoYIlkVbAwN4UsHhtBCkrvKMnxHkYMoUzQwdvPUi5AoY09jI_9qr0c2oUOhj3XFK2wjZmttkN0gpB9I3aF7JyMURnrn2VWf3o79Xkzicr1LZaUWnSNox0_LGijsMfSr1A_IqdQ4LAQAA",
+ "total_matches": 1610,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": []
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "weapon.bow"
+     }
+    }
+   },
+   "equipment_filters": {
+    "filters": {
+     "pdps": {
+      "min": 150.0
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 5
+     }
+    }
+   }
+  }
+ },
+ "base": null,
+ "results": [
+  {
+   "name": "Demon Fletch",
+   "base": "Ironwood Shortbow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 67,
+   "ilvl": 67,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "02f9090a4851f066f95e2cc3e4301328fbef14b29a713a1f83efff20dd546bc7",
+   "account": "logan#9759",
+   "mods": [
+    "77% increased Physical Damage",
+    "+122 to Accuracy Rating",
+    "+2 to Level of all Projectile Skills",
+    "+18 to Dexterity",
+    "Gain 6 Life per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nDemon Fletch\nIronwood Shortbow\nLevelReq: 67\nItem Level: 67\nImplicits: 0\n77% increased Physical Damage\n+122 to Accuracy Rating\n+2 to Level of all Projectile Skills\n+18 to Dexterity\nGain 6 Life per enemy killed"
+  },
+  {
+   "name": "(no name)",
+   "base": "Heavy Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 61,
+   "ilvl": 69,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "ebaa2d957db546555fe03ff82900dee48a095e24955041db23bc48e062a317c7",
+   "account": "Essothon#0261",
+   "mods": [
+    "Mark Skills have +1 to Limit (implicit)",
+    "58% increased Physical Damage",
+    "+134 to Accuracy Rating",
+    "19% increased Attack Speed"
+   ],
+   "pob_text": "Rarity: MAGIC\nHeavy Bow\nLevelReq: 61\nItem Level: 69\nImplicits: 1\nMark Skills have +1 to Limit\n58% increased Physical Damage\n+134 to Accuracy Rating\n19% increased Attack Speed"
+  }
+ ]
+}

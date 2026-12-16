@@ -1,0 +1,892 @@
+[
+ {
+  "stage": "a1_l12",
+  "level": 12,
+  "points": 15,
+  "asc": [],
+  "picked": [
+   "Honed Instincts",
+   "Clean Shot",
+   "Vile Wounds"
+  ],
+  "gems": [
+   [
+    "Lightning Arrow",
+    4,
+    [
+     "Innervate",
+     "Elemental Armament I"
+    ]
+   ],
+   [
+    "Lightning Rod",
+    4,
+    [
+     "Elemental Armament I",
+     "Concentrated Area"
+    ]
+   ],
+   [
+    "Herald of Thunder",
+    4,
+    []
+   ]
+  ],
+  "stats": {
+   "level": 12,
+   "main_skill": "Lightning Arrow",
+   "source_skill_group": 1,
+   "skill_groups": {
+    "1": "Lightning Arrow",
+    "2": "Lightning Rod",
+    "3": "Herald of Thunder"
+   },
+   "full_dps": 67.509234233233,
+   "total_dps": 43.6819122432,
+   "combined_dps": 43.682736646033,
+   "total_ehp": 681.66256568306,
+   "life": 390.0,
+   "energy_shield": 25.0,
+   "mana": 148.0,
+   "mana_cost": 10.0,
+   "mana_net_sustain": -8.21,
+   "mana_sustainable": false,
+   "spirit_total": 30,
+   "spirit_reserved": 30,
+   "fire_resist": 70.0,
+   "cold_resist": 65.0,
+   "lightning_resist": 50.0,
+   "chaos_resist": 0.0,
+   "evade_chance": 3.0,
+   "deflect_chance": 0.0,
+   "evasion": 276.0,
+   "armour": 0.0,
+   "str_total": 25,
+   "dex_total": 90,
+   "int_total": 35,
+   "req_str": 10,
+   "req_dex": 23,
+   "req_int": 13,
+   "attributes_met": true,
+   "attack_cast_speed": 1.4112,
+   "crit_chance": 2.85,
+   "crit_multiplier": 2.0,
+   "allocated_nodes": 17,
+   "notables": [
+    "Honed Instincts",
+    "Vile Wounds",
+    "Blur",
+    "Clean Shot"
+   ],
+   "ascendancy_notables": [],
+   "keystones": [],
+   "active_skills": [
+    "Lightning Arrow",
+    "Lightning Rod",
+    "Herald of Thunder"
+   ],
+   "import_warnings": [],
+   "unmodeled_1_0_elements": [],
+   "unresolved_equipment_slots": [],
+   "movement_speed_mod": 1.154,
+   "phys_max_hit": 415.0,
+   "fire_max_hit": 1258.0,
+   "cold_max_hit": 1092.0,
+   "lightning_max_hit": 783.0,
+   "chaos_max_hit": 403.0
+  }
+ },
+ {
+  "stage": "a2_l24",
+  "level": 24,
+  "points": 27,
+  "asc": [],
+  "picked": [
+   "Honed Instincts",
+   "Clean Shot",
+   "Vile Wounds",
+   "Catlike Agility",
+   "Careful Aim",
+   "Heavy Ammunition"
+  ],
+  "gems": [
+   [
+    "Lightning Arrow",
+    7,
+    [
+     "Innervate",
+     "Elemental Armament II",
+     "Chain I"
+    ]
+   ],
+   [
+    "Lightning Rod",
+    7,
+    [
+     "Elemental Armament II",
+     "Concentrated Area"
+    ]
+   ],
+   [
+    "Electrocuting Arrow",
+    7,
+    [
+     "Elemental Armament II"
+    ]
+   ],
+   [
+    "Voltaic Mark",
+    7,
+    []
+   ],
+   [
+    "Herald of Thunder",
+    7,
+    []
+   ]
+  ],
+  "stats": {
+   "level": 24,
+   "main_skill": "Lightning Arrow",
+   "source_skill_group": 1,
+   "skill_groups": {
+    "1": "Lightning Arrow",
+    "2": "Lightning Rod",
+    "3": "Electrocuting Arrow",
+    "4": "Voltaic Mark",
+    "5": "Herald of Thunder"
+   },
+   "full_dps": 795.41774818704,
+   "total_dps": 301.65008148,
+   "combined_dps": 301.65008148,
+   "total_ehp": 1588.3081900219,
+   "life": 788.0,
+   "energy_shield": 0.0,
+   "mana": 202.0,
+   "mana_cost": 14.0,
+   "mana_net_sustain": -11.67,
+   "mana_sustainable": false,
+   "spirit_total": 30,
+   "spirit_reserved": 30,
+   "fire_resist": 70.0,
+   "cold_resist": 75.0,
+   "lightning_resist": 75.0,
+   "chaos_resist": 0.0,
+   "evade_chance": 6.0,
+   "deflect_chance": 0.0,
+   "evasion": 589.0,
+   "armour": 0.0,
+   "str_total": 27,
+   "dex_total": 80,
+   "int_total": 38,
+   "req_str": 15,
+   "req_dex": 41,
+   "req_int": 5,
+   "attributes_met": true,
+   "attack_cast_speed": 1.4124,
+   "crit_chance": 3.4,
+   "crit_multiplier": 2.0,
+   "allocated_nodes": 29,
+   "notables": [
+    "Heavy Ammunition",
+    "Catlike Agility",
+    "Honed Instincts",
+    "Vile Wounds",
+    "Blur",
+    "Clean Shot",
+    "Careful Aim"
+   ],
+   "ascendancy_notables": [],
+   "keystones": [],
+   "active_skills": [
+    "Lightning Arrow",
+    "Lightning Rod",
+    "Electrocuting Arrow",
+    "Voltaic Mark",
+    "Herald of Thunder"
+   ],
+   "import_warnings": [],
+   "unmodeled_1_0_elements": [],
+   "unresolved_equipment_slots": [],
+   "movement_speed_mod": 1.203,
+   "phys_max_hit": 788.0,
+   "fire_max_hit": 2388.0,
+   "cold_max_hit": 2814.0,
+   "lightning_max_hit": 2814.0,
+   "chaos_max_hit": 788.0
+  }
+ },
+ {
+  "stage": "a3_l35",
+  "level": 35,
+  "points": 44,
+  "asc": [
+   "Projectile Proximity Specialisation",
+   "Endless Munitions"
+  ],
+  "picked": [
+   "Honed Instincts",
+   "Clean Shot",
+   "Vile Wounds",
+   "Catlike Agility",
+   "Careful Aim",
+   "Heavy Ammunition",
+   "Primal Sundering",
+   "Careful Consideration"
+  ],
+  "gems": [
+   [
+    "Lightning Arrow",
+    9,
+    [
+     "Innervate",
+     "Elemental Armament II",
+     "Fork",
+     "Longshot II"
+    ]
+   ],
+   [
+    "Lightning Rod",
+    9,
+    [
+     "Elemental Armament II",
+     "Concentrated Area",
+     "Longshot II",
+     "Elemental Focus"
+    ]
+   ],
+   [
+    "Electrocuting Arrow",
+    9,
+    [
+     "Elemental Armament II",
+     "Longshot II",
+     "Elemental Focus",
+     "Deliberation"
+    ]
+   ],
+   [
+    "Voltaic Mark",
+    9,
+    []
+   ],
+   [
+    "Herald of Thunder",
+    9,
+    []
+   ]
+  ],
+  "stats": {
+   "level": 35,
+   "main_skill": "Lightning Arrow",
+   "source_skill_group": 1,
+   "skill_groups": {
+    "1": "Lightning Arrow",
+    "2": "Lightning Rod",
+    "3": "Electrocuting Arrow",
+    "4": "Voltaic Mark",
+    "5": "Herald of Thunder"
+   },
+   "full_dps": 5469.2320611941,
+   "total_dps": 1662.2043754275,
+   "combined_dps": 1662.2043754275,
+   "total_ehp": 2345.7033786152,
+   "life": 1062.0,
+   "energy_shield": 0.0,
+   "mana": 236.0,
+   "mana_cost": 30.0,
+   "mana_net_sustain": -30.89,
+   "mana_sustainable": false,
+   "spirit_total": 30,
+   "spirit_reserved": 30,
+   "fire_resist": 65.0,
+   "cold_resist": 70.0,
+   "lightning_resist": 75.0,
+   "chaos_resist": 12.0,
+   "evade_chance": 16.0,
+   "deflect_chance": 0.0,
+   "evasion": 1761.0,
+   "armour": 0.0,
+   "str_total": 43,
+   "dex_total": 137,
+   "int_total": 33,
+   "req_str": 15,
+   "req_dex": 60,
+   "req_int": 15,
+   "attributes_met": true,
+   "attack_cast_speed": 1.4231,
+   "crit_chance": 5.26,
+   "crit_multiplier": 2.0,
+   "allocated_nodes": 50,
+   "notables": [
+    "Heavy Ammunition",
+    "Careful Consideration",
+    "Catlike Agility",
+    "Honed Instincts",
+    "Vile Wounds",
+    "Blur",
+    "Clean Shot",
+    "Careful Aim",
+    "Primal Sundering"
+   ],
+   "ascendancy_notables": [
+    "Endless Munitions",
+    "Far Shot"
+   ],
+   "keystones": [],
+   "active_skills": [
+    "Lightning Arrow",
+    "Lightning Rod",
+    "Electrocuting Arrow",
+    "Voltaic Mark",
+    "Herald of Thunder"
+   ],
+   "import_warnings": [],
+   "unmodeled_1_0_elements": [],
+   "unresolved_equipment_slots": [],
+   "movement_speed_mod": 1.251,
+   "phys_max_hit": 1062.0,
+   "fire_max_hit": 2795.0,
+   "cold_max_hit": 3218.0,
+   "lightning_max_hit": 3793.0,
+   "chaos_max_hit": 1207.0
+  }
+ },
+ {
+  "stage": "a4_l50",
+  "level": 50,
+  "points": 61,
+  "asc": [
+   "Projectile Proximity Specialisation",
+   "Endless Munitions",
+   "Gathering Winds"
+  ],
+  "picked": [
+   "Honed Instincts",
+   "Clean Shot",
+   "Vile Wounds",
+   "Catlike Agility",
+   "Careful Aim",
+   "Heavy Ammunition",
+   "Primal Sundering",
+   "Careful Consideration",
+   "Surging Currents",
+   "Locked On",
+   "Precision Salvo",
+   "Death from Afar"
+  ],
+  "gems": [
+   [
+    "Lightning Arrow",
+    12,
+    [
+     "Innervate",
+     "Elemental Armament II",
+     "Fork",
+     "Longshot II"
+    ]
+   ],
+   [
+    "Lightning Rod",
+    12,
+    [
+     "Elemental Armament II",
+     "Concentrated Area",
+     "Longshot II",
+     "Elemental Focus"
+    ]
+   ],
+   [
+    "Electrocuting Arrow",
+    12,
+    [
+     "Elemental Armament II",
+     "Longshot II",
+     "Elemental Focus",
+     "Deliberation"
+    ]
+   ],
+   [
+    "Voltaic Mark",
+    12,
+    []
+   ],
+   [
+    "Herald of Thunder",
+    12,
+    []
+   ],
+   [
+    "Wind Dancer",
+    12,
+    []
+   ]
+  ],
+  "stats": {
+   "level": 50,
+   "main_skill": "Lightning Arrow",
+   "source_skill_group": 1,
+   "skill_groups": {
+    "1": "Lightning Arrow",
+    "2": "Lightning Rod",
+    "3": "Electrocuting Arrow",
+    "4": "Voltaic Mark",
+    "5": "Herald of Thunder",
+    "6": "Wind Dancer"
+   },
+   "full_dps": 22174.712968875,
+   "total_dps": 6570.2062496433,
+   "combined_dps": 6570.2062496433,
+   "total_ehp": 3340.6461906661,
+   "life": 1340.0,
+   "energy_shield": 0.0,
+   "mana": 284.0,
+   "mana_cost": 42.0,
+   "mana_net_sustain": -52.44,
+   "mana_sustainable": false,
+   "spirit_total": 60,
+   "spirit_reserved": 60,
+   "fire_resist": 75.0,
+   "cold_resist": 75.0,
+   "lightning_resist": 75.0,
+   "chaos_resist": 15.0,
+   "evade_chance": 20.0,
+   "deflect_chance": 0.0,
+   "evasion": 2323.0,
+   "armour": 0.0,
+   "str_total": 22,
+   "dex_total": 155,
+   "int_total": 27,
+   "req_str": 15,
+   "req_dex": 89,
+   "req_int": 15,
+   "attributes_met": true,
+   "attack_cast_speed": 1.5867,
+   "crit_chance": 4.75,
+   "crit_multiplier": 2.25,
+   "allocated_nodes": 69,
+   "notables": [
+    "Death from Afar",
+    "Heavy Ammunition",
+    "Careful Consideration",
+    "Precision Salvo",
+    "Catlike Agility",
+    "Honed Instincts",
+    "Vile Wounds",
+    "Blur",
+    "Surging Currents",
+    "Clean Shot",
+    "Careful Aim",
+    "Primal Sundering",
+    "Locked On"
+   ],
+   "ascendancy_notables": [
+    "Gathering Winds",
+    "Endless Munitions",
+    "Far Shot"
+   ],
+   "keystones": [],
+   "active_skills": [
+    "Lightning Arrow",
+    "Lightning Rod",
+    "Electrocuting Arrow",
+    "Voltaic Mark",
+    "Herald of Thunder",
+    "Wind Dancer"
+   ],
+   "import_warnings": [],
+   "unmodeled_1_0_elements": [],
+   "unresolved_equipment_slots": [],
+   "movement_speed_mod": 1.251,
+   "phys_max_hit": 1340.0,
+   "fire_max_hit": 4786.0,
+   "cold_max_hit": 4786.0,
+   "lightning_max_hit": 4786.0,
+   "chaos_max_hit": 1576.0
+  }
+ },
+ {
+  "stage": "a6_l62",
+  "level": 62,
+  "points": 81,
+  "asc": [
+   "Projectile Proximity Specialisation",
+   "Endless Munitions",
+   "Gathering Winds",
+   "Mirage Deadeye"
+  ],
+  "picked": [
+   "Honed Instincts",
+   "Clean Shot",
+   "Vile Wounds",
+   "Catlike Agility",
+   "Careful Aim",
+   "Heavy Ammunition",
+   "Primal Sundering",
+   "Careful Consideration",
+   "Surging Currents",
+   "Locked On",
+   "Precision Salvo",
+   "Death from Afar",
+   "Catalysis",
+   "Escape Velocity",
+   "Forces of Nature",
+   "Staunch Deflection",
+   "Frazzled",
+   "Maiming Strike"
+  ],
+  "gems": [
+   [
+    "Lightning Arrow",
+    14,
+    [
+     "Innervate",
+     "Elemental Armament II",
+     "Fork",
+     "Longshot II"
+    ]
+   ],
+   [
+    "Lightning Rod",
+    14,
+    [
+     "Elemental Armament II",
+     "Concentrated Area",
+     "Longshot II",
+     "Elemental Focus"
+    ]
+   ],
+   [
+    "Electrocuting Arrow",
+    14,
+    [
+     "Elemental Armament II",
+     "Longshot II",
+     "Elemental Focus",
+     "Deliberation"
+    ]
+   ],
+   [
+    "Voltaic Mark",
+    14,
+    []
+   ],
+   [
+    "Magnetic Salvo",
+    14,
+    [
+     "Elemental Armament II",
+     "Longshot II",
+     "Elemental Focus",
+     "Deliberation"
+    ]
+   ],
+   [
+    "Herald of Thunder",
+    14,
+    []
+   ],
+   [
+    "Wind Dancer",
+    14,
+    []
+   ]
+  ],
+  "stats": {
+   "level": 62,
+   "main_skill": "Lightning Arrow",
+   "source_skill_group": 1,
+   "skill_groups": {
+    "1": "Lightning Arrow",
+    "2": "Lightning Rod",
+    "3": "Electrocuting Arrow",
+    "4": "Voltaic Mark",
+    "5": "Magnetic Salvo",
+    "6": "Herald of Thunder",
+    "7": "Wind Dancer",
+    "8": "Mirage Deadeye",
+    "9": "Cast on Elemental Ailment",
+    "10": "Cast on Critical",
+    "11": "Cast on Dodge",
+    "12": "Rhoa Mount",
+    "13": "Archmage",
+    "14": "Trinity",
+    "15": "Eternal Rage"
+   },
+   "full_dps": 60589.239976733,
+   "total_dps": 16027.345204488,
+   "combined_dps": 16027.345204488,
+   "total_ehp": 4921.6740050952,
+   "life": 1699.0,
+   "energy_shield": 0.0,
+   "mana": 359.0,
+   "mana_cost": 50.0,
+   "mana_net_sustain": -59.85,
+   "mana_sustainable": false,
+   "spirit_total": 130,
+   "spirit_reserved": 60,
+   "fire_resist": 76.0,
+   "cold_resist": 76.0,
+   "lightning_resist": 64.0,
+   "chaos_resist": 18.0,
+   "evade_chance": 29.0,
+   "deflect_chance": 12.0,
+   "evasion": 3698.0,
+   "armour": 0.0,
+   "str_total": 27,
+   "dex_total": 172,
+   "int_total": 32,
+   "req_str": 20,
+   "req_dex": 108,
+   "req_int": 20,
+   "attributes_met": true,
+   "attack_cast_speed": 1.599,
+   "crit_chance": 4.9,
+   "crit_multiplier": 2.25,
+   "allocated_nodes": 91,
+   "notables": [
+    "Forces of Nature",
+    "Death from Afar",
+    "Heavy Ammunition",
+    "Escape Velocity",
+    "Careful Consideration",
+    "Precision Salvo",
+    "Catlike Agility",
+    "Honed Instincts",
+    "Vile Wounds",
+    "Catalysis",
+    "Frazzled",
+    "Staunch Deflection",
+    "Blur",
+    "Maiming Strike",
+    "Surging Currents",
+    "Clean Shot",
+    "Careful Aim",
+    "Primal Sundering",
+    "Locked On"
+   ],
+   "ascendancy_notables": [
+    "Gathering Winds",
+    "Mirage Deadeye",
+    "Endless Munitions",
+    "Far Shot"
+   ],
+   "keystones": [],
+   "active_skills": [
+    "Lightning Arrow",
+    "Lightning Rod",
+    "Electrocuting Arrow",
+    "Voltaic Mark",
+    "Magnetic Salvo",
+    "Herald of Thunder",
+    "Wind Dancer",
+    "Mirage Deadeye",
+    "Cast on Elemental Ailment",
+    "Cast on Critical",
+    "Cast on Dodge",
+    "Rhoa Mount",
+    "Archmage",
+    "Trinity",
+    "Eternal Rage"
+   ],
+   "import_warnings": [],
+   "unmodeled_1_0_elements": [],
+   "unresolved_equipment_slots": [],
+   "movement_speed_mod": 1.28,
+   "phys_max_hit": 1760.0,
+   "fire_max_hit": 6293.0,
+   "cold_max_hit": 6293.0,
+   "lightning_max_hit": 4356.0,
+   "chaos_max_hit": 2072.0
+  }
+ },
+ {
+  "stage": "maps_l75",
+  "level": 75,
+  "points": 98,
+  "asc": [
+   "Projectile Proximity Specialisation",
+   "Endless Munitions",
+   "Gathering Winds",
+   "Mirage Deadeye"
+  ],
+  "picked": [
+   "Honed Instincts",
+   "Clean Shot",
+   "Vile Wounds",
+   "Catlike Agility",
+   "Careful Aim",
+   "Heavy Ammunition",
+   "Primal Sundering",
+   "Careful Consideration",
+   "Surging Currents",
+   "Locked On",
+   "Precision Salvo",
+   "Death from Afar",
+   "Catalysis",
+   "Escape Velocity",
+   "Forces of Nature",
+   "Staunch Deflection",
+   "Frazzled",
+   "Maiming Strike",
+   "Battle-hardened",
+   "Enduring Deflection",
+   "Freedom of Movement"
+  ],
+  "gems": [
+   [
+    "Lightning Arrow",
+    17,
+    [
+     "Innervate",
+     "Elemental Armament II",
+     "Fork",
+     "Longshot II"
+    ]
+   ],
+   [
+    "Lightning Rod",
+    17,
+    [
+     "Elemental Armament II",
+     "Concentrated Area",
+     "Longshot II",
+     "Elemental Focus"
+    ]
+   ],
+   [
+    "Electrocuting Arrow",
+    17,
+    [
+     "Elemental Armament II",
+     "Longshot II",
+     "Elemental Focus",
+     "Deliberation"
+    ]
+   ],
+   [
+    "Voltaic Mark",
+    17,
+    []
+   ],
+   [
+    "Magnetic Salvo",
+    17,
+    [
+     "Elemental Armament II",
+     "Longshot II",
+     "Elemental Focus",
+     "Deliberation"
+    ]
+   ],
+   [
+    "Herald of Thunder",
+    17,
+    []
+   ],
+   [
+    "Wind Dancer",
+    17,
+    []
+   ]
+  ],
+  "stats": {
+   "level": 75,
+   "main_skill": "Lightning Arrow",
+   "source_skill_group": 1,
+   "skill_groups": {
+    "1": "Lightning Arrow",
+    "2": "Lightning Rod",
+    "3": "Electrocuting Arrow",
+    "4": "Voltaic Mark",
+    "5": "Magnetic Salvo",
+    "6": "Herald of Thunder",
+    "7": "Wind Dancer",
+    "8": "Mirage Deadeye"
+   },
+   "full_dps": 111072.71060262,
+   "total_dps": 29113.109608443,
+   "combined_dps": 29113.109608443,
+   "total_ehp": 7152.2046127703,
+   "life": 2158.0,
+   "energy_shield": 0.0,
+   "mana": 435.0,
+   "mana_cost": 55.0,
+   "mana_net_sustain": -68.28,
+   "mana_sustainable": false,
+   "spirit_total": 135,
+   "spirit_reserved": 60,
+   "fire_resist": 76.0,
+   "cold_resist": 76.0,
+   "lightning_resist": 61.0,
+   "chaos_resist": 20.0,
+   "evade_chance": 37.0,
+   "deflect_chance": 16.0,
+   "evasion": 5321.0,
+   "armour": 0.0,
+   "str_total": 42,
+   "dex_total": 190,
+   "int_total": 42,
+   "req_str": 20,
+   "req_dex": 149,
+   "req_int": 20,
+   "attributes_met": true,
+   "attack_cast_speed": 1.6851,
+   "crit_chance": 6.25,
+   "crit_multiplier": 2.25,
+   "allocated_nodes": 108,
+   "notables": [
+    "Forces of Nature",
+    "Death from Afar",
+    "Heavy Ammunition",
+    "Escape Velocity",
+    "Careful Consideration",
+    "Precision Salvo",
+    "Catlike Agility",
+    "Honed Instincts",
+    "Vile Wounds",
+    "Catalysis",
+    "Frazzled",
+    "Staunch Deflection",
+    "Blur",
+    "Maiming Strike",
+    "Surging Currents",
+    "Enduring Deflection",
+    "Clean Shot",
+    "Remorseless",
+    "Feel no Pain",
+    "Careful Aim",
+    "Primal Sundering",
+    "Freedom of Movement",
+    "Battle-hardened",
+    "Locked On"
+   ],
+   "ascendancy_notables": [
+    "Gathering Winds",
+    "Mirage Deadeye",
+    "Endless Munitions",
+    "Far Shot"
+   ],
+   "keystones": [],
+   "active_skills": [
+    "Lightning Arrow",
+    "Lightning Rod",
+    "Electrocuting Arrow",
+    "Voltaic Mark",
+    "Magnetic Salvo",
+    "Herald of Thunder",
+    "Wind Dancer",
+    "Mirage Deadeye"
+   ],
+   "import_warnings": [],
+   "unmodeled_1_0_elements": [],
+   "unresolved_equipment_slots": [],
+   "movement_speed_mod": 1.37,
+   "phys_max_hit": 2233.0,
+   "fire_max_hit": 7993.0,
+   "cold_max_hit": 7993.0,
+   "lightning_max_hit": 5138.0,
+   "chaos_max_hit": 2698.0
+  }
+ }
+]

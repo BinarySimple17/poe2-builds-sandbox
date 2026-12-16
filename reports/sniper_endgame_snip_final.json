@@ -1,0 +1,163 @@
+{
+ "brief": {
+  "level": 88,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 1,
+  "skill_groups": {
+   "1": "Lightning Arrow",
+   "2": "Lightning Rod",
+   "3": "Electrocuting Arrow",
+   "4": "Magnetic Salvo",
+   "5": "Voltaic Mark",
+   "6": "Herald of Thunder",
+   "7": "Wind Dancer",
+   "8": "Mirage Deadeye"
+  },
+  "full_dps": 199168.36059268,
+  "total_dps": 61173.761752092,
+  "combined_dps": 61173.761752092,
+  "total_ehp": 11306.063575342,
+  "life": 2548.0,
+  "energy_shield": 0.0,
+  "mana": 479.0,
+  "mana_cost": 80.0,
+  "mana_net_sustain": -122.24,
+  "mana_sustainable": false,
+  "spirit_total": 140,
+  "spirit_reserved": 60,
+  "fire_resist": 75.0,
+  "cold_resist": 75.0,
+  "lightning_resist": 75.0,
+  "chaos_resist": 20.0,
+  "evade_chance": 47.0,
+  "deflect_chance": 29.0,
+  "evasion": 8182.0,
+  "armour": 0.0,
+  "str_total": 45,
+  "dex_total": 179,
+  "int_total": 37,
+  "req_str": 15,
+  "req_dex": 163,
+  "req_int": 25,
+  "attributes_met": true,
+  "attack_cast_speed": 1.863,
+  "crit_chance": 5.0,
+  "crit_multiplier": 2.25,
+  "allocated_nodes": 120,
+  "notables": [
+   "Forces of Nature",
+   "Afterimage",
+   "Death from Afar",
+   "Heavy Ammunition",
+   "Escape Velocity",
+   "Careful Consideration",
+   "Precision Salvo",
+   "Catlike Agility",
+   "The Wild Cat",
+   "Honed Instincts",
+   "Vile Wounds",
+   "Catalysis",
+   "Frazzled",
+   "Staunch Deflection",
+   "Blur",
+   "Maiming Strike",
+   "Surging Currents",
+   "Enduring Deflection",
+   "Clean Shot",
+   "Remorseless",
+   "Feel no Pain",
+   "Careful Aim",
+   "Primal Sundering",
+   "Freedom of Movement",
+   "Battle-hardened",
+   "Locked On"
+  ],
+  "ascendancy_notables": [
+   "Gathering Winds",
+   "Mirage Deadeye",
+   "Endless Munitions",
+   "Far Shot"
+  ],
+  "keystones": [],
+  "active_skills": [
+   "Lightning Arrow",
+   "Lightning Rod",
+   "Electrocuting Arrow",
+   "Magnetic Salvo",
+   "Voltaic Mark",
+   "Herald of Thunder",
+   "Wind Dancer",
+   "Mirage Deadeye"
+  ],
+  "import_warnings": [],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 1.329,
+  "phys_max_hit": 2644.0,
+  "fire_max_hit": 9100.0,
+  "cold_max_hit": 9100.0,
+  "lightning_max_hit": 9100.0,
+  "chaos_max_hit": 3185.0
+ },
+ "audit": {
+  "dps_inflation_pct": 131.41,
+  "ehp_inflation_pct": 0.0,
+  "stripped_flags": [
+   {
+    "flag": "enemyDistance",
+    "raw_value": 60,
+    "sustainable_value": null,
+    "dps_inflation_pct": 60.28,
+    "ehp_inflation_pct": 0.0,
+    "backed_by": [],
+    "reason": "Distance to enemy:"
+   },
+   {
+    "flag": "conditionEnemyShocked",
+    "raw_value": true,
+    "sustainable_value": null,
+    "dps_inflation_pct": 43.42,
+    "ehp_inflation_pct": 0.0,
+    "backed_by": [],
+    "reason": "Is the enemy Shocked?"
+   }
+  ],
+  "unmodeled_mechanics": [],
+  "unmodeled_1_0_elements": [],
+  "warnings": [
+   "Configured DPS is inflated by +131.4% above sustainable Pinnacle Boss baseline.",
+   "Thin Elemental Resist Overcap (< +30%: Cold +24%) — Capped elemental resistance overcap (Cold +24%) is below the +30% target. Overcap buffers resistance reductions from Exposure (-30%) and curses. Penetration applies separately to Hits after the cap.",
+   "[CRITICAL] Pinnacle Physical Slam One-Shot Risk (Phys Max Hit 2,644)",
+   "1.0: Corrupted Blood 2x Stored Burst Risk (Cap 1,274 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 1,274 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]",
+   "1.0: 0/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]",
+   "Low Player Item Rarity (0% IIR) — for endgame mapping (Breach/Wildwood/Expedition), targeting ~100–125% IIR on rings/helm gives the steepest drop-tier gain.",
+   "Multi-part skill (Lightning Arrow: Projectile: 26,404, Beam: 26,404) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher."
+  ],
+  "warning_codes": [
+   "dps_inflated",
+   "thin_resist_overcap",
+   "corrupted_blood_1_0_burst_doubler",
+   "charm_slots_1_0_capacity",
+   "low_player_iir",
+   "multi_part_skill_dps"
+  ],
+  "bottlenecks": [
+   "Low Chaos Resistance (20%) — Chaos deals 2x to ES; prioritize Chaos Res on Amethyst Ring / Belt / Soul Cores.",
+   "Unsustainable Mana (27/s vs 149/s cost) — check `poe2 pob calc-breakdown ManaCost` or Mana Remnants / Efficiency support.",
+   "Low Pinnacle Physical Max Hit (2,644 < 6,000) — run `poe2 pob hc-audit` for highest-EHP defensive passives/gear.",
+   "High PoB inflation (+131%, top culprit: enemyDistance) — evaluate upgrades against sustainable Pinnacle DPS rather than padded tooltip."
+  ],
+  "bottleneck_codes": [
+   "low_chaos_resist",
+   "unsustainable_mana",
+   "low_phys_max_hit",
+   "high_pob_inflation"
+  ],
+  "attribute_margins": {
+   "str": 30,
+   "dex": 16,
+   "int": 12
+  },
+  "pinnacle_ready": false
+ }
+}

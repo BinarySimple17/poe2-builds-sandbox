@@ -1,0 +1,93 @@
+act2 + act1 quests         dps=    985 ehp=   772 life= 468 res=14/14/38/19 ev%=10 attrs_ok=False str/dex/int=18/88/33 req=21/41/17 cost=14.0 aps=1.39 mana/s=-8.04 spirit=30/30
+   main_skill: Lightning Arrow
+   mana_sustainable: False
+   deflect_chance: 0.0
+   evasion: 79.0
+   armour: 16.0
+   attack_cast_speed: 1.3886
+   crit_chance: 5.0
+-- groups:
+   g1 Guillotine: [('Guillotine', 4)]
+   g2 Herald of Thunder: [('Herald of Thunder', 5), ('Concentrated Area', 1), ('Elemental Armament II', 1)]
+   g3 Barrage: [('Barrage', 6)]
+   g4 Voltaic Mark: [('Voltaic Mark', 7)]
+   g5 Lightning Rod: [('Lightning Rod', 6), ('Concentrated Area', 1), ('Elemental Armament II', 1)]
+   g6 Frost Bomb: [('Frost Bomb', 1), ('Magnified Area I', 1)]
+   g7 Lightning Arrow: [('Lightning Arrow', 7), ('Innervate', 1), ('Elemental Armament II', 1)]
+   g8 Electrocuting Arrow: [('Electrocuting Arrow', 5), ('Rapid Attacks I', 1)]
+   g9 Guillotine: [('Guillotine', 3)]
+   g10 Thorns: [('ThornsPlayer', 1)]
+-- spirit: {'spirit_calculated': True, 'spirit_total': 30, 'spirit_reserved': 30, 'spirit_unreserved': 0}
+-- g2 Herald of Thunder    dps=      0 sockets=5 full=False
+      Fire Attunement            t1 +2700.2% replaces=None
+      Ignite I                   t1   +56.0% replaces=None
+      Searing Flame I            t2   +26.0% replaces=None
+      Amplification              t2    +0.0% replaces=None
+      Armour Demolisher I        t1    +0.0% replaces=None
+      Armour Explosion           t1    +0.0% replaces=None
+-- g5 Lightning Rod        dps=    493 sockets=5 full=False
+      Rapid Attacks I            t1   +14.2% replaces=None
+      Ambrosia I                 t2   +13.3% replaces=None
+      Lightning Attunement       t1    +8.2% replaces=None
+      Eternal Flame I            t1    +0.2% replaces=None
+      Ignite I                   t1    +0.1% replaces=None
+      Amplification              t2    +0.0% replaces=None
+-- g6 Frost Bomb           dps=      7 sockets=5 full=False
+      Spell Echo                 t2  +100.0% replaces=None
+      Considered Casting         t2   +36.1% replaces=None
+      Concentrated Area          t1   +31.1% replaces=None
+      Controlled Destruction     t1   +16.1% replaces=None
+      Ambrosia I                 t2   +13.1% replaces=None
+      Cold Attunement            t1    +1.6% replaces=None
+-- g7 Lightning Arrow      dps=    990 sockets=5 full=False
+      Rapid Attacks I            t1   +14.1% replaces=None
+      Ambrosia I                 t2   +13.9% replaces=None
+      Lightning Attunement       t1    +8.5% replaces=None
+      Ignite I                   t1    +0.2% replaces=None
+      Embitter                   t2    +0.1% replaces=None
+      Eternal Flame I            t1    +0.1% replaces=None
+-- g8 Electrocuting Arrow  dps=    868 sockets=5 full=False
+      Elemental Armament II      t2   +24.6% replaces=None
+      Elemental Armament I       t1   +19.8% replaces=None
+      Ambrosia I                 t2   +14.0% replaces=None
+      Lightning Attunement       t1    +8.2% replaces=None
+      Ignite I                   t1    +0.1% replaces=None
+      Eternal Flame I            t1    +0.0% replaces=None
+-- attribute margins: {'str': -3, 'dex': 47, 'int': 16}
+-- items:
+   Weapon 1       RARE    Loath Siege, Shortbow (Shortbow) runes=['Lesser Storm Rune', 'Lesser Storm Rune']
+   Weapon 2       RARE    Hypnotic Nails, Fire Quiver (Fire Quiver) runes=[]
+   Helmet         UNIQUE  The Devouring Diadem, Wicker Tiara (Wicker Tiara) runes=['Lesser Iron Rune']
+   Body Armour    UNIQUE  Apron of Emiran, Hermit Garb (Hermit Garb) runes=['Lesser Storm Rune', 'Lesser Robust Rune']
+   Gloves         RARE    Dragon Grip, Rope Cuffs (Rope Cuffs) runes=[]
+   Boots          RARE    Phoenix Pace, Threaded Shoes (Threaded Shoes) runes=[]
+   Amulet         RARE    Dragon Medallion, Crimson Amulet (Crimson Amulet) runes=[]
+   Ring 1         MAGIC   Precise Iron Ring of the Whelpling (Iron Ring) runes=[]
+   Ring 2         RARE    Blood Knuckle, Iron Ring (Iron Ring) runes=[]
+   Belt           RARE    Soul Lash, Linen Belt (Linen Belt) runes=[]
+   Charm 1        MAGIC   Sunny Topaz Charm of the Wide (Topaz Charm) runes=[]
+   Flask 1        MAGIC   Compact Giant Life Flask of the Constant (Giant Life Flask) runes=[]
+   Flask 2        MAGIC   Dense Grand Mana Flask of the Practitioner (Grand Mana Flask) runes=[]
+-- next nodes (measured with connect_path):
+   Marked for Death             8pt dps   +0.0% (+0.0%/pt)
+   Crystal Elixir               9pt dps  +26.2% (+2.9%/pt)
+   Imbibed Power                5pt dps  +21.0% (+4.2%/pt)
+   Exploit                      6pt dps  +19.2% (+3.2%/pt)
+   Stand and Deliver            3pt dps  +18.9% (+6.3%/pt)
+   Coming Calamity              7pt dps  +17.7% (+2.5%/pt)
+   Short Shot                   9pt dps  +16.4% (+1.8%/pt)
+   Careful Aim                  8pt dps  +15.9% (+2.0%/pt)
+-- gear what-if:
+   body +150 evasion        dps   +0.0% ehp  +43.5% attrs=False
+   body +80 life            dps   +0.0% ehp  +14.0% attrs=False
+   amulet +40% all res      dps   +0.0% ehp  +50.2% attrs=False
+   ring1 +30 fire res       dps   +0.0% ehp   +9.4% attrs=False
+   ring2 +30 light res      dps   +0.0% ehp   +9.4% attrs=False
+   boots +30 cold res       dps   +0.0% ehp   +9.4% attrs=False
+   bow +1-15 lightning      dps  +12.2% ehp   +0.0% attrs=False
+   bow +5-12 phys           dps  +21.2% ehp   +0.0% attrs=False
+   quiver +1-8 lightning    dps   +6.9% ehp   +0.0% attrs=False
+   gloves +1-8 lightning    dps   +6.9% ehp   +0.0% attrs=False
+   ring1 +10 str            dps   +0.0% ehp   +3.5% attrs=True
+   amulet +20 str           dps   +0.0% ehp   +7.0% attrs=True
+-- audit keys: {"dps_inflation_pct": 137.48, "ehp_inflation_pct": 30.94, "unparsed_modifiers": [{"source": "Weapon 2", "item_name": "Hypnotic Nails, Fire Quiver", "line": "+14% Surpassing chance to Pierce a target"}, {"source": "Helmet", "item_name": "The Devouring Diadem, Wicker Tiara", "line": "Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life"}], "unmodeled_mechanics": [], "warnings": ["Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).", "skill_group_mismatch: Saved build selected skill group #8 (Electrocuting Arrow), while PoB2 calculated group #7 (Lightning Arrow). Confirm the intended skill with skill_group=<N>.", "Configured DPS is inflated by +137.5% above sustainable Pinnacle Boss baseline.", "Configured EHP is inflated by +30.9% above sustainable Pinnacle Boss baseline.", "Uncapped Fire Resistance (14% / 75%)", "Uncapped Cold Resistance (14% / 75%)", "Uncapped Lightning Resistance (13% / 75%)", "3 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: None) — Equipped items (Weapon 1 (Loath Siege, Shortbow: Lesser Storm Rune, Lesser Storm Rune), Helmet (The Devouring Diadem, Wicker Tiara: Lesser Iron Rune), Body Armour (Apron of Emiran, Hermit Garb: Lesser Storm Rune, Lesser Robust Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).", "[CRITICAL] Chaos Hits Deal 2x ES Damage (Chaos Max Hit 665 @ 19% Res)", "[CRITICAL] Unmet Attribute Requirements (Str 18/21)", "1.0: Corrupted Blood 2x Stored Burst Risk (Cap 234 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 234 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]", "1.0: 1/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]", "Multi-part skill (Lightnin

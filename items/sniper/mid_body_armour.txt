@@ -1,0 +1,19 @@
+Rarity: Rare
+Exquisite Vest
+Exquisite Vest
+Ignore all Movement Penalties from Armour
+--------
+Quality: +0
+Evasion Rating: 425
+--------
+Requirements:
+Dex: 113
+--------
+Sockets: S S
+--------
+Item Level: 65
+--------
++130 to maximum Life
++31% to Lightning Resistance
++36% to Fire Resistance
++28 to Dexterity

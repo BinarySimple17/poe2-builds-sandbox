@@ -1,0 +1,40 @@
+base: dps=985 ehp=772 life=468 res=14/14/38 attrs_ok=False str/dex/int=18/88/33 mana/s=-8.04
+A Wrath Spiral           Ruby Ring         1ex attrs=True dps=  950 (-3.5%) ehp=  926 (+19.9%) life=519 res=[30, 14, 54] mana/s=-8.04
+A Corruption Whorl       Sapphire Ring     2ex attrs=True dps=  971 (-1.4%) ehp=  908 (+17.6%) life=509 res=[17, 42, 38] mana/s=-8.04
+A Corruption Eye         Topaz Ring        2ex attrs=True dps=1,048 (+6.4%) ehp=  909 (+17.7%) life=517 res=[4, 14, 75] mana/s=-8.04
+A Fate Twirl             Sapphire Ring     3ex attrs=True dps=1,018 (+3.4%) ehp=  940 (+21.7%) life=530 res=[4, 55, 38] mana/s=-8.04
+A Mind Circle            Topaz Ring        3ex attrs=True dps=  950 (-3.5%) ehp=  923 (+19.5%) life=527 res=[4, 14, 75] mana/s=-8.04
+A Tempest Twirl          Ruby Ring         3ex attrs=True dps=  950 (-3.5%) ehp=  917 (+18.7%) life=511 res=[47, 14, 38] mana/s=-8.04
+A Apocalypse Hold        Ruby Ring         3ex attrs=True dps=1,065 (+8.2%) ehp=  924 (+19.7%) life=514 res=[39, 23, 38] mana/s=-7.54
+A Blood Spiral           Ruby Ring         4ex attrs=True dps=  950 (-3.5%) ehp=  930 (+20.4%) life=518 res=[38, 19, 43] mana/s=-5.44
+A Gale Knuckle           Topaz Ring        5ex attrs=True dps=  969 (-1.6%) ehp=  919 (+19.0%) life=518 res=[16, 14, 66] mana/s=-7.04
+A Pandemonium Circle     Topaz Ring        5ex attrs=True dps=  975 (-1.0%) ehp=  920 (+19.1%) life=517 res=[4, 27, 66] mana/s=-8.04
+B Corruption Whorl       Topaz Ring        1ex attrs=True dps=  956 (-2.9%) ehp=  884 (+14.5%) life=500 res=[4, 14, 75] mana/s=-8.04
+B Miracle Band           Sapphire Ring     1ex attrs=True dps=  973 (-1.2%) ehp=  879 (+13.8%) life=515 res=[4, 41, 38] mana/s=-8.04
+B Brood Whorl            Sapphire Ring     1ex attrs=True dps=  950 (-3.5%) ehp=  901 (+16.7%) life=511 res=[4, 40, 38] mana/s=-8.04
+B (unnamed)              Sapphire Ring     1ex attrs=True dps=  983 (-0.2%) ehp=  854 (+10.6%) life=498 res=[4, 41, 38] mana/s=-8.04
+B Onslaught Band         Ruby Ring         1ex attrs=True dps=  995 (+1.1%) ehp=  946 (+22.5%) life=498 res=[37, 20, 44] mana/s=-6.34
+B Skull Grip             Ruby Ring         1ex attrs=True dps=  950 (-3.5%) ehp=  898 (+16.3%) life=498 res=[29, 32, 38] mana/s=-8.04
+B Honour Knot            Topaz Ring        1ex attrs=True dps=  950 (-3.5%) ehp=  893 (+15.6%) life=516 res=[12, 14, 62] mana/s=-7.34
+B (unnamed)              Topaz Ring        1ex attrs=True dps=  950 (-3.5%) ehp=  880 (+14.0%) life=514 res=[4, 14, 66] mana/s=-8.04
+B Mind Grasp             Topaz Ring        1ex attrs=True dps=  950 (-3.5%) ehp=  875 (+13.3%) life=500 res=[4, 14, 68] mana/s=-8.04
+B (unnamed)              Ruby Ring         1ex attrs=True dps=  950 (-3.5%) ehp=  870 (+12.7%) life=500 res=[32, 14, 38] mana/s=-8.04
+D Rift Grip              Ruby Ring         1ex attrs=True dps=  955 (-3.0%) ehp=  859 (+11.2%) life=501 res=[31, 14, 38] mana/s=-3.84
+D (unnamed)              Sapphire Ring     1ex attrs=True dps=  953 (-3.2%) ehp=  862 (+11.6%) life=500 res=[4, 43, 38] mana/s=-8.04
+D Spirit Gyre            Ruby Ring         1ex attrs=True dps=  950 (-3.5%) ehp=  961 (+24.4%) life=510 res=[32, 14, 38] mana/s=-8.04
+D Oblivion Nail          Topaz Ring        1ex attrs=True dps=  950 (-3.5%) ehp=  895 (+15.9%) life=516 res=[4, 14, 63] mana/s=-3.84
+D Foe Circle             Ruby Ring         1ex attrs=True dps=1,094 (+11.1%) ehp=  901 (+16.7%) life=500 res=[34, 14, 51] mana/s=-6.44
+D (unnamed)              Ruby Ring         1ex attrs=True dps=  987 (+0.2%) ehp=  852 (+10.3%) life=500 res=[29, 14, 38] mana/s=-8.04
+D (unnamed)              Topaz Ring        1ex attrs=True dps=  950 (-3.5%) ehp=  860 (+11.4%) life=498 res=[4, 14, 67] mana/s=-8.04
+D (unnamed)              Ruby Ring         1ex attrs=True dps=  950 (-3.5%) ehp=  862 (+11.6%) life=500 res=[33, 14, 38] mana/s=-8.04
+D Golem Finger           Ruby Ring         1ex attrs=True dps=  950 (-3.5%) ehp=  856 (+10.8%) life=499 res=[31, 14, 38] mana/s=-8.04
+D Plague Grasp           Topaz Ring        1ex attrs=True dps=1,078 (+9.5%) ehp=  866 (+12.1%) life=506 res=[4, 14, 65] mana/s=-7.44
+-- best 8:
+   Spirit Gyre            Ruby Ring        1ex attrs=True ehp=961 dps=950 res=[32, 14, 38] :: +28% to Fire Resistance (implicit); +78 to Evasion Rating; +20 to maximum Life; +11 to Strength; 5.2 Life Regeneration per second; Gain 4 Mana per enemy killed
+   Onslaught Band         Ruby Ring        1ex attrs=True ehp=946 dps=995 res=[37, 20, 44] :: +27% to Fire Resistance (implicit); Adds 1 to 5 Lightning damage to Attacks; +33 to Evasion Rating; +15 to Strength; +6% to all Elemental Resistances; 15% increased Mana Regeneration Rate; 10% increased Light Radius
+   Fate Twirl             Sapphire Ring    3ex attrs=True ehp=940 dps=1,018 res=[4, 55, 38] :: +28% to Cold Resistance (implicit); Adds 4 to 5 Cold damage to Attacks; +34 to maximum Life; 12% increased Cast Speed; +14 to Strength; +13% to Cold Resistance
+   Blood Spiral           Ruby Ring        4ex attrs=True ehp=930 dps=950 res=[38, 19, 43] :: +29% to Fire Resistance (implicit); +34 to maximum Life; +8 to Strength; +5% to all Elemental Resistances; 23% increased Mana Regeneration Rate
+   Wrath Spiral           Ruby Ring        1ex attrs=True ehp=926 dps=950 res=[30, 14, 54] :: +26% to Fire Resistance (implicit); +29 to maximum Life; +11 to Strength; +16% to Lightning Resistance; 4.2 Life Regeneration per second
+   Apocalypse Hold        Ruby Ring        3ex attrs=True ehp=924 dps=1,065 res=[39, 23, 38] :: +23% to Fire Resistance (implicit); Adds 6 to 9 Cold damage to Attacks; +30 to maximum Life; +13 to maximum Mana; +8 to Strength; +12% to Fire Resistance; +9% to Cold Resistance
+   Mind Circle            Topaz Ring       3ex attrs=True ehp=923 dps=950 res=[4, 14, 75] :: +28% to Lightning Resistance (implicit); +33 to maximum Life; +13 to Strength; +14% to Lightning Resistance
+   Pandemonium Circle     Topaz Ring       5ex attrs=True ehp=920 dps=975 res=[4, 27, 66] :: +28% to Lightning Resistance (implicit); 11% increased Lightning Damage; +25 to maximum Life; +12 to Strength; +13% to Cold Resistance

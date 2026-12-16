@@ -1,0 +1,18 @@
+Rarity: Rare
+Hardened Bracers
+Hardened Bracers
+--------
+Quality: +0
+Evasion Rating: 124
+--------
+Requirements:
+Dex: 67
+--------
+Sockets: S
+--------
+Item Level: 60
+--------
+Adds 1 to 3 Lightning Damage to Attacks
++120 to maximum Life
+12% increased Attack Speed
++31% to Cold Resistance

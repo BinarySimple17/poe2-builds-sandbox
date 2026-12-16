@@ -1,0 +1,12 @@
+Rarity: Rare
+Bloodstone Amulet
+Bloodstone Amulet
++(30-40) to maximum Life
+--------
+Quality: +0
+--------
+Item Level: 50
+--------
++30 to maximum Life
++40 to Dexterity
++16% to all Elemental Resistances

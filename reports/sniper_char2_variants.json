@@ -1,0 +1,90 @@
+[
+ {
+  "tag": "base",
+  "dps": 210.25744911921,
+  "ehp": 525.6543480726,
+  "mana": -6.57,
+  "cost": 10.0,
+  "aps": 1.4672
+ },
+ {
+  "tag": "LA gem 5 (max for lvl 15)",
+  "dps": 226.473324,
+  "ehp": 525.6543480726,
+  "mana": -9.51,
+  "cost": 12.0,
+  "aps": 1.4672
+ },
+ {
+  "tag": "Innervate->Lightning Attunement",
+  "dps": 242.45368591921,
+  "ehp": 525.6543480726,
+  "mana": -6.57,
+  "cost": 10.0,
+  "aps": 1.4672
+ },
+ {
+  "tag": "Innervate->Rapid Attacks I",
+  "dps": 238.41692891196,
+  "ehp": 525.6543480726,
+  "mana": -8.54,
+  "cost": 10.0,
+  "aps": 1.6637
+ },
+ {
+  "tag": "Innervate->Ambrosia I",
+  "dps": 251.50887751921,
+  "ehp": 525.6543480726,
+  "mana": -6.57,
+  "cost": 10.0,
+  "aps": 1.4672
+ },
+ {
+  "tag": "EA I->EA II",
+  "dps": 219.31264071921,
+  "ehp": 525.6543480726,
+  "mana": -6.57,
+  "cost": 10.0,
+  "aps": 1.4672
+ },
+ {
+  "tag": "Innerv->LAtt + EA I->EA II",
+  "dps": 251.50887751921,
+  "ehp": 525.6543480726,
+  "mana": -6.57,
+  "cost": 10.0,
+  "aps": 1.4672
+ },
+ {
+  "tag": "Innervate->Efficiency I",
+  "dps": 210.25744911921,
+  "ehp": 525.6543480726,
+  "mana": -2.17,
+  "cost": 7.0,
+  "aps": 1.4672
+ },
+ {
+  "tag": "EA I->Efficiency I",
+  "dps": 178.06121231921,
+  "ehp": 525.6543480726,
+  "mana": -2.17,
+  "cost": 7.0,
+  "aps": 1.4672
+ },
+ {
+  "tag": "+Rapid Attacks as 3rd support",
+  "dps": 238.41692891196,
+  "ehp": 525.6543480726,
+  "mana": -8.54,
+  "cost": 10.0,
+  "aps": 1.6637
+ },
+ {
+  "tag": "+Lightning Attunement 3rd support",
+  "dps": 274.92516171196,
+  "ehp": 525.6543480726,
+  "mana": -8.54,
+  "cost": 10.0,
+  "aps": 1.6637
+ }
+]

@@ -1,0 +1,23 @@
+Rarity: Rare
+Artillery Bow
+Artillery Bow
+Bow Rain Skills fire 50% increased number of Projectiles
+--------
+Quality: +10
+Physical Damage: 72-132
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.29
+--------
+Requirements:
+Dex: 80
+--------
+Sockets: S
+--------
+Item Level: 46
+--------
+110% increased Physical Damage
+Adds 1 to 55 Lightning Damage
+Adds 17 to 26 Cold Damage
++2 to Level of all Projectile Skills
+12% increased Attack Speed
+Gain 29 Life per enemy killed

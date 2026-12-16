@@ -1,0 +1,13 @@
+Rarity: Rare
+Forking Belt
+Forking Belt
+Has 1 Charm Slot
+Adds 1 to (20-30) Lightning damage to Attacks
+--------
+Quality: +0
+--------
+Item Level: 50
+--------
++90 to maximum Life
++31% to Fire Resistance
++31% to Chaos Resistance

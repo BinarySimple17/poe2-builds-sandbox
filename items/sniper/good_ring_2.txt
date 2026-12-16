@@ -1,0 +1,12 @@
+Rarity: Rare
+Sapphire Ring
+Sapphire Ring
++(20-30)% to Cold Resistance
+--------
+Quality: +0
+--------
+Item Level: 82
+--------
+Adds 21 to 32 Cold Damage to Attacks
++110 to maximum Life
++36% to Cold Resistance

@@ -1,0 +1,938 @@
+{
+ "base": {
+  "dps": 985,
+  "dps_pct": 0.0,
+  "ehp": 772,
+  "ehp_pct": 0.0,
+  "life": 468,
+  "es": 141,
+  "evasion": 79,
+  "res": [
+   14,
+   14,
+   38,
+   19
+  ],
+  "attrs_met": false,
+  "str": 18,
+  "dex": 88,
+  "int": 33,
+  "req": [
+   21,
+   41,
+   17
+  ],
+  "mana_s": -8.04,
+  "spirit": [
+   30,
+   30
+  ]
+ },
+ "items": [
+  {
+   "key": "h4",
+   "num": 4,
+   "slot": "Helmet",
+   "title": "Войлочная шляпа (Восто рж. спаситель) #4",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 701,
+   "ehp_pct": -9.2,
+   "life": 422,
+   "es": 80,
+   "evasion": 142,
+   "res": [
+    14,
+    14,
+    38,
+    0
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 88,
+   "int": 23,
+   "req": [
+    21,
+    41,
+    15
+   ],
+   "mana_s": -8.14,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "h9",
+   "num": 9,
+   "slot": "Helmet",
+   "title": "Химерический спаситель (Felt Cap) #9",
+   "dps": 990,
+   "dps_pct": 0.5,
+   "ehp": 772,
+   "ehp_pct": -0.1,
+   "life": 471,
+   "es": 80,
+   "evasion": 146,
+   "res": [
+    14,
+    14,
+    38,
+    0
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 94,
+   "int": 13,
+   "req": [
+    21,
+    41,
+    15
+   ],
+   "mana_s": -9.64,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "h10",
+   "num": 10,
+   "slot": "Helmet",
+   "title": "Катастрофический ореол (Felt Cap) #10",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 764,
+   "ehp_pct": -1.1,
+   "life": 436,
+   "es": 80,
+   "evasion": 148,
+   "res": [
+    21,
+    14,
+    52,
+    0
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 98,
+   "int": 13,
+   "req": [
+    21,
+    41,
+    15
+   ],
+   "mana_s": -8.44,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "h22",
+   "num": 22,
+   "slot": "Helmet",
+   "title": "Разрушительный кров (Iron Crown) #22",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 725,
+   "ehp_pct": -6.2,
+   "life": 422,
+   "es": 104,
+   "evasion": 79,
+   "res": [
+    14,
+    14,
+    51,
+    0
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 88,
+   "int": 13,
+   "req": [
+    21,
+    41,
+    15
+   ],
+   "mana_s": -9.24,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "b23",
+   "num": 23,
+   "slot": "Body Armour",
+   "title": "Звериный авторитет (Shrouded Vest) #23",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 761,
+   "ehp_pct": -1.5,
+   "life": 422,
+   "es": 104,
+   "evasion": 206,
+   "res": [
+    14,
+    14,
+    28,
+    19
+   ],
+   "attrs_met": false,
+   "str": 12,
+   "dex": 75,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -8.04,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "b25",
+   "num": 25,
+   "slot": "Body Armour",
+   "title": "Энтропическое отражение (Bone Raiment) #25",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 724,
+   "ehp_pct": -6.3,
+   "life": 438,
+   "es": 164,
+   "evasion": 42,
+   "res": [
+    14,
+    14,
+    35,
+    19
+   ],
+   "attrs_met": false,
+   "str": 12,
+   "dex": 68,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    28
+   ],
+   "mana_s": -8.04,
+   "spirit": [
+    62,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "b7",
+   "num": 7,
+   "slot": "Body Armour",
+   "title": "Солнечный спаситель (Marabout Garb) #7",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 749,
+   "ehp_pct": -3.1,
+   "life": 416,
+   "es": 140,
+   "evasion": 127,
+   "res": [
+    14,
+    27,
+    28,
+    19
+   ],
+   "attrs_met": false,
+   "str": 12,
+   "dex": 78,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -8.04,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "g33",
+   "num": 33,
+   "slot": "Gloves",
+   "title": "Роковые гвозди (Stocky Mitts) #33",
+   "dps": 957,
+   "dps_pct": -2.8,
+   "ehp": 818,
+   "ehp_pct": 6.0,
+   "life": 468,
+   "es": 134,
+   "evasion": 79,
+   "res": [
+    20,
+    14,
+    38,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 100,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -9.14,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "g32",
+   "num": 32,
+   "slot": "Gloves",
+   "title": "Нежелающие гвозди (Stocky Mitts) #32",
+   "dps": 995,
+   "dps_pct": 1.0,
+   "ehp": 758,
+   "ehp_pct": -1.8,
+   "life": 479,
+   "es": 134,
+   "evasion": 79,
+   "res": [
+    14,
+    14,
+    29,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 94,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -9.14,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "boot8",
+   "num": 8,
+   "slot": "Boots",
+   "title": "Здоровые Меховые сапоги облака #8",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 793,
+   "ehp_pct": 2.7,
+   "life": 470,
+   "es": 141,
+   "evasion": 44,
+   "res": [
+    14,
+    14,
+    44,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 82,
+   "int": 27,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -9.64,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "belt5",
+   "num": 5,
+   "slot": "Belt",
+   "title": "Фениксовая верность (Wide Belt) #5",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 798,
+   "ehp_pct": 3.3,
+   "life": 488,
+   "es": 141,
+   "evasion": 79,
+   "res": [
+    14,
+    4,
+    38,
+    19
+   ],
+   "attrs_met": true,
+   "str": 28,
+   "dex": 88,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -8.64,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "belt34",
+   "num": 34,
+   "slot": "Belt",
+   "title": "Ремень из сыромятной кожи #34",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 751,
+   "ehp_pct": -2.8,
+   "life": 468,
+   "es": 141,
+   "evasion": 79,
+   "res": [
+    14,
+    4,
+    38,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 88,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -8.64,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "r11",
+   "num": 11,
+   "slot": "Ring 1",
+   "title": "Нечестивое Кольцо с рубином #11",
+   "dps": 950,
+   "dps_pct": -3.5,
+   "ehp": 795,
+   "ehp_pct": 2.9,
+   "life": 468,
+   "es": 141,
+   "evasion": 79,
+   "res": [
+    24,
+    14,
+    38,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 88,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -8.04,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "r16",
+   "num": 16,
+   "slot": "Ring 1",
+   "title": "Кольцо с сапфиром #16",
+   "dps": 950,
+   "dps_pct": -3.5,
+   "ehp": 797,
+   "ehp_pct": 3.2,
+   "life": 468,
+   "es": 141,
+   "evasion": 79,
+   "res": [
+    4,
+    35,
+    38,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 88,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -8.04,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "r12",
+   "num": 12,
+   "slot": "Ring 1",
+   "title": "Кольцо с лазуритом #12",
+   "dps": 950,
+   "dps_pct": -3.5,
+   "ehp": 751,
+   "ehp_pct": -2.8,
+   "life": 468,
+   "es": 141,
+   "evasion": 79,
+   "res": [
+    4,
+    14,
+    38,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 88,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -7.24,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "a19",
+   "num": 19,
+   "slot": "Amulet",
+   "title": "Звериная цепь (Azure Amulet) #19",
+   "dps": 989,
+   "dps_pct": 0.5,
+   "ehp": 751,
+   "ehp_pct": -2.7,
+   "life": 472,
+   "es": 134,
+   "evasion": 89,
+   "res": [
+    10,
+    10,
+    34,
+    19
+   ],
+   "attrs_met": false,
+   "str": 20,
+   "dex": 90,
+   "int": 35,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -6.44,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "a13",
+   "num": 13,
+   "slot": "Amulet",
+   "title": "Крепкий Алый амулет углей #13",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 763,
+   "ehp_pct": -1.3,
+   "life": 484,
+   "es": 120,
+   "evasion": 79,
+   "res": [
+    18,
+    10,
+    34,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 88,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -9.24,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "q35",
+   "num": 35,
+   "slot": "Weapon 2",
+   "title": "Покалывающий Broadhead Quiver #35",
+   "dps": 818,
+   "dps_pct": -16.9,
+   "ehp": 772,
+   "ehp_pct": 0.0,
+   "life": 468,
+   "es": 141,
+   "evasion": 79,
+   "res": [
+    14,
+    14,
+    38,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 88,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -9.14,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "q28",
+   "num": 28,
+   "slot": "Weapon 2",
+   "title": "Рассекающий Broadhead Quiver #28",
+   "dps": 771,
+   "dps_pct": -21.7,
+   "ehp": 772,
+   "ehp_pct": 0.0,
+   "life": 468,
+   "es": 141,
+   "evasion": 79,
+   "res": [
+    14,
+    14,
+    38,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 88,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -8.04,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "q30",
+   "num": 30,
+   "slot": "Weapon 2",
+   "title": "Прохладный Broadhead Quiver #30",
+   "dps": 765,
+   "dps_pct": -22.3,
+   "ehp": 772,
+   "ehp_pct": 0.0,
+   "life": 468,
+   "es": 141,
+   "evasion": 79,
+   "res": [
+    14,
+    14,
+    38,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 88,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -8.04,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "w31",
+   "num": 31,
+   "slot": "Weapon 1",
+   "title": "Прохладный Composite Bow угрозы #31",
+   "dps": 720,
+   "dps_pct": -26.9,
+   "ehp": 772,
+   "ehp_pct": 0.0,
+   "life": 468,
+   "es": 141,
+   "evasion": 79,
+   "res": [
+    14,
+    14,
+    38,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 81,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -6.41,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "key": "w24",
+   "num": 24,
+   "slot": "Weapon 1",
+   "title": "Загнутый лук (Recurve Bow) #24",
+   "dps": 600,
+   "dps_pct": -39.0,
+   "ehp": 772,
+   "ehp_pct": 0.0,
+   "life": 468,
+   "es": 141,
+   "evasion": 79,
+   "res": [
+    14,
+    14,
+    38,
+    19
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 81,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    17
+   ],
+   "mana_s": -4.92,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  }
+ ],
+ "combos": [
+  {
+   "name": "belt5 + h10",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 793,
+   "ehp_pct": 2.7,
+   "life": 456,
+   "es": 80,
+   "evasion": 148,
+   "res": [
+    21,
+    4,
+    52,
+    0
+   ],
+   "attrs_met": false,
+   "str": 28,
+   "dex": 98,
+   "int": 13,
+   "req": [
+    21,
+    41,
+    15
+   ],
+   "mana_s": -9.04,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "name": "belt5 + b25",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 746,
+   "ehp_pct": -3.4,
+   "life": 458,
+   "es": 164,
+   "evasion": 42,
+   "res": [
+    14,
+    4,
+    35,
+    19
+   ],
+   "attrs_met": true,
+   "str": 22,
+   "dex": 68,
+   "int": 33,
+   "req": [
+    21,
+    41,
+    28
+   ],
+   "mana_s": -8.64,
+   "spirit": [
+    62,
+    30
+   ],
+   "error": null
+  },
+  {
+   "name": "belt5 + h9",
+   "dps": 990,
+   "dps_pct": 0.5,
+   "ehp": 799,
+   "ehp_pct": 3.5,
+   "life": 491,
+   "es": 80,
+   "evasion": 146,
+   "res": [
+    14,
+    4,
+    38,
+    0
+   ],
+   "attrs_met": false,
+   "str": 28,
+   "dex": 94,
+   "int": 13,
+   "req": [
+    21,
+    41,
+    15
+   ],
+   "mana_s": -10.24,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "name": "h10 + r11",
+   "dps": 950,
+   "dps_pct": -3.5,
+   "ehp": 786,
+   "ehp_pct": 1.8,
+   "life": 436,
+   "es": 80,
+   "evasion": 148,
+   "res": [
+    31,
+    14,
+    52,
+    0
+   ],
+   "attrs_met": false,
+   "str": 18,
+   "dex": 98,
+   "int": 13,
+   "req": [
+    21,
+    41,
+    15
+   ],
+   "mana_s": -8.44,
+   "spirit": [
+    30,
+    30
+   ],
+   "error": null
+  },
+  {
+   "name": "b25 (spirit) + h10",
+   "dps": 985,
+   "dps_pct": 0.0,
+   "ehp": 704,
+   "ehp_pct": -8.9,
+   "life": 406,
+   "es": 103,
+   "evasion": 111,
+   "res": [
+    21,
+    14,
+    49,
+    0
+   ],
+   "attrs_met": false,
+   "str": 12,
+   "dex": 78,
+   "int": 13,
+   "req": [
+    21,
+    41,
+    28
+   ],
+   "mana_s": -8.44,
+   "spirit": [
+    62,
+    30
+   ],
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+start: used=7 budget=111 phase1_end=75 r1=0.67 r2=0.33
+  9/111 [off] Vile Wounds                      +2pt dps+16.85% ehp+0.0% -> full=   14,950 ehp=  5,792 ev=13.0% (32s)
+ 23/111 [def] Careful Consideration            +14pt dps+0.0% ehp+16.21% -> full=   14,950 ehp=  6,731 ev=25.0% (58s)
+ 29/111 [off] Flash Storm                      +6pt dps+53.39% ehp+0.0% -> full=   22,931 ehp=  6,731 ev=25.0% (87s)
+ 32/111 [def] Catlike Agility                  +3pt dps+1.28% ehp+5.7% -> full=   23,226 ehp=  7,114 ev=29.0% (110s)
+ 37/111 [off] Forces of Nature                 +5pt dps+32.51% ehp+0.0% -> full=   30,777 ehp=  7,114 ev=29.0% (139s)
+ 41/111 [off] Headshot                         +4pt dps+24.81% ehp+0.0% -> full=   38,411 ehp=  7,114 ev=29.0% (168s)
+ 48/111 [def] Battle-hardened                  +7pt dps+5.91% ehp+7.13% -> full=   40,682 ehp=  7,622 ev=33.0% (192s)
+ 52/111 [off] Careful Aim                      +4pt dps+18.96% ehp+0.0% -> full=   48,393 ehp=  7,622 ev=33.0% (220s)
+ 57/111 [off] Lightning Rod                    +5pt dps+17.51% ehp+0.0% -> full=   56,866 ehp=  7,622 ev=33.0% (247s)
+ 66/111 [def] Afterimage                       +9pt dps+0.0% ehp+9.91% -> full=   56,866 ehp=  8,377 ev=39.0% (268s)
+ 70/111 [off] Locked On                        +4pt dps+13.36% ehp+0.0% -> full=   64,461 ehp=  8,377 ev=39.0% (295s)
+ 73/111 [off] Ricochet                         +3pt dps+7.97% ehp+0.0% -> full=   69,601 ehp=  8,377 ev=39.0% (321s)
+ 79/111 [def] Enduring Deflection              +6pt dps+0.0% ehp+7.1% -> full=   69,601 ehp=  8,972 ev=41.0% (342s)
+ 85/111 [def] Glancing Deflection              +6pt dps+0.0% ehp+6.14% -> full=   69,601 ehp=  9,523 ev=41.0% (362s)
+ 90/111 [def] Saqawal's Hide                   +5pt dps+0.0% ehp+4.03% -> full=   69,601 ehp=  9,907 ev=43.0% (383s)
+ 91/111 [def] Saqawal's Talon                  +1pt dps+0.0% ehp+2.28% -> full=   69,601 ehp= 10,133 ev=44.0% (404s)
+ 95/111 [def] Brinerot Ferocity                +4pt dps+3.22% ehp+3.97% -> full=   71,845 ehp= 10,535 ev=44.0% (425s)
+102/111 [def] Tolerant Equipment               +7pt dps+0.0% ehp+7.3% -> full=   71,845 ehp= 11,304 ev=47.0% (445s)
+104/111 [def] Insulated Treads                 +2pt dps+0.0% ehp+2.45% -> full=   71,845 ehp= 11,581 ev=48.0% (452s)
+106/111 [def] Mutewind Agility                 +2pt dps+0.0% ehp+2.07% -> full=   71,845 ehp= 11,820 ev=48.0% (457s)
+109/111 [def] Wary Dodging                     +3pt dps+0.0% ehp+2.5% -> full=   71,845 ehp= 12,116 ev=49.0% (461s)
+pool 'def' has no positive candidate left
+111/111 [off] Heavy Ammunition                 +2pt dps+4.35% ehp+0.0% -> full=   74,968 ehp= 12,116 ev=49.0% (463s)
+FINAL full=   74,968 main=   29,816 ehp=  12,116 life=2527 ev%=49 nodes=121 attrs_ok=False res=75/75/75/20 mana/s=-105
+Traceback (most recent call last):
+  File "F:\JAVA\POE2\scripts\sniper_tree_opt.py", line 150, in <module>
+    main()
+    ~~~~^^
+  File "F:\JAVA\POE2\scripts\sniper_tree_opt.py", line 146, in main
+    L.dump_json({"slot": slot, "budget": budget, "picks": log, "allocated": sorted(allocated)}, out)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\JAVA/POE2/scripts\sniper_lib.py", line 416, in dump_json
+    "str_total", "dex_total", "int_total", "req_str", "req_dex", "req_int", "attributes_met",
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'F:/JAVA/POE2/reports\\reports/sniper_tree_plan.json'

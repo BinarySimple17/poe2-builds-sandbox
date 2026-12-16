@@ -1,0 +1,185 @@
+[
+ {
+  "name": "Corruption Whorl",
+  "base": "Topaz Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 20,
+  "ilvl": 35,
+  "mods": [
+   "+26% to Lightning Resistance (implicit)",
+   "12% increased Cold Damage",
+   "6% increased Rarity of Items found",
+   "+16 to Strength",
+   "+17% to Lightning Resistance"
+  ],
+  "pob_text": "Rarity: RARE\nCorruption Whorl\nTopaz Ring\nLevelReq: 20\nItem Level: 35\nImplicits: 1\n+26% to Lightning Resistance\n12% increased Cold Damage\n6% increased Rarity of Items found\n+16 to Strength\n+17% to Lightning Resistance",
+  "id": "2bf963aa01a0cc980818c6d52742351249f670a11a068465d3a3dd5f8a086e5b",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA"
+ },
+ {
+  "name": "Miracle Band",
+  "base": "Sapphire Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 12,
+  "ilvl": 12,
+  "mods": [
+   "+27% to Cold Resistance (implicit)",
+   "Adds 1 to 2 Cold damage to Attacks",
+   "+23 to maximum Life",
+   "+12 to Strength"
+  ],
+  "pob_text": "Rarity: RARE\nMiracle Band\nSapphire Ring\nLevelReq: 12\nItem Level: 12\nImplicits: 1\n+27% to Cold Resistance\nAdds 1 to 2 Cold damage to Attacks\n+23 to maximum Life\n+12 to Strength",
+  "id": "f59c0b1111ec30eb20d429da7592434296eb85e70d21ccb6824382ace00e6320",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA"
+ },
+ {
+  "name": "Brood Whorl",
+  "base": "Sapphire Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 17,
+  "ilvl": 38,
+  "mods": [
+   "+26% to Cold Resistance (implicit)",
+   "+29 to Evasion Rating",
+   "+13 to maximum Life",
+   "+15 to Strength"
+  ],
+  "pob_text": "Rarity: RARE\nBrood Whorl\nSapphire Ring\nLevelReq: 17\nItem Level: 38\nImplicits: 1\n+26% to Cold Resistance\n+29 to Evasion Rating\n+13 to maximum Life\n+15 to Strength",
+  "id": "dc2756d275cd8446463473c601080ad893ec4056dce0907907918d79904d2f6c",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA"
+ },
+ {
+  "name": null,
+  "base": "Sapphire Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 17,
+  "ilvl": 22,
+  "mods": [
+   "+27% to Cold Resistance (implicit)",
+   "14% increased Lightning Damage",
+   "+15 to Strength"
+  ],
+  "pob_text": "Rarity: MAGIC\nSapphire Ring\nLevelReq: 17\nItem Level: 22\nImplicits: 1\n+27% to Cold Resistance\n14% increased Lightning Damage\n+15 to Strength",
+  "id": "c06b21376cc9080e2cd025fabecace5a4e11066fa5ae52fb2f0302adf077a87f",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA"
+ },
+ {
+  "name": "Onslaught Band",
+  "base": "Ruby Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 20,
+  "ilvl": 28,
+  "mods": [
+   "+27% to Fire Resistance (implicit)",
+   "Adds 1 to 5 Lightning damage to Attacks",
+   "+33 to Evasion Rating",
+   "+15 to Strength",
+   "+6% to all Elemental Resistances",
+   "15% increased Mana Regeneration Rate",
+   "10% increased Light Radius"
+  ],
+  "pob_text": "Rarity: RARE\nOnslaught Band\nRuby Ring\nLevelReq: 20\nItem Level: 28\nImplicits: 1\n+27% to Fire Resistance\nAdds 1 to 5 Lightning damage to Attacks\n+33 to Evasion Rating\n+15 to Strength\n+6% to all Elemental Resistances\n15% increased Mana Regeneration Rate\n10% increased Light Radius",
+  "id": "def46042b1c972b6ef267ba49f55feb1618f4b8ee06e221b2be5f4d2de607db2",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA"
+ },
+ {
+  "name": "Skull Grip",
+  "base": "Ruby Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 20,
+  "ilvl": 41,
+  "mods": [
+   "+25% to Fire Resistance (implicit)",
+   "+61 to Accuracy Rating",
+   "+15 to Strength",
+   "+18% to Cold Resistance",
+   "4.8 Life Regeneration per second"
+  ],
+  "pob_text": "Rarity: RARE\nSkull Grip\nRuby Ring\nLevelReq: 20\nItem Level: 41\nImplicits: 1\n+25% to Fire Resistance\n+61 to Accuracy Rating\n+15 to Strength\n+18% to Cold Resistance\n4.8 Life Regeneration per second",
+  "id": "eaa1d9eb96d5cd4acc00c2fd4bb0a0c8576fac97563e31ac60024ff61226a287",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA"
+ },
+ {
+  "name": "Honour Knot",
+  "base": "Topaz Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 16,
+  "ilvl": 20,
+  "mods": [
+   "+24% to Lightning Resistance (implicit)",
+   "+32 to maximum Life",
+   "+19 to maximum Mana",
+   "+8 to Strength",
+   "+8% to Fire Resistance"
+  ],
+  "pob_text": "Rarity: RARE\nHonour Knot\nTopaz Ring\nLevelReq: 16\nItem Level: 20\nImplicits: 1\n+24% to Lightning Resistance\n+32 to maximum Life\n+19 to maximum Mana\n+8 to Strength\n+8% to Fire Resistance",
+  "id": "454286a6786bf1fbd697061957a1ac6734e3b13e315f615258fdb2b85b36139b",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA"
+ },
+ {
+  "name": null,
+  "base": "Topaz Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 16,
+  "ilvl": 30,
+  "mods": [
+   "+28% to Lightning Resistance (implicit)",
+   "+22 to maximum Life",
+   "+12 to Strength"
+  ],
+  "pob_text": "Rarity: MAGIC\nTopaz Ring\nLevelReq: 16\nItem Level: 30\nImplicits: 1\n+28% to Lightning Resistance\n+22 to maximum Life\n+12 to Strength",
+  "id": "2a343a3ef41c835bb09d8f3a15f7a85cf803af5e77d3f74c5b63c990ee9c5dc9",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA"
+ },
+ {
+  "name": "Mind Grasp",
+  "base": "Topaz Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 17,
+  "ilvl": 32,
+  "mods": [
+   "+30% to Lightning Resistance (implicit)",
+   "+11 to Evasion Rating",
+   "+16 to Strength",
+   "5.6 Life Regeneration per second"
+  ],
+  "pob_text": "Rarity: RARE\nMind Grasp\nTopaz Ring\nLevelReq: 17\nItem Level: 32\nImplicits: 1\n+30% to Lightning Resistance\n+11 to Evasion Rating\n+16 to Strength\n5.6 Life Regeneration per second",
+  "id": "c541a0bab0453355c3b971154442d06430533cb9478bc39f250c0c43c138f808",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA"
+ },
+ {
+  "name": null,
+  "base": "Ruby Ring",
+  "price": 1.0,
+  "currency": "exalted",
+  "ex": 1.0,
+  "req": 17,
+  "ilvl": 68,
+  "mods": [
+   "+28% to Fire Resistance (implicit)",
+   "+13 to Evasion Rating",
+   "+16 to Strength"
+  ],
+  "pob_text": "Rarity: MAGIC\nRuby Ring\nLevelReq: 17\nItem Level: 68\nImplicits: 1\n+28% to Fire Resistance\n+13 to Evasion Rating\n+16 to Strength",
+  "id": "78065452fa2b7128076c69acf566ba34d9e7be50a54664849cffba27089a75ec",
+  "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31P24rCQAz9lzyLLMqC9FeWpWSnsQammZrJiCL99820IBZR5iGZ5Fxy7pANrWRo7pBG4yTQQKZQFP8iwbSBI0cjnQF2G6l9-j-1AY36pLeVDoZAOft0qyx9FVNUtjVIkhThc3GzqSLo_MYiXmItA16h2e1nsCl27y4alQOtnOiKvu1gs2h8T7NGze-EnyVevVoq5KHkC-58PGYqXdoupbVkGNtsStLbyfEXjGW2G9i9Dq78gRf5SC-c_ddnEkUaSGqnlNnPlvAqsvNUv_7-AXeNCDDYAQAA"
+ }
+]

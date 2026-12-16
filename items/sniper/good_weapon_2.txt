@@ -1,0 +1,19 @@
+Rarity: Rare
+Volant Quiver
+Volant Quiver
+(20-30)% increased Arrow Speed
+--------
+Quality: +20
+Physical Damage: 0-0
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.00
+--------
+Sockets: S
+--------
+Item Level: 82
+--------
++1 to Level of all Projectile Skills
+43% increased Damage with Bow Skills
+Adds 16 to 25 Cold Damage to Attacks
++100 to maximum Life
++31% to Lightning Resistance

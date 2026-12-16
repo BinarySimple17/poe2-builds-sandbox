@@ -1,0 +1,18 @@
+Rarity: Rare
+Corsair Vest
+Corsair Vest
+--------
+Quality: +0
+Evasion Rating: 320
+--------
+Requirements:
+Dex: 72
+--------
+Sockets: S S
+--------
+Item Level: 60
+--------
++110 to maximum Life
++30% to Lightning Resistance
++35% to Fire Resistance
++25 to Dexterity

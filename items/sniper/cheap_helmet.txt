@@ -1,0 +1,18 @@
+Rarity: Rare
+Hunter Hood
+Hunter Hood
+--------
+Quality: +0
+Evasion Rating: 158
+--------
+Requirements:
+Dex: 48
+--------
+Sockets: S
+--------
+Item Level: 60
+--------
++90 to maximum Life
++30% to Fire Resistance
++30% to Cold Resistance
++30 to Dexterity

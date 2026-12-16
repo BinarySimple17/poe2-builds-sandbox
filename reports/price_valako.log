@@ -1,0 +1,24 @@
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": []}], "name": "Valako's Roar", "filters": {"type_filters": {"filters": {"rarity": {"option": "unique"}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 200}}}}}
+matches=2019 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOMQrDMAxFr1K0dPEQOvoYHbqUUNREBVPHdmUZEozvHrtdnKGaJN7_6GWIgpIi6Aw-iPEONESaEuPTEhT15RXfM8gWqFJ0Myh4GSvEDYxlVOBwaeyGFt_-HE9Xj9ynfu1Hd3crIxvZDgrJmU-q_0s1EMb5XzWwmejQpBUrbYoLrqAvw1Da7DClShTpAAAA
+-- results (40 shown of 2019 matches):
+#0  Valako's Roar              Topaz Charm      1 exalted ~1.0ex ilvl=80 req=5
+      Used when you take Lightning damage from a Hit (implicit)
+      33% increased Charges gained
+      Grants a Frenzy Charge on use
+#1  Valako's Roar              Topaz Charm      1 exalted ~1.0ex ilvl=57 req=5
+      Used when you take Lightning damage from a Hit (implicit)
+      35% increased Charges gained
+      Grants a Frenzy Charge on use
+#2  Valako's Roar              Topaz Charm      1 exalted ~1.0ex ilvl=73 req=5
+      Used when you take Lightning damage from a Hit (implicit)
+      36% increased Charges gained
+      Grants a Frenzy Charge on use
+#3  Valako's Roar              Topaz Charm      1 exalted ~1.0ex ilvl=80 req=5
+      Used when you take Lightning damage from a Hit (implicit)
+      39% increased Charges gained
+      Grants a Frenzy Charge on use
+#4  Valako's Roar              Topaz Charm      1 exalted ~1.0ex ilvl=54 req=5
+      Used when you take Lightning damage from a Hit (implicit)
+      30% increased Charges gained
+      Grants a Frenzy Charge on use
+saved F:/JAVA/POE2/reports\trade_find_search_any.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOMQrDMAxFr1K0dPEQOvoYHbqUUNREBVPHdmUZEozvHrtdnKGaJN7_6GWIgpIi6Aw-iPEONESaEuPTEhT15RXfM8gWqFJ0Myh4GSvEDYxlVOBwaeyGFt_-HE9Xj9ynfu1Hd3crIxvZDgrJmU-q_0s1EMb5XzWwmejQpBUrbYoLrqAvw1Da7DClShTpAAAA

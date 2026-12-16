@@ -1,0 +1,121 @@
+[
+ {
+  "name": "sniper_la_a1_l12",
+  "slot": "snip_a1_l12",
+  "level": 12,
+  "full_dps": 67.509234233233,
+  "main_dps": 43.6819122432,
+  "ehp": 681.66256568306,
+  "life": 390.0,
+  "attributes_met": true,
+  "res": [
+   70.0,
+   65.0,
+   50.0,
+   0.0
+  ],
+  "mana_net_sustain": -8.21
+ },
+ {
+  "name": "sniper_la_a2_l24",
+  "slot": "snip_a2_l24",
+  "level": 24,
+  "full_dps": 795.41774818704,
+  "main_dps": 301.65008148,
+  "ehp": 1588.3081900219,
+  "life": 788.0,
+  "attributes_met": true,
+  "res": [
+   70.0,
+   75.0,
+   75.0,
+   0.0
+  ],
+  "mana_net_sustain": -11.67
+ },
+ {
+  "name": "sniper_la_a3_l35",
+  "slot": "snip_a3_l35",
+  "level": 35,
+  "full_dps": 5469.2320611941,
+  "main_dps": 1662.2043754275,
+  "ehp": 2345.7033786152,
+  "life": 1062.0,
+  "attributes_met": true,
+  "res": [
+   65.0,
+   70.0,
+   75.0,
+   12.0
+  ],
+  "mana_net_sustain": -30.89
+ },
+ {
+  "name": "sniper_la_a4_l50",
+  "slot": "snip_a4_l50",
+  "level": 50,
+  "full_dps": 22174.712968875,
+  "main_dps": 6570.2062496433,
+  "ehp": 3340.6461906661,
+  "life": 1340.0,
+  "attributes_met": true,
+  "res": [
+   75.0,
+   75.0,
+   75.0,
+   15.0
+  ],
+  "mana_net_sustain": -52.44
+ },
+ {
+  "name": "sniper_la_a6_l62",
+  "slot": "snip_a6_l62",
+  "level": 62,
+  "full_dps": 60589.239976733,
+  "main_dps": 16027.345204488,
+  "ehp": 4921.6740050952,
+  "life": 1699.0,
+  "attributes_met": true,
+  "res": [
+   76.0,
+   76.0,
+   64.0,
+   18.0
+  ],
+  "mana_net_sustain": -59.85
+ },
+ {
+  "name": "sniper_la_maps_l75",
+  "slot": "snip_maps_l75",
+  "level": 75,
+  "full_dps": 111072.71060262,
+  "main_dps": 29113.109608443,
+  "ehp": 7152.2046127703,
+  "life": 2158.0,
+  "attributes_met": true,
+  "res": [
+   76.0,
+   76.0,
+   61.0,
+   20.0
+  ],
+  "mana_net_sustain": -68.28
+ },
+ {
+  "name": "sniper_la_endgame",
+  "slot": "snip_final",
+  "level": 88,
+  "full_dps": 199168.36059268,
+  "main_dps": 61173.761752092,
+  "ehp": 11306.063575342,
+  "life": 2548.0,
+  "attributes_met": true,
+  "res": [
+   75.0,
+   75.0,
+   75.0,
+   20.0
+  ],
+  "mana_net_sustain": -122.24
+ }
+]

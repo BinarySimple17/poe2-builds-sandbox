@@ -1,3 +1,4 @@
 .zcode
 .cache
 poe2brain
+__pycache__/

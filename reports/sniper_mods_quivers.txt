@@ -1,0 +1,275 @@
+
+== [AbyssTargetMod] Abyssal
+  T1 ilvl1   w=1000 Bears the Mark of the Abyssal Lord
+
+== [AbyssTargetMod] of the Abyss
+  T1 ilvl1   w=1000 Bears the Mark of the Abyssal Lord
+
+== [AdditionalArrowChanceCanExceed100%] of Splintering
+  T1 ilvl80  w=1 Bow Attacks have +(41-60)% Surpassing chance to fire an additional Projectile
+
+== [AdditionalArrowChanceCanExceed100%] of Surplus
+  T2 ilvl46  w=1 Bow Attacks have +(25-40)% Surpassing chance to fire an additional Projectile
+
+== [AllDamage] CorruptionAllDamage1
+  T1 ilvl1   w=1000 (20-30)% increased Damage
+
+== [AllDamage] CorruptionUpgradeAllDamage1
+  T1 ilvl1   w=1000 (40-60)% increased Damage
+
+== [AttackCriticalStrikeChance] of Unmaking
+  T1 ilvl72  w=125 (35-38)% increased Critical Hit Chance for Attacks
+
+== [AttackCriticalStrikeChance] of Ruin
+  T2 ilvl58  w=250 (30-34)% increased Critical Hit Chance for Attacks
+
+== [AttackCriticalStrikeChance] of Calamity
+  T3 ilvl44  w=500 (25-29)% increased Critical Hit Chance for Attacks
+
+== [AttackCriticalStrikeMultiplier] of Destruction
+  T1 ilvl74  w=125 (35-39)% increased Critical Damage Bonus for Attack Damage
+
+== [AttackCriticalStrikeMultiplier] of Ferocity
+  T2 ilvl59  w=250 (30-34)% increased Critical Damage Bonus for Attack Damage
+
+== [AttackCriticalStrikeMultiplier] of Fury
+  T3 ilvl45  w=500 (25-29)% increased Critical Damage Bonus for Attack Damage
+
+== [ChainFromTerrain] CorruptionChainFromTerrain1
+  T1 ilvl1   w=1000 Projectiles have (10-20)% chance to Chain an additional time from terrain
+
+== [ChainFromTerrain] CorruptionUpgradeChainFromTerrain1
+  T1 ilvl1   w=1000 Projectiles have (25-40)% chance to Chain an additional time from terrain
+
+== [ChanceAttackFiresAdditionalProjectilesWhileMoving] of Ulaman
+  T1 ilvl65  w=2500 Projectile Attacks have a (8-12)% chance to fire two additional Projectiles while moving
+
+== [ChanceToPierce] of Penetrating
+  T1 ilvl77  w=500 +(24-26)% Surpassing chance to Pierce a target
+
+== [ChanceToPierce] CorruptionChanceToPierce1
+  T1 ilvl1   w=1000 +(20-30)% Surpassing chance to Pierce a target
+
+== [ChanceToPierce] CorruptionUpgradeChanceToPierce1
+  T1 ilvl1   w=1000 +(50-75)% Surpassing chance to Pierce a target
+
+== [ChanceToPierce] of Skewering
+  T2 ilvl61  w=500 +(21-23)% Surpassing chance to Pierce a target
+
+== [ChanceToPierce] of Puncturing
+  T3 ilvl44  w=500 +(18-20)% Surpassing chance to Pierce a target
+
+== [ChaosResistance] CorruptionUpgradeJewelChaosResist1
+  T1 ilvl1   w=1000 +(10-13)% to Chaos Resistance
+
+== [ColdDamage] Polar
+  T1 ilvl65  w=300 Adds (16-20) to (25-31) Cold damage to Attacks
+
+== [ColdDamage] Glaciated
+  T2 ilvl60  w=400 Adds (14-15) to (22-24) Cold damage to Attacks
+
+== [ColdDamage] Frozen
+  T3 ilvl54  w=500 Adds (11-13) to (18-21) Cold damage to Attacks
+
+== [ColdResistance] CorruptionUpgradeJewelColdResist1
+  T1 ilvl1   w=1000 +(15-20)% to Cold Resistance
+
+== [CriticalStrikeMultiplier] CorruptionCriticalStrikeMultiplier1
+  T1 ilvl1   w=1000 (15-20)% increased Critical Damage Bonus
+
+== [CriticalStrikeMultiplier] CorruptionUpgradeCriticalStrikeMultiplier1
+  T1 ilvl1   w=1000 (30-50)% increased Critical Damage Bonus
+
+== [DamageWithBowSkills] Impaling
+  T1 ilvl81  w=500 (41-45)% increased Damage with Bow Skills
+
+== [DamageWithBowSkills] Lacerating
+  T1 ilvl60  w=1000 (36-40)% increased Damage with Bow Skills
+  T2 ilvl60  w=500 (36-40)% increased Damage with Bow Skills
+
+== [DamageWithBowSkills] Incisive
+  T3 ilvl46  w=500 (31-35)% increased Damage with Bow Skills
+
+== [Dexterity] of the Phantom
+  T1 ilvl74  w=1000 +(31-33) to Dexterity
+
+== [Dexterity] of the Leopard
+  T1 ilvl55  w=1000 +(25-27) to Dexterity
+
+== [Dexterity] CorruptionUpgradeJewelDexterity1
+  T1 ilvl1   w=1000 +(14-16) to Dexterity
+
+== [Dexterity] of the Jaguar
+  T2 ilvl66  w=1000 +(28-30) to Dexterity
+
+== [Dexterity] of the Falcon
+  T2 ilvl33  w=1000 +(17-20) to Dexterity
+
+== [Dexterity] of the Leopard
+  T3 ilvl55  w=1000 +(25-27) to Dexterity
+
+== [Dexterity] of the Lynx
+  T3 ilvl11  w=1000 +(9-12) to Dexterity
+
+== [FireDamage] Blasting
+  T1 ilvl65  w=300 Adds (20-24) to (33-36) Fire damage to Attacks
+
+== [FireDamage] Incinerating
+  T2 ilvl60  w=400 Adds (13-19) to (27-32) Fire damage to Attacks
+
+== [FireDamage] Scorching
+  T3 ilvl54  w=500 Adds (11-16) to (21-26) Fire damage to Attacks
+
+== [FireResistance] CorruptionUpgradeJewelFireResist1
+  T1 ilvl1   w=1000 +(15-20)% to Fire Resistance
+
+== [GlobalIncreaseProjectileSkillGemLevel] of the Archer
+  T1 ilvl5   w=500 +1 to Level of all Projectile Skills
+
+== [IncreasedAccuracy] Amazon's
+  T1 ilvl76  w=200 +(451-550) to Accuracy Rating
+
+== [IncreasedAccuracy] CorruptionIncreasedAccuracy1
+  T1 ilvl1   w=1000 +(50-100) to Accuracy Rating
+
+== [IncreasedAccuracy] CorruptionUpgradeIncreasedAccuracy1
+  T1 ilvl1   w=1000 +(150-300) to Accuracy Rating
+
+== [IncreasedAccuracy] Ranger's
+  T2 ilvl67  w=400 +(347-450) to Accuracy Rating
+
+== [IncreasedAccuracy] Hunter's
+  T2 ilvl58  w=1000 +(237-346) to Accuracy Rating
+  T3 ilvl58  w=800 +(237-346) to Accuracy Rating
+
+== [IncreasedAttackSpeed] of Renown
+  T1 ilvl60  w=500 (14-16)% increased Attack Speed
+
+== [IncreasedAttackSpeed] of Mastery
+  T2 ilvl37  w=500 (11-13)% increased Attack Speed
+
+== [IncreasedAttackSpeed] of Ease
+  T3 ilvl22  w=500 (8-10)% increased Attack Speed
+
+== [IncreasedMana] CorruptionIncreasedMana1
+  T1 ilvl1   w=1000 +(20-25) to maximum Mana
+
+== [IncreasedMana] CorruptionUpgradeIncreasedMana1
+  T1 ilvl1   w=1000 +(80-100) to maximum Mana
+
+== [IncreasedSkillSpeed] CorruptionIncreasedSkillSpeed1
+  T1 ilvl1   w=1000 (4-6)% increased Skill Speed
+
+== [IncreasedSkillSpeed] CorruptionUpgradeIncreasedSkillSpeed1
+  T1 ilvl1   w=1000 (8-16)% increased Skill Speed
+
+== [IncreasesToProjectileDamageApplyToBowDamage] Ulaman's
+  T1 ilvl65  w=2500 Increases and Reductions to Projectile Speed also apply to Damage with Bows
+
+== [Intelligence] of the Sage
+  T1 ilvl55  w=1000 +(25-27) to Intelligence
+
+== [Intelligence] CorruptionUpgradeJewelIntelligence1
+  T1 ilvl1   w=1000 +(14-16) to Intelligence
+
+== [Intelligence] of the Augur
+  T2 ilvl33  w=1000 +(17-20) to Intelligence
+
+== [Intelligence] of the Student
+  T3 ilvl11  w=1000 +(9-12) to Intelligence
+
+== [LifeCost] of Ulaman
+  T1 ilvl65  w=2500 (10-14)% of Skill Mana Costs Converted to Life Costs
+
+== [LifeGainedFromEnemyDeath] of Valour
+  T1 ilvl55  w=750 Gain (41-53) Life per enemy killed
+
+== [LifeGainedFromEnemyDeath] CorruptionLifeGainedFromEnemyDeath1
+  T1 ilvl1   w=1000 Gain (20-25) Life per enemy killed
+
+== [LifeGainedFromEnemyDeath] CorruptionUpgradeLifeGainedFromEnemyDeath1
+  T1 ilvl1   w=1000 Gain (40-55) Life per enemy killed
+
+== [LifeGainedFromEnemyDeath] of Vanquishing
+  T2 ilvl44  w=750 Gain (29-40) Life per enemy killed
+
+== [LifeGainedFromEnemyDeath] of Conquest
+  T3 ilvl33  w=750 Gain (19-28) Life per enemy killed
+
+== [LightningDamage] Discharging
+  T1 ilvl65  w=300 Adds (1-3) to (48-59) Lightning damage to Attacks
+
+== [LightningDamage] Shocking
+  T2 ilvl60  w=400 Adds (1-2) to (41-47) Lightning damage to Attacks
+
+== [LightningDamage] Arcing
+  T3 ilvl54  w=500 Adds (1-2) to (33-40) Lightning damage to Attacks
+
+== [LightningResistance] CorruptionUpgradeJewelLightningResist1
+  T1 ilvl1   w=1000 +(15-20)% to Lightning Resistance
+
+== [LocalAccuracyRating] Hunter's
+  T1 ilvl58  w=1000 +(237-346) to Accuracy Rating
+
+== [LocalAdditionalChainChance] of the Stars
+  T1 ilvl45  w=1000 Projectile Attacks have (25-35)% chance to Chain
+
+== [ManaCostEfficiency] of Kurgal
+  T1 ilvl65  w=2500 (6-10)% increased Mana Cost Efficiency
+
+== [ManaGainedFromEnemyDeath] of Siphoning
+  T1 ilvl56  w=750 Gain (21-27) Mana per enemy killed
+
+== [ManaGainedFromEnemyDeath] CorruptionManaGainedFromEnemyDeath1
+  T1 ilvl1   w=1000 Gain (10-15) Mana per enemy killed
+
+== [ManaGainedFromEnemyDeath] CorruptionUpgradeManaGainedFromEnemyDeath1
+  T1 ilvl1   w=1000 Gain (20-30) Mana per enemy killed
+
+== [ManaGainedFromEnemyDeath] of Consumption
+  T2 ilvl45  w=750 Gain (15-20) Mana per enemy killed
+
+== [ManaGainedFromEnemyDeath] of Enveloping
+  T3 ilvl34  w=750 Gain (10-14) Mana per enemy killed
+
+== [PhysicalDamage] Flaring
+  T1 ilvl75  w=400 Adds (12-19) to (22-32) Physical Damage to Attacks
+
+== [PhysicalDamage] Tempered
+  T2 ilvl65  w=600 Adds (10-15) to (18-26) Physical Damage to Attacks
+
+== [PhysicalDamage] Razor-sharp
+  T3 ilvl60  w=800 Adds (7-11) to (14-20) Physical Damage to Attacks
+
+== [ProjectileCriticalDamageCloseRange] of Amanamu
+  T1 ilvl65  w=2500 Projectiles have (18-26)% increased Critical Damage Bonus against Enemies within 2m
+
+== [ProjectileCriticalHitChanceFar] of Kurgal
+  T1 ilvl65  w=2500 Projectiles have (18-26)% increased Critical Hit Chance against Enemies further than 6m
+
+== [ProjectileDamageCloseRange] Amanamu's
+  T3 ilvl65  w=2500 Projectiles deal (20-30)% increased Damage with Hits against Enemies within 2m
+
+== [ProjectileDamageFar] Kurgal's
+  T2 ilvl65  w=2500 Projectiles deal (20-30)% increased Damage with Hits against Enemies further than 6m
+
+== [ProjectileSpeed] Nimble
+  T1 ilvl82  w=1000 (36-40)% increased Projectile Speed
+
+== [ProjectileSpeed] Rapid
+  T2 ilvl55  w=1000 (31-35)% increased Projectile Speed
+
+== [ProjectileSpeed] Quick
+  T3 ilvl41  w=1000 (26-30)% increased Projectile Speed
+
+== [Strength] of the Goliath
+  T1 ilvl55  w=1000 +(25-27) to Strength
+
+== [Strength] CorruptionUpgradeJewelStrength1
+  T1 ilvl1   w=1000 +(14-16) to Strength
+
+== [Strength] of the Lion
+  T2 ilvl33  w=1000 +(17-20) to Strength
+
+== [Strength] of the Wrestler
+  T3 ilvl11  w=1000 +(9-12) to Strength

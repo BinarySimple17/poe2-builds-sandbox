@@ -1,0 +1,19 @@
+Rarity: Rare
+Wyrmscale Coat
+Wyrmscale Coat
+(30-40)% increased Elemental Ailment Threshold
+--------
+Quality: +20
+Evasion Rating: 541
+--------
+Requirements:
+Dex: 121
+--------
+Sockets: S S
+--------
+Item Level: 82
+--------
++225 to maximum Life
++36% to Lightning Resistance
++41% to Fire Resistance
++31 to Dexterity
