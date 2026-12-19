@@ -1,0 +1,56 @@
+base ninja_char4/Belt: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'mana>=10' -> pseudo.pseudo_total_mana (+# total maximum Mana) min=10.0 max=None
+stat 'res>=25' -> pseudo.pseudo_total_elemental_resistance (+#% total Elemental Resistance) min=25.0 max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "pseudo.pseudo_total_mana", "value": {"min": 10}}, {"id": "pseudo.pseudo_total_elemental_resistance", "value": {"min": 25}}]}], "filters": {"type_filters": {"filters": {"category": {"option": "accessory.belt"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "alch", "max": 2}}}}}
+matches=7 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32P0Q6CMAxF_6XPhKjRF37FEFJG1SVlw60QCdm_W-AFYnAv63q7e24niILSRygm8J1Y76CASKYPWDNByhZd5fsEMnakKroGMnhYFgqrYBttd5H6xufrVYkX5KpFhzo7IPc0E1qr9udTStmfT8TUkpurQNEq3hn6MbncUipTucmx5qs2701pUOjpw7hbE42hGLWb18QCSWNBoPeBBQ-80PGj9OsyLAGbI2IXrKE9js1L91gN0ny-i4Xbp30BAAA
+-- results (7 shown of 7 matches):
+#0  Midnight Braid             Linen Belt       2 alch ~2.2ex ilvl=73 req=None attrs=False dps=984 (+0.0%) ehp=829 (+8.8%) life=480 res=[41, 17, 26] mana/s=-6.74 score=+5.3
+      Has 2 Charm Slots (implicit)
+      40% increased Mana Recovery from Flasks (implicit)
+      +43 to maximum Mana
+      +13% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#1  Midnight Braid             Linen Belt       2 alch ~2.2ex ilvl=68 req=None attrs=False dps=984 (+0.0%) ehp=822 (+7.8%) life=480 res=[40, 16, 25] mana/s=-6.44 score=+4.7
+      Has 1 Charm Slot (implicit)
+      34% increased Mana Recovery from Flasks (implicit)
+      +50 to maximum Mana
+      +12% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#2  Midnight Braid             Linen Belt       1 alch ~1.1ex ilvl=80 req=None attrs=False dps=984 (+0.0%) ehp=814 (+6.8%) life=480 res=[39, 15, 24] mana/s=-6.94 score=+4.1
+      Has 2 Charm Slots (implicit)
+      33% increased Mana Recovery from Flasks (implicit)
+      +39 to maximum Mana
+      +11% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#3  Midnight Braid             Linen Belt       2 alch ~2.2ex ilvl=56 req=None attrs=False dps=984 (+0.0%) ehp=814 (+6.8%) life=480 res=[39, 15, 24] mana/s=-6.94 score=+4.1
+      Has 1 Charm Slot (implicit)
+      39% increased Mana Recovery from Flasks (implicit)
+      +38 to maximum Mana
+      +11% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#4  Midnight Braid             Linen Belt       1 alch ~1.1ex ilvl=74 req=None attrs=False dps=984 (+0.0%) ehp=807 (+5.9%) life=480 res=[38, 14, 23] mana/s=-6.84 score=+3.5
+      Has 1 Charm Slot (implicit)
+      33% increased Mana Recovery from Flasks (implicit)
+      +42 to maximum Mana
+      +10% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#5  Midnight Braid             Linen Belt       2 alch ~2.2ex ilvl=58 req=None attrs=False dps=984 (+0.0%) ehp=807 (+5.9%) life=480 res=[38, 14, 23] mana/s=-6.94 score=+3.5
+      Has 2 Charm Slots (implicit)
+      32% increased Mana Recovery from Flasks (implicit)
+      +39 to maximum Mana
+      +10% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#6  Midnight Braid             Linen Belt       2 alch ~2.2ex ilvl=81 req=None attrs=False dps=984 (+0.0%) ehp=807 (+5.9%) life=480 res=[38, 14, 23] mana/s=-7.24 score=+3.5
+      Has 1 Charm Slot (implicit)
+      36% increased Mana Recovery from Flasks (implicit)
+      +30 to maximum Mana
+      +10% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+saved F:/JAVA/POE2/reports\trade_find_char4_belt_alch.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32P0Q6CMAxF_6XPhKjRF37FEFJG1SVlw60QCdm_W-AFYnAv63q7e24niILSRygm8J1Y76CASKYPWDNByhZd5fsEMnakKroGMnhYFgqrYBttd5H6xufrVYkX5KpFhzo7IPc0E1qr9udTStmfT8TUkpurQNEq3hn6MbncUipTucmx5qs2701pUOjpw7hbE42hGLWb18QCSWNBoPeBBQ-80PGj9OsyLAGbI2IXrKE9js1L91gN0ny-i4Xbp30BAAA

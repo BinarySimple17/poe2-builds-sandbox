@@ -1,0 +1,489 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": "ninja_char4",
+ "equip": "Ring 1",
+ "category": "accessory.ring",
+ "budget_ex": 1.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31Q22rDMAz9Fz2XkPQy2v7KKEFztCJwbM9WQkrwv09O9pAyWr1Y1pHOOdIMSVCGBNcZfBD2Dq6QyAwRvyxB3i24wp8zyCOQoug62ME3W6G4AtxpmaZg2bBUZaA91If96VJ_nM_K8dcREg2dr9anFS9o2x4dKtuIdqDioWc10Jzy2yGy1JMrWaTEqucM_SPZK8kt3zZO1w3azX-TGhS6-_h4OgQaQylptYrs7pDVFkT6eUFhR7uo46Tqx6VZInavFENkQ09yNKGi5boLR5NL_AIy9YkEogEAAA",
+ "total_matches": 168,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": [
+     {
+      "id": "explicit.stat_3032590688"
+     },
+     {
+      "id": "pseudo.pseudo_total_mana",
+      "value": {
+       "min": 15
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_elemental_resistance",
+      "value": {
+       "min": 25
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "accessory.ring"
+     }
+    }
+   },
+   "req_filters": {
+    "filters": {
+     "lvl": {
+      "max": 24
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 1
+     }
+    }
+   }
+  }
+ },
+ "base": {
+  "level": 24,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 8,
+  "skill_groups": {
+   "1": "Guillotine",
+   "2": "Herald of Thunder",
+   "3": "Barrage",
+   "4": "Voltaic Mark",
+   "5": "Lightning Rod",
+   "6": "Frost Bomb",
+   "7": "Lightning Arrow",
+   "8": "Electrocuting Arrow",
+   "9": "Guillotine",
+   "10": "Thorns"
+  },
+  "full_dps": 0.0,
+  "total_dps": 983.97613390923,
+  "combined_dps": 988.81108426531,
+  "total_ehp": 762.36025795063,
+  "life": 480.0,
+  "energy_shield": 141.0,
+  "mana": 288.0,
+  "mana_cost": 14.0,
+  "mana_net_sustain": -7.94,
+  "mana_sustainable": false,
+  "spirit_total": 30,
+  "spirit_reserved": 30,
+  "fire_resist": 28.0,
+  "cold_resist": 14.0,
+  "lightning_resist": 13.0,
+  "chaos_resist": 19.0,
+  "evade_chance": 10.0,
+  "deflect_chance": 0.0,
+  "evasion": 79.0,
+  "armour": 16.0,
+  "str_total": 18,
+  "dex_total": 93,
+  "int_total": 33,
+  "req_str": 21,
+  "req_dex": 41,
+  "req_int": 17,
+  "attributes_met": false,
+  "attack_cast_speed": 1.3886,
+  "crit_chance": 5.0,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 28,
+  "notables": [
+   "Harness the Elements",
+   "Honed Instincts",
+   "Catalysis",
+   "Clean Shot",
+   "Primal Sundering"
+  ],
+  "ascendancy_notables": [],
+  "keystones": [],
+  "active_skills": [
+   "Guillotine",
+   "Herald of Thunder",
+   "Barrage",
+   "Voltaic Mark",
+   "Lightning Rod",
+   "Frost Bomb",
+   "Lightning Arrow",
+   "Electrocuting Arrow",
+   "Thorns"
+  ],
+  "import_warnings": [
+   "Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).",
+   "skill_group_mismatch: Saved build selected skill group #8 (Electrocuting Arrow), while PoB2 calculated group #7 (Lightning Arrow). Confirm the intended skill with skill_group=<N>.",
+   "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
+  ],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 1.116,
+  "phys_max_hit": 628.0,
+  "fire_max_hit": 863.0,
+  "cold_max_hit": 722.0,
+  "lightning_max_hit": 714.0,
+  "chaos_max_hit": 680.0
+ },
+ "results": [
+  {
+   "name": "Corruption Spiral",
+   "base": "Topaz Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 20,
+   "ilvl": 28,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "26992b61192937ef22b572681bb0dd0abb01ebac8df2b5132083f199fc6919a1",
+   "account": "llluvatar#4802",
+   "mods": [
+    "+29% to Lightning Resistance (implicit)",
+    "Adds 2 to 4 Physical Damage to Attacks",
+    "+28 to Accuracy Rating",
+    "+40 to maximum Mana",
+    "+19% to Fire Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nCorruption Spiral\nTopaz Ring\nLevelReq: 20\nItem Level: 28\nImplicits: 1\n+29% to Lightning Resistance\nAdds 2 to 4 Physical Damage to Attacks\n+28 to Accuracy Rating\n+40 to maximum Mana\n+19% to Fire Resistance",
+   "attrs_met": false,
+   "dps": 991,
+   "dps_pct": 0.7,
+   "ehp": 852,
+   "ehp_pct": 11.8,
+   "life": 480,
+   "res": [
+    37,
+    14,
+    42
+   ],
+   "mana_s": -6.34,
+   "score": 7.36
+  },
+  {
+   "name": "Loath Circle",
+   "base": "Ruby Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 28,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "040cbabaeedb4751204d3b42c175d8decd907f8a0420ffb40d45b03ac4b072f5",
+   "account": "bromberg17#8596",
+   "mods": [
+    "+29% to Fire Resistance (implicit)",
+    "Adds 2 to 5 Physical Damage to Attacks",
+    "10% increased Rarity of Items found",
+    "+9 to Intelligence",
+    "+12% to Fire Resistance",
+    "12% increased Mana Regeneration Rate",
+    "5% increased Light Radius"
+   ],
+   "pob_text": "Rarity: RARE\nLoath Circle\nRuby Ring\nLevelReq: 12\nItem Level: 28\nImplicits: 1\n+29% to Fire Resistance\nAdds 2 to 5 Physical Damage to Attacks\n10% increased Rarity of Items found\n+9 to Intelligence\n+12% to Fire Resistance\n12% increased Mana Regeneration Rate\n5% increased Light Radius",
+   "attrs_met": false,
+   "dps": 999,
+   "dps_pct": 1.5,
+   "ehp": 834,
+   "ehp_pct": 9.4,
+   "life": 480,
+   "res": [
+    59,
+    14,
+    13
+   ],
+   "mana_s": -5.74,
+   "score": 6.24
+  },
+  {
+   "name": "Mind Coil",
+   "base": "Sapphire Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 13,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "1fd8f15f19d09145893b8637af91f7916be19a4e92d000b4b56bd8946589e7d4",
+   "account": "McSteez#8220",
+   "mods": [
+    "+30% to Cold Resistance (implicit)",
+    "Adds 2 to 5 Physical Damage to Attacks",
+    "Adds 2 to 3 Fire damage to Attacks",
+    "+20 to maximum Mana",
+    "+7 to Dexterity",
+    "Gain 2 Mana per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nMind Coil\nSapphire Ring\nLevelReq: 12\nItem Level: 13\nImplicits: 1\n+30% to Cold Resistance\nAdds 2 to 5 Physical Damage to Attacks\nAdds 2 to 3 Fire damage to Attacks\n+20 to maximum Mana\n+7 to Dexterity\nGain 2 Mana per enemy killed",
+   "attrs_met": false,
+   "dps": 1036,
+   "dps_pct": 5.3,
+   "ehp": 807,
+   "ehp_pct": 5.9,
+   "life": 480,
+   "res": [
+    18,
+    44,
+    13
+   ],
+   "mana_s": -7.14,
+   "score": 5.66
+  },
+  {
+   "name": "Victory Knuckle",
+   "base": "Ruby Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 21,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "3960af7b7633276b6cc407ff63e908fdc7a0293b1cfdb8ccd7a7178ee7e33c11",
+   "account": "l-FaYTeD-l#8201",
+   "mods": [
+    "+25% to Fire Resistance (implicit)",
+    "Adds 3 to 5 Physical Damage to Attacks",
+    "14% increased Lightning Damage",
+    "+12 to Evasion Rating",
+    "+10 to Intelligence"
+   ],
+   "pob_text": "Rarity: RARE\nVictory Knuckle\nRuby Ring\nLevelReq: 12\nItem Level: 21\nImplicits: 1\n+25% to Fire Resistance\nAdds 3 to 5 Physical Damage to Attacks\n14% increased Lightning Damage\n+12 to Evasion Rating\n+10 to Intelligence",
+   "attrs_met": false,
+   "dps": 1041,
+   "dps_pct": 5.8,
+   "ehp": 805,
+   "ehp_pct": 5.5,
+   "life": 480,
+   "res": [
+    43,
+    14,
+    13
+   ],
+   "mana_s": -7.14,
+   "score": 5.62
+  },
+  {
+   "name": "Hate Knuckle",
+   "base": "Topaz Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 16,
+   "ilvl": 20,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "b24ccfd24773f3947bda2d08be7fef6a4814650291a3ccedde73e4287f5a1355",
+   "account": "xcRz#6199",
+   "mods": [
+    "+28% to Lightning Resistance (implicit)",
+    "Adds 1 to 3 Physical Damage to Attacks",
+    "+22 to maximum Life",
+    "+33 to maximum Mana",
+    "6% increased Rarity of Items found"
+   ],
+   "pob_text": "Rarity: RARE\nHate Knuckle\nTopaz Ring\nLevelReq: 16\nItem Level: 20\nImplicits: 1\n+28% to Lightning Resistance\nAdds 1 to 3 Physical Damage to Attacks\n+22 to maximum Life\n+33 to maximum Mana\n6% increased Rarity of Items found",
+   "attrs_met": false,
+   "dps": 977,
+   "dps_pct": -0.7,
+   "ehp": 833,
+   "ehp_pct": 9.2,
+   "life": 502,
+   "res": [
+    18,
+    14,
+    41
+   ],
+   "mana_s": -6.64,
+   "score": 5.24
+  },
+  {
+   "name": "Bramble Band",
+   "base": "Sapphire Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 20,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "b4e780ec8b4e10fbf4e66809ecbf97a67d0e898f19b039d0bef1b74081e02ffb",
+   "account": "Dani428#3874",
+   "mods": [
+    "+30% to Cold Resistance (implicit)",
+    "Adds 2 to 4 Physical Damage to Attacks",
+    "+32 to maximum Mana",
+    "+5 to Strength",
+    "+10 to Intelligence"
+   ],
+   "pob_text": "Rarity: RARE\nBramble Band\nSapphire Ring\nLevelReq: 12\nItem Level: 20\nImplicits: 1\n+30% to Cold Resistance\nAdds 2 to 4 Physical Damage to Attacks\n+32 to maximum Mana\n+5 to Strength\n+10 to Intelligence",
+   "attrs_met": true,
+   "dps": 991,
+   "dps_pct": 0.7,
+   "ehp": 821,
+   "ehp_pct": 7.7,
+   "life": 490,
+   "res": [
+    18,
+    44,
+    13
+   ],
+   "mana_s": -5.84,
+   "score": 4.9
+  },
+  {
+   "name": "Damnation Finger",
+   "base": "Sapphire Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 12,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "c6fb2cff05d0108f3a7ef92dddf67583f97965c570794cb3ebfa48495cf15c1b",
+   "account": "이얀#9964",
+   "mods": [
+    "+28% to Cold Resistance (implicit)",
+    "Adds 3 to 4 Physical Damage to Attacks",
+    "9% increased Lightning Damage",
+    "+19 to maximum Mana",
+    "2.8 Life Regeneration per second"
+   ],
+   "pob_text": "Rarity: RARE\nDamnation Finger\nSapphire Ring\nLevelReq: 12\nItem Level: 12\nImplicits: 1\n+28% to Cold Resistance\nAdds 3 to 4 Physical Damage to Attacks\n9% increased Lightning Damage\n+19 to maximum Mana\n2.8 Life Regeneration per second",
+   "attrs_met": false,
+   "dps": 1021,
+   "dps_pct": 3.7,
+   "ehp": 802,
+   "ehp_pct": 5.3,
+   "life": 480,
+   "res": [
+    18,
+    42,
+    13
+   ],
+   "mana_s": -7.14,
+   "score": 4.66
+  },
+  {
+   "name": "Loath Gyre",
+   "base": "Sapphire Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 20,
+   "ilvl": 28,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "0df26bd899fb2e6fb8a1e27351a28b450d4b9e84433070a67bd82f8e162b4d70",
+   "account": "XxBPMxXBORNWILD#8341",
+   "mods": [
+    "+26% to Cold Resistance (implicit)",
+    "Adds 3 to 8 Physical Damage to Attacks",
+    "+116 to Accuracy Rating",
+    "+47 to maximum Mana",
+    "Gain 5 Mana per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nLoath Gyre\nSapphire Ring\nLevelReq: 20\nItem Level: 28\nImplicits: 1\n+26% to Cold Resistance\nAdds 3 to 8 Physical Damage to Attacks\n+116 to Accuracy Rating\n+47 to maximum Mana\nGain 5 Mana per enemy killed",
+   "attrs_met": false,
+   "dps": 1026,
+   "dps_pct": 4.3,
+   "ehp": 798,
+   "ehp_pct": 4.7,
+   "life": 480,
+   "res": [
+    18,
+    40,
+    13
+   ],
+   "mana_s": -6.04,
+   "score": 4.54
+  },
+  {
+   "name": "Blight Knuckle",
+   "base": "Topaz Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 16,
+   "ilvl": 22,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "b13ddac4847a2f5d19da3ed231875acf031d18ace765b44425d427d780e69fcf",
+   "account": "HEDSIC#4289",
+   "mods": [
+    "+30% to Lightning Resistance (implicit)",
+    "Adds 2 to 4 Physical Damage to Attacks",
+    "+15 to Accuracy Rating",
+    "+10 to maximum Mana",
+    "+3 to all Attributes",
+    "+11 to Dexterity",
+    "5.6 Life Regeneration per second"
+   ],
+   "pob_text": "Rarity: RARE\nBlight Knuckle\nTopaz Ring\nLevelReq: 16\nItem Level: 22\nImplicits: 1\n+30% to Lightning Resistance\nAdds 2 to 4 Physical Damage to Attacks\n+15 to Accuracy Rating\n+10 to maximum Mana\n+3 to all Attributes\n+11 to Dexterity\n5.6 Life Regeneration per second",
+   "attrs_met": true,
+   "dps": 991,
+   "dps_pct": 0.7,
+   "ehp": 816,
+   "ehp_pct": 7.0,
+   "life": 486,
+   "res": [
+    18,
+    14,
+    43
+   ],
+   "mana_s": -7.24,
+   "score": 4.48
+  },
+  {
+   "name": "Damnation Knuckle",
+   "base": "Ruby Ring",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 20,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "196f1a69b5825bf973362c9e41bd970677b86b9502c666b367fe1c379671ecfb",
+   "account": "GoodMeowning#4865",
+   "mods": [
+    "+27% to Fire Resistance (implicit)",
+    "Adds 4 to 5 Physical Damage to Attacks",
+    "17% increased Cold Damage",
+    "+13 to maximum Mana",
+    "+12 to Intelligence"
+   ],
+   "pob_text": "Rarity: RARE\nDamnation Knuckle\nRuby Ring\nLevelReq: 12\nItem Level: 20\nImplicits: 1\n+27% to Fire Resistance\nAdds 4 to 5 Physical Damage to Attacks\n17% increased Cold Damage\n+13 to maximum Mana\n+12 to Intelligence",
+   "attrs_met": false,
+   "dps": 1019,
+   "dps_pct": 3.6,
+   "ehp": 800,
+   "ehp_pct": 5.0,
+   "life": 480,
+   "res": [
+    45,
+    14,
+    13
+   ],
+   "mana_s": -6.44,
+   "score": 4.44
+  }
+ ]
+}

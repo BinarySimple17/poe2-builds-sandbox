@@ -1,0 +1,18 @@
+base ninja_char4/Amulet: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": []}], "filters": {"type_filters": {"filters": {"category": {"option": "accessory.amulet"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 1}}}}}
+matches=10000 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQrDIAyG3yXnMtjYyVcZZWQ2HYKtLsbRIr771F3sobkkf77w_yRBEJQYQCVwXoxbQUEgHRlfliAPjRf8SCC7p0JxnWCA2VghrmDMYyf_Z89Od6NGobfj_ZCGWlMIZXvBJVoSyLnEMn1OTOzX1rbgBup2b8fCOJ1lejaaDoG0YaH1ieZxzbV-Xk0PpwkBAAA
+-- results (40 shown of 10000 matches):
+#0  (no name)                  Jade Amulet      1 exalted ~1.0ex ilvl=68 req=8
+      +11 to Dexterity (implicit)
+#1  The Everlasting Gaze       Azure Amulet     1 exalted ~1.0ex ilvl=48 req=None
+      20% increased Mana Regeneration Rate (implicit)
+      +58 to maximum Mana
+      4 Life Regeneration per second
+      40% increased Mana Regeneration Rate
+      Gain 6% of maximum Mana as Extra maximum Energy Shield
+      Zealot's Oath
+      Grants Skill: Level 12 Blessing of Lunaris (skill)
+#2  (no name)                  Bloodstone Amulet 1 exalted ~1.0ex ilvl=70 req=18
+      +40 to maximum Life (implicit)
+      +3% to all Elemental Resistances
+saved F:/JAVA/POE2/reports\trade_find_ninja_char4_amulet.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQrDIAyG3yXnMtjYyVcZZWQ2HYKtLsbRIr771F3sobkkf77w_yRBEJQYQCVwXoxbQUEgHRlfliAPjRf8SCC7p0JxnWCA2VghrmDMYyf_Z89Od6NGobfj_ZCGWlMIZXvBJVoSyLnEMn1OTOzX1rbgBup2b8fCOJ1lejaaDoG0YaH1ieZxzbV-Xk0PpwkBAAA

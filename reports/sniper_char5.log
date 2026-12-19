@@ -1,0 +1,38 @@
+level 31
+char5 lvl31            dps= 1,618 ehp=  852 life= 564 es=141 res=18/4/23/19 ev%=10 attrs_ok=False str/dex/int=18/96/33 req=21/52/17 cost=16.0 aps=1.36 crit=6.3 mana/s=-7.91 spirit=30/30 nodes=42 ms=1.193
+main_skill Lightning Arrow groups: {'1': 'Guillotine', '2': 'Herald of Thunder', '3': 'Barrage', '4': 'Voltaic Mark', '5': 'Lightning Rod', '6': 'Frost Bomb', '7': 'Lightning Arrow', '8': 'Electrocuting Arrow', '9': 'Guillotine', '10': 'Thorns'}
+   mana_cost 16.0
+   mana_net_sustain -7.91
+   mana_sustainable False
+   attack_cast_speed 1.357
+   crit_chance 6.3
+   crit_multiplier 2.13
+   spirit_total 30
+   spirit_reserved 30
+-- groups:
+   g1 Guillotine: [('Guillotine', 4)]
+   g2 Herald of Thunder: [('Herald of Thunder', 7), ('Concentrated Area', 1), ('Elemental Armament II', 1)]
+   g3 Barrage: [('Barrage', 7)]
+   g4 Voltaic Mark: [('Voltaic Mark', 7)]
+   g5 Lightning Rod: [('Lightning Rod', 8), ('Concentrated Area', 1), ('Elemental Armament II', 1)]
+   g6 Frost Bomb: [('Frost Bomb', 1), ('Magnified Area I', 1)]
+   g7 Lightning Arrow: [('Lightning Arrow', 8), ('Innervate', 1), ('Elemental Armament II', 1)]
+   g8 Electrocuting Arrow: [('Electrocuting Arrow', 7), ('Rapid Attacks I', 1)]
+   g9 Guillotine: [('Guillotine', 3)]
+   g10 Thorns: [('ThornsPlayer', 1)]
+nodes + 14
+  + 3431 ('Skill Speed', 'small', 0, None, '["3% increased Skill Speed"]')
+  + 5305 ('Skill Speed', 'small', 0, None, '["3% increased Skill Speed"]')
+  + 17854 ('Escape Velocity', 'notable', 0, None, '["30% increased Evasion Rating","3% increased Movement Speed"]')
+  + 21495 ('Elemental Attack Damage', 'small', 0, None, '["12% increased Elemental Damage with Attacks"]')
+  + 24287 ('Attribute', 'small', 0, None, '["+5 to any Attribute"]')
+  + 25055 ('Attack Damage and Movement Speed', 'small', 0, None, '["8% increased Attack Damage","2% increased Movement Speed"]')
+  + 34015 ('Attribute', 'small', 0, None, '["+5 to any Attribute"]')
+  + 36576 ('Attack Damage', 'small', 0, None, '["10% increased Attack Damage"]')
+  + 41580 ('Maiming Strike', 'notable', 0, None, '["25% increased Attack Damage","Attacks have 25% chance to Maim on Hit"]')
+  + 42416 ('Projectile Proximity Specialisation', 'notable', 1, 'Deadeye', '[]')
+  + 43082 ('Acceleration', 'notable', 0, None, '["6% increased Skill Speed","3% increased Movement Speed"]')
+  + 46990 ('Deadeye', 'ascendancy_start', 1, 'Deadeye', '[]')
+  + 61461 ('Projectile Speed', 'small', 1, 'Deadeye', '["10% increased Projectile Speed"]')
+  + 62464 ('Evasion', 'small', 0, None, '["15% increased Evasion Rating"]')
+audit: {'dps_inflation_pct': 125.26, 'unparsed_modifiers': [{'source': 'Weapon 1', 'item_name': 'Behemoth Fletch, Dualstring Bow', 'line': 'Bow Attacks have +50% Surpassing chance to fire an additional Projectile'}, {'source': 'Weapon 2', 'item_name': 'Hypnotic Nails, Fire Quiver', 'line': '+14% Surpassing chance to Pierce a target'}, {'source': 'Helmet', 'item_name': 'The Devouring Diadem, Wicker Tiara', 'line': 'Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life'}], 'warnings': ['Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).', 'skill_group_mismatch: Saved build selected skill group #8 (Electrocuting Arrow), while PoB2 calculated group #7 (Lightning Arrow). Confirm the intended skill with skill_group=<N>.', 'Configured DPS is inflated by +125.3% above sustainable Pinnacle Boss baseline.', 'Uncapped Fire Resistance (18% / 75%)', 'Uncapped Cold Resistance (4% / 75%)', 'Uncapped Lightning Resistance (23% / 75%)', "5 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: Deadeye) — Equipped items (Weapon 1 (Behemoth Fletch, Dualstring Bow: Lesser Storm Rune, Lesser Storm Rune), Helmet (The Devouring Diadem, Wicker Tiara: Lesser Iron Rune), Body Armour (Apron of Emiran, Hermit Garb: Lesser Storm Rune, Lesser Robust Rune), Gloves (Dragon Grip, Rope Cuffs: Lesser Storm Rune), Boots (Phoenix Pace, Threaded Shoes: Desert Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).", '[CRITICAL] Chaos Hits Deal 2x ES Damage (Chaos Max Hit 783 @ 19% Res)', '[CRITICAL] Unmet Attribute Requirements (Str 18/21)', '1.0: Corrupted Blood 2x Stored Burst Risk (Cap 282 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 282 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]', '1.0: 1/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]', 'Multi-part skill (Lightning Arrow: Projectile: 721, Beam: 721) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher.']}

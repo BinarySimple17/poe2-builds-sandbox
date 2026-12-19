@@ -1,0 +1,80 @@
+base ninja_char4/Belt: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'mana>=10' -> pseudo.pseudo_total_mana (+# total maximum Mana) min=10.0 max=None
+stat 'res>=25' -> pseudo.pseudo_total_elemental_resistance (+#% total Elemental Resistance) min=25.0 max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "pseudo.pseudo_total_mana", "value": {"min": 10}}, {"id": "pseudo.pseudo_total_elemental_resistance", "value": {"min": 25}}]}], "filters": {"type_filters": {"filters": {"category": {"option": "accessory.belt"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 1}}}}}
+matches=73 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32QwQ6CMBBE_2XPxIjRC79iCFnLaJqUFtvFQEj_3QUuGKO9dLuznTftTElYhkTVTKEXGzxVlGCGyDcHysWqq3ydSaYeqrJvqaC7dYK4CbbVdp8wtOGwbY0EYdd07FlnX-wGLITOqn15zLn4cwkOHfxSRSSreG_wZXK65Fznepdjy9fszrvSsOAR4vTxTDYGKWn3cIMTyhqLIp4_LNzLrXQelX5ehyVy-4vYR2vwgcPIqi5_t3qUeVlvn0s5mYABAAA
+-- results (20 shown of 73 matches):
+#0  Plague Bond                Plate Belt       1 exalted ~1.0ex ilvl=61 req=24 attrs=False dps=984 (+0.0%) ehp=938 (+23.0%) life=480 res=[37, 21, 13] mana/s=-7.44 score=+13.8
+      +163 to Armour (implicit)
+      Has 2 Charm Slots (implicit)
+      +100 to Armour
+      +25 to maximum Mana
+      +9% to Fire Resistance
+      +17% to Cold Resistance
+#1  Spirit Twine               Plate Belt       1 exalted ~1.0ex ilvl=58 req=24 attrs=False dps=984 (+0.0%) ehp=934 (+22.5%) life=480 res=[28, 20, 31] mana/s=-8.04 score=+13.5
+      +167 to Armour (implicit)
+      Has 2 Charm Slots (implicit)
+      +12 to maximum Mana
+      +16% to Cold Resistance
+      +18% to Lightning Resistance
+      +66 to Stun Threshold
+#2  Havoc Thread               Plate Belt       1 exalted ~1.0ex ilvl=34 req=24 attrs=False dps=984 (+0.0%) ehp=906 (+18.9%) life=480 res=[28, 18, 26] mana/s=-6.94 score=+11.3
+      +149 to Armour (implicit)
+      Has 2 Charm Slots (implicit)
+      +38 to maximum Mana
+      19% increased Flask Mana Recovery rate
+      +14% to Cold Resistance
+      +13% to Lightning Resistance
+      8% increased Flask Charges gained
+#3  Midnight Braid             Linen Belt       1 exalted ~1.0ex ilvl=72 req=None attrs=False dps=984 (+0.0%) ehp=837 (+9.8%) life=480 res=[42, 18, 27] mana/s=-6.74 score=+5.9
+      Has 2 Charm Slots (implicit)
+      36% increased Mana Recovery from Flasks (implicit)
+      +44 to maximum Mana
+      +14% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#4  Midnight Braid             Linen Belt       1 exalted ~1.0ex ilvl=67 req=None attrs=False dps=984 (+0.0%) ehp=837 (+9.8%) life=480 res=[42, 18, 27] mana/s=-6.84 score=+5.9
+      Has 1 Charm Slot (implicit)
+      32% increased Mana Recovery from Flasks (implicit)
+      +41 to maximum Mana
+      +14% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#5  Gale Lash                  Linen Belt       1 exalted ~1.0ex ilvl=22 req=12 attrs=False dps=984 (+0.0%) ehp=832 (+9.1%) life=480 res=[28, 15, 27] mana/s=-7.14 score=+5.5
+      Has 1 Charm Slot (implicit)
+      37% increased Mana Recovery from Flasks (implicit)
+      +35 to Armour
+      +33 to maximum Mana
+      +11% to Cold Resistance
+      +14% to Lightning Resistance
+      9% reduced Charm Charges used
+      Flasks gain 0.35 charges per Second
+#6  Midnight Braid             Linen Belt       1 exalted ~1.0ex ilvl=59 req=None attrs=False dps=984 (+0.0%) ehp=829 (+8.8%) life=480 res=[41, 17, 26] mana/s=-7.04 score=+5.3
+      Has 1 Charm Slot (implicit)
+      31% increased Mana Recovery from Flasks (implicit)
+      +37 to maximum Mana
+      +13% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#7  Midnight Braid             Linen Belt       1 exalted ~1.0ex ilvl=79 req=None attrs=False dps=984 (+0.0%) ehp=829 (+8.8%) life=480 res=[41, 17, 26] mana/s=-6.64 score=+5.3
+      Has 1 Charm Slot (implicit)
+      37% increased Mana Recovery from Flasks (implicit)
+      +47 to maximum Mana
+      +13% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#8  Midnight Braid             Linen Belt       1 exalted ~1.0ex ilvl=82 req=None attrs=False dps=984 (+0.0%) ehp=822 (+7.8%) life=480 res=[40, 16, 25] mana/s=-7.14 score=+4.7
+      Has 1 Charm Slot (implicit)
+      32% increased Mana Recovery from Flasks (implicit)
+      +33 to maximum Mana
+      +12% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+#9  Midnight Braid             Linen Belt       1 exalted ~1.0ex ilvl=81 req=None attrs=False dps=984 (+0.0%) ehp=822 (+7.8%) life=480 res=[40, 16, 25] mana/s=-7.04 score=+4.7
+      Has 1 Charm Slot (implicit)
+      37% increased Mana Recovery from Flasks (implicit)
+      +37 to maximum Mana
+      +12% to all Elemental Resistances
+      50% of Damage taken Recouped as Mana
+      Gain Arcane Surge when you use a Mana Flask
+saved F:/JAVA/POE2/reports\trade_find_char4_belt_q2.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32QwQ6CMBBE_2XPxIjRC79iCFnLaJqUFtvFQEj_3QUuGKO9dLuznTftTElYhkTVTKEXGzxVlGCGyDcHysWqq3ydSaYeqrJvqaC7dYK4CbbVdp8wtOGwbY0EYdd07FlnX-wGLITOqn15zLn4cwkOHfxSRSSreG_wZXK65Fznepdjy9fszrvSsOAR4vTxTDYGKWn3cIMTyhqLIp4_LNzLrXQelX5ehyVy-4vYR2vwgcPIqi5_t3qUeVlvn0s5mYABAAA

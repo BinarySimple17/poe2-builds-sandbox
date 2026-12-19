@@ -1,0 +1,244 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": "ninja_char4",
+ "equip": "Amulet",
+ "category": "accessory.amulet",
+ "budget_ex": 1.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31Qyw7CMAz7l5wnxOvEryA0hc6gSl072hQNTf13su2yCY1cmsaJ7WSgJCw50WWg0IkNni6UYHLkuwOVasIVvg4knw6Ksm-oood1gjgDttFyl5CbsJufWoKwq1v2rL1vdhmjQmuV_rgvpfozBIcWfswiklV5b_BDclKSW7ktfMz-6sV_kRoWPEP8rNZkY5CSVnfcZgehosYo4rVB4t5u0udelzhPzRK52dLsojVYCaJnRcfrTRyHMsYXY6DsmoIBAAA",
+ "total_matches": 3,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": [
+     {
+      "id": "pseudo.pseudo_total_mana",
+      "value": {
+       "min": 20
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_elemental_resistance",
+      "value": {
+       "min": 30
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "accessory.amulet"
+     }
+    }
+   },
+   "req_filters": {
+    "filters": {
+     "lvl": {
+      "max": 24
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 1
+     }
+    }
+   }
+  }
+ },
+ "base": {
+  "level": 24,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 8,
+  "skill_groups": {
+   "1": "Guillotine",
+   "2": "Herald of Thunder",
+   "3": "Barrage",
+   "4": "Voltaic Mark",
+   "5": "Lightning Rod",
+   "6": "Frost Bomb",
+   "7": "Lightning Arrow",
+   "8": "Electrocuting Arrow",
+   "9": "Guillotine",
+   "10": "Thorns"
+  },
+  "full_dps": 0.0,
+  "total_dps": 983.97613390923,
+  "combined_dps": 988.81108426531,
+  "total_ehp": 762.36025795063,
+  "life": 480.0,
+  "energy_shield": 141.0,
+  "mana": 288.0,
+  "mana_cost": 14.0,
+  "mana_net_sustain": -7.94,
+  "mana_sustainable": false,
+  "spirit_total": 30,
+  "spirit_reserved": 30,
+  "fire_resist": 28.0,
+  "cold_resist": 14.0,
+  "lightning_resist": 13.0,
+  "chaos_resist": 19.0,
+  "evade_chance": 10.0,
+  "deflect_chance": 0.0,
+  "evasion": 79.0,
+  "armour": 16.0,
+  "str_total": 18,
+  "dex_total": 93,
+  "int_total": 33,
+  "req_str": 21,
+  "req_dex": 41,
+  "req_int": 17,
+  "attributes_met": false,
+  "attack_cast_speed": 1.3886,
+  "crit_chance": 5.0,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 28,
+  "notables": [
+   "Harness the Elements",
+   "Honed Instincts",
+   "Catalysis",
+   "Clean Shot",
+   "Primal Sundering"
+  ],
+  "ascendancy_notables": [],
+  "keystones": [],
+  "active_skills": [
+   "Guillotine",
+   "Herald of Thunder",
+   "Barrage",
+   "Voltaic Mark",
+   "Lightning Rod",
+   "Frost Bomb",
+   "Lightning Arrow",
+   "Electrocuting Arrow",
+   "Thorns"
+  ],
+  "import_warnings": [
+   "Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).",
+   "skill_group_mismatch: Saved build selected skill group #8 (Electrocuting Arrow), while PoB2 calculated group #7 (Lightning Arrow). Confirm the intended skill with skill_group=<N>.",
+   "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
+  ],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 1.116,
+  "phys_max_hit": 628.0,
+  "fire_max_hit": 863.0,
+  "cold_max_hit": 722.0,
+  "lightning_max_hit": 714.0,
+  "chaos_max_hit": 680.0
+ },
+ "results": [
+  {
+   "name": "Chimeric Choker",
+   "base": "Lunar Amulet",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 20,
+   "ilvl": 70,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "794ea79f0c9cb764476036f2a73c2d4697ae6dcff62127c6d3ed2b7f302a6d27",
+   "account": "kzm1nt#5925",
+   "mods": [
+    "+28 to maximum Energy Shield (implicit)",
+    "+10 to maximum Energy Shield",
+    "+54 to maximum Mana",
+    "+5% to all Elemental Resistances",
+    "+18% to Lightning Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nChimeric Choker\nLunar Amulet\nLevelReq: 20\nItem Level: 70\nImplicits: 1\n+28 to maximum Energy Shield\n+10 to maximum Energy Shield\n+54 to maximum Mana\n+5% to all Elemental Resistances\n+18% to Lightning Resistance",
+   "attrs_met": false,
+   "dps": 984,
+   "dps_pct": 0.0,
+   "ehp": 833,
+   "ehp_pct": 9.3,
+   "life": 480,
+   "res": [
+    29,
+    15,
+    32
+   ],
+   "mana_s": -6.94,
+   "score": 5.58
+  },
+  {
+   "name": "Horror Clasp",
+   "base": "Lapis Amulet",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 20,
+   "ilvl": 26,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "8d12230e0374dac1537d0ad744f26fee4b32d626675982b483ab919cdf0056e3",
+   "account": "vrwgam#7706",
+   "mods": [
+    "+10 to Intelligence (implicit)",
+    "+67 to Accuracy Rating",
+    "+19 to maximum Life",
+    "19% increased Critical Hit Chance",
+    "+8% to all Elemental Resistances",
+    "+7% to Lightning Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nHorror Clasp\nLapis Amulet\nLevelReq: 20\nItem Level: 26\nImplicits: 1\n+10 to Intelligence\n+67 to Accuracy Rating\n+19 to maximum Life\n19% increased Critical Hit Chance\n+8% to all Elemental Resistances\n+7% to Lightning Resistance",
+   "attrs_met": false,
+   "dps": 993,
+   "dps_pct": 0.9,
+   "ehp": 809,
+   "ehp_pct": 6.1,
+   "life": 499,
+   "res": [
+    32,
+    18,
+    24
+   ],
+   "mana_s": -8.24,
+   "score": 4.02
+  },
+  {
+   "name": "Doom Noose",
+   "base": "Stellar Amulet",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 24,
+   "ilvl": 67,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "1ddbea27a42c0bc9d499f862c6d581b2115689e5ffd2df9daaf247eb059462e9",
+   "account": "Etherlacter#6123",
+   "mods": [
+    "+5 to all Attributes (implicit)",
+    "+42 to maximum Mana",
+    "+1 to Level of all Trap Skills",
+    "+4% to all Elemental Resistances",
+    "+19% to Fire Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nDoom Noose\nStellar Amulet\nLevelReq: 24\nItem Level: 67\nImplicits: 1\n+5 to all Attributes\n+42 to maximum Mana\n+1 to Level of all Trap Skills\n+4% to all Elemental Resistances\n+19% to Fire Resistance",
+   "attrs_met": true,
+   "dps": 984,
+   "dps_pct": 0.0,
+   "ehp": 797,
+   "ehp_pct": 4.5,
+   "life": 490,
+   "res": [
+    47,
+    14,
+    13
+   ],
+   "mana_s": -7.04,
+   "score": 2.7
+  }
+ ]
+}

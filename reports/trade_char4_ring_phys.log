@@ -1,0 +1,73 @@
+base ninja_char4/Ring 1: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'explicit.stat_3032590688' -> explicit.stat_3032590688 (Adds # to # Physical Damage to Attacks) min=None max=None
+stat 'mana>=15' -> pseudo.pseudo_total_mana (+# total maximum Mana) min=15.0 max=None
+stat 'res>=25' -> pseudo.pseudo_total_elemental_resistance (+#% total Elemental Resistance) min=25.0 max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "explicit.stat_3032590688"}, {"id": "pseudo.pseudo_total_mana", "value": {"min": 15}}, {"id": "pseudo.pseudo_total_elemental_resistance", "value": {"min": 25}}]}], "filters": {"type_filters": {"filters": {"category": {"option": "accessory.ring"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 1}}}}}
+matches=168 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31Q22rDMAz9Fz2XkPQy2v7KKEFztCJwbM9WQkrwv09O9pAyWr1Y1pHOOdIMSVCGBNcZfBD2Dq6QyAwRvyxB3i24wp8zyCOQoug62ME3W6G4AtxpmaZg2bBUZaA91If96VJ_nM_K8dcREg2dr9anFS9o2x4dKtuIdqDioWc10Jzy2yGy1JMrWaTEqucM_SPZK8kt3zZO1w3azX-TGhS6-_h4OgQaQylptYrs7pDVFkT6eUFhR7uo46Tqx6VZInavFENkQ09yNKGi5boLR5NL_AIy9YkEogEAAA
+-- results (20 shown of 168 matches):
+#0  Corruption Spiral          Topaz Ring       1 exalted ~1.0ex ilvl=28 req=20 attrs=False dps=991 (+0.7%) ehp=852 (+11.8%) life=480 res=[37, 14, 42] mana/s=-6.34 score=+7.4
+      +29% to Lightning Resistance (implicit)
+      Adds 2 to 4 Physical Damage to Attacks
+      +28 to Accuracy Rating
+      +40 to maximum Mana
+      +19% to Fire Resistance
+#1  Loath Circle               Ruby Ring        1 exalted ~1.0ex ilvl=28 req=12 attrs=False dps=999 (+1.5%) ehp=834 (+9.4%) life=480 res=[59, 14, 13] mana/s=-5.74 score=+6.2
+      +29% to Fire Resistance (implicit)
+      Adds 2 to 5 Physical Damage to Attacks
+      10% increased Rarity of Items found
+      +9 to Intelligence
+      +12% to Fire Resistance
+      12% increased Mana Regeneration Rate
+      5% increased Light Radius
+#2  Mind Coil                  Sapphire Ring    1 exalted ~1.0ex ilvl=13 req=12 attrs=False dps=1,036 (+5.3%) ehp=807 (+5.9%) life=480 res=[18, 44, 13] mana/s=-7.14 score=+5.7
+      +30% to Cold Resistance (implicit)
+      Adds 2 to 5 Physical Damage to Attacks
+      Adds 2 to 3 Fire damage to Attacks
+      +20 to maximum Mana
+      +7 to Dexterity
+      Gain 2 Mana per enemy killed
+#3  Victory Knuckle            Ruby Ring        1 exalted ~1.0ex ilvl=21 req=12 attrs=False dps=1,041 (+5.8%) ehp=805 (+5.5%) life=480 res=[43, 14, 13] mana/s=-7.14 score=+5.6
+      +25% to Fire Resistance (implicit)
+      Adds 3 to 5 Physical Damage to Attacks
+      14% increased Lightning Damage
+      +12 to Evasion Rating
+      +10 to Intelligence
+#4  Hate Knuckle               Topaz Ring       1 exalted ~1.0ex ilvl=20 req=16 attrs=False dps=977 (-0.7%) ehp=833 (+9.2%) life=502 res=[18, 14, 41] mana/s=-6.64 score=+5.2
+      +28% to Lightning Resistance (implicit)
+      Adds 1 to 3 Physical Damage to Attacks
+      +22 to maximum Life
+      +33 to maximum Mana
+      6% increased Rarity of Items found
+#5  Bramble Band               Sapphire Ring    1 exalted ~1.0ex ilvl=20 req=12 attrs=True dps=991 (+0.7%) ehp=821 (+7.7%) life=490 res=[18, 44, 13] mana/s=-5.84 score=+4.9
+      +30% to Cold Resistance (implicit)
+      Adds 2 to 4 Physical Damage to Attacks
+      +32 to maximum Mana
+      +5 to Strength
+      +10 to Intelligence
+#6  Damnation Finger           Sapphire Ring    1 exalted ~1.0ex ilvl=12 req=12 attrs=False dps=1,021 (+3.7%) ehp=802 (+5.3%) life=480 res=[18, 42, 13] mana/s=-7.14 score=+4.7
+      +28% to Cold Resistance (implicit)
+      Adds 3 to 4 Physical Damage to Attacks
+      9% increased Lightning Damage
+      +19 to maximum Mana
+      2.8 Life Regeneration per second
+#7  Loath Gyre                 Sapphire Ring    1 exalted ~1.0ex ilvl=28 req=20 attrs=False dps=1,026 (+4.3%) ehp=798 (+4.7%) life=480 res=[18, 40, 13] mana/s=-6.04 score=+4.5
+      +26% to Cold Resistance (implicit)
+      Adds 3 to 8 Physical Damage to Attacks
+      +116 to Accuracy Rating
+      +47 to maximum Mana
+      Gain 5 Mana per enemy killed
+#8  Blight Knuckle             Topaz Ring       1 exalted ~1.0ex ilvl=22 req=16 attrs=True dps=991 (+0.7%) ehp=816 (+7.0%) life=486 res=[18, 14, 43] mana/s=-7.24 score=+4.5
+      +30% to Lightning Resistance (implicit)
+      Adds 2 to 4 Physical Damage to Attacks
+      +15 to Accuracy Rating
+      +10 to maximum Mana
+      +3 to all Attributes
+      +11 to Dexterity
+      5.6 Life Regeneration per second
+#9  Damnation Knuckle          Ruby Ring        1 exalted ~1.0ex ilvl=20 req=12 attrs=False dps=1,019 (+3.6%) ehp=800 (+5.0%) life=480 res=[45, 14, 13] mana/s=-6.44 score=+4.4
+      +27% to Fire Resistance (implicit)
+      Adds 4 to 5 Physical Damage to Attacks
+      17% increased Cold Damage
+      +13 to maximum Mana
+      +12 to Intelligence
+saved F:/JAVA/POE2/reports\trade_find_char4_ring_phys.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31Q22rDMAz9Fz2XkPQy2v7KKEFztCJwbM9WQkrwv09O9pAyWr1Y1pHOOdIMSVCGBNcZfBD2Dq6QyAwRvyxB3i24wp8zyCOQoug62ME3W6G4AtxpmaZg2bBUZaA91If96VJ_nM_K8dcREg2dr9anFS9o2x4dKtuIdqDioWc10Jzy2yGy1JMrWaTEqucM_SPZK8kt3zZO1w3azX-TGhS6-_h4OgQaQylptYrs7pDVFkT6eUFhR7uo46Tqx6VZInavFENkQ09yNKGi5boLR5NL_AIy9YkEogEAAA

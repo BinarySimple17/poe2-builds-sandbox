@@ -1,0 +1,71 @@
+base ninja_char4/Amulet: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'mana>=15' -> pseudo.pseudo_total_mana (+# total maximum Mana) min=15.0 max=None
+stat 'res>=25' -> pseudo.pseudo_total_elemental_resistance (+#% total Elemental Resistance) min=25.0 max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "pseudo.pseudo_total_mana", "value": {"min": 15}}, {"id": "pseudo.pseudo_total_elemental_resistance", "value": {"min": 25}}]}], "filters": {"type_filters": {"filters": {"category": {"option": "accessory.amulet"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 1}}}}}
+matches=19 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32QwQrCMBBE_2XPRVD00l-RUtZ0lECa1GRTLCX_7ra9VERzyWZnM2-SmZKw5ET1TGEQGzzVlGBy5JsDlWrVVb7OJNMAVdl3VNHdOkHcBNtpe0jIXThsWytB2LU9e9bZkV3GQuit2h8vpVR_LsGhh1-qiGQV7w2-TE5q0pRml2PL1-7Ou9Kw4BHi9PFMNgYpaffAfXYQKhqMIp4_TNzoVj6_lH9ehyVy94s5RGvwAcSLVV1-b_U4lmW9Ab_NeR6CAQAA
+-- results (19 shown of 19 matches):
+#0  Chimeric Choker            Lunar Amulet     1 exalted ~1.0ex ilvl=70 req=20 attrs=False dps=984 (+0.0%) ehp=833 (+9.3%) life=480 res=[29, 15, 32] mana/s=-6.94 score=+5.6
+      +28 to maximum Energy Shield (implicit)
+      +10 to maximum Energy Shield
+      +54 to maximum Mana
+      +5% to all Elemental Resistances
+      +18% to Lightning Resistance
+#1  Fate Medallion             Jade Amulet      1 exalted ~1.0ex ilvl=62 req=20 attrs=False dps=984 (+0.0%) ehp=826 (+8.4%) life=480 res=[42, 25, 9] mana/s=-8.34 score=+5.0
+      +10 to Dexterity (implicit)
+      +14 to Accuracy Rating
+      +33 to maximum Energy Shield
+      +18 to maximum Mana
+      +8 to Dexterity
+      +18% to Fire Resistance
+      +15% to Cold Resistance
+#2  Wrath Pendant              Stellar Amulet   1 exalted ~1.0ex ilvl=25 req=24 attrs=True dps=984 (+0.0%) ehp=824 (+8.1%) life=490 res=[29, 28, 14] mana/s=-8.14 score=+4.9
+      +5 to all Attributes (implicit)
+      +30 to maximum Energy Shield
+      +13 to maximum Mana
+      +5% to all Elemental Resistances
+      +13% to Cold Resistance
+#3  Hate Scarab                Amber Amulet     1 exalted ~1.0ex ilvl=52 req=20 attrs=True dps=984 (+0.0%) ehp=815 (+6.9%) life=510 res=[31, 23, 16] mana/s=-7.24 score=+4.1
+      +15 to Strength (implicit)
+      +46 to maximum Mana
+      14% increased Cast Speed
+      +7% to all Elemental Resistances
+      +6% to Cold Resistance
+#4  Horror Clasp               Lapis Amulet     1 exalted ~1.0ex ilvl=26 req=20 attrs=False dps=993 (+0.9%) ehp=809 (+6.1%) life=499 res=[32, 18, 24] mana/s=-8.24 score=+4.0
+      +10 to Intelligence (implicit)
+      +67 to Accuracy Rating
+      +19 to maximum Life
+      19% increased Critical Hit Chance
+      +8% to all Elemental Resistances
+      +7% to Lightning Resistance
+#5  Spirit Pendant             Lapis Amulet     1 exalted ~1.0ex ilvl=27 req=20 attrs=False dps=984 (+0.0%) ehp=811 (+6.4%) life=480 res=[24, 21, 27] mana/s=-7.94 score=+3.8
+      +14 to Intelligence (implicit)
+      +29 to maximum Energy Shield
+      +18% to Lightning Resistance
+      +11% to Cold Resistance (crafted)
+#6  Mind Collar                Lunar Amulet     1 exalted ~1.0ex ilvl=14 req=14 attrs=False dps=984 (+0.0%) ehp=805 (+5.6%) life=480 res=[36, 25, 9] mana/s=-8.14 score=+3.4
+      +28 to maximum Energy Shield (implicit)
+      +12 to maximum Mana
+      +6 to Intelligence
+      +12% to Fire Resistance
+      +15% to Cold Resistance
+#7  Blood Medallion            Lunar Amulet     1 exalted ~1.0ex ilvl=44 req=20 attrs=False dps=984 (+0.0%) ehp=799 (+4.8%) life=480 res=[33, 10, 29] mana/s=-8.04 score=+2.9
+      +20 to maximum Energy Shield (implicit)
+      +27 to maximum Mana
+      10% increased Cast Speed
+      +9% to Fire Resistance
+      +20% to Lightning Resistance
+#8  Doom Noose                 Stellar Amulet   1 exalted ~1.0ex ilvl=67 req=24 attrs=True dps=984 (+0.0%) ehp=797 (+4.5%) life=490 res=[47, 14, 13] mana/s=-7.04 score=+2.7
+      +5 to all Attributes (implicit)
+      +42 to maximum Mana
+      +1 to Level of all Trap Skills
+      +4% to all Elemental Resistances
+      +19% to Fire Resistance
+#9  Grim Beads                 Stellar Amulet   1 exalted ~1.0ex ilvl=36 req=24 attrs=True dps=984 (+0.0%) ehp=790 (+3.6%) life=490 res=[24, 28, 17] mana/s=-6.94 score=+2.2
+      +5 to all Attributes (implicit)
+      24% increased Armour (fractured)
+      +30 to Accuracy Rating
+      +43 to maximum Mana
+      +10 to Dexterity
+      +18% to Cold Resistance
+      +8% to Lightning Resistance
+saved F:/JAVA/POE2/reports\trade_find_char4_amulet_broad.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32QwQrCMBBE_2XPRVD00l-RUtZ0lECa1GRTLCX_7ra9VERzyWZnM2-SmZKw5ET1TGEQGzzVlGBy5JsDlWrVVb7OJNMAVdl3VNHdOkHcBNtpe0jIXThsWytB2LU9e9bZkV3GQuit2h8vpVR_LsGhh1-qiGQV7w2-TE5q0pRml2PL1-7Ou9Kw4BHi9PFMNgYpaffAfXYQKhqMIp4_TNzoVj6_lH9ehyVy94s5RGvwAcSLVV1-b_U4lmW9Ab_NeR6CAQAA

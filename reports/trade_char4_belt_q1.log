@@ -1,0 +1,7 @@
+base ninja_char4/Belt: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'mana>=15' -> pseudo.pseudo_total_mana (+# total maximum Mana) min=15.0 max=None
+stat 'res>=30' -> pseudo.pseudo_total_elemental_resistance (+#% total Elemental Resistance) min=30.0 max=None
+stat 'life>=20' -> pseudo.pseudo_total_life (+# total maximum Life) min=20.0 max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "pseudo.pseudo_total_mana", "value": {"min": 15}}, {"id": "pseudo.pseudo_total_elemental_resistance", "value": {"min": 30}}, {"id": "pseudo.pseudo_total_life", "value": {"min": 20}}]}], "filters": {"type_filters": {"filters": {"category": {"option": "accessory.belt"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 1}}}}}
+matches=0 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32Q3QrCMAyF3yXXQ_y98VVERuyOUsja2WaijL672XYzEe1N05zkfGkGysraZzoOFDv1MdCRMlyf-CKgUk26yaeB9NXBVA4NVXT1okiz4BtLdxl9E1fzVWtUlrrlwFb7YOkxElpv9ptDKdWfJghahDFKyN7wweHLZLf-byL--t20taZzOS-Gnz9VL96L0LHiFtPrYzfsHHK27OoCUSo2BiXcf1jIQyY6P42-n4o1cfOL2CXv8IHDk00dFz55bMp43n6fRxq1AQAA
+no listings

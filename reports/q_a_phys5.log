@@ -1,0 +1,5 @@
+base ninja_char4/Amulet: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'explicit.stat_3032590688' -> explicit.stat_3032590688 (Adds # to # Physical Damage to Attacks) min=None max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "explicit.stat_3032590688"}]}], "filters": {"type_filters": {"filters": {"category": {"option": "accessory.amulet"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 5}}}}}
+matches=0 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPzQqDMAzH3yVnEdE5XF9liGQ1G4WqXRuHUvrua_WiB3PJxy_5J_HgGHl2IDxMhtU0ggBHcrb40gQh23jETw-8GooUxx4yeCvNZHeg-limxWglFedpoKuKqqwfxb1pILShPfTvOt0hP4QSmT6TXU_noJTkXKzmOMyaGEKId1n6Xojon05uwAVEedua2WJ_tdNYJem0kBaMNH25adQh2R8l-caMKgEAAA
+no listings

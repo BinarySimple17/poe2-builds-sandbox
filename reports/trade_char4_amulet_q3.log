@@ -1,0 +1,26 @@
+base ninja_char4/Amulet: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'mana>=20' -> pseudo.pseudo_total_mana (+# total maximum Mana) min=20.0 max=None
+stat 'res>=30' -> pseudo.pseudo_total_elemental_resistance (+#% total Elemental Resistance) min=30.0 max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "pseudo.pseudo_total_mana", "value": {"min": 20}}, {"id": "pseudo.pseudo_total_elemental_resistance", "value": {"min": 30}}]}], "filters": {"type_filters": {"filters": {"category": {"option": "accessory.amulet"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 1}}}}}
+matches=3 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31Qyw7CMAz7l5wnxOvEryA0hc6gSl072hQNTf13su2yCY1cmsaJ7WSgJCw50WWg0IkNni6UYHLkuwOVasIVvg4knw6Ksm-oood1gjgDttFyl5CbsJufWoKwq1v2rL1vdhmjQmuV_rgvpfozBIcWfswiklV5b_BDclKSW7ktfMz-6sV_kRoWPEP8rNZkY5CSVnfcZgehosYo4rVB4t5u0udelzhPzRK52dLsojVYCaJnRcfrTRyHMsYXY6DsmoIBAAA
+-- results (3 shown of 3 matches):
+#0  Chimeric Choker            Lunar Amulet     1 exalted ~1.0ex ilvl=70 req=20 attrs=False dps=984 (+0.0%) ehp=833 (+9.3%) life=480 res=[29, 15, 32] mana/s=-6.94 score=+5.6
+      +28 to maximum Energy Shield (implicit)
+      +10 to maximum Energy Shield
+      +54 to maximum Mana
+      +5% to all Elemental Resistances
+      +18% to Lightning Resistance
+#1  Horror Clasp               Lapis Amulet     1 exalted ~1.0ex ilvl=26 req=20 attrs=False dps=993 (+0.9%) ehp=809 (+6.1%) life=499 res=[32, 18, 24] mana/s=-8.24 score=+4.0
+      +10 to Intelligence (implicit)
+      +67 to Accuracy Rating
+      +19 to maximum Life
+      19% increased Critical Hit Chance
+      +8% to all Elemental Resistances
+      +7% to Lightning Resistance
+#2  Doom Noose                 Stellar Amulet   1 exalted ~1.0ex ilvl=67 req=24 attrs=True dps=984 (+0.0%) ehp=797 (+4.5%) life=490 res=[47, 14, 13] mana/s=-7.04 score=+2.7
+      +5 to all Attributes (implicit)
+      +42 to maximum Mana
+      +1 to Level of all Trap Skills
+      +4% to all Elemental Resistances
+      +19% to Fire Resistance
+saved F:/JAVA/POE2/reports\trade_find_char4_amulet_q3.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31Qyw7CMAz7l5wnxOvEryA0hc6gSl072hQNTf13su2yCY1cmsaJ7WSgJCw50WWg0IkNni6UYHLkuwOVasIVvg4knw6Ksm-oood1gjgDttFyl5CbsJufWoKwq1v2rL1vdhmjQmuV_rgvpfozBIcWfswiklV5b_BDclKSW7ktfMz-6sV_kRoWPEP8rNZkY5CSVnfcZgehosYo4rVB4t5u0udelzhPzRK52dLsojVYCaJnRcfrTRyHMsYXY6DsmoIBAAA

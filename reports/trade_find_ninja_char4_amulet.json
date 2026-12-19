@@ -1,0 +1,186 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": "ninja_char4",
+ "equip": "Amulet",
+ "category": "accessory.amulet",
+ "budget_ex": 1.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPwQrDIAyG3yXnMtjYyVcZZWQ2HYKtLsbRIr771F3sobkkf77w_yRBEJQYQCVwXoxbQUEgHRlfliAPjRf8SCC7p0JxnWCA2VghrmDMYyf_Z89Od6NGobfj_ZCGWlMIZXvBJVoSyLnEMn1OTOzX1rbgBup2b8fCOJ1lejaaDoG0YaH1ieZxzbV-Xk0PpwkBAAA",
+ "total_matches": 10000,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": []
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "accessory.amulet"
+     }
+    }
+   },
+   "req_filters": {
+    "filters": {
+     "lvl": {
+      "max": 24
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 1
+     }
+    }
+   }
+  }
+ },
+ "base": {
+  "level": 24,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 8,
+  "skill_groups": {
+   "1": "Guillotine",
+   "2": "Herald of Thunder",
+   "3": "Barrage",
+   "4": "Voltaic Mark",
+   "5": "Lightning Rod",
+   "6": "Frost Bomb",
+   "7": "Lightning Arrow",
+   "8": "Electrocuting Arrow",
+   "9": "Guillotine",
+   "10": "Thorns"
+  },
+  "full_dps": 0.0,
+  "total_dps": 983.97613390923,
+  "combined_dps": 988.81108426531,
+  "total_ehp": 762.36025795063,
+  "life": 480.0,
+  "energy_shield": 141.0,
+  "mana": 288.0,
+  "mana_cost": 14.0,
+  "mana_net_sustain": -7.94,
+  "mana_sustainable": false,
+  "spirit_total": 30,
+  "spirit_reserved": 30,
+  "fire_resist": 28.0,
+  "cold_resist": 14.0,
+  "lightning_resist": 13.0,
+  "chaos_resist": 19.0,
+  "evade_chance": 10.0,
+  "deflect_chance": 0.0,
+  "evasion": 79.0,
+  "armour": 16.0,
+  "str_total": 18,
+  "dex_total": 93,
+  "int_total": 33,
+  "req_str": 21,
+  "req_dex": 41,
+  "req_int": 17,
+  "attributes_met": false,
+  "attack_cast_speed": 1.3886,
+  "crit_chance": 5.0,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 28,
+  "notables": [
+   "Harness the Elements",
+   "Honed Instincts",
+   "Catalysis",
+   "Clean Shot",
+   "Primal Sundering"
+  ],
+  "ascendancy_notables": [],
+  "keystones": [],
+  "active_skills": [
+   "Guillotine",
+   "Herald of Thunder",
+   "Barrage",
+   "Voltaic Mark",
+   "Lightning Rod",
+   "Frost Bomb",
+   "Lightning Arrow",
+   "Electrocuting Arrow",
+   "Thorns"
+  ],
+  "import_warnings": [
+   "Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).",
+   "skill_group_mismatch: Saved build selected skill group #8 (Electrocuting Arrow), while PoB2 calculated group #7 (Lightning Arrow). Confirm the intended skill with skill_group=<N>.",
+   "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
+  ],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 1.116,
+  "phys_max_hit": 628.0,
+  "fire_max_hit": 863.0,
+  "cold_max_hit": 722.0,
+  "lightning_max_hit": 714.0,
+  "chaos_max_hit": 680.0
+ },
+ "results": [
+  {
+   "name": "(no name)",
+   "base": "Jade Amulet",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 8,
+   "ilvl": 68,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "726f8b10e2bb8c9e0f04092cc152e692615c5257087024867338ee9be7a583c9",
+   "account": "broadsw0rd48#7933",
+   "mods": [
+    "+11 to Dexterity (implicit)"
+   ],
+   "pob_text": "Rarity: NORMAL\nJade Amulet\nLevelReq: 8\nItem Level: 68\nImplicits: 1\n+11 to Dexterity"
+  },
+  {
+   "name": "The Everlasting Gaze",
+   "base": "Azure Amulet",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": null,
+   "ilvl": 48,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "2b2f83eb99bbe6dd1b350f2ccaaa59d29f7442139b8b9709434dc6287d09acab",
+   "account": "Datoc#2082",
+   "mods": [
+    "20% increased Mana Regeneration Rate (implicit)",
+    "+58 to maximum Mana",
+    "4 Life Regeneration per second",
+    "40% increased Mana Regeneration Rate",
+    "Gain 6% of maximum Mana as Extra maximum Energy Shield",
+    "Zealot's Oath",
+    "Grants Skill: Level 12 Blessing of Lunaris (skill)"
+   ],
+   "pob_text": "Rarity: UNIQUE\nThe Everlasting Gaze\nAzure Amulet\nItem Level: 48\nImplicits: 2\n20% increased Mana Regeneration Rate\nGrants Skill: Level 12 Blessing of Lunaris\n+58 to maximum Mana\n4 Life Regeneration per second\n40% increased Mana Regeneration Rate\nGain 6% of maximum Mana as Extra maximum Energy Shield\nZealot's Oath"
+  },
+  {
+   "name": "(no name)",
+   "base": "Bloodstone Amulet",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 18,
+   "ilvl": 70,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "b0401c3f3fa14e9925ef5170370d3dc19928997040b14712c00a4f2384e0fa9e",
+   "account": "worldoutj77#1440",
+   "mods": [
+    "+40 to maximum Life (implicit)",
+    "+3% to all Elemental Resistances"
+   ],
+   "pob_text": "Rarity: MAGIC\nBloodstone Amulet\nLevelReq: 18\nItem Level: 70\nImplicits: 1\n+40 to maximum Life\n+3% to all Elemental Resistances"
+  }
+ ]
+}

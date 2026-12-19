@@ -1,0 +1,13 @@
+base ninja_char4/Amulet: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'explicit.stat_3032590688' -> explicit.stat_3032590688 (Adds # to # Physical Damage to Attacks) min=None max=None
+Traceback (most recent call last):
+  File "F:\JAVA\POE2\scripts\trade_find.py", line 419, in <module>
+    main()
+    ~~~~^^
+  File "F:\JAVA\POE2\scripts\trade_find.py", line 337, in main
+    link = build_trade_link(**{k: v for k, v in kwargs.items() if v is not None})
+  File "F:\JAVA/POE2/poe2brain/src\poe2brain\trade\link_builder.py", line 1533, in build_trade_link
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Invalid price_currency 'alchemy'; expected one of ['alch', 'annul', 'aug', 'chaos', 'divine', 'exalted', 'exalted_divine', 'mirror', 'regal', 'transmute', 'vaal']

@@ -1,0 +1,7 @@
+base ninja_char4/Amulet: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'explicit.stat_3032590688' -> explicit.stat_3032590688 (Adds # to # Physical Damage to Attacks) min=None max=None
+stat 'mana>=25' -> pseudo.pseudo_total_mana (+# total maximum Mana) min=25.0 max=None
+stat 'res>=25' -> pseudo.pseudo_total_elemental_resistance (+#% total Elemental Resistance) min=25.0 max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "explicit.stat_3032590688"}, {"id": "pseudo.pseudo_total_mana", "value": {"min": 25}}, {"id": "pseudo.pseudo_total_elemental_resistance", "value": {"min": 25}}]}], "filters": {"type_filters": {"filters": {"category": {"option": "accessory.amulet"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 1}}}}}
+matches=0 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA31Qy4rDMAz8F51L6Jtuf2UpQeuoxaDYXlsuKcH_vnLSQwrt6mJZI82MNEISlJzgPIIPYr2DMyQyOeIPE5TVhCv8PYI8AimKroMVXC0LxRmwnZZpCGyNlaYOtLv1bnv4Wh9PJ-V4doREufPN_LTiBbnt0aGy3ZEzVQ-9VQPbQ_l3iJh6cjWLlKzqOUNvSS7lsnA6b9Au_ovUoNDNx8fLIdAYSkmrDfaZSaCoMYj0-4GE7zzp46D6-6lZInafNEO0hl4EaUBF630njk2p8QeshKo-pAEAAA
+no listings

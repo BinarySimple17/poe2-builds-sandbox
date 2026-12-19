@@ -1,0 +1,50 @@
+base: CURRENT (Storm Whorl + Blood Knuckle) dps= 1,618 ( +0.0%) ehp=  852 ( +0.0%) life= 564 es=141 res=18/4/23/19 attrs=False str/dex/int=18/96/33 req=21/52/17 mana=345 mana/s=-7.91 cost=16.0
+  full base fields: {'main_skill': 'Lightning Arrow', 'total_dps': 1617.6348398023, 'full_dps': 0.0, 'total_ehp': 852.16870435574, 'life': 564.0, 'energy_shield': 141.0, 'mana': 345.0, 'mana_net_sustain': -7.91, 'mana_sustainable': False, 'mana_cost': 16.0, 'fire_resist': 18.0, 'cold_resist': 4.0, 'lightning_resist': 23.0, 'chaos_resist': 19.0, 'attributes_met': False, 'str_total': 18, 'dex_total': 96, 'int_total': 33, 'req_str': 21, 'req_dex': 52, 'req_int': 17, 'evasion': 115.0, 'movement_speed_mod': 1.193}
+-- sapphire: Sorrowful Spiral (Sapphire Ring) text:
+Rarity: RARE
+Sorrowful Spiral
+Sapphire Ring
+Unique ID: ringtest_51863
+Item Level: 28
+LevelReq: 17
+Implicits: 1
++21% to Cold Resistance
++33 to maximum Mana
++9% to Fire Resistance
+8% increased Rarity of Items found
++15 to Dexterity
+
+   sapphire -> Ring 1           dps= 1,566 ( -3.2%) ehp=  898 ( +5.3%) life= 564 es=141 res=17/25/23/19 attrs=False str/dex/int=18/111/33 req=21/52/17 mana=349 mana/s=-7.71 cost=16.0
+   sapphire -> Ring 2           dps= 1,525 ( -5.7%) ehp=  884 ( +3.8%) life= 554 es=141 res=17/25/23/19 attrs=False str/dex/int=13/111/33 req=21/52/17 mana=378 mana/s=-6.61 cost=16.0
+-- ruby: Exultant Rim (Ruby Ring) text:
+Rarity: RARE
+Exultant Rim
+Ruby Ring
+Unique ID: ringtest_16402
+Item Level: 28
+LevelReq: 17
+Implicits: 1
++25% to Fire Resistance
++27 to maximum Life
++15 to Strength
++6% to Chaos Resistance
+7% increased Rarity of Items found
+
+   ruby -> Ring 1               dps= 1,566 ( -3.2%) ehp=  967 (+13.5%) life= 621 es=141 res=33/4/23/25 attrs=True str/dex/int=33/96/33 req=21/52/17 mana=316 mana/s=-9.11 cost=16.0
+   ruby -> Ring 2               dps= 1,525 ( -5.7%) ehp=  954 (+11.9%) life= 611 es=141 res=33/4/23/25 attrs=True str/dex/int=28/96/33 req=21/52/17 mana=345 mana/s=-7.91 cost=16.0
+-- topaz: Phoenix Grasp (Topaz Ring) text:
+Rarity: RARE
+Phoenix Grasp
+Topaz Ring
+Unique ID: ringtest_52180
+Item Level: 28
+LevelReq: 19
+Implicits: 1
++23% to Lightning Resistance
+Adds 1 to 18 Lightning Damage to Attacks
++35 to maximum Life
+Gain 9 Life per enemy killed
+14% increased Rarity of Items found
+
+   topaz -> Ring 1              dps= 1,780 (+10.0%) ehp=  927 ( +8.8%) life= 599 es=141 res=8/4/46/19 attrs=False str/dex/int=18/96/33 req=21/52/17 mana=316 mana/s=-9.11 cost=16.0
+   topaz -> Ring 2              dps= 1,739 ( +7.5%) ehp=  914 ( +7.3%) life= 589 es=141 res=8/4/46/19 attrs=False str/dex/int=13/96/33 req=21/52/17 mana=345 mana/s=-7.91 cost=16.0

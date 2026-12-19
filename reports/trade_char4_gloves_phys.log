@@ -1,0 +1,73 @@
+base ninja_char4/Gloves: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'explicit.stat_3032590688' -> explicit.stat_3032590688 (Adds # to # Physical Damage to Attacks) min=None max=None
+stat 'mana>=10' -> pseudo.pseudo_total_mana (+# total maximum Mana) min=10.0 max=None
+stat 'res>=20' -> pseudo.pseudo_total_elemental_resistance (+#% total Elemental Resistance) min=20.0 max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "explicit.stat_3032590688"}, {"id": "pseudo.pseudo_total_mana", "value": {"min": 10}}, {"id": "pseudo.pseudo_total_elemental_resistance", "value": {"min": 20}}]}], "filters": {"type_filters": {"filters": {"category": {"option": "armour.gloves"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 1}}}}}
+matches=12 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32Q0W7DIAxF_8XPVZS2W9X1V6Yq8ohXIRFgxkSpIv59JulDqqnjBcO1z70wQxKUnOAyQ4hig4cLJDKZ8csRlN2iq_w5g9wjqYq-hx18WyfEq2B7vaYpOmusNHWgO7bHw_tHezqflfHoiIlyH5p16yQIum5Aj0ob0WWqGQarAfZt-XeIHA3ka8WUrPp5Q38gB4Vcy3WTdH1BtzlvSoNCt8D3p49AHkLm5ubCSAmKpgKmnxcEN7rFHCc1f1uahbF_ZRjZGnpyowlVrZ-7MPalrl_p7bHAoQEAAA
+-- results (12 shown of 12 matches):
+#0  Viper Caress               Layered Gauntlets 1 exalted ~1.0ex ilvl=20 req=16 attrs=False dps=1,120 (+13.8%) ehp=817 (+7.2%) life=480 res=[43, 23, 4] mana/s=-7.84 score=+9.8
+      Adds 1 to 3 Physical Damage to Attacks
+      Adds 8 to 10 Fire damage to Attacks
+      +29 to maximum Mana
+      +15% to Fire Resistance
+      +9% to Cold Resistance
+      Gain 3 Mana per enemy killed
+#1  Beast Fingers              Rope Cuffs       1 exalted ~1.0ex ilvl=17 req=12 attrs=False dps=1,098 (+11.6%) ehp=785 (+3.0%) life=480 res=[38, 14, 15] mana/s=-7.84 score=+6.4
+      Adds 1 to 3 Physical Damage to Attacks
+      Adds 5 to 10 Cold damage to Attacks
+      +28 to maximum Mana
+      +10% to Fire Resistance
+      +11% to Lightning Resistance
+#2  Phoenix Clutches           Riveted Mitts    1 exalted ~1.0ex ilvl=15 req=11 attrs=False dps=1,037 (+5.4%) ehp=810 (+6.3%) life=480 res=[38, 28, 4] mana/s=-8.04 score=+5.9
+      Adds 1 to 3 Physical Damage to Attacks
+      Adds 1 to 6 Lightning damage to Attacks
+      +24 to maximum Mana
+      +10% to Fire Resistance
+      +14% to Cold Resistance
+#3  Storm Grasp                Aged Cuffs       1 exalted ~1.0ex ilvl=18 req=16 attrs=False dps=1,032 (+4.9%) ehp=803 (+5.4%) life=480 res=[28, 24, 14] mana/s=-8.04 score=+5.2
+      +10% to Lightning Resistance (rune)
+      Bonded: +20 to maximum Life (rune)
+      Bonded: +20 to maximum Mana (rune)
+      Adds 3 to 8 Physical Damage to Attacks
+      +48 to Accuracy Rating
+      +22 to maximum Mana
+      +10% to Cold Resistance
+      Gain 2 Life per Enemy Hit with Attacks
+      Gain 4 Life per enemy killed
+#4  Plague Knuckle             Tempered Mitts   1 exalted ~1.0ex ilvl=17 req=16 attrs=False dps=984 (+0.0%) ehp=819 (+7.5%) life=480 res=[40, 26, 4] mana/s=-8.44 score=+4.5
+      Adds 1 to 3 Physical Damage to Attacks
+      +13 to maximum Mana
+      +12% to Fire Resistance
+      +12% to Cold Resistance
+#5  Oblivion Nails             Sombre Gloves    1 exalted ~1.0ex ilvl=15 req=12 attrs=False dps=999 (+1.5%) ehp=810 (+6.2%) life=480 res=[36, 27, 4] mana/s=-7.74 score=+4.3
+      +22 to maximum Energy Shield
+      Adds 2 to 4 Physical Damage to Attacks
+      +10 to maximum Mana
+      +10 to Intelligence
+      +8% to Fire Resistance
+      +13% to Cold Resistance
+#6  Behemoth Fist              Firm Bracers     1 exalted ~1.0ex ilvl=17 req=12 attrs=False dps=1,005 (+2.1%) ehp=792 (+3.9%) life=480 res=[36, 14, 19] mana/s=-7.84 score=+3.2
+      Adds 3 to 4 Physical Damage to Attacks
+      +27 to maximum Mana
+      +8% to Fire Resistance
+      +15% to Lightning Resistance
+      Gain 6 Life per enemy killed
+#7  Phoenix Knuckle            Sombre Gloves    1 exalted ~1.0ex ilvl=17 req=12 attrs=False dps=1,018 (+3.5%) ehp=783 (+2.7%) life=480 res=[43, 21, 4] mana/s=-8.44 score=+3.0
+      Adds 4 to 5 Physical Damage to Attacks
+      +12 to maximum Mana
+      +15% to Fire Resistance
+      +7% to Cold Resistance
+#8  Dire Clutches              Ringmail Gauntlets 1 exalted ~1.0ex ilvl=20 req=16 attrs=False dps=991 (+0.7%) ehp=793 (+4.0%) life=480 res=[42, 14, 14] mana/s=-8.04 score=+2.7
+      +10% to Lightning Resistance (rune)
+      Bonded: +20 to maximum Life (rune)
+      Bonded: +20 to maximum Mana (rune)
+      Adds 2 to 3 Physical Damage to Attacks
+      +24 to maximum Mana
+      +14% to Fire Resistance
+      Gain 3 Life per Enemy Hit with Attacks
+#9  Glyph Palm                 Firm Bracers     1 exalted ~1.0ex ilvl=19 req=11 attrs=False dps=1,005 (+2.1%) ehp=785 (+3.0%) life=480 res=[38, 24, 4] mana/s=-8.04 score=+2.6
+      Adds 3 to 4 Physical Damage to Attacks
+      +24 to maximum Mana
+      +10% to Fire Resistance
+      +10% to Cold Resistance
+saved F:/JAVA/POE2/reports\trade_find_char4_gloves_phys.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32Q0W7DIAxF_8XPVZS2W9X1V6Yq8ohXIRFgxkSpIv59JulDqqnjBcO1z70wQxKUnOAyQ4hig4cLJDKZ8csRlN2iq_w5g9wjqYq-hx18WyfEq2B7vaYpOmusNHWgO7bHw_tHezqflfHoiIlyH5p16yQIum5Aj0ob0WWqGQarAfZt-XeIHA3ka8WUrPp5Q38gB4Vcy3WTdH1BtzlvSoNCt8D3p49AHkLm5ubCSAmKpgKmnxcEN7rFHCc1f1uahbF_ZRjZGnpyowlVrZ-7MPalrl_p7bHAoQEAAA

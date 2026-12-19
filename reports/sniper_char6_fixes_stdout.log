@@ -1,0 +1,9 @@
+base                           main=Lightning Arrow  dps=1,822 ehp=  882 life= 576 attrs=False str/dex/int=18/101/33 req=21/52/20 cost=16.0 aps=1.53 mana/s=-10.47 mana_sustainable=False res=18/4/23/19
++Efficiency II (LA 5-link)     main=Lightning Arrow  dps=1,822 ehp=  882 life= 576 attrs=False str/dex/int=18/101/33 req=21/52/20 cost=10.0 aps=1.53 mana/s=-1.29 mana_sustainable=False res=18/4/23/19
++Efficiency I (LA 5-link)      main=Lightning Arrow  dps=1,822 ehp=  882 life= 576 attrs=False str/dex/int=18/101/33 req=21/52/20 cost=12.0 aps=1.53 mana/s=-4.35 mana_sustainable=False res=18/4/23/19
+remove Guillotine 4 gem        main=Lightning Arrow  dps=1,822 ehp=  882 life= 576 attrs=True str/dex/int=18/101/33 req=15/52/20 cost=16.0 aps=1.53 mana/s=-10.47 mana_sustainable=False res=18/4/23/19
+remove Guillotine 4 + Eff II   main=Lightning Arrow  dps=1,822 ehp=  882 life= 576 attrs=False str/dex/int=18/101/33 req=20/52/20 cost=10.0 aps=1.53 mana/s=-1.29 mana_sustainable=False res=18/4/23/19
+attr node -> Str               main=Lightning Arrow  dps=1,822 ehp=  894 life= 586 attrs=True str/dex/int=23/96/33 req=21/52/20 cost=16.0 aps=1.53 mana/s=-10.47 mana_sustainable=False res=18/4/23/19
+attr Str + Eff II              main=Lightning Arrow  dps=1,822 ehp=  894 life= 586 attrs=True str/dex/int=23/96/33 req=21/52/20 cost=10.0 aps=1.53 mana/s=-1.29 mana_sustainable=False res=18/4/23/19
+attr Str + remove Guil + Eff II main=Lightning Arrow  dps=1,822 ehp=  894 life= 586 attrs=True str/dex/int=23/96/33 req=20/52/20 cost=10.0 aps=1.53 mana/s=-1.29 mana_sustainable=False res=18/4/23/19
+attr Str + no Guil + Rapid->Eff II main=Lightning Arrow  dps=1,617 ehp=  894 life= 586 attrs=True str/dex/int=23/96/33 req=20/52/20 cost=10.0 aps=1.36 mana/s=0.43 mana_sustainable=True res=18/4/23/19

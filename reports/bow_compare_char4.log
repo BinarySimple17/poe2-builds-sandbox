@@ -1,0 +1,20 @@
+# Сравнение двух крафченых Dualstring Bow (PoB2 what-if на слоте ninja_char4 и его копии с level=28)
+
+## Phoenix Thunder (Фениксовый гром) — RARE Dualstring Bow, ilvl 28, Quality +7%
+Physical 39-72, Lightning 6-85, Crit 5.00%, APS 1.25, LevelReq 48 (UNMET at 28)
+Mods: 70% increased Physical Damage; 23% increased Physical Damage; +44 Accuracy;
+      Adds 6 to 85 Lightning Damage (crafted); Gain 6 Mana per enemy killed;
+      9% increased Attack Speed; +13 to Dexterity
+Weapon DPS: phys (39+72)/2*1.25 = 69.4; lightning (6+85)/2*1.25 = 56.9; total ~126.3
+PoB2 LA DPS: 1765 (level-28 copy), 1769 (level-24 snapshot) — +80% vs текущего лука.
+Нельзя надеть до 48 уровня (требование даёт крафтовый префикс) — в сундук до 48.
+
+## Heavy Skirmisher (Тяжёлый застрельщик) — RARE Dualstring Bow, ilvl 28
+Physical 25-51, Lightning 2-20 (rune), Crit 6.30%, APS 1.15, LevelReq 28
+Mods: Adds 6 to 16 Physical Damage; 26% increased Critical Hit Chance;
+      +13% to Critical Damage Bonus; rune +2-20 lightning
+Weapon DPS: phys (25+51)/2*1.15 = 43.7; lightning (2+20)/2*1.15 = 12.7; total ~56.4
+PoB2 LA DPS: 973 (lvl28 copy) / 975 (lvl24 snapshot) vs Loath Siege 982 / 984 (-0.9%).
+crit 6.3% (vs 5.0%), aps 1.22 (vs 1.39), mana/s -4.87 на lvl28 (vs -7.24 с Loath Siege).
+Плюсы: имплисит Dualstring (+50% Surpassing chance to fire an additional Projectile) для клира,
++6.3% крит, +13 dex; минус: чуть меньше одиночного DPS и медленнее атака.

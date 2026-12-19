@@ -1,0 +1,20 @@
+level 24 class 
+char4 lvl24              dps=    984 ehp=   762 life= 480 es=141 res=28/14/13/19 ev%=10 attrs_ok=False str/dex/int=18/93/33 req=21/41/17 cost=14.0 aps=1.39 mana/s=-7.94 spirit=30/30 nodes=28
+char3 lvl23              dps=    985 ehp=   772 life= 468 es=141 res=14/14/38/19 ev%=10 attrs_ok=False str/dex/int=18/88/33 req=21/41/17 cost=14.0 aps=1.39 mana/s=-8.04 spirit=30/30 nodes=27
+delta dps % -0.1 ehp % -1.3
+nodes added: ['54984'] removed: []
+  node 54984 [('54984', 'Attribute', 'small', '["+5 to any Attribute"]')]
+NEW ITEM Dawnlit Stone Charm of the Medic :: Rarity: MAGIC | Dawnlit Stone Charm of the Medic | Unique ID: 24820c370af15edcca9752b2efbb2ff6bef83ebcbf1092d02242c87c99f116c2 | Item Level: 24 | Quality: 0 | LevelReq: 16 | Implicits: 1 | Used when you become Stunned | Also grants 110 Guard | 24% Chance to gain a charge when you kill an enemy
+CHANGED ITEM Phoenix Pace :: Rarity: RARE | Phoenix Pace | Threaded Shoes | Evasion: 35 | Energy Shield: 15 | Unique ID: e6153da8c133edeeaca8440978fa0b0b9ebe1f170740e0662d788d2c3448236b | Item Level: 17 | Quality: 0 | Sockets: S | Rune: Desert Rune | LevelReq: 16 | Implicits: 3 | {enchant}{rune}Bonded: +20 to maximum Life | {enchant}{rune}Bonded: +20 to maximum Mana | {enchant}{rune}+14% to Fire Resistance | 15% increased Mov
+REMOVED ITEM Sunny Topaz Charm of the Wide
+-- groups:
+   g1 Guillotine: [('Guillotine', 4)]
+   g2 Herald of Thunder: [('Herald of Thunder', 5), ('Concentrated Area', 1), ('Elemental Armament II', 1)]
+   g3 Barrage: [('Barrage', 6)]
+   g4 Voltaic Mark: [('Voltaic Mark', 7)]
+   g5 Lightning Rod: [('Lightning Rod', 6), ('Concentrated Area', 1), ('Elemental Armament II', 1)]
+   g6 Frost Bomb: [('Frost Bomb', 1), ('Magnified Area I', 1)]
+   g7 Lightning Arrow: [('Lightning Arrow', 7), ('Innervate', 1), ('Elemental Armament II', 1)]
+   g8 Electrocuting Arrow: [('Electrocuting Arrow', 5), ('Rapid Attacks I', 1)]
+   g9 Guillotine: [('Guillotine', 3)]
+   g10 Thorns: [('ThornsPlayer', 1)]

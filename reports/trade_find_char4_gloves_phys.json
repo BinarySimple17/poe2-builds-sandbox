@@ -1,0 +1,489 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": "ninja_char4",
+ "equip": "Gloves",
+ "category": "armour.gloves",
+ "budget_ex": 1.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32Q0W7DIAxF_8XPVZS2W9X1V6Yq8ohXIRFgxkSpIv59JulDqqnjBcO1z70wQxKUnOAyQ4hig4cLJDKZ8csRlN2iq_w5g9wjqYq-hx18WyfEq2B7vaYpOmusNHWgO7bHw_tHezqflfHoiIlyH5p16yQIum5Aj0ob0WWqGQarAfZt-XeIHA3ka8WUrPp5Q38gB4Vcy3WTdH1BtzlvSoNCt8D3p49AHkLm5ubCSAmKpgKmnxcEN7rFHCc1f1uahbF_ZRjZGnpyowlVrZ-7MPalrl_p7bHAoQEAAA",
+ "total_matches": 12,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": [
+     {
+      "id": "explicit.stat_3032590688"
+     },
+     {
+      "id": "pseudo.pseudo_total_mana",
+      "value": {
+       "min": 10
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_elemental_resistance",
+      "value": {
+       "min": 20
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "armour.gloves"
+     }
+    }
+   },
+   "req_filters": {
+    "filters": {
+     "lvl": {
+      "max": 24
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 1
+     }
+    }
+   }
+  }
+ },
+ "base": {
+  "level": 24,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 8,
+  "skill_groups": {
+   "1": "Guillotine",
+   "2": "Herald of Thunder",
+   "3": "Barrage",
+   "4": "Voltaic Mark",
+   "5": "Lightning Rod",
+   "6": "Frost Bomb",
+   "7": "Lightning Arrow",
+   "8": "Electrocuting Arrow",
+   "9": "Guillotine",
+   "10": "Thorns"
+  },
+  "full_dps": 0.0,
+  "total_dps": 983.97613390923,
+  "combined_dps": 988.81108426531,
+  "total_ehp": 762.36025795063,
+  "life": 480.0,
+  "energy_shield": 141.0,
+  "mana": 288.0,
+  "mana_cost": 14.0,
+  "mana_net_sustain": -7.94,
+  "mana_sustainable": false,
+  "spirit_total": 30,
+  "spirit_reserved": 30,
+  "fire_resist": 28.0,
+  "cold_resist": 14.0,
+  "lightning_resist": 13.0,
+  "chaos_resist": 19.0,
+  "evade_chance": 10.0,
+  "deflect_chance": 0.0,
+  "evasion": 79.0,
+  "armour": 16.0,
+  "str_total": 18,
+  "dex_total": 93,
+  "int_total": 33,
+  "req_str": 21,
+  "req_dex": 41,
+  "req_int": 17,
+  "attributes_met": false,
+  "attack_cast_speed": 1.3886,
+  "crit_chance": 5.0,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 28,
+  "notables": [
+   "Harness the Elements",
+   "Honed Instincts",
+   "Catalysis",
+   "Clean Shot",
+   "Primal Sundering"
+  ],
+  "ascendancy_notables": [],
+  "keystones": [],
+  "active_skills": [
+   "Guillotine",
+   "Herald of Thunder",
+   "Barrage",
+   "Voltaic Mark",
+   "Lightning Rod",
+   "Frost Bomb",
+   "Lightning Arrow",
+   "Electrocuting Arrow",
+   "Thorns"
+  ],
+  "import_warnings": [
+   "Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).",
+   "skill_group_mismatch: Saved build selected skill group #8 (Electrocuting Arrow), while PoB2 calculated group #7 (Lightning Arrow). Confirm the intended skill with skill_group=<N>.",
+   "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
+  ],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 1.116,
+  "phys_max_hit": 628.0,
+  "fire_max_hit": 863.0,
+  "cold_max_hit": 722.0,
+  "lightning_max_hit": 714.0,
+  "chaos_max_hit": 680.0
+ },
+ "results": [
+  {
+   "name": "Viper Caress",
+   "base": "Layered Gauntlets",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 16,
+   "ilvl": 20,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "0484db63155bf17da0c47016ab722d64368465cfec3b5aa6124d3940a14b0d89",
+   "account": "GENERALHYDROPONIC#3361",
+   "mods": [
+    "Adds 1 to 3 Physical Damage to Attacks",
+    "Adds 8 to 10 Fire damage to Attacks",
+    "+29 to maximum Mana",
+    "+15% to Fire Resistance",
+    "+9% to Cold Resistance",
+    "Gain 3 Mana per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nViper Caress\nLayered Gauntlets\nLevelReq: 16\nItem Level: 20\nImplicits: 0\nAdds 1 to 3 Physical Damage to Attacks\nAdds 8 to 10 Fire damage to Attacks\n+29 to maximum Mana\n+15% to Fire Resistance\n+9% to Cold Resistance\nGain 3 Mana per enemy killed",
+   "attrs_met": false,
+   "dps": 1120,
+   "dps_pct": 13.8,
+   "ehp": 817,
+   "ehp_pct": 7.2,
+   "life": 480,
+   "res": [
+    43,
+    23,
+    4
+   ],
+   "mana_s": -7.84,
+   "score": 9.84
+  },
+  {
+   "name": "Beast Fingers",
+   "base": "Rope Cuffs",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 17,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "fb131b8955c8801b21ca64833256f2e35487a7160b945f3625a2d41fc78f35c3",
+   "account": "TermiT#0945",
+   "mods": [
+    "Adds 1 to 3 Physical Damage to Attacks",
+    "Adds 5 to 10 Cold damage to Attacks",
+    "+28 to maximum Mana",
+    "+10% to Fire Resistance",
+    "+11% to Lightning Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nBeast Fingers\nRope Cuffs\nLevelReq: 12\nItem Level: 17\nImplicits: 0\nAdds 1 to 3 Physical Damage to Attacks\nAdds 5 to 10 Cold damage to Attacks\n+28 to maximum Mana\n+10% to Fire Resistance\n+11% to Lightning Resistance",
+   "attrs_met": false,
+   "dps": 1098,
+   "dps_pct": 11.6,
+   "ehp": 785,
+   "ehp_pct": 3.0,
+   "life": 480,
+   "res": [
+    38,
+    14,
+    15
+   ],
+   "mana_s": -7.84,
+   "score": 6.44
+  },
+  {
+   "name": "Phoenix Clutches",
+   "base": "Riveted Mitts",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 11,
+   "ilvl": 15,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "5280bca0d77ca80d30be54630c36f7fea2097f0326e3a05f627957774c134962",
+   "account": "EndlessSummer#6840",
+   "mods": [
+    "Adds 1 to 3 Physical Damage to Attacks",
+    "Adds 1 to 6 Lightning damage to Attacks",
+    "+24 to maximum Mana",
+    "+10% to Fire Resistance",
+    "+14% to Cold Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nPhoenix Clutches\nRiveted Mitts\nLevelReq: 11\nItem Level: 15\nImplicits: 0\nAdds 1 to 3 Physical Damage to Attacks\nAdds 1 to 6 Lightning damage to Attacks\n+24 to maximum Mana\n+10% to Fire Resistance\n+14% to Cold Resistance",
+   "attrs_met": false,
+   "dps": 1037,
+   "dps_pct": 5.4,
+   "ehp": 810,
+   "ehp_pct": 6.3,
+   "life": 480,
+   "res": [
+    38,
+    28,
+    4
+   ],
+   "mana_s": -8.04,
+   "score": 5.94
+  },
+  {
+   "name": "Storm Grasp",
+   "base": "Aged Cuffs",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 16,
+   "ilvl": 18,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "b9207ab7da00107b38a69c6eeef6c2139c7162cc690e45902569b51c69a3ab0d",
+   "account": "HugoLND#3632",
+   "mods": [
+    "+10% to Lightning Resistance (rune)",
+    "Bonded: +20 to maximum Life (rune)",
+    "Bonded: +20 to maximum Mana (rune)",
+    "Adds 3 to 8 Physical Damage to Attacks",
+    "+48 to Accuracy Rating",
+    "+22 to maximum Mana",
+    "+10% to Cold Resistance",
+    "Gain 2 Life per Enemy Hit with Attacks",
+    "Gain 4 Life per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nStorm Grasp\nAged Cuffs\nSockets: S\nRune: Lesser Storm Rune\nLevelReq: 16\nItem Level: 18\nImplicits: 3\n{rune}+10% to Lightning Resistance\n{rune}Bonded: +20 to maximum Life\n{rune}Bonded: +20 to maximum Mana\nAdds 3 to 8 Physical Damage to Attacks\n+48 to Accuracy Rating\n+22 to maximum Mana\n+10% to Cold Resistance\nGain 2 Life per Enemy Hit with Attacks\nGain 4 Life per enemy killed",
+   "attrs_met": false,
+   "dps": 1032,
+   "dps_pct": 4.9,
+   "ehp": 803,
+   "ehp_pct": 5.4,
+   "life": 480,
+   "res": [
+    28,
+    24,
+    14
+   ],
+   "mana_s": -8.04,
+   "score": 5.2
+  },
+  {
+   "name": "Plague Knuckle",
+   "base": "Tempered Mitts",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 16,
+   "ilvl": 17,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "1ba14963e10f290e03e62bb10a419e56b260d93053f3fb36e777fc511218926f",
+   "account": "RAinoKim#5002",
+   "mods": [
+    "Adds 1 to 3 Physical Damage to Attacks",
+    "+13 to maximum Mana",
+    "+12% to Fire Resistance",
+    "+12% to Cold Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nPlague Knuckle\nTempered Mitts\nLevelReq: 16\nItem Level: 17\nImplicits: 0\nAdds 1 to 3 Physical Damage to Attacks\n+13 to maximum Mana\n+12% to Fire Resistance\n+12% to Cold Resistance",
+   "attrs_met": false,
+   "dps": 984,
+   "dps_pct": 0.0,
+   "ehp": 819,
+   "ehp_pct": 7.5,
+   "life": 480,
+   "res": [
+    40,
+    26,
+    4
+   ],
+   "mana_s": -8.44,
+   "score": 4.5
+  },
+  {
+   "name": "Oblivion Nails",
+   "base": "Sombre Gloves",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 15,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "c69581810848571d42368726c2cbf22f0a9e816c935858d6177d1c0779928131",
+   "account": "Danixzi#6161",
+   "mods": [
+    "+22 to maximum Energy Shield",
+    "Adds 2 to 4 Physical Damage to Attacks",
+    "+10 to maximum Mana",
+    "+10 to Intelligence",
+    "+8% to Fire Resistance",
+    "+13% to Cold Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nOblivion Nails\nSombre Gloves\nLevelReq: 12\nItem Level: 15\nImplicits: 0\n+22 to maximum Energy Shield\nAdds 2 to 4 Physical Damage to Attacks\n+10 to maximum Mana\n+10 to Intelligence\n+8% to Fire Resistance\n+13% to Cold Resistance",
+   "attrs_met": false,
+   "dps": 999,
+   "dps_pct": 1.5,
+   "ehp": 810,
+   "ehp_pct": 6.2,
+   "life": 480,
+   "res": [
+    36,
+    27,
+    4
+   ],
+   "mana_s": -7.74,
+   "score": 4.32
+  },
+  {
+   "name": "Behemoth Fist",
+   "base": "Firm Bracers",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 17,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "602faa6b943606ae05ae52f724d0692ebb2c4b6c5620bcd54875151a4019c731",
+   "account": "Schopendhauer#5745",
+   "mods": [
+    "Adds 3 to 4 Physical Damage to Attacks",
+    "+27 to maximum Mana",
+    "+8% to Fire Resistance",
+    "+15% to Lightning Resistance",
+    "Gain 6 Life per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nBehemoth Fist\nFirm Bracers\nLevelReq: 12\nItem Level: 17\nImplicits: 0\nAdds 3 to 4 Physical Damage to Attacks\n+27 to maximum Mana\n+8% to Fire Resistance\n+15% to Lightning Resistance\nGain 6 Life per enemy killed",
+   "attrs_met": false,
+   "dps": 1005,
+   "dps_pct": 2.1,
+   "ehp": 792,
+   "ehp_pct": 3.9,
+   "life": 480,
+   "res": [
+    36,
+    14,
+    19
+   ],
+   "mana_s": -7.84,
+   "score": 3.18
+  },
+  {
+   "name": "Phoenix Knuckle",
+   "base": "Sombre Gloves",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 12,
+   "ilvl": 17,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "b59e2c5f0b48646432389513f04ca3da02de0ea8a82dcc0a9e3c98a0ae7863dc",
+   "account": "gladivov97#4740",
+   "mods": [
+    "Adds 4 to 5 Physical Damage to Attacks",
+    "+12 to maximum Mana",
+    "+15% to Fire Resistance",
+    "+7% to Cold Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nPhoenix Knuckle\nSombre Gloves\nLevelReq: 12\nItem Level: 17\nImplicits: 0\nAdds 4 to 5 Physical Damage to Attacks\n+12 to maximum Mana\n+15% to Fire Resistance\n+7% to Cold Resistance",
+   "attrs_met": false,
+   "dps": 1018,
+   "dps_pct": 3.5,
+   "ehp": 783,
+   "ehp_pct": 2.7,
+   "life": 480,
+   "res": [
+    43,
+    21,
+    4
+   ],
+   "mana_s": -8.44,
+   "score": 3.02
+  },
+  {
+   "name": "Dire Clutches",
+   "base": "Ringmail Gauntlets",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 16,
+   "ilvl": 20,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "689e8534a22b7be16891a5f4fa21af972c70a0a808a9cdaa7e59799b72ce4059",
+   "account": "남편따라옴#2233",
+   "mods": [
+    "+10% to Lightning Resistance (rune)",
+    "Bonded: +20 to maximum Life (rune)",
+    "Bonded: +20 to maximum Mana (rune)",
+    "Adds 2 to 3 Physical Damage to Attacks",
+    "+24 to maximum Mana",
+    "+14% to Fire Resistance",
+    "Gain 3 Life per Enemy Hit with Attacks"
+   ],
+   "pob_text": "Rarity: RARE\nDire Clutches\nRingmail Gauntlets\nSockets: S\nRune: Lesser Storm Rune\nLevelReq: 16\nItem Level: 20\nImplicits: 3\n{rune}+10% to Lightning Resistance\n{rune}Bonded: +20 to maximum Life\n{rune}Bonded: +20 to maximum Mana\nAdds 2 to 3 Physical Damage to Attacks\n+24 to maximum Mana\n+14% to Fire Resistance\nGain 3 Life per Enemy Hit with Attacks",
+   "attrs_met": false,
+   "dps": 991,
+   "dps_pct": 0.7,
+   "ehp": 793,
+   "ehp_pct": 4.0,
+   "life": 480,
+   "res": [
+    42,
+    14,
+    14
+   ],
+   "mana_s": -8.04,
+   "score": 2.68
+  },
+  {
+   "name": "Glyph Palm",
+   "base": "Firm Bracers",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 11,
+   "ilvl": 19,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "13319b0d7a5ba6cd9465cf0d55d04e7dc2f3a13eb404b42200b929e931da7089",
+   "account": "Jacobanna19#0389",
+   "mods": [
+    "Adds 3 to 4 Physical Damage to Attacks",
+    "+24 to maximum Mana",
+    "+10% to Fire Resistance",
+    "+10% to Cold Resistance"
+   ],
+   "pob_text": "Rarity: RARE\nGlyph Palm\nFirm Bracers\nLevelReq: 11\nItem Level: 19\nImplicits: 0\nAdds 3 to 4 Physical Damage to Attacks\n+24 to maximum Mana\n+10% to Fire Resistance\n+10% to Cold Resistance",
+   "attrs_met": false,
+   "dps": 1005,
+   "dps_pct": 2.1,
+   "ehp": 785,
+   "ehp_pct": 3.0,
+   "life": 480,
+   "res": [
+    38,
+    24,
+    4
+   ],
+   "mana_s": -8.04,
+   "score": 2.64
+  }
+ ]
+}

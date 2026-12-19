@@ -1,0 +1,5 @@
+base ninja_char4/Belt: dps=984 ehp=762 life=480 res=28/14/13 attrs=False mana/s=-7.94 cfg=campaign
+stat 'explicit.stat_3032590688' -> explicit.stat_3032590688 (Adds # to # Physical Damage to Attacks) min=None max=None
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": [{"id": "explicit.stat_3032590688"}]}], "filters": {"type_filters": {"filters": {"category": {"option": "accessory.belt"}}}, "req_filters": {"filters": {"lvl": {"max": 24}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 1}}}}}
+matches=0 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPzQ6CMAzH36VnQhDUIK9iCCmjmiUT5lYMhOzd3cZlHOilH7_233YDy8izhWaDSbOcRmjAkpgN9orAZZF7_NyAV02e4jhABi-pmMwO5ODLtGglheQ8DHRVUZW3R3Gva3Cta5P-XadL8iQUyPSezHo4B4Uga30170kxOOevMvQ9kVA_FdwHF2jKa2xmg8PZRm2koMM6WtDT8GPUuLhgf6Oka58oAQAA
+no listings

@@ -1,0 +1,386 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": "ninja_char4",
+ "equip": "Belt",
+ "category": "accessory.belt",
+ "budget_ex": 2.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32P0Q6CMAxF_6XPhKjRF37FEFJG1SVlw60QCdm_W-AFYnAv63q7e24niILSRygm8J1Y76CASKYPWDNByhZd5fsEMnakKroGMnhYFgqrYBttd5H6xufrVYkX5KpFhzo7IPc0E1qr9udTStmfT8TUkpurQNEq3hn6MbncUipTucmx5qs2701pUOjpw7hbE42hGLWb18QCSWNBoPeBBQ-80PGj9OsyLAGbI2IXrKE9js1L91gN0ny-i4Xbp30BAAA",
+ "total_matches": 7,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": [
+     {
+      "id": "pseudo.pseudo_total_mana",
+      "value": {
+       "min": 10
+      }
+     },
+     {
+      "id": "pseudo.pseudo_total_elemental_resistance",
+      "value": {
+       "min": 25
+      }
+     }
+    ]
+   }
+  ],
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "accessory.belt"
+     }
+    }
+   },
+   "req_filters": {
+    "filters": {
+     "lvl": {
+      "max": 24
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "alch",
+      "max": 2
+     }
+    }
+   }
+  }
+ },
+ "base": {
+  "level": 24,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 8,
+  "skill_groups": {
+   "1": "Guillotine",
+   "2": "Herald of Thunder",
+   "3": "Barrage",
+   "4": "Voltaic Mark",
+   "5": "Lightning Rod",
+   "6": "Frost Bomb",
+   "7": "Lightning Arrow",
+   "8": "Electrocuting Arrow",
+   "9": "Guillotine",
+   "10": "Thorns"
+  },
+  "full_dps": 0.0,
+  "total_dps": 983.97613390923,
+  "combined_dps": 988.81108426531,
+  "total_ehp": 762.36025795063,
+  "life": 480.0,
+  "energy_shield": 141.0,
+  "mana": 288.0,
+  "mana_cost": 14.0,
+  "mana_net_sustain": -7.94,
+  "mana_sustainable": false,
+  "spirit_total": 30,
+  "spirit_reserved": 30,
+  "fire_resist": 28.0,
+  "cold_resist": 14.0,
+  "lightning_resist": 13.0,
+  "chaos_resist": 19.0,
+  "evade_chance": 10.0,
+  "deflect_chance": 0.0,
+  "evasion": 79.0,
+  "armour": 16.0,
+  "str_total": 18,
+  "dex_total": 93,
+  "int_total": 33,
+  "req_str": 21,
+  "req_dex": 41,
+  "req_int": 17,
+  "attributes_met": false,
+  "attack_cast_speed": 1.3886,
+  "crit_chance": 5.0,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 28,
+  "notables": [
+   "Harness the Elements",
+   "Honed Instincts",
+   "Catalysis",
+   "Clean Shot",
+   "Primal Sundering"
+  ],
+  "ascendancy_notables": [],
+  "keystones": [],
+  "active_skills": [
+   "Guillotine",
+   "Herald of Thunder",
+   "Barrage",
+   "Voltaic Mark",
+   "Lightning Rod",
+   "Frost Bomb",
+   "Lightning Arrow",
+   "Electrocuting Arrow",
+   "Thorns"
+  ],
+  "import_warnings": [
+   "Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).",
+   "skill_group_mismatch: Saved build selected skill group #8 (Electrocuting Arrow), while PoB2 calculated group #7 (Lightning Arrow). Confirm the intended skill with skill_group=<N>.",
+   "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
+  ],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 1.116,
+  "phys_max_hit": 628.0,
+  "fire_max_hit": 863.0,
+  "cold_max_hit": 722.0,
+  "lightning_max_hit": 714.0,
+  "chaos_max_hit": 680.0
+ },
+ "results": [
+  {
+   "name": "Midnight Braid",
+   "base": "Linen Belt",
+   "price_amount": 2.0,
+   "price_currency": "alch",
+   "price_exalted": 2.1606,
+   "req_level": null,
+   "ilvl": 73,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "26eafdea8b699b32f176698b74932112d14949a2e6ea2599a37a4a5a97a557a9",
+   "account": "Soul520#1455",
+   "mods": [
+    "Has 2 Charm Slots (implicit)",
+    "40% increased Mana Recovery from Flasks (implicit)",
+    "+43 to maximum Mana",
+    "+13% to all Elemental Resistances",
+    "50% of Damage taken Recouped as Mana",
+    "Gain Arcane Surge when you use a Mana Flask"
+   ],
+   "pob_text": "Rarity: UNIQUE\nMidnight Braid\nLinen Belt\nItem Level: 73\nImplicits: 2\nHas 2 Charm Slots\n40% increased Mana Recovery from Flasks\n+43 to maximum Mana\n+13% to all Elemental Resistances\n50% of Damage taken Recouped as Mana\nGain Arcane Surge when you use a Mana Flask",
+   "attrs_met": false,
+   "dps": 984,
+   "dps_pct": 0.0,
+   "ehp": 829,
+   "ehp_pct": 8.8,
+   "life": 480,
+   "res": [
+    41,
+    17,
+    26
+   ],
+   "mana_s": -6.74,
+   "score": 5.28
+  },
+  {
+   "name": "Midnight Braid",
+   "base": "Linen Belt",
+   "price_amount": 2.0,
+   "price_currency": "alch",
+   "price_exalted": 2.1606,
+   "req_level": null,
+   "ilvl": 68,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "a5a110cc7b7541f946330baa44929b0fec507d2f7184420d052783522604f384",
+   "account": "wscjw1223#6615",
+   "mods": [
+    "Has 1 Charm Slot (implicit)",
+    "34% increased Mana Recovery from Flasks (implicit)",
+    "+50 to maximum Mana",
+    "+12% to all Elemental Resistances",
+    "50% of Damage taken Recouped as Mana",
+    "Gain Arcane Surge when you use a Mana Flask"
+   ],
+   "pob_text": "Rarity: UNIQUE\nMidnight Braid\nLinen Belt\nItem Level: 68\nImplicits: 2\nHas 1 Charm Slot\n34% increased Mana Recovery from Flasks\n+50 to maximum Mana\n+12% to all Elemental Resistances\n50% of Damage taken Recouped as Mana\nGain Arcane Surge when you use a Mana Flask",
+   "attrs_met": false,
+   "dps": 984,
+   "dps_pct": 0.0,
+   "ehp": 822,
+   "ehp_pct": 7.8,
+   "life": 480,
+   "res": [
+    40,
+    16,
+    25
+   ],
+   "mana_s": -6.44,
+   "score": 4.68
+  },
+  {
+   "name": "Midnight Braid",
+   "base": "Linen Belt",
+   "price_amount": 1.0,
+   "price_currency": "alch",
+   "price_exalted": 1.0803,
+   "req_level": null,
+   "ilvl": 80,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "3db0eb81ebb3c5756e839d7af0a17030f129c946a38eac2a221489641ecd11ca",
+   "account": "k9Zou#9545",
+   "mods": [
+    "Has 2 Charm Slots (implicit)",
+    "33% increased Mana Recovery from Flasks (implicit)",
+    "+39 to maximum Mana",
+    "+11% to all Elemental Resistances",
+    "50% of Damage taken Recouped as Mana",
+    "Gain Arcane Surge when you use a Mana Flask"
+   ],
+   "pob_text": "Rarity: UNIQUE\nMidnight Braid\nLinen Belt\nItem Level: 80\nImplicits: 2\nHas 2 Charm Slots\n33% increased Mana Recovery from Flasks\n+39 to maximum Mana\n+11% to all Elemental Resistances\n50% of Damage taken Recouped as Mana\nGain Arcane Surge when you use a Mana Flask",
+   "attrs_met": false,
+   "dps": 984,
+   "dps_pct": 0.0,
+   "ehp": 814,
+   "ehp_pct": 6.8,
+   "life": 480,
+   "res": [
+    39,
+    15,
+    24
+   ],
+   "mana_s": -6.94,
+   "score": 4.08
+  },
+  {
+   "name": "Midnight Braid",
+   "base": "Linen Belt",
+   "price_amount": 2.0,
+   "price_currency": "alch",
+   "price_exalted": 2.1606,
+   "req_level": null,
+   "ilvl": 56,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "e5c7960562775d7489fecc43c667e0598794f72137aa83fbff140c4d8fe0f92e",
+   "account": "CPPOE2022#3596",
+   "mods": [
+    "Has 1 Charm Slot (implicit)",
+    "39% increased Mana Recovery from Flasks (implicit)",
+    "+38 to maximum Mana",
+    "+11% to all Elemental Resistances",
+    "50% of Damage taken Recouped as Mana",
+    "Gain Arcane Surge when you use a Mana Flask"
+   ],
+   "pob_text": "Rarity: UNIQUE\nMidnight Braid\nLinen Belt\nItem Level: 56\nImplicits: 2\nHas 1 Charm Slot\n39% increased Mana Recovery from Flasks\n+38 to maximum Mana\n+11% to all Elemental Resistances\n50% of Damage taken Recouped as Mana\nGain Arcane Surge when you use a Mana Flask",
+   "attrs_met": false,
+   "dps": 984,
+   "dps_pct": 0.0,
+   "ehp": 814,
+   "ehp_pct": 6.8,
+   "life": 480,
+   "res": [
+    39,
+    15,
+    24
+   ],
+   "mana_s": -6.94,
+   "score": 4.08
+  },
+  {
+   "name": "Midnight Braid",
+   "base": "Linen Belt",
+   "price_amount": 1.0,
+   "price_currency": "alch",
+   "price_exalted": 1.0803,
+   "req_level": null,
+   "ilvl": 74,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "0c238a716806fa8846736e9a84133d0843c7472e51a61a21b016885686987e5c",
+   "account": "vureth#5465",
+   "mods": [
+    "Has 1 Charm Slot (implicit)",
+    "33% increased Mana Recovery from Flasks (implicit)",
+    "+42 to maximum Mana",
+    "+10% to all Elemental Resistances",
+    "50% of Damage taken Recouped as Mana",
+    "Gain Arcane Surge when you use a Mana Flask"
+   ],
+   "pob_text": "Rarity: UNIQUE\nMidnight Braid\nLinen Belt\nItem Level: 74\nImplicits: 2\nHas 1 Charm Slot\n33% increased Mana Recovery from Flasks\n+42 to maximum Mana\n+10% to all Elemental Resistances\n50% of Damage taken Recouped as Mana\nGain Arcane Surge when you use a Mana Flask",
+   "attrs_met": false,
+   "dps": 984,
+   "dps_pct": 0.0,
+   "ehp": 807,
+   "ehp_pct": 5.9,
+   "life": 480,
+   "res": [
+    38,
+    14,
+    23
+   ],
+   "mana_s": -6.84,
+   "score": 3.54
+  },
+  {
+   "name": "Midnight Braid",
+   "base": "Linen Belt",
+   "price_amount": 2.0,
+   "price_currency": "alch",
+   "price_exalted": 2.1606,
+   "req_level": null,
+   "ilvl": 58,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "f3a44683e0b5124b239e582910e62949feda1e90538a59b919c2e5a60bed8fe7",
+   "account": "Animism#0031",
+   "mods": [
+    "Has 2 Charm Slots (implicit)",
+    "32% increased Mana Recovery from Flasks (implicit)",
+    "+39 to maximum Mana",
+    "+10% to all Elemental Resistances",
+    "50% of Damage taken Recouped as Mana",
+    "Gain Arcane Surge when you use a Mana Flask"
+   ],
+   "pob_text": "Rarity: UNIQUE\nMidnight Braid\nLinen Belt\nItem Level: 58\nImplicits: 2\nHas 2 Charm Slots\n32% increased Mana Recovery from Flasks\n+39 to maximum Mana\n+10% to all Elemental Resistances\n50% of Damage taken Recouped as Mana\nGain Arcane Surge when you use a Mana Flask",
+   "attrs_met": false,
+   "dps": 984,
+   "dps_pct": 0.0,
+   "ehp": 807,
+   "ehp_pct": 5.9,
+   "life": 480,
+   "res": [
+    38,
+    14,
+    23
+   ],
+   "mana_s": -6.94,
+   "score": 3.54
+  },
+  {
+   "name": "Midnight Braid",
+   "base": "Linen Belt",
+   "price_amount": 2.0,
+   "price_currency": "alch",
+   "price_exalted": 2.1606,
+   "req_level": null,
+   "ilvl": 81,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "06b041eaa50a469fb96a475d1f4280dd22d1ab2b9d45482145f534134b853fab",
+   "account": "space_23#5154",
+   "mods": [
+    "Has 1 Charm Slot (implicit)",
+    "36% increased Mana Recovery from Flasks (implicit)",
+    "+30 to maximum Mana",
+    "+10% to all Elemental Resistances",
+    "50% of Damage taken Recouped as Mana",
+    "Gain Arcane Surge when you use a Mana Flask"
+   ],
+   "pob_text": "Rarity: UNIQUE\nMidnight Braid\nLinen Belt\nItem Level: 81\nImplicits: 2\nHas 1 Charm Slot\n36% increased Mana Recovery from Flasks\n+30 to maximum Mana\n+10% to all Elemental Resistances\n50% of Damage taken Recouped as Mana\nGain Arcane Surge when you use a Mana Flask",
+   "attrs_met": false,
+   "dps": 984,
+   "dps_pct": 0.0,
+   "ehp": 807,
+   "ehp_pct": 5.9,
+   "life": 480,
+   "res": [
+    38,
+    14,
+    23
+   ],
+   "mana_s": -7.24,
+   "score": 3.54
+  }
+ ]
+}

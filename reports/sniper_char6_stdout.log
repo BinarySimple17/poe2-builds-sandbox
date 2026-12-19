@@ -1,0 +1,167 @@
+level 32
+char6 lvl32            dps= 1,822 ehp=  882 life= 576 es=141 res=18/4/23/19 ev%=9 attrs_ok=False str/dex/int=18/101/33 req=21/52/20 cost=16.0 aps=1.53 crit=6.3 mana/s=-10.47 spirit=30/30 nodes=43 ms=1.193
+main_skill Lightning Arrow groups: {'1': 'Guillotine', '2': 'Herald of Thunder', '3': 'Barrage', '4': 'Voltaic Mark', '5': 'Lightning Rod', '6': 'Frost Bomb', '7': 'Lightning Arrow', '8': 'Electrocuting Arrow', '9': 'Guillotine', '10': 'Thorns'}
+   mana_cost 16.0
+   mana_net_sustain -10.47
+   mana_sustainable False
+   attack_cast_speed 1.5295
+   crit_chance 6.3
+   crit_multiplier 2.13
+   spirit_total 30
+   spirit_reserved 30
+-- groups:
+   g1 Guillotine: [('Guillotine', 4)]
+   g2 Herald of Thunder: [('Herald of Thunder', 7), ('Concentrated Area', 1), ('Elemental Armament II', 1), ('Magnified Area I', 1)]
+   g3 Barrage: [('Barrage', 7)]
+   g4 Voltaic Mark: [('Voltaic Mark', 7)]
+   g5 Lightning Rod: [('Lightning Rod', 8), ('Concentrated Area', 1), ('Elemental Armament II', 1)]
+   g6 Frost Bomb: [('Frost Bomb', 1), ('Magnified Area I', 1)]
+   g7 Lightning Arrow: [('Lightning Arrow', 8), ('Elemental Armament II', 1), ('Rapid Attacks I', 1), ('Innervate', 1)]
+   g8 Electrocuting Arrow: [('Electrocuting Arrow', 7), ('Rapid Attacks I', 1)]
+   g9 Guillotine: [('Guillotine', 3)]
+   g10 Thorns: [('ThornsPlayer', 1)]
+nodes + 1 removed []
+  + 48116 ('Attribute', 'small', 0, None, '["+5 to any Attribute"]')
+audit: {'dps_inflation_pct': 119.73, 'unparsed_modifiers': [{'source': 'Weapon 1', 'item_name': 'Behemoth Fletch, Dualstring Bow', 'line': 'Bow Attacks have +50% Surpassing chance to fire an additional Projectile'}, {'source': 'Weapon 2', 'item_name': 'Hypnotic Nails, Fire Quiver', 'line': '+14% Surpassing chance to Pierce a target'}, {'source': 'Helmet', 'item_name': 'The Devouring Diadem, Wicker Tiara', 'line': 'Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life'}], 'warnings': ['Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).', 'skill_group_mismatch: Saved build selected skill group #8 (Electrocuting Arrow), while PoB2 calculated group #7 (Lightning Arrow). Confirm the intended skill with skill_group=<N>.', 'Configured DPS is inflated by +119.7% above sustainable Pinnacle Boss baseline.', 'Uncapped Fire Resistance (18% / 75%)', 'Uncapped Cold Resistance (4% / 75%)', 'Uncapped Lightning Resistance (23% / 75%)', "5 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: Deadeye) — Equipped items (Weapon 1 (Behemoth Fletch, Dualstring Bow: Lesser Storm Rune, Lesser Storm Rune), Helmet (The Devouring Diadem, Wicker Tiara: Lesser Iron Rune), Body Armour (Apron of Emiran, Hermit Garb: Lesser Storm Rune, Lesser Robust Rune), Gloves (Dragon Grip, Rope Cuffs: Lesser Storm Rune), Boots (Phoenix Pace, Threaded Shoes: Desert Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).", '[CRITICAL] Chaos Hits Deal 2x ES Damage (Chaos Max Hit 798 @ 19% Res)', '[CRITICAL] Unmet Attribute Requirements (Str 18/21)', '1.0: Corrupted Blood 2x Stored Burst Risk (Cap 288 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 288 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]', '1.0: 1/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]', 'Multi-part skill (Lightning Arrow: Projectile: 832, Beam: 832) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher.']}
+item diff id=3: old=Dense Grand Mana Flask of the Practitioner new=The Devouring Diadem
+Rarity: UNIQUE
+The Devouring Diadem
+Wicker Tiara
+Energy Shield: 61
+Unique ID: ca55db63b018fb706e5d7ffd538953d23b13cefd76c2627e2e1b140f055e66ac
+Item Level: 11
+Quality: 8
+Sockets: S
+Rune: Lesser Iron Rune
+LevelReq: 10
+Implicits: 3
+{enchant}{rune}14% increased Armour, Evasion and Energy Shield
+{enchant}{rune}Bonded: +20 to maximum Life
+{enchant}{rune}Bonded: +20 to maximum Mana
+82% increased Energy Shield
++46 to maximum Life
++20 to Intelligence
++19% to Chaos Resistance
+Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life
+item diff id=4: old=The Devouring Diadem new=Blood Knuckle
+Rarity: RARE
+Blood Knuckle
+Iron Ring
+Unique ID: 74a271d332d06db1f290540eda594fc89c4e9021cebd58736f5f9d608801d034
+Item Level: 5
+LevelReq: 4
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
+Adds 1 to 3 Physical Damage to Attacks
++16 to Accuracy Rating
++5 to Strength
++10% to Fire Resistance
+2.5 Life Regeneration per second
+item diff id=5: old=Blood Knuckle new=Hypnotic Nails
+Rarity: RARE
+Hypnotic Nails
+Fire Quiver
+Unique ID: 6ea0f493b30fb2e2195d22634a62724278906ea8432a724adb8680f52ed304e5
+Item Level: 23
+LevelReq: 12
+Implicits: 1
+Adds 3 to 5 Fire damage to Attacks
+Adds 1 to 3 Physical Damage to Attacks
+Adds 5 to 9 Cold damage to Attacks
+Adds 1 to 10 Lightning damage to Attacks
+Gain 9 Life per enemy killed
+Gain 4 Mana per enemy killed
++14% Surpassing chance to Pierce a target
+item diff id=6: old=Hypnotic Nails new=Soul Lash
+Rarity: RARE
+Soul Lash
+Linen Belt
+Charm Slots: 1
+Unique ID: 3d59304b4ea09e089233fd0ec2b67174fc8a3ea2172f7a1edd7a665c53e31f78
+Item Level: 15
+LevelReq: 2
+Implicits: 2
+Has 1 Charm Slot
+36% increased Mana Recovery from Flasks
++14 to maximum Mana
++10% to Cold Resistance
+1.9 Life Regeneration per second
+10% reduced Charm Charges used
+1 to 3 Physical Thorns damage
+item diff id=7: old=Soul Lash new=Dragon Medallion
+Rarity: RARE
+Dragon Medallion
+Crimson Amulet
+Unique ID: a7c506eaa893a4a0f359c1e439cc26b9b9ca6d47c57a1c9bd233515585e8e68e
+Item Level: 18
+LevelReq: 12
+Implicits: 1
+3.9 Life Regeneration per second
++21 to maximum Energy Shield
++29 to maximum Mana
++1 to Level of all Spell Skills
++4% to all Elemental Resistances
+item diff id=8: old=Dragon Medallion new=Undiluted Colossal Life Flask of the Practitioner
+Rarity: MAGIC
+Undiluted Colossal Life Flask of the Practitioner
+Unique ID: 0e29940b39f3b369b47f7e2e37fb25c911bc21cfb1d0d2af65bd1ca925a02968
+Item Level: 30
+Quality: 0
+LevelReq: 30
+Implicits: 0
+48% increased Recovery rate
+20% reduced Charges per use
+item diff id=9: old=Undiluted Colossal Life Flask of the Practitioner new=Storm Whorl
+Rarity: RARE
+Storm Whorl
+Iron Ring
+Unique ID: 37622ac923b7d2ade3d758e406898fce039892fb9a2af8b43831b99433a4e44a
+Item Level: 5
+LevelReq: 12
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
++18 to Accuracy Rating
++10% to Fire Resistance
+1.6 Life Regeneration per second
+{crafted}+29 to maximum Mana
+item diff id=10: old=Storm Whorl new=Staunching Charm
+Rarity: NORMAL
+Staunching Charm
+Unique ID: 46dfc74252bbeb4fb63c62a29298d9604a8f3ea09010265b20cf671e787ff6cd
+Item Level: 28
+Quality: 0
+LevelReq: 18
+Implicits: 1
+Used when you start Bleeding
+item diff id=11: old=Staunching Charm new=Phoenix Pace
+Rarity: RARE
+Phoenix Pace
+Threaded Shoes
+Evasion: 35
+Energy Shield: 15
+Unique ID: e6153da8c133edeeaca8440978fa0b0b9ebe1f170740e0662d788d2c3448236b
+Item Level: 17
+Quality: 0
+Sockets: S
+Rune: Desert Rune
+LevelReq: 16
+Implicits: 3
+{enchant}{rune}Bonded: +20 to maximum Life
+{enchant}{rune}Bonded: +20 to maximum Mana
+{enchant}{rune}+14% to Fire Resistance
+15% increased Movement Speed
++22 to maximum Life
++27 to maximum Mana
++6 to Dexterity
++6 to Intelligence
+3.7 Life Regeneration per second
+item diff id=12: old=Phoenix Pace new=Undiluted Colossal Mana Flask of the Wide
+Rarity: MAGIC
+Undiluted Colossal Mana Flask of the Wide
+Unique ID: a24ca3c8f7093b4ee27b65e2aa450d95f7856cec3dbad628c7ca208a48a00520
+Item Level: 31
+Quality: 0
+LevelReq: 30
+Implicits: 0
+46% increased Recovery rate
+23% increased maximum Charges
