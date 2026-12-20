@@ -1,6 +1,6 @@
 """Measure the updated imported character (slot ninja_char3, level 23).
 
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/sniper_char3.py
+  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/archive/char2_6/sniper_char3.py
 """
 import json
 import sys

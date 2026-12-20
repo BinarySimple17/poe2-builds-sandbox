@@ -1,6 +1,6 @@
 """Test concrete gem/level variants on the imported character without touching the source XML.
 
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/sniper_char2_variants.py
+  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/archive/char2_6/sniper_char2_variants.py
 """
 import copy
 import json

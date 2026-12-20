@@ -3,7 +3,7 @@
 Variants: add Efficiency II / I to Lightning Arrow group; remove the duplicate
 Guillotine 4 gem group (item-granted Guillotine stays); both together.
 
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/sniper_char6_fixes.py
+  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/archive/char2_6/sniper_char6_fixes.py
 """
 import copy
 import sys

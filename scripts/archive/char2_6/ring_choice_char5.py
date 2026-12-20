@@ -1,6 +1,6 @@
 """Choose 1 of 3 rare rings for imported level-31 Deadeye (slot ninja_char5).
 
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/ring_choice_char5.py
+  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/archive/char2_6/ring_choice_char5.py
 """
 import sys
 

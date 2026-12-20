@@ -1,6 +1,6 @@
 """Final measurement pass for the updated character with a realistic Act-2 config.
 
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/sniper_char2_final.py
+  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/archive/char2_6/sniper_char2_final.py
 """
 import copy
 import json

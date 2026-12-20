@@ -1,6 +1,6 @@
 """Measure updated imported character (slot ninja_char6, level 32, Deadeye) and diff vs ninja_char5.
 
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/sniper_char6.py
+  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/archive/char2_6/sniper_char6.py
 """
 import sys
 import xml.etree.ElementTree as ET
