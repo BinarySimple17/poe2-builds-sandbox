@@ -1,0 +1,149 @@
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": []}], "type": "Cultist Bow", "filters": {"trade_filters": {"filters": {"price": {"option": "divine", "max": 1000}}}}}
+matches=409 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1XOTQoDIQwF4KuUt3Zhty7bY5Sh2DGFgFXR2B_Eu49TKNisQr4kvIYiVmqBaYhJOAYYFFprtjdP6Orrgy8N8kk01AYHhTt7obzD0hf1s3P1wkUOp_iad8Ztto6u02BqU-aV_gI4fnKg8eFh3zBHrXXfawP7-Lh8rQAAAA
+-- results (40 shown of 409 matches):
+#0  Ghoul Thirst               Cultist Bow      1 divine ~274.1ex ilvl=33 req=33
+      Adds 1 to 45 Lightning Damage
+      +11% to Critical Damage Bonus
+      Grants 2 Life per Enemy Hit
+      Gain 5 Mana per enemy killed
+#1  Corruption Mark            Cultist Bow      1 divine ~274.1ex ilvl=43 req=33
+      Adds 15 to 18 Cold Damage
+      +2 to Level of all Projectile Skills
+      Gain 6 Life per enemy killed
+      Leeches 6.55% of Physical Damage as Mana
+#2  Blight Mark                Cultist Bow      1 divine ~274.1ex ilvl=38 req=33
+      Adds 1 to 17 Lightning Damage
+      +47 to Accuracy Rating
+      +12% to Critical Damage Bonus
+      Gain 22 Life per enemy killed
+      Leeches 6.16% of Physical Damage as Mana
+#3  Phoenix Fletch             Cultist Bow      1 divine ~274.1ex ilvl=35 req=33
+      28% increased Physical Damage (rune)
+      Bonded: 40% increased effect of Fully Broken Armour (rune)
+      Adds 8 to 12 Physical Damage (fractured)
+      104% increased Physical Damage
+      +60 to Accuracy Rating
+      11% increased Attack Speed
+      Grants 4 Life per Enemy Hit
+      Gain 6 Life per enemy killed
+#4  (no name)                  Cultist Bow      1 divine ~274.1ex ilvl=70 req=44
+      Adds 4 to 65 Lightning Damage
+      +3 to Level of all Projectile Skills
+#5  Grim Nock                  Cultist Bow      1 divine ~274.1ex ilvl=33 req=33
+      Adds 3 to 5 Cold Damage (rune)
+      Bonded: 30% increased Freeze Buildup (rune)
+      Adds 2 to 60 Lightning Damage (fractured)
+      123% increased Physical Damage
+      +40 to Accuracy Rating
+      15% increased Attack Speed
+      Leeches 6.63% of Physical Damage as Life
+      Grants 2 Life per Enemy Hit
+#6  Pain Thunder               Cultist Bow      1 divine ~274.1ex ilvl=46 req=33
+      44% increased Physical Damage (rune)
+      Bonded: 60% increased effect of Fully Broken Armour (rune)
+      103% increased Physical Damage
+      Adds 1 to 4 Lightning Damage
+      26% increased Elemental Damage with Attacks
+      25% reduced Attribute Requirements
+      +1 to Level of all Projectile Skills
+      Leeches 7.61% of Physical Damage as Life
+#7  Skull Rain                 Cultist Bow      1 divine ~274.1ex ilvl=37 req=33
+      105% increased Physical Damage
+      Adds 1 to 17 Lightning Damage
+      +53 to Accuracy Rating
+      +15 to Dexterity
+      Grants 4 Life per Enemy Hit
+      26% increased Critical Hit Chance
+#8  Blood Song                 Cultist Bow      1 divine ~274.1ex ilvl=36 req=33
+      Adds 3 to 90 Lightning Damage (rune)
+      Bonded: 90% increased Magnitude of Shock you inflict (rune)
+      +1 to Level of all Projectile Skills (fractured)
+      123% increased Physical Damage
+      Adds 1 to 28 Lightning Damage
+      +46 to Accuracy Rating
+      7% increased Attack Speed
+      Leeches 6.51% of Physical Damage as Life
+#9  Miracle Mark               Cultist Bow      1 divine ~274.1ex ilvl=80 req=52
+      85% increased Physical Damage
+      Adds 1 to 136 Lightning Damage
+      +20 to Accuracy Rating
+      11% increased Attack Speed
+      Bow Attacks have +97% Surpassing chance to fire an additional Projectile
+      Grants 2 Life per Enemy Hit (desecrated)
+#10 Soul Strike                Cultist Bow      1 divine ~274.1ex ilvl=33 req=33
+      14% increased Physical Damage (rune)
+      Adds 1 to 10 Lightning Damage (rune)
+      Bonded: 20% increased effect of Fully Broken Armour (rune)
+      Bonded: 30% increased Magnitude of Shock you inflict (rune)
+      44% increased Physical Damage (fractured)
+      Adds 1 to 58 Lightning Damage (fractured)
+      +81 to Accuracy Rating (fractured)
+      +2 to Level of all Projectile Skills (fractured)
+      15% reduced Attribute Requirements
+      Grants 4 Life per Enemy Hit
+      Adds 11 to 17 Physical Damage (desecrated)
+#11 Sorrow Mark                Cultist Bow      1 divine ~274.1ex ilvl=39 req=33
+      20% increased Physical Damage
+      +55 to Accuracy Rating
+      +15% to Critical Damage Bonus
+      Gain 16 Life per enemy killed
+      10% increased Light Radius
+#12 (no name)                  Cultist Bow      1 divine ~274.1ex ilvl=37 req=33
+      Adds 1 to 19 Lightning Damage
+      +2 to Level of all Projectile Skills
+#13 Pain Blast                 Cultist Bow      1 divine ~274.1ex ilvl=35 req=33
+      30% increased Physical Damage (rune)
+      Bonded: 40% increased effect of Fully Broken Armour (rune)
+      42% increased Physical Damage
+      Adds 9 to 17 Physical Damage
+      Adds 1 to 41 Lightning Damage
+      8% increased Attack Speed
+      +18 to Dexterity
+      34% increased Critical Hit Chance
+#14 Glyph Rain                 Cultist Bow      1 divine ~274.1ex ilvl=34 req=36
+      Adds 6 to 10 Cold Damage (rune)
+      Bonded: 60% increased Freeze Buildup (rune)
+      Adds 15 to 23 Cold Damage
+      +26 to Accuracy Rating
+      6% increased Attack Speed
+      Gain 7 Mana per enemy killed
+      +11% to Critical Damage Bonus (desecrated)
+      Adds 10 to 20 Physical Damage (crafted)
+#15 Hate Bane                  Cultist Bow      1 divine ~274.1ex ilvl=49 req=33
+      39% increased Physical Damage
+      Adds 4 to 8 Fire Damage
+      Adds 3 to 6 Cold Damage
+      +130 to Accuracy Rating
+      10% increased Attack Speed
+      +1 to Level of all Projectile Skills
+      15% increased Light Radius
+#16 Demon Guide                Cultist Bow      1 divine ~274.1ex ilvl=38 req=33
+      69% increased Physical Damage
+      Adds 5 to 9 Cold Damage
+      Gain 5 Mana per enemy killed
+      34% increased Critical Hit Chance
+#17 Gale Barrage               Cultist Bow      1 divine ~274.1ex ilvl=36 req=33
+      36% increased Physical Damage (rune)
+      Bonded: 40% increased effect of Fully Broken Armour (rune)
+      82% increased Physical Damage
+      Adds 14 to 24 Cold Damage
+      Adds 1 to 6 Lightning Damage
+      +36 to Accuracy Rating
+      20% reduced Attribute Requirements
+      10% increased Light Radius
+      +2 to Level of all Projectile Skills (desecrated)
+#18 Behemoth Horn              Cultist Bow      1 divine ~274.1ex ilvl=35 req=33
+      Gain 15 Life per enemy killed (fractured)
+      Adds 8 to 14 Fire Damage
+      Adds 9 to 10 Cold Damage
+      Adds 1 to 28 Lightning Damage
+      12% increased Attack Speed
+      Grants 4 Life per Enemy Hit
+#19 Viper Nock                 Cultist Bow      1 divine ~274.1ex ilvl=42 req=33
+      90% increased Physical Damage
+      Adds 7 to 14 Physical Damage
+      +69 to Accuracy Rating
+      19% increased Attack Speed
+      +8 to Dexterity
+      Grants 3 Life per Enemy Hit
+saved F:/JAVA/POE2/reports\trade_find_cultist_bow_any.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1XOTQoDIQwF4KuUt3Zhty7bY5Sh2DGFgFXR2B_Eu49TKNisQr4kvIYiVmqBaYhJOAYYFFprtjdP6Orrgy8N8kk01AYHhTt7obzD0hf1s3P1wkUOp_iad8Ztto6u02BqU-aV_gI4fnKg8eFh3zBHrXXfawP7-Lh8rQAAAA

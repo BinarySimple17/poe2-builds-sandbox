@@ -1,0 +1,216 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": null,
+ "equip": null,
+ "category": null,
+ "budget_ex": 300.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOwQrCMAyGX0Vy7mHgrUd9DBkSuyiBbi1tihul775WEbqDOSV8_0f-DFFQUgSdwXlht4CGSCYFfFiCoj684lsG2TxVissECp5shUIDYxnVj12TFY5yurh3n_m69-7u1oCBZTsUmPHFBkqp7yXg9M_0gQ0dRFqx0tZvxhX0eRhKmx1wp6lY5gAAAA",
+ "total_matches": 252,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": []
+   }
+  ],
+  "type": "Cultist Bow",
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "rarity": {
+      "option": "magic"
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 300
+     }
+    }
+   }
+  }
+ },
+ "base": null,
+ "results": [
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 36,
+   "ilvl": 52,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "65a28ba0a8c398b2b5fd4e1b0d9992debac45ad9f4acc16bcb4f04caceacfee1",
+   "account": "GDiaZ#7362",
+   "mods": [
+    "65% increased Elemental Damage with Attacks"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 36\nItem Level: 52\nImplicits: 0\n65% increased Elemental Damage with Attacks"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 36,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "dbb28831bd7d31d0e2d0e90bc69bbfb2dda7bef6375a85c1ede384d06bb48000",
+   "account": "Julian Fern#8898",
+   "mods": [
+    "Adds 5 to 10 Physical Damage",
+    "+2 to Level of all Projectile Skills"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 33\nItem Level: 36\nImplicits: 0\nAdds 5 to 10 Physical Damage\n+2 to Level of all Projectile Skills"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 36,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "293f6e0260eea03c4ac2e4fafbf682f899f65630550f59eb6e6079c0405cb549",
+   "account": "bielcanci#2094",
+   "mods": [
+    "+166 to Accuracy Rating"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 33\nItem Level: 36\nImplicits: 0\n+166 to Accuracy Rating"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": null,
+   "ilvl": 39,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "06894bc36081da3b2b5398d68f15bb635e37640a1eac6e4f9650b2b8af0362c5",
+   "account": "JumentoDoArizona#5885",
+   "mods": [],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nItem Level: 39\nImplicits: 0"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 38,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "b9c79953811d1717b58c3cee9e6bb7facc6a3d572aeed836e29f7e2cd3e20dfd",
+   "account": "SwollX#7356",
+   "mods": [
+    "22% increased Critical Hit Chance"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 33\nItem Level: 38\nImplicits: 0\n22% increased Critical Hit Chance"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 45,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "c23492f6a8ad9577d77c22cf110fa863648df49c47e2e86ee5574434d5ac3048",
+   "account": "antichrist_mm#3108",
+   "mods": [
+    "+11% to Critical Damage Bonus"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 33\nItem Level: 45\nImplicits: 0\n+11% to Critical Damage Bonus"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 38,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "8c201979c9f180a6a10e43e795bd547c952e2bed4e7b41fb9aac15ba7226da64",
+   "account": "Novahonk#1014",
+   "mods": [
+    "22% increased Physical Damage",
+    "+32 to Accuracy Rating",
+    "11% increased Critical Hit Chance"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nSockets: S S\nLevelReq: 33\nItem Level: 38\nImplicits: 0\n22% increased Physical Damage\n+32 to Accuracy Rating\n11% increased Critical Hit Chance"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 43,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "771d7ff4df2e935b1f5a3684450276b1fed240889e989b001bcc8589bfdf847f",
+   "account": "LoveCafe#1732",
+   "mods": [
+    "Adds 1 to 51 Lightning Damage",
+    "Gain 3 Mana per enemy killed"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 33\nItem Level: 43\nImplicits: 0\nAdds 1 to 51 Lightning Damage\nGain 3 Mana per enemy killed"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 38,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "238a1aa09309f58a34221f841019abbb98ae02f3f4432c4744c073b33ab07b45",
+   "account": "Zouyan352#3649",
+   "mods": [
+    "Adds 6 to 16 Physical Damage",
+    "+2 to Level of all Projectile Skills"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 33\nItem Level: 38\nImplicits: 0\nAdds 6 to 16 Physical Damage\n+2 to Level of all Projectile Skills"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 36,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "aadf6c00ec19745d31f0b6c0e9f443745928848628ac3c52e273c66814cb1cb9",
+   "account": "henryrock2001#6969",
+   "mods": [
+    "43% increased Physical Damage",
+    "12% increased Attack Speed"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 33\nItem Level: 36\nImplicits: 0\n43% increased Physical Damage\n12% increased Attack Speed"
+  }
+ ]
+}

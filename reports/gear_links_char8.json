@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Damnation Arch",
+    "base": "Cultist Bow",
+    "price": "1 alch",
+    "id": "1935cac83975d4430ea3e744283e15e6c83560ecb69a3a81c062ea83de631cfc",
+    "active": true,
+    "account": "ilidang#7489",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Cultist%20Bow%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22alch%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22ilidang%237489%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Demon Impaler",
+    "base": "Sacral Quiver",
+    "price": "1 regal",
+    "id": "af48dee3de15ec3001b4c7e972cac4e19e0f0a2db5e337e0ef4b9e06ccac333b",
+    "active": true,
+    "account": "cas#5168",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Sacral%20Quiver%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22cas%235168%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Rage Shelter",
+    "base": "Hunter Hood",
+    "price": "1 exalted",
+    "id": "fb161c5ee5f87faec62dd0051066bbf527eea8b9d3460662c3db06845e315567",
+    "active": true,
+    "account": "PixieSara#3704",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Hunter%20Hood%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22PixieSara%233704%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Carrion Suit",
+    "base": "Serpentscale Coat",
+    "price": "1 regal",
+    "id": "00f996d9586a26224dad5f6a7e3906c5e56db2410d7ba3cf8e4b4cd037d6a1e8",
+    "active": true,
+    "account": "Nobix#7476",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Serpentscale%20Coat%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22Nobix%237476%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Havoc Shell",
+    "base": "Scout's Vest",
+    "price": "1 exalted",
+    "id": "1f4dc19e608093104dc761a13a111e1cb4d8cd963194c49bd85a288ed936bd1b",
+    "active": true,
+    "account": "fuelxx#1511",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Scout%27s%20Vest%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22fuelxx%231511%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Agony Hold",
+    "base": "Spined Bracers",
+    "price": "1 exalted",
+    "id": "8a50332d9668c17e60aed46caf1b65fde7021a7174b21d6c65defbfe0354bcf9",
+    "active": true,
+    "account": "squishybee#9478",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Spined%20Bracers%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22squishybee%239478%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Havoc Hoof",
+    "base": "Lizardscale Boots",
+    "price": "2 regal",
+    "id": "7a403e2c28b07cbce90567407d22373c89c97739995610f4da85b27e9e7d6df3",
+    "active": true,
+    "account": "Zatang#2211",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Lizardscale%20Boots%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A2%2C%22max%22%3A2%7D%2C%22account%22%3A%7B%22input%22%3A%22Zatang%232211%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Fate Knuckle",
+    "base": "Prismatic Ring",
+    "price": "2 regal",
+    "id": "a871e10f471bd5f10df81036484ed2a239061af3d72fb3b488cb4f26fec8cf73",
+    "active": true,
+    "account": "EnterichZernter#9158",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Prismatic%20Ring%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A2%2C%22max%22%3A2%7D%2C%22account%22%3A%7B%22input%22%3A%22EnterichZernter%239158%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Foe Gorget",
+    "base": "Bloodstone Amulet",
+    "price": "1 exalted",
+    "id": "737fe62f5f35be8899eef11199f342316997bbc41a5ee3f2461508699f604d3b",
+    "active": true,
+    "account": "SchlitzButzBamm#6234",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Bloodstone%20Amulet%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22SchlitzButzBamm%236234%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Corruption Clasp",
+    "base": "Pearlescent Amulet",
+    "price": "2 regal",
+    "id": "f83c030dfe628da448951ad3c40e5e028769744ff854020714804b2768b82b8f",
+    "active": true,
+    "account": "ragerub#4011",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Pearlescent%20Amulet%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A2%2C%22max%22%3A2%7D%2C%22account%22%3A%7B%22input%22%3A%22ragerub%234011%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Loath Cord",
+    "base": "Linen Belt",
+    "price": "1 exalted",
+    "id": "328b0f2c5c898f2d09057bf3d6b6517d81ec7f3bdef3e53bea024a1da90f80d2",
+    "active": true,
+    "account": "ICaine1986I#8852",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Linen%20Belt%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22ICaine1986I%238852%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  }
+]

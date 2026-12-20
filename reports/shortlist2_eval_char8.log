@@ -1,0 +1,33 @@
+Weapon 1  Blood Rain               1ex dps= 2857 ( +40.2%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-16.16 attrs=True str=28 dex=106 int=33
+Weapon 1  Mind Wing                3re dps= 2938 ( +44.2%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-17.83 attrs=True str=28 dex=106 int=33
+Weapon 1  Bramble Horn             1re dps= 2557 ( +25.5%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s= -15.2 attrs=True str=28 dex=106 int=33
+Weapon 1  Rune Siege               1ex dps= 1758 ( -13.7%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-16.32 attrs=True str=28 dex=106 int=33
+Weapon 1  Pandemonium Barrage      1re dps= 2640 ( +29.5%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-12.33 attrs=True str=28 dex=106 int=33
+Weapon 1  Morbid Reach             1re dps= 2402 ( +17.9%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-15.52 attrs=True str=28 dex=116 int=33
+Weapon 1  Skull Branch             1re dps= 2480 ( +21.7%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-19.78 attrs=True str=28 dex=106 int=33
+Weapon 1  Demon Wing               1ex dps= 2338 ( +14.7%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-21.93 attrs=True str=28 dex=106 int=33
+Weapon 1  Sorrow Volley            1ex dps= 2238 (  +9.8%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-18.71 attrs=True str=28 dex=130 int=33
+Weapon 1  Damnation Arch           1al dps= 2744 ( +34.7%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-12.33 attrs=True str=28 dex=106 int=33
+Weapon 1  Dread Fletch             1ex dps= 2543 ( +24.8%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-15.44 attrs=True str=28 dex=106 int=33
+Weapon 1  Foe Breeze               1ex dps= 2552 ( +25.2%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-19.78 attrs=True str=28 dex=106 int=33
+MISSING Weapon 1|Golem Reach Dualstring|exalted|1.0
+Weapon 1  Phoenix Strike           1re dps= 1443 ( -29.2%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-14.19 attrs=True str=28 dex=106 int=33
+Weapon 1  Ghoul Volley             1ex dps= 2509 ( +23.1%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-15.52 attrs=True str=28 dex=120 int=33
+Weapon 1  Tempest Branch           1ex dps= 1884 (  -7.5%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-14.19 attrs=True str=28 dex=125 int=33
+Boots     Woe Road                 1re dps= 2038 (  +0.0%) ehp= 1253 ( +8.9%) life=669 ev= 438 ev%=23 res=35/16/27/23 mana=288 m/s=-13.13 attrs=True str=28 dex=100 int=27
+Boots     Invasion Dash            1ex dps= 2038 (  +0.0%) ehp= 1289 (+12.1%) life=727 ev= 289 ev%=17 res=35/29/27/23 mana=288 m/s=-13.13 attrs=True str=28 dex=100 int=27
+Boots     Havoc Hoof               2re dps= 2038 (  +0.0%) ehp= 1244 ( +8.1%) life=669 ev= 347 ev%=19 res=35/33/27/23 mana=314 m/s=-11.83 attrs=True str=28 dex=107 int=27
+Boots     Victory Pace             1ex dps= 2038 (  +0.0%) ehp= 1246 ( +8.3%) life=701 ev= 304 ev%=17 res=35/28/27/23 mana=288 m/s=-13.13 attrs=True str=28 dex=117 int=27
+Boots     Brimstone Spur           1ex dps= 2038 (  +0.0%) ehp= 1303 (+13.3%) life=767 ev= 289 ev%=17 res=35/16/27/23 mana=323 m/s=-11.33 attrs=True str=28 dex=100 int=27
+Boots     Mind Road                1ex dps= 2038 (  +0.0%) ehp= 1317 (+14.5%) life=767 ev= 289 ev%=17 res=35/16/27/32 mana=288 m/s=-13.13 attrs=True str=28 dex=100 int=27
+Boots     Entropy Trail            1ex dps= 2038 (  +0.0%) ehp= 1267 (+10.2%) life=757 ev= 265 ev%=15 res=35/16/27/23 mana=288 m/s=-13.13 attrs=True str=28 dex=100 int=27
+Boots     Dusk Hoof                1ex dps= 2038 (  +0.0%) ehp= 1223 ( +6.3%) life=727 ev= 265 ev%=15 res=35/16/27/23 mana=288 m/s=-13.13 attrs=True str=28 dex=100 int=27
+Boots     Havoc Tread              1ex dps= 2038 (  +0.0%) ehp= 1406 (+22.2%) life=744 ev= 239 ev%=14 res=44/16/27/23 mana=288 m/s=-13.13 attrs=True str=28 dex=100 int=27
+Boots     Rage Stride              1re dps= 2038 (  +0.0%) ehp= 1237 ( +7.5%) life=751 ev= 117 ev%= 8 res=35/16/27/23 mana=365 m/s= -9.23 attrs=True str=28 dex=100 int=27
+Boots     Pandemonium Pace         2re dps= 2038 (  +0.0%) ehp= 1209 ( +5.0%) life=669 ev= 255 ev%=15 res=35/16/51/23 mana=377 m/s= -8.63 attrs=True str=28 dex=100 int=27
+Boots     Hate March               1re dps= 2038 (  +0.0%) ehp= 1215 ( +5.6%) life=669 ev= 333 ev%=19 res=42/16/27/23 mana=303 m/s=-12.33 attrs=True str=28 dex=118 int=27
+Boots     Torment Span             1re dps= 2038 (  +0.0%) ehp= 1207 ( +4.9%) life=669 ev= 289 ev%=17 res=35/29/27/23 mana=288 m/s=-13.13 attrs=True str=28 dex=111 int=27
+Boots     Pain Road                1ex dps= 2038 (  +0.0%) ehp= 1204 ( +4.7%) life=717 ev= 226 ev%=14 res=35/16/27/23 mana=302 m/s=-12.43 attrs=True str=28 dex=100 int=34
+Belt      Tempest Girdle           3al dps= 2038 (  +0.0%) ehp= 1334 (+16.0%) life=774 ev= 168 ev%=10 res=49/22/38/23 mana=326 m/s=-11.23 attrs=True str=28 dex=106 int=33
+Belt      Plague Shackle           5al dps= 2038 (  +0.0%) ehp= 1364 (+18.6%) life=794 ev= 168 ev%=10 res=70/12/27/23 mana=376 m/s= -8.73 attrs=True str=28 dex=106 int=33
+done 31

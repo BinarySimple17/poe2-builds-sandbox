@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Hate Leash",
+    "base": "Long Belt",
+    "price": "1 regal",
+    "id": "b9e593d5e1357c320f040e42dbd3c43a9d6a8ccaa625b6a8cfc27d72b3d03593",
+    "active": true,
+    "account": "Rob787dth#9465",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Long%20Belt%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22Rob787dth%239465%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Armageddon Girdle",
+    "base": "Ornate Belt",
+    "price": "5 alch",
+    "id": "92a7234fa2e6c6ac0fccb30025d5395d53e830d429e363d6298c712bdd66f9f8",
+    "active": true,
+    "account": "yOng4r#3347",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Ornate%20Belt%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22alch%22%2C%22min%22%3A5%2C%22max%22%3A5%7D%2C%22account%22%3A%7B%22input%22%3A%22yOng4r%233347%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Horror Trap",
+    "base": "Plate Belt",
+    "price": "1 alch",
+    "id": "92378ee5fc8a3b726be5fe87a2efc0c2952ec29485f4a1057de3402d8187654a",
+    "active": true,
+    "account": "Fahrenhart#4167",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Plate%20Belt%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22alch%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22Fahrenhart%234167%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  },
+  {
+    "name": "Doom Buckle",
+    "base": "Plate Belt",
+    "price": "2 alch",
+    "id": "9bdf7cc54e0f8fd42399f0a0988a5a2b97a012c59db7f45eb53e1cef3d7c534c",
+    "active": true,
+    "account": "EIVincenzo#5929",
+    "url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Plate%20Belt%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A37%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22alch%22%2C%22min%22%3A2%2C%22max%22%3A2%7D%2C%22account%22%3A%7B%22input%22%3A%22EIVincenzo%235929%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+  }
+]

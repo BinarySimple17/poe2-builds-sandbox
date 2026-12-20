@@ -1,0 +1,55 @@
+BASE {'total_dps': 2037.994, 'total_ehp': 1150.532, 'life': 691.0, 'energy_shield': 143.0, 'evasion': 168.0, 'evade_chance': 10.0, 'fire_resist': 49.0, 'cold_resist': 16.0, 'lightning_resist': 27.0, 'chaos_resist': 23.0, 'mana': 327.0, 'mana_net_sustain': -11.13}
+Body Armour  Glyph Pelt           2re dps= 2038 ( +0.0%) ehp= 1598 (+38.9%) life=709 ev= 712 ev%=33 res=70/16/17/23 mana=327 m/s=-11.13 attrs=True str=22
+Body Armour  Viper Pelt           1ex dps= 2038 ( +0.0%) ehp= 1580 (+37.3%) life=731 ev= 528 ev%=27 res=62/16/41/23 mana=327 m/s=-11.13 attrs=True str=22
+Body Armour  Havoc Shell          1ex dps= 2038 ( +0.0%) ehp= 1559 (+35.5%) life=694 ev= 564 ev%=28 res=70/38/17/23 mana=327 m/s=-11.13 attrs=True str=22
+Body Armour  Tempest Salvation    1ex dps= 2038 ( +0.0%) ehp= 1573 (+36.7%) life=717 ev= 600 ev%=29 res=49/27/38/23 mana=327 m/s=-11.13 attrs=True str=22
+Body Armour  Carrion Suit         1re dps= 2038 ( +0.0%) ehp= 1548 (+34.5%) life=700 ev= 632 ev%=30 res=67/16/28/23 mana=327 m/s=-11.13 attrs=True str=22
+Body Armour  Brimstone Wrap       1re dps= 2038 ( +0.0%) ehp= 1524 (+32.4%) life=699 ev= 603 ev%=29 res=68/26/17/23 mana=327 m/s=-11.13 attrs=True str=22
+Body Armour  Victory Wrap         2re dps= 2038 ( +0.0%) ehp= 1539 (+33.8%) life=726 ev= 521 ev%=26 res=49/38/30/23 mana=327 m/s=-11.13 attrs=True str=22
+Helmet       Rage Shelter         1ex dps= 2038 ( +0.0%) ehp= 1527 (+32.7%) life=726 ev= 652 ev%=31 res=49/34/27/4 mana=311 m/s=-11.93 attrs=False str=28
+Helmet       Rage Horn            1ex dps= 2038 ( +0.0%) ehp= 1363 (+18.4%) life=684 ev= 489 ev%=25 res=49/42/27/4 mana=287 m/s=-13.13 attrs=False str=28
+Helmet       Rage Keep            1ex dps= 2038 ( +0.0%) ehp= 1410 (+22.6%) life=738 ev= 448 ev%=24 res=49/35/27/4 mana=287 m/s=-13.13 attrs=False str=28
+Helmet       Oblivion Veil        3re dps= 2038 ( +0.0%) ehp= 1419 (+23.4%) life=705 ev= 484 ev%=25 res=49/16/52/4 mana=287 m/s=-13.13 attrs=False str=28
+Helmet       Armageddon Horn      1ex dps= 2052 ( +0.7%) ehp= 1394 (+21.1%) life=710 ev= 508 ev%=26 res=67/16/27/4 mana=305 m/s=-12.23 attrs=False str=28
+Helmet       Storm Cowl           1ex dps= 2038 ( +0.0%) ehp= 1417 (+23.2%) life=704 ev= 577 ev%=28 res=49/16/44/4 mana=287 m/s=-13.13 attrs=False str=28
+Gloves       Agony Hold           1ex dps= 2087 ( +2.4%) ehp= 1332 (+15.8%) life=727 ev= 260 ev%=15 res=43/17/49/19 mana=327 m/s=-11.13 attrs=True str=28
+Gloves       Viper Touch          1ex dps= 1958 ( -3.9%) ehp= 1397 (+21.5%) life=763 ev= 354 ev%=20 res=59/4/27/19 mana=347 m/s=-10.13 attrs=True str=28
+Gloves       Morbid Grip          1ex dps= 1940 ( -4.8%) ehp= 1357 (+17.9%) life=732 ev= 320 ev%=18 res=66/4/27/19 mana=327 m/s=-11.13 attrs=True str=28
+Gloves       Gloom Grasp          1ex dps= 2013 ( -1.2%) ehp= 1305 (+13.4%) life=716 ev= 313 ev%=18 res=63/4/27/19 mana=327 m/s=-11.13 attrs=True str=28
+Gloves       Glyph Grip           1ex dps= 2018 ( -1.0%) ehp= 1304 (+13.3%) life=721 ev= 299 ev%=17 res=43/4/49/19 mana=327 m/s=-11.13 attrs=True str=28
+Gloves       Soul Nails           1ex dps= 1965 ( -3.6%) ehp= 1351 (+17.4%) life=780 ev= 255 ev%=15 res=43/23/27/19 mana=327 m/s=-11.13 attrs=True str=28
+Gloves       Gloom Talons         2re dps= 1966 ( -3.5%) ehp= 1308 (+13.7%) life=774 ev= 242 ev%=14 res=43/18/27/19 mana=327 m/s=-11.13 attrs=True str=28
+Gloves       Corruption Talons    6al dps= 1940 ( -4.8%) ehp= 1370 (+19.1%) life=741 ev= 360 ev%=20 res=57/4/27/19 mana=370 m/s= -9.03 attrs=True str=28
+Ring 1       Sol Turn             1ex dps= 2184 ( +7.2%) ehp= 1398 (+21.5%) life=766 ev= 168 ev%=10 res=64/26/37/23 mana=327 m/s= -9.13 attrs=True str=23
+Ring 1       Soul Finger          1ex dps= 1947 ( -4.4%) ehp= 1451 (+26.1%) life=799 ev= 168 ev%=10 res=46/23/58/23 mana=327 m/s=-11.13 attrs=True str=23
+Ring 1       Eagle Finger         2re dps= 1911 ( -6.2%) ehp= 1380 (+19.9%) life=760 ev= 168 ev%=10 res=46/23/56/23 mana=327 m/s=-11.13 attrs=True str=23
+Ring 1       Beast Grip           2al dps= 1911 ( -6.2%) ehp= 1491 (+29.6%) life=767 ev= 168 ev%=10 res=67/45/34/23 mana=411 m/s= -6.93 attrs=True str=23
+Ring 1       Hate Eye             1ex dps= 2001 ( -1.8%) ehp= 1323 (+15.0%) life=720 ev= 168 ev%=10 res=58/40/27/27 mana=365 m/s= -9.23 attrs=True str=23
+Ring 1       Woe Hold             1ex dps= 1908 ( -6.4%) ehp= 1453 (+26.3%) life=737 ev= 300 ev%=17 res=39/16/69/23 mana=327 m/s=-11.13 attrs=True str=23
+Ring 1       Wrath Eye            1ex dps= 1908 ( -6.4%) ehp= 1445 (+25.6%) life=719 ev= 235 ev%=14 res=75/27/38/23 mana=341 m/s=-10.43 attrs=True str=23
+Ring 1       Fate Knuckle         2re dps= 2094 ( +2.8%) ehp= 1382 (+20.1%) life=753 ev= 168 ev%=10 res=47/46/35/23 mana=363 m/s= -6.23 attrs=True str=23
+Ring 1       Sol Nail             3al dps= 1912 ( -6.2%) ehp= 1343 (+16.7%) life=745 ev= 168 ev%=10 res=43/20/59/23 mana=405 m/s= -7.23 attrs=True str=23
+Amulet       Foe Gorget           1ex dps= 2038 ( +0.0%) ehp= 1463 (+27.2%) life=831 ev= 202 ev%=12 res=60/32/23/23 mana=298 m/s=-12.63 attrs=True str=28
+Amulet       Storm Heart          1ex dps= 2038 ( +0.0%) ehp= 1444 (+25.5%) life=824 ev= 186 ev%=11 res=74/16/27/23 mana=307 m/s=-12.13 attrs=True str=28
+Amulet       Miracle Torc         1ex dps= 2159 ( +5.9%) ehp= 1306 (+13.5%) life=747 ev= 168 ev%=10 res=55/22/33/23 mana=326 m/s=-14.29 attrs=True str=42
+Amulet       Corruption Clasp     2re dps= 2038 ( +0.0%) ehp= 1431 (+24.4%) life=829 ev= 168 ev%=10 res=55/22/33/23 mana=298 m/s=-12.63 attrs=True str=45
+Amulet       Onslaught Locket     3re dps= 2038 ( +0.0%) ehp= 1356 (+17.9%) life=753 ev= 168 ev%=10 res=55/38/33/23 mana=298 m/s=-12.63 attrs=True str=28
+Amulet       Blight Choker        2re dps= 2038 ( +0.0%) ehp= 1340 (+16.4%) life=729 ev= 196 ev%=12 res=53/40/31/23 mana=298 m/s= -7.43 attrs=True str=28
+Amulet       Empyrean Heart       1ex dps= 2038 ( +0.0%) ehp= 1387 (+20.5%) life=796 ev= 193 ev%=12 res=55/22/33/23 mana=298 m/s=-12.63 attrs=True str=43
+Amulet       Brood Idol           1ex dps= 2038 ( +0.0%) ehp= 1384 (+20.2%) life=802 ev= 168 ev%=10 res=55/22/33/23 mana=314 m/s= -7.93 attrs=True str=28
+Belt         Loath Cord           1ex dps= 2038 ( +0.0%) ehp= 1562 (+35.7%) life=771 ev= 168 ev%=10 res=70/6/52/23 mana=313 m/s=-11.83 attrs=True str=28
+Belt         Dire Twine           1ex dps= 2038 ( +0.0%) ehp= 1342 (+16.7%) life=731 ev= 168 ev%=10 res=49/29/49/23 mana=368 m/s= -9.13 attrs=True str=28
+Belt         Havoc Trap           2ex dps= 2038 ( +0.0%) ehp= 1430 (+24.2%) life=800 ev= 168 ev%=10 res=67/28/27/23 mana=396 m/s= -7.73 attrs=True str=28
+Belt         Spirit Cord          1ex dps= 2038 ( +0.0%) ehp= 1338 (+16.3%) life=750 ev= 168 ev%=10 res=64/6/49/23 mana=313 m/s=-11.83 attrs=True str=28
+Belt         Honour Lash          1ex dps= 2038 ( +0.0%) ehp= 1450 (+26.0%) life=731 ev= 168 ev%=10 res=49/24/51/23 mana=354 m/s= -9.83 attrs=True str=48
+Belt         Onslaught Snare      2ex dps= 2038 ( +0.0%) ehp= 1378 (+19.8%) life=781 ev= 168 ev%=10 res=71/19/27/23 mana=313 m/s=-11.83 attrs=True str=28
+Weapon 2     Spirit Skewer        1ex dps= 2417 (+18.6%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-11.13 attrs=True str=28
+Weapon 2     Horror Barb          1ex dps= 2258 (+10.8%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-11.13 attrs=True str=28
+Weapon 2     Vengeance Spire      1ex dps= 2193 ( +7.6%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-11.13 attrs=True str=28
+Weapon 2     Torment Hail         1ex dps= 2054 ( +0.8%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-11.13 attrs=True str=28
+Weapon 2     Gloom Impaler        1ex dps= 2201 ( +8.0%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-11.13 attrs=True str=28
+Weapon 2     Agony Barb           1ex dps= 2125 ( +4.3%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-11.13 attrs=True str=28
+Weapon 2     Hypnotic Spear       1ex dps= 2182 ( +7.1%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-11.13 attrs=True str=28
+Weapon 2     Loath Spire          1ex dps= 2144 ( +5.2%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-11.13 attrs=True str=28
+Weapon 2     Phoenix Flight       1ex dps= 2290 (+12.3%) ehp= 1151 ( +0.0%) life=691 ev= 168 ev%=10 res=49/16/27/23 mana=327 m/s=-11.13 attrs=True str=28
+done 53

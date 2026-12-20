@@ -1,0 +1,18 @@
+BASE {'total_dps': 2037.994, 'total_ehp': 1150.532, 'life': 691.0, 'energy_shield': 143.0, 'evasion': 168.0, 'evade_chance': 10.0, 'fire_resist': 49.0, 'cold_resist': 16.0, 'lightning_resist': 27.0, 'chaos_resist': 23.0, 'mana': 327.0, 'mana_net_sustain': -11.13}
+keep_diadem_mindwing       cost=4ex/6re/2al OK dps= 3409 (+67.3%) ehp= 4601 (+299.9%) life=1027 ev=1044 ev%=41 res=75/75/75/19 mana=355 m/s=-16.43 attrs=False str/dex/int=17/87/44
+    Weapon 1=Mind Wing (3re); Weapon 2=Demon Impaler (1re); Body Armour=Tempest Salvation (1ex); Gloves=Agony Hold (1ex); Boots=Havoc Hoof (2re); Ring 1=Beast Grip (2al); Amulet=Foe Gorget (1ex); Belt=Loath Cord (1ex)
+keep_diadem_damnation      cost=4ex/3re/3al OK dps= 3156 (+54.9%) ehp= 4601 (+299.9%) life=1027 ev=1044 ev%=41 res=75/75/75/19 mana=355 m/s=-10.93 attrs=False str/dex/int=17/87/44
+    Weapon 1=Damnation Arch (1al); Weapon 2=Demon Impaler (1re); Body Armour=Tempest Salvation (1ex); Gloves=Agony Hold (1ex); Boots=Havoc Hoof (2re); Ring 1=Beast Grip (2al); Amulet=Foe Gorget (1ex); Belt=Loath Cord (1ex)
+trade_helm_mindwing        cost=4ex/9re/0al OK dps= 3663 (+79.7%) ehp= 5176 (+349.9%) life=1031 ev=1663 ev%=52 res=75/75/75/0 mana=291 m/s=-17.13 attrs=False str/dex/int=17/87/25
+    Weapon 1=Mind Wing (3re); Weapon 2=Demon Impaler (1re); Helmet=Rage Shelter (1ex); Body Armour=Carrion Suit (1re); Gloves=Agony Hold (1ex); Boots=Havoc Hoof (2re); Ring 1=Fate Knuckle (2re); Amulet=Foe Gorget (1ex); Belt=Loath Cord (1ex)
+trade_helm_damnation       cost=4ex/6re/1al OK dps= 3366 (+65.2%) ehp= 5176 (+349.9%) life=1031 ev=1663 ev%=52 res=75/75/75/0 mana=291 m/s=-11.63 attrs=False str/dex/int=17/87/25
+    Weapon 1=Damnation Arch (1al); Weapon 2=Demon Impaler (1re); Helmet=Rage Shelter (1ex); Body Armour=Carrion Suit (1re); Gloves=Agony Hold (1ex); Boots=Havoc Hoof (2re); Ring 1=Fate Knuckle (2re); Amulet=Foe Gorget (1ex); Belt=Loath Cord (1ex)
+keep_diadem_bloodrain      cost=6ex/1re/2al OVER dps= 3303 (+62.1%) ehp= 4517 (+292.6%) life=1068 ev=1013 ev%=41 res=75/65/75/19 mana=329 m/s=-16.06 attrs=False str/dex/int=17/95/44
+    Weapon 1=Blood Rain (1ex); Weapon 2=Spirit Skewer (1ex); Body Armour=Carrion Suit (1re); Gloves=Agony Hold (1ex); Boots=Invasion Dash (1ex); Ring 1=Beast Grip (2al); Amulet=Foe Gorget (1ex); Belt=Loath Cord (1ex)
+diadem_mindwing_fatetopaz  cost=4ex/8re/0al OK dps= 3709 (+82.0%) ehp= 3052 (+165.3%) life= 938 ev=1044 ev%=41 res=38/75/75/19 mana=349 m/s=-13.73 attrs=False str/dex/int=17/87/45
+    Weapon 1=Mind Wing (3re); Weapon 2=Demon Impaler (1re); Body Armour=Tempest Salvation (1ex); Gloves=Agony Hold (1ex); Boots=Havoc Hoof (2re); Ring 1=Fate Knuckle (2re); Ring 2=inv:ring_topaz; Amulet=Foe Gorget (1ex); Belt=Dire Twine (1ex)
+trade_helm_manafix         cost=4ex/6re/1al OK dps= 3366 (+65.2%) ehp= 3547 (+208.3%) life= 947 ev=1548 ev%=51 res=49/75/75/0 mana=320 m/s= -4.33 attrs=False str/dex/int=17/80/25
+    Weapon 1=Damnation Arch (1al); Weapon 2=Demon Impaler (1re); Helmet=Rage Shelter (1ex); Body Armour=Carrion Suit (1re); Gloves=Agony Hold (1ex); Boots=Invasion Dash (1ex); Ring 1=Fate Knuckle (2re); Amulet=Blight Choker (2re); Belt=Dire Twine (1ex)
+diadem_solturn_topaz       cost=5ex/6re/0al OVER dps= 3842 (+88.5%) ehp= 3534 (+207.1%) life= 962 ev= 870 ev%=37 res=71/51/75/19 mana=274 m/s=-15.33 attrs=False str/dex/int=17/87/27
+    Weapon 1=Mind Wing (3re); Weapon 2=Demon Impaler (1re); Body Armour=Tempest Salvation (1ex); Gloves=Agony Hold (1ex); Boots=Havoc Hoof (2re); Ring 1=inv:ring_topaz; Ring 2=Sol Turn (1ex); Amulet=Brood Idol (1ex); Belt=Loath Cord (1ex)
+saved F:/JAVA/POE2/reports/combo_eval_char8.json

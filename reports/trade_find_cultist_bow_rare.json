@@ -1,0 +1,516 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": null,
+ "equip": null,
+ "category": null,
+ "budget_ex": 1000.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQoCMQxFryJZd1G3XeoxZJA4rRCobUlTdSi9-3QUobMwqyQvj58KWVBKBlMhJqEYwEB2c2G8eQdNfXjHlwqyJNcpBgsK7uTF8QamNqkfOxcvlOVwiq_x5uteh3loGZlk2T3QVz279XRhtP_ExDS7nWfpScH15Ae-wRy11m2rFWWTzYXlAAAA",
+ "total_matches": 393,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": []
+   }
+  ],
+  "type": "Cultist Bow",
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "rarity": {
+      "option": "rare"
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "divine",
+      "max": 1000
+     }
+    }
+   }
+  }
+ },
+ "base": null,
+ "results": [
+  {
+   "name": "Glyph Rain",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 36,
+   "ilvl": 34,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "0c3ad6ad807a8944abbb61122897c7780dc2791383a61283fc79e957b2200ff2",
+   "account": "Thjudgeman#8595",
+   "mods": [
+    "Adds 6 to 10 Cold Damage (rune)",
+    "Bonded: 60% increased Freeze Buildup (rune)",
+    "Adds 15 to 23 Cold Damage",
+    "+26 to Accuracy Rating",
+    "6% increased Attack Speed",
+    "Gain 7 Mana per enemy killed",
+    "+11% to Critical Damage Bonus (desecrated)",
+    "Adds 10 to 20 Physical Damage (crafted)"
+   ],
+   "pob_text": "Rarity: RARE\nGlyph Rain\nCultist Bow\nQuality: 20\nSockets: S S\nRune: Lesser Glacial Rune\nRune: Lesser Glacial Rune\nLevelReq: 36\nItem Level: 34\nImplicits: 2\n{rune}Adds 6 to 10 Cold Damage\n{rune}Bonded: 60% increased Freeze Buildup\nAdds 15 to 23 Cold Damage\n+26 to Accuracy Rating\n6% increased Attack Speed\nGain 7 Mana per enemy killed\n{desecrated}+11% to Critical Damage Bonus\n{crafted}Adds 10 to 20 Physical Damage"
+  },
+  {
+   "name": "Entropy Volley",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 35,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "1ec578700c781471b9388b9150e385ac90bacb7ded6e6a58d39023ced363bc83",
+   "account": "Buster1900#7573",
+   "mods": [
+    "Adds 4 to 6 Fire Damage (rune)",
+    "Adds 1 to 10 Lightning Damage (rune)",
+    "Bonded: 30% increased Ignite Magnitude (rune)",
+    "Bonded: 30% increased Magnitude of Shock you inflict (rune)",
+    "58% increased Elemental Damage with Attacks (fractured)",
+    "31% increased Physical Damage",
+    "Adds 13 to 21 Fire Damage",
+    "+78 to Accuracy Rating",
+    "13% increased Attack Speed",
+    "Grants 3 Life per Enemy Hit",
+    "5% increased Light Radius"
+   ],
+   "pob_text": "Rarity: RARE\nEntropy Volley\nCultist Bow\nQuality: 13\nSockets: S S\nRune: Lesser Storm Rune\nRune: Lesser Desert Rune\nLevelReq: 33\nItem Level: 35\nImplicits: 4\n{rune}Adds 4 to 6 Fire Damage\n{rune}Adds 1 to 10 Lightning Damage\n{rune}Bonded: 30% increased Ignite Magnitude\n{rune}Bonded: 30% increased Magnitude of Shock you inflict\n{fractured}58% increased Elemental Damage with Attacks\n31% increased Physical Damage\nAdds 13 to 21 Fire Damage\n+78 to Accuracy Rating\n13% increased Attack Speed\nGrants 3 Life per Enemy Hit\n5% increased Light Radius"
+  },
+  {
+   "name": "Fate Horn",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 48,
+   "ilvl": 62,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "394648d566fa5e9383fe7b22e8c889dc90de3ecce8b910abb314a0018f8fac37",
+   "account": "tr3zentos#7667",
+   "mods": [
+    "18% increased Physical Damage (rune)",
+    "Adds 1 to 30 Lightning Damage (rune)",
+    "Bonded: 20% increased effect of Fully Broken Armour (rune)",
+    "Bonded: 30% increased Magnitude of Shock you inflict (rune)",
+    "+18% to Critical Damage Bonus (fractured)",
+    "52% increased Physical Damage",
+    "+118 to Accuracy Rating",
+    "Leeches 7.1% of Physical Damage as Mana",
+    "Bow Attacks have +82% Surpassing chance to fire an additional Projectile",
+    "Adds 18 to 22 Fire Damage (desecrated)",
+    "Adds 22 to 34 Physical Damage (crafted)"
+   ],
+   "pob_text": "Rarity: RARE\nFate Horn\nCultist Bow\nQuality: 20\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Storm Rune\nLevelReq: 48\nItem Level: 62\nImplicits: 4\n{rune}18% increased Physical Damage\n{rune}Adds 1 to 30 Lightning Damage\n{rune}Bonded: 20% increased effect of Fully Broken Armour\n{rune}Bonded: 30% increased Magnitude of Shock you inflict\n{fractured}+18% to Critical Damage Bonus\n52% increased Physical Damage\n+118 to Accuracy Rating\nLeeches 7.1% of Physical Damage as Mana\nBow Attacks have +82% Surpassing chance to fire an additional Projectile\n{desecrated}Adds 18 to 22 Fire Damage\n{crafted}Adds 22 to 34 Physical Damage"
+  },
+  {
+   "name": "Beast Siege",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 36,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "51c19c1e1bc13bfeb0deaef53b57674245f732f8784db36fac71ea72857b0413",
+   "account": "Delthi#2501",
+   "mods": [
+    "26% increased Physical Damage",
+    "Adds 2 to 4 Cold Damage",
+    "Adds 1 to 39 Lightning Damage",
+    "+51 to Accuracy Rating",
+    "Gain 7 Life per enemy killed",
+    "Leeches 5.27% of Physical Damage as Mana",
+    "Gain 8 Mana per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nBeast Siege\nCultist Bow\nLevelReq: 33\nItem Level: 36\nImplicits: 0\n26% increased Physical Damage\nAdds 2 to 4 Cold Damage\nAdds 1 to 39 Lightning Damage\n+51 to Accuracy Rating\nGain 7 Life per enemy killed\nLeeches 5.27% of Physical Damage as Mana\nGain 8 Mana per enemy killed"
+  },
+  {
+   "name": "Empyrean Siege",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 33,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "c84a22a76932c80c223a4f66c915efe71aeff1e7cb5f2392b65f8c7a7407343b",
+   "account": "Supermanzxz#7275",
+   "mods": [
+    "Adds 18 to 30 Cold Damage (rune)",
+    "Bonded: 60% increased Freeze Buildup (rune)",
+    "49% increased Physical Damage",
+    "Adds 11 to 20 Physical Damage",
+    "Adds 1 to 42 Lightning Damage",
+    "+55 to Accuracy Rating",
+    "11% increased Attack Speed",
+    "+20 to Dexterity",
+    "15% increased Light Radius"
+   ],
+   "pob_text": "Rarity: RARE\nEmpyrean Siege\nCultist Bow\nSockets: S S\nRune: Greater Glacial Rune\nRune: Greater Glacial Rune\nLevelReq: 33\nItem Level: 33\nImplicits: 2\n{rune}Adds 18 to 30 Cold Damage\n{rune}Bonded: 60% increased Freeze Buildup\n49% increased Physical Damage\nAdds 11 to 20 Physical Damage\nAdds 1 to 42 Lightning Damage\n+55 to Accuracy Rating\n11% increased Attack Speed\n+20 to Dexterity\n15% increased Light Radius"
+  },
+  {
+   "name": "Ghoul Branch",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 37,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "f23cfe9d6927a5f6837a0f813275287c5c35faf02d04f12eac10a652ef82a2b9",
+   "account": "vietdn#5897",
+   "mods": [
+    "Adds 2 to 4 Physical Damage",
+    "+112 to Accuracy Rating",
+    "47% increased Elemental Damage with Attacks",
+    "18% increased Attack Speed",
+    "Grants 4 Life per Enemy Hit",
+    "Gain 5 Mana per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nGhoul Branch\nCultist Bow\nLevelReq: 33\nItem Level: 37\nImplicits: 0\nAdds 2 to 4 Physical Damage\n+112 to Accuracy Rating\n47% increased Elemental Damage with Attacks\n18% increased Attack Speed\nGrants 4 Life per Enemy Hit\nGain 5 Mana per enemy killed"
+  },
+  {
+   "name": "Horror Breeze",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 33,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "a1e583833b9955ecccb8d719b7b62a50016c3e18fa0bb8db178a8f74e6740030",
+   "account": "qvxz#5645",
+   "mods": [
+    "28% increased Physical Damage (rune)",
+    "Bonded: 40% increased effect of Fully Broken Armour (rune)",
+    "12% increased Attack Speed (fractured)",
+    "50% increased Physical Damage",
+    "Adds 10 to 15 Physical Damage",
+    "Adds 2 to 24 Lightning Damage",
+    "+12% to Critical Damage Bonus",
+    "10% increased Critical Hit Chance"
+   ],
+   "pob_text": "Rarity: RARE\nHorror Breeze\nCultist Bow\nQuality: 11\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\nLevelReq: 33\nItem Level: 33\nImplicits: 2\n{rune}28% increased Physical Damage\n{rune}Bonded: 40% increased effect of Fully Broken Armour\n{fractured}12% increased Attack Speed\n50% increased Physical Damage\nAdds 10 to 15 Physical Damage\nAdds 2 to 24 Lightning Damage\n+12% to Critical Damage Bonus\n10% increased Critical Hit Chance"
+  },
+  {
+   "name": "Demon Wind",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 34,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "5cc02015eae85430939e30b93710ba26379694fa8a1c1c6ddf40dd716fa88ed4",
+   "account": "erasernew#4809",
+   "mods": [
+    "18% increased Physical Damage",
+    "Adds 1 to 6 Lightning Damage",
+    "+16 to Accuracy Rating",
+    "15% reduced Attribute Requirements",
+    "+1 to Level of all Projectile Skills"
+   ],
+   "pob_text": "Rarity: RARE\nDemon Wind\nCultist Bow\nLevelReq: 33\nItem Level: 34\nImplicits: 0\n18% increased Physical Damage\nAdds 1 to 6 Lightning Damage\n+16 to Accuracy Rating\n15% reduced Attribute Requirements\n+1 to Level of all Projectile Skills"
+  },
+  {
+   "name": "Dire Mark",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 33,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "e101f8de02120a152f7a0ea1327cd534905970ad614e17edffed6b412441025a",
+   "account": "gstorm123#5363",
+   "mods": [
+    "34% increased Physical Damage (rune)",
+    "Bonded: 40% increased effect of Fully Broken Armour (rune)",
+    "109% increased Physical Damage",
+    "Adds 9 to 20 Physical Damage",
+    "Adds 11 to 18 Fire Damage",
+    "20% reduced Attribute Requirements",
+    "+1 to Level of all Projectile Skills",
+    "Leeches 5.24% of Physical Damage as Mana (desecrated)"
+   ],
+   "pob_text": "Rarity: RARE\nDire Mark\nCultist Bow\nQuality: 20\nSockets: S S\nRune: Greater Iron Rune\nRune: Iron Rune\nLevelReq: 33\nItem Level: 33\nImplicits: 2\n{rune}34% increased Physical Damage\n{rune}Bonded: 40% increased effect of Fully Broken Armour\n109% increased Physical Damage\nAdds 9 to 20 Physical Damage\nAdds 11 to 18 Fire Damage\n20% reduced Attribute Requirements\n+1 to Level of all Projectile Skills\n{desecrated}Leeches 5.24% of Physical Damage as Mana"
+  },
+  {
+   "name": "Skull Rain",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 37,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "a992b018947e79c451b1e5e6f76c3ac9a007b773bf7eabf4e991baf0be0ac8d8",
+   "account": "B7lilwarrior#4318",
+   "mods": [
+    "105% increased Physical Damage",
+    "Adds 1 to 17 Lightning Damage",
+    "+53 to Accuracy Rating",
+    "+15 to Dexterity",
+    "Grants 4 Life per Enemy Hit",
+    "26% increased Critical Hit Chance"
+   ],
+   "pob_text": "Rarity: RARE\nSkull Rain\nCultist Bow\nLevelReq: 33\nItem Level: 37\nImplicits: 0\n105% increased Physical Damage\nAdds 1 to 17 Lightning Damage\n+53 to Accuracy Rating\n+15 to Dexterity\nGrants 4 Life per Enemy Hit\n26% increased Critical Hit Chance"
+  },
+  {
+   "name": "Behemoth Thirst",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 36,
+   "ilvl": 49,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "bbbfc8c6e482e5788960c4821f161e4cfe163529accfec899e396c939e24d5c0",
+   "account": "hahamut#6619",
+   "mods": [
+    "Adds 2 to 60 Lightning Damage (rune)",
+    "Bonded: 60% increased Magnitude of Shock you inflict (rune)",
+    "8% increased Attack Speed (fractured)",
+    "29% increased Critical Hit Chance (fractured)",
+    "36% increased Physical Damage",
+    "Adds 10 to 26 Physical Damage",
+    "Adds 3 to 59 Lightning Damage",
+    "+82 to Accuracy Rating",
+    "+1 to Level of all Projectile Skills"
+   ],
+   "pob_text": "Rarity: RARE\nBehemoth Thirst\nCultist Bow\nQuality: 20\nSockets: S S\nRune: Greater Storm Rune\nRune: Greater Storm Rune\nLevelReq: 36\nItem Level: 49\nImplicits: 2\n{rune}Adds 2 to 60 Lightning Damage\n{rune}Bonded: 60% increased Magnitude of Shock you inflict\n{fractured}8% increased Attack Speed\n{fractured}29% increased Critical Hit Chance\n36% increased Physical Damage\nAdds 10 to 26 Physical Damage\nAdds 3 to 59 Lightning Damage\n+82 to Accuracy Rating\n+1 to Level of all Projectile Skills\nCorrupted"
+  },
+  {
+   "name": "Gale Thirst",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 35,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "a283935eed6484984c7ba62e4ed6ac9cd842dcd09f1fe12b97ed0ae578084003",
+   "account": "Vencoko#2419",
+   "mods": [
+    "32% increased Physical Damage (rune)",
+    "Bonded: 40% increased effect of Fully Broken Armour (rune)",
+    "Adds 11 to 21 Physical Damage (fractured)",
+    "Adds 2 to 3 Cold Damage",
+    "+151 to Accuracy Rating",
+    "Grants 4 Life per Enemy Hit",
+    "15% increased Light Radius",
+    "35% increased Critical Hit Chance"
+   ],
+   "pob_text": "Rarity: RARE\nGale Thirst\nCultist Bow\nQuality: 20\nSockets: S S\nRune: Iron Rune\nRune: Iron Rune\nLevelReq: 33\nItem Level: 35\nImplicits: 2\n{rune}32% increased Physical Damage\n{rune}Bonded: 40% increased effect of Fully Broken Armour\n{fractured}Adds 11 to 21 Physical Damage\nAdds 2 to 3 Cold Damage\n+151 to Accuracy Rating\nGrants 4 Life per Enemy Hit\n15% increased Light Radius\n35% increased Critical Hit Chance"
+  },
+  {
+   "name": "Damnation Thirst",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 37,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "c54a43601d1d29af5dd793b5fb85534d11a5339577df31ff3b09fc591875b7fa",
+   "account": "Zan#9953",
+   "mods": [
+    "Adds 2 to 60 Lightning Damage (rune)",
+    "Bonded: 60% increased Magnitude of Shock you inflict (rune)",
+    "Adds 7 to 16 Physical Damage (fractured)",
+    "70% increased Physical Damage",
+    "Adds 8 to 13 Fire Damage",
+    "6% increased Attack Speed",
+    "+1 to Level of all Projectile Skills",
+    "28% increased Critical Hit Chance"
+   ],
+   "pob_text": "Rarity: RARE\nDamnation Thirst\nCultist Bow\nQuality: 20\nSockets: S S\nRune: Greater Storm Rune\nRune: Greater Storm Rune\nLevelReq: 33\nItem Level: 37\nImplicits: 2\n{rune}Adds 2 to 60 Lightning Damage\n{rune}Bonded: 60% increased Magnitude of Shock you inflict\n{fractured}Adds 7 to 16 Physical Damage\n70% increased Physical Damage\nAdds 8 to 13 Fire Damage\n6% increased Attack Speed\n+1 to Level of all Projectile Skills\n28% increased Critical Hit Chance"
+  },
+  {
+   "name": "Rune Nock",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 34,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "7ad768fafde18ca6e95a4dab8de0833a1456c4c0b93d5bb245eb28b7902107e5",
+   "account": "vindulsz#3767",
+   "mods": [
+    "Adds 11 to 16 Fire Damage (enchant)",
+    "28% increased Physical Damage (rune)",
+    "Bonded: 40% increased effect of Fully Broken Armour (rune)",
+    "41% increased Physical Damage",
+    "Adds 13 to 23 Cold Damage",
+    "Adds 1 to 21 Lightning Damage",
+    "+10% to Critical Damage Bonus",
+    "9% increased Attack Speed",
+    "Leeches 5.31% of Physical Damage as Mana"
+   ],
+   "pob_text": "Rarity: RARE\nRune Nock\nCultist Bow\nQuality: 20\nSockets: S S\nRune: Lesser Iron Rune\nRune: Lesser Iron Rune\nLevelReq: 33\nItem Level: 34\nImplicits: 3\n{enchant}Adds 11 to 16 Fire Damage\n{rune}28% increased Physical Damage\n{rune}Bonded: 40% increased effect of Fully Broken Armour\n41% increased Physical Damage\nAdds 13 to 23 Cold Damage\nAdds 1 to 21 Lightning Damage\n+10% to Critical Damage Bonus\n9% increased Attack Speed\nLeeches 5.31% of Physical Damage as Mana\nCorrupted"
+  },
+  {
+   "name": "Pain Blast",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 35,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "64a459b0491dec5089c6f7fb87ac55bcc059cfff06a7e7d5b3a139f078640931",
+   "account": "Bloodray56#7677",
+   "mods": [
+    "30% increased Physical Damage (rune)",
+    "Bonded: 40% increased effect of Fully Broken Armour (rune)",
+    "42% increased Physical Damage",
+    "Adds 9 to 17 Physical Damage",
+    "Adds 1 to 41 Lightning Damage",
+    "8% increased Attack Speed",
+    "+18 to Dexterity",
+    "34% increased Critical Hit Chance"
+   ],
+   "pob_text": "Rarity: RARE\nPain Blast\nCultist Bow\nQuality: 6\nSockets: S S\nRune: Iron Rune\nRune: Lesser Iron Rune\nLevelReq: 33\nItem Level: 35\nImplicits: 2\n{rune}30% increased Physical Damage\n{rune}Bonded: 40% increased effect of Fully Broken Armour\n42% increased Physical Damage\nAdds 9 to 17 Physical Damage\nAdds 1 to 41 Lightning Damage\n8% increased Attack Speed\n+18 to Dexterity\n34% increased Critical Hit Chance"
+  },
+  {
+   "name": "Chimeric Guide",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 42,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "fed25bb84f8db4faf0cfb8f4ce03e3c068db7afdbcafe567d5ca0fc40339c114",
+   "account": "Delthi#2501",
+   "mods": [
+    "Adds 1 to 18 Lightning Damage",
+    "56% increased Elemental Damage with Attacks",
+    "+1 to Level of all Projectile Skills",
+    "Leeches 5.59% of Physical Damage as Mana"
+   ],
+   "pob_text": "Rarity: RARE\nChimeric Guide\nCultist Bow\nLevelReq: 33\nItem Level: 42\nImplicits: 0\nAdds 1 to 18 Lightning Damage\n56% increased Elemental Damage with Attacks\n+1 to Level of all Projectile Skills\nLeeches 5.59% of Physical Damage as Mana"
+  },
+  {
+   "name": "Torment Fletch",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 35,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "0a2b4618e173f3b17d95cf608674562700debade7265dea28f66bf2a7f865ca3",
+   "account": "Nulledout#3809",
+   "mods": [
+    "87% increased Physical Damage",
+    "Adds 6 to 16 Physical Damage",
+    "+17 to Accuracy Rating",
+    "+10% to Critical Damage Bonus",
+    "+1 to Level of all Projectile Skills",
+    "+18 to Dexterity"
+   ],
+   "pob_text": "Rarity: RARE\nTorment Fletch\nCultist Bow\nLevelReq: 33\nItem Level: 35\nImplicits: 0\n87% increased Physical Damage\nAdds 6 to 16 Physical Damage\n+17 to Accuracy Rating\n+10% to Critical Damage Bonus\n+1 to Level of all Projectile Skills\n+18 to Dexterity"
+  },
+  {
+   "name": "Carrion Rain",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 35,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "69a30540128ff9af62bca5c1c2db63a2ed34b3ca47dba1ae65b21293b7a6659c",
+   "account": "BigMoFu#5710",
+   "mods": [
+    "Adds 1 to 20 Lightning Damage (rune)",
+    "40% increased Elemental Damage with Attacks (rune)",
+    "Bonded: 30% increased Magnitude of Shock you inflict (rune)",
+    "114% increased Physical Damage (fractured)",
+    "Adds 2 to 4 Fire Damage",
+    "Adds 2 to 48 Lightning Damage",
+    "+14% to Critical Damage Bonus",
+    "10% increased Attack Speed",
+    "Gain 9 Life per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nCarrion Rain\nCultist Bow\nQuality: 20\nSockets: S S\nRune: Soul Core of Citaqualotl\nRune: Storm Rune\nLevelReq: 33\nItem Level: 35\nImplicits: 3\n{rune}Adds 1 to 20 Lightning Damage\n{rune}40% increased Elemental Damage with Attacks\n{rune}Bonded: 30% increased Magnitude of Shock you inflict\n{fractured}114% increased Physical Damage\nAdds 2 to 4 Fire Damage\nAdds 2 to 48 Lightning Damage\n+14% to Critical Damage Bonus\n10% increased Attack Speed\nGain 9 Life per enemy killed"
+  },
+  {
+   "name": "Morbid Wind",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 41,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "cd037741122ca8f6fa13df6fd033f654d4bb952212a2ae6fc0b8d37cc956cf32",
+   "account": "Buble_gum5_5#4747",
+   "mods": [
+    "34% increased Physical Damage (rune)",
+    "Bonded: 40% increased effect of Fully Broken Armour (rune)",
+    "88% increased Physical Damage",
+    "Adds 8 to 21 Physical Damage",
+    "+41 to Accuracy Rating",
+    "+1 to Level of all Projectile Skills",
+    "+11 to Dexterity",
+    "Leeches 5.72% of Physical Damage as Mana"
+   ],
+   "pob_text": "Rarity: RARE\nMorbid Wind\nCultist Bow\nQuality: 20\nSockets: S S\nRune: Greater Iron Rune\nRune: Iron Rune\nLevelReq: 33\nItem Level: 41\nImplicits: 2\n{rune}34% increased Physical Damage\n{rune}Bonded: 40% increased effect of Fully Broken Armour\n88% increased Physical Damage\nAdds 8 to 21 Physical Damage\n+41 to Accuracy Rating\n+1 to Level of all Projectile Skills\n+11 to Dexterity\nLeeches 5.72% of Physical Damage as Mana\nCorrupted"
+  },
+  {
+   "name": "Eagle Twine",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "divine",
+   "price_exalted": 274.1,
+   "req_level": 33,
+   "ilvl": 41,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "861464d4aa965ea484a675fcda94ea93bc0da73ed8029e7ed354bd7ed8ab9e03",
+   "account": "HNT-Azrael#9491",
+   "mods": [
+    "Adds 1 to 6 Lightning Damage (fractured)",
+    "Adds 2 to 4 Physical Damage",
+    "+40 to Accuracy Rating",
+    "+1 to Level of all Projectile Skills",
+    "10% increased Light Radius",
+    "29% increased Critical Hit Chance"
+   ],
+   "pob_text": "Rarity: RARE\nEagle Twine\nCultist Bow\nLevelReq: 33\nItem Level: 41\nImplicits: 0\n{fractured}Adds 1 to 6 Lightning Damage\nAdds 2 to 4 Physical Damage\n+40 to Accuracy Rating\n+1 to Level of all Projectile Skills\n10% increased Light Radius\n29% increased Critical Hit Chance"
+  }
+ ]
+}

@@ -1,4 +1,20 @@
-.zcode
-.cache
-poe2brain
+# Локальное окружение и секреты
+.env
+.env.*
+!.env.example
+
+# Генерируемые/внешние каталоги
+.cache/
+poe2brain/
 __pycache__/
+*.pyc
+
+# ZCode: локальный конфиг не коммитим, скиллы репозитория — коммитим
+.zcode/*
+!.zcode/skills/
+
+# Одноразовые тестовые/дублирующие выгрузки
+reports/test_*
+reports/trade_find_test_*
+reports/*_stdout.log
+*.tmp

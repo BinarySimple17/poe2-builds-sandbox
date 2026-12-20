@@ -1,0 +1,17 @@
+BASE old belt dps=2038 ehp=1151 life=691 ev=168 ev%=10 res=49/16/27/23 mana=327 m/s=-11.13 attrs=True
+Hate Leash       1 regal  dps= 3366 (+65.2%) ehp= 4226 (+267.3%) life=1017 ev=1318 ev%=47 res=74/75/68/0 over=0.0/25.0/0.0 mana=291 m/s=-11.63 attrs=True id=b9e593d5e1357c320f040e42dbd3c43a9d6a8ccaa625b6a8cfc27d72b3d03593
+Golem Strap      1 regal  dps= 3366 (+65.2%) ehp= 3242 (+181.8%) life= 982 ev=1318 ev%=47 res=54/75/53/0 over=0.0/50.0/0.0 mana=349 m/s= -8.23 attrs=True id=2052a8111670a88eaf220d31e7aaf76dabde33e432c5bae14dfe58addafa3301
+Brood Bind       1 regal  dps= 3366 (+65.2%) ehp= 3401 (+195.6%) life= 981 ev=1318 ev%=47 res=66/75/53/0 over=0.0/47.0/0.0 mana=303 m/s=-10.93 attrs=True id=10d41eb188cd2a309e9115f06f7d3ec1adbdb682960a1938a4b32ad8fe73d72b
+Spirit Shackle   1 regal  dps= 3366 (+65.2%) ehp= 3834 (+233.2%) life= 980 ev=1318 ev%=47 res=54/75/53/0 over=0.0/50.0/0.0 mana=291 m/s=-11.63 attrs=True id=452a1bd50a404e0b67feb7668cb4d0540c7c8413bf90aa6e09620f1fa6ff0139
+Wrath Bind       2 regal  dps= 3366 (+65.2%) ehp= 3560 (+209.4%) life= 984 ev=1318 ev%=47 res=54/75/75/0 over=0.0/25.0/3.0 mana=291 m/s=-11.63 attrs=True id=2867f3c9ed71d2da3336d65289eb70a61b510ae196146fc8980c4b46cf35c299
+Bramble Buckle   2 regal  dps= 3366 (+65.2%) ehp= 3541 (+207.8%) life= 983 ev=1318 ev%=47 res=75/75/53/0 over=4.0/25.0/0.0 mana=320 m/s= -9.93 attrs=True id=cfcc797b274b6e6490bf9a1f7cbfaaf46d55cce9a93c39b506926bb025f73c2a
+Eagle Lash       3 regal  dps= 3366 (+65.2%) ehp= 3736 (+224.7%) life= 980 ev=1318 ev%=47 res=69/75/53/0 over=0.0/44.0/0.0 mana=291 m/s=-11.63 attrs=True id=b13a54481f5236456e2184198fb61a52af47e76993864356637a7c9d7bcf704b
+Rift Lock        3 regal  dps= 3366 (+65.2%) ehp= 4231 (+267.7%) life= 969 ev=1318 ev%=47 res=54/75/75/0 over=0.0/34.0/0.0 mana=291 m/s=-11.63 attrs=True id=b994af4517312db8fac6b0e6a53918af993b31d4080fc5663344adbbf6b3a6a3
+Apocalypse Clasp 5 regal  dps= 3366 (+65.2%) ehp= 3763 (+227.1%) life= 995 ev=1318 ev%=47 res=75/75/64/0 over=1.0/25.0/0.0 mana=291 m/s=-11.63 attrs=True id=44d79c888ebe1124794fb415040c5c553e21ab9a83dbf2758f577338fbf6fe8a
+Torment Bind     6 regal  dps= 3366 (+65.2%) ehp= 3402 (+195.7%) life= 977 ev=1318 ev%=47 res=67/75/53/0 over=0.0/40.0/0.0 mana=291 m/s=-11.63 attrs=True id=00d45a54f25ddd62446d5253f15bf9df298ce4acafeba17435bb9fc36178c4e5
+Horror Trap      1 alch   dps= 3366 (+65.2%) ehp= 4396 (+282.1%) life= 980 ev=1318 ev%=47 res=61/75/75/0 over=0.0/25.0/1.0 mana=306 m/s=-10.73 attrs=True id=92378ee5fc8a3b726be5fe87a2efc0c2952ec29485f4a1057de3402d8187654a
+Doom Buckle      2 alch   dps= 3366 (+65.2%) ehp= 4365 (+279.4%) life= 974 ev=1318 ev%=47 res=68/75/65/0 over=0.0/25.0/0.0 mana=291 m/s=-11.63 attrs=True id=9bdf7cc54e0f8fd42399f0a0988a5a2b97a012c59db7f45eb53e1cef3d7c534c
+Tempest Girdle   3 alch   dps= 3366 (+65.2%) ehp= 3539 (+207.6%) life=1026 ev=1318 ev%=47 res=54/75/64/0 over=0.0/41.0/0.0 mana=304 m/s=-10.83 attrs=True id=500ade85d07b4cc99be1a4bdb1cec79b96154085d4df9f49125325bf07f4683a
+Brood Bind       4 alch   dps= 3366 (+65.2%) ehp= 3507 (+204.8%) life= 969 ev=1318 ev%=47 res=54/75/75/0 over=0.0/25.0/3.0 mana=313 m/s=-10.33 attrs=True id=622f2511213d1065a88cd7bceac0b1ab7034c461b56c5fbbf07add4aca918d6a
+Plague Shackle   5 alch   dps= 3366 (+65.2%) ehp= 3763 (+227.1%) life=1046 ev=1318 ev%=47 res=75/75/53/0 over=0.0/31.0/0.0 mana=354 m/s= -7.93 attrs=True id=cab7ee8c1e7fd741315b27450f43d6aaa2160a438064ba50f85d929490e27c56
+saved F:/JAVA/POE2/reports/belt_replace_char8.json

@@ -1,0 +1,331 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": null,
+ "equip": null,
+ "category": null,
+ "budget_ex": 300.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1XOwQrDIAwG4FcZ_9lDYTeP62OMMrI2BcFV0UhbxHevDgYup5AvIX9GFJIUoTOcF-M2aESeU6C3ZRT19crPDDk9V6VtgcJqrHBoMJVJ_WxMVkyU28Pt_U69DbTwqxt0rQ9m5r8AfFDV9uZDB_R9GEqrC0qU3betAAAA",
+ "total_matches": 3015,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": []
+   }
+  ],
+  "type": "Cultist Bow",
+  "filters": {
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "exalted",
+      "max": 300
+     }
+    }
+   }
+  }
+ },
+ "base": null,
+ "results": [
+  {
+   "name": "Plague Reach",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 38,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "a3537adbcdfb1acd28c292e8c980d1c05248155ab5fef74ff5f04bb8aefb282d",
+   "account": "wolfyanthrex#4189",
+   "mods": [
+    "Adds 16 to 22 Fire Damage",
+    "+128 to Accuracy Rating",
+    "17% increased Attack Speed",
+    "Gain 8 Mana per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nPlague Reach\nCultist Bow\nLevelReq: 33\nItem Level: 38\nImplicits: 0\nAdds 16 to 22 Fire Damage\n+128 to Accuracy Rating\n17% increased Attack Speed\nGain 8 Mana per enemy killed"
+  },
+  {
+   "name": "Beast Blast",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 44,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "ab498977372cc95a1c4a2798b93f8f9a31cde53b7467677bd8001e9adee9d4a2",
+   "account": "swofford07#1493",
+   "mods": [
+    "29% increased Physical Damage",
+    "Adds 6 to 11 Physical Damage",
+    "+51 to Accuracy Rating",
+    "20% reduced Attribute Requirements",
+    "Gain 9 Mana per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nBeast Blast\nCultist Bow\nLevelReq: 33\nItem Level: 44\nImplicits: 0\n29% increased Physical Damage\nAdds 6 to 11 Physical Damage\n+51 to Accuracy Rating\n20% reduced Attribute Requirements\nGain 9 Mana per enemy killed"
+  },
+  {
+   "name": "Rift Guide",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 35,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "e6c9fea52897b1fc00640235842ac1632ed37435e251e47530aac366815bd488",
+   "account": "McElweeSeal#7635",
+   "mods": [
+    "Adds 5 to 7 Cold Damage",
+    "Adds 1 to 19 Lightning Damage",
+    "+12% to Critical Damage Bonus",
+    "23% increased Critical Hit Chance"
+   ],
+   "pob_text": "Rarity: RARE\nRift Guide\nCultist Bow\nLevelReq: 33\nItem Level: 35\nImplicits: 0\nAdds 5 to 7 Cold Damage\nAdds 1 to 19 Lightning Damage\n+12% to Critical Damage Bonus\n23% increased Critical Hit Chance"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 36,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "293f6e0260eea03c4ac2e4fafbf682f899f65630550f59eb6e6079c0405cb549",
+   "account": "bielcanci#2094",
+   "mods": [
+    "+166 to Accuracy Rating"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 33\nItem Level: 36\nImplicits: 0\n+166 to Accuracy Rating"
+  },
+  {
+   "name": "Armageddon Wing",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 43,
+   "ilvl": 54,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "e3293b5539ae9222fed2110b8f0f751c1325c1b9ecee4650a4c48bfd0a53bc0f",
+   "account": "ZuZhuu#8898",
+   "mods": [
+    "Adds 2 to 5 Physical Damage",
+    "Adds 5 to 8 Fire Damage",
+    "Leeches 8.13% of Physical Damage as Life",
+    "Gain 6 Life per enemy killed",
+    "Leeches 6.25% of Physical Damage as Mana"
+   ],
+   "pob_text": "Rarity: RARE\nArmageddon Wing\nCultist Bow\nLevelReq: 43\nItem Level: 54\nImplicits: 0\nAdds 2 to 5 Physical Damage\nAdds 5 to 8 Fire Damage\nLeeches 8.13% of Physical Damage as Life\nGain 6 Life per enemy killed\nLeeches 6.25% of Physical Damage as Mana"
+  },
+  {
+   "name": "Hate Stinger",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 43,
+   "ilvl": 57,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "de57620d40dc72664120d176657e02bf130ee89eaa7d83b0d7f6a6601863d9be",
+   "account": "Gananciiaa#8226",
+   "mods": [
+    "Adds 24 to 39 Cold Damage",
+    "67% increased Elemental Damage with Attacks",
+    "15% reduced Attribute Requirements",
+    "Gain 18 Mana per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nHate Stinger\nCultist Bow\nSockets: S\nLevelReq: 43\nItem Level: 57\nImplicits: 0\nAdds 24 to 39 Cold Damage\n67% increased Elemental Damage with Attacks\n15% reduced Attribute Requirements\nGain 18 Mana per enemy killed"
+  },
+  {
+   "name": "Empyrean Wing",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 35,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "c838bf73487a8710ba34fbb43439a43eddcf082063008fce3dfd91f28f971ecb",
+   "account": "unlucksummoner#1002",
+   "mods": [
+    "21% increased Physical Damage",
+    "Adds 14 to 23 Fire Damage",
+    "+23 to Accuracy Rating",
+    "58% increased Elemental Damage with Attacks",
+    "6% increased Attack Speed",
+    "Gain 12 Mana per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nEmpyrean Wing\nCultist Bow\nLevelReq: 33\nItem Level: 35\nImplicits: 0\n21% increased Physical Damage\nAdds 14 to 23 Fire Damage\n+23 to Accuracy Rating\n58% increased Elemental Damage with Attacks\n6% increased Attack Speed\nGain 12 Mana per enemy killed"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 37,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "d5f7ec2f790398b39902dac9b3436d7bcad8bac586487f33d981f13e2989f49d",
+   "account": "ChaosDevils#6749",
+   "mods": [
+    "Adds 2 to 5 Physical Damage",
+    "+16% to Critical Damage Bonus"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 33\nItem Level: 37\nImplicits: 0\nAdds 2 to 5 Physical Damage\n+16% to Critical Damage Bonus"
+  },
+  {
+   "name": "Miracle Wind",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 36,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "a4f7c3ea7914d16018318e61fdc5d857aa2559b531d31b23ecc8d29889d6a301",
+   "account": "Bwesson#1247",
+   "mods": [
+    "57% increased Physical Damage",
+    "59% increased Elemental Damage with Attacks",
+    "11% increased Attack Speed"
+   ],
+   "pob_text": "Rarity: RARE\nMiracle Wind\nCultist Bow\nLevelReq: 33\nItem Level: 36\nImplicits: 0\n57% increased Physical Damage\n59% increased Elemental Damage with Attacks\n11% increased Attack Speed"
+  },
+  {
+   "name": "Havoc Arch",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 33,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "a342011f7a4c211c0d561ec48706a5b212573b39e12f49f39b2d375b66d99bbc",
+   "account": "cinearts#2729",
+   "mods": [
+    "20% increased Physical Damage",
+    "Adds 6 to 15 Physical Damage",
+    "+31 to Accuracy Rating",
+    "15% reduced Attribute Requirements",
+    "Leeches 6.5% of Physical Damage as Life"
+   ],
+   "pob_text": "Rarity: RARE\nHavoc Arch\nCultist Bow\nSockets: S S\nLevelReq: 33\nItem Level: 33\nImplicits: 0\n20% increased Physical Damage\nAdds 6 to 15 Physical Damage\n+31 to Accuracy Rating\n15% reduced Attribute Requirements\nLeeches 6.5% of Physical Damage as Life"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": null,
+   "ilvl": 39,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "06894bc36081da3b2b5398d68f15bb635e37640a1eac6e4f9650b2b8af0362c5",
+   "account": "JumentoDoArizona#5885",
+   "mods": [],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nItem Level: 39\nImplicits: 0"
+  },
+  {
+   "name": "(no name)",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 44,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "04b1b8676514a87c0a45fb69fc29c8696797e3b994286e8579a90d50e70e8c3e",
+   "account": "Faultless-Spirit#9627",
+   "mods": [
+    "16% increased Physical Damage",
+    "+18 to Accuracy Rating",
+    "+11% to Critical Damage Bonus"
+   ],
+   "pob_text": "Rarity: MAGIC\nCultist Bow\nLevelReq: 33\nItem Level: 44\nImplicits: 0\n16% increased Physical Damage\n+18 to Accuracy Rating\n+11% to Critical Damage Bonus"
+  },
+  {
+   "name": "Wrath Volley",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 40,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "674ab78f1cb3ef9527865aa5e89bfbaaef4d01c7a04cfa4296d25149b73b4649",
+   "account": "Glasi#1493",
+   "mods": [
+    "Adds 7 to 19 Fire Damage",
+    "Adds 8 to 12 Cold Damage",
+    "+119 to Accuracy Rating",
+    "Gain 9 Life per enemy killed",
+    "Gain 10 Mana per enemy killed",
+    "5% increased Light Radius"
+   ],
+   "pob_text": "Rarity: RARE\nWrath Volley\nCultist Bow\nLevelReq: 33\nItem Level: 40\nImplicits: 0\nAdds 7 to 19 Fire Damage\nAdds 8 to 12 Cold Damage\n+119 to Accuracy Rating\nGain 9 Life per enemy killed\nGain 10 Mana per enemy killed\n5% increased Light Radius"
+  },
+  {
+   "name": "Ghoul Mark",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 35,
+   "ilvl": 51,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "1420f976f206ad7fca4803b1d70d6da06c46eec9de3fa107865f82cf05521ed8",
+   "account": "toommeexd#3475",
+   "mods": [
+    "Adds 1 to 24 Lightning Damage",
+    "+18% to Critical Damage Bonus",
+    "13% increased Attack Speed",
+    "Gain 21 Life per enemy killed"
+   ],
+   "pob_text": "Rarity: RARE\nGhoul Mark\nCultist Bow\nLevelReq: 35\nItem Level: 51\nImplicits: 0\nAdds 1 to 24 Lightning Damage\n+18% to Critical Damage Bonus\n13% increased Attack Speed\nGain 21 Life per enemy killed"
+  },
+  {
+   "name": "Hypnotic Horn",
+   "base": "Cultist Bow",
+   "price_amount": 1.0,
+   "price_currency": "exalted",
+   "price_exalted": 1.0,
+   "req_level": 33,
+   "ilvl": 49,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "59b88af2ae19a5fd1b4074fcf55345a7a2db7538b5bcb7a41f0c0da0d08ac5ef",
+   "account": "Geranika123#4433",
+   "mods": [
+    "57% increased Physical Damage",
+    "35% increased Elemental Damage with Attacks",
+    "+11% to Critical Damage Bonus",
+    "+11 to Dexterity",
+    "31% increased Critical Hit Chance"
+   ],
+   "pob_text": "Rarity: RARE\nHypnotic Horn\nCultist Bow\nLevelReq: 33\nItem Level: 49\nImplicits: 0\n57% increased Physical Damage\n35% increased Elemental Damage with Attacks\n+11% to Critical Damage Bonus\n+11 to Dexterity\n31% increased Critical Hit Chance"
+  }
+ ]
+}

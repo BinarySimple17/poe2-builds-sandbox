@@ -1,0 +1,7 @@
+L_woe_boots              cost=4ex/6re/1al dps= 3366 (+65.2%) ehp= 4921 (+327.7%) life=1023 ev=1409 ev%=48 res=75/75/75/0 over=0.0/8.0/3.0 mana=265 m/s=-13.13 attrs=True
+    Weapon 1=Damnation Arch (1al); Weapon 2=Demon Impaler (1re); Helmet=Rage Shelter (1ex); Body Armour=Havoc Shell (1ex); Gloves=Agony Hold (1ex); Boots=Woe Road (1re); Ring 1=Fate Knuckle (2re); Amulet=Corruption Clasp (2re); Belt=Loath Cord (1ex)
+L_hate_boots             cost=4ex/6re/1al dps= 3366 (+65.2%) ehp= 4828 (+319.6%) life=1023 ev=1305 ev%=47 res=75/75/75/0 over=7.0/8.0/3.0 mana=280 m/s=-12.23 attrs=True
+    Weapon 1=Damnation Arch (1al); Weapon 2=Demon Impaler (1re); Helmet=Rage Shelter (1ex); Body Armour=Havoc Shell (1ex); Gloves=Agony Hold (1ex); Boots=Hate March (1re); Ring 1=Fate Knuckle (2re); Amulet=Corruption Clasp (2re); Belt=Loath Cord (1ex)
+L_free_topaz_ring2       cost=4ex/7re/1al dps= 3366 (+65.2%) ehp= 4828 (+319.6%) life=1023 ev=1318 ev%=47 res=75/75/75/0 over=0.0/25.0/3.0 mana=291 m/s=-11.63 attrs=True
+    Weapon 1=Damnation Arch (1al); Weapon 2=Demon Impaler (1re); Helmet=Rage Shelter (1ex); Body Armour=Havoc Shell (1ex); Gloves=Agony Hold (1ex); Boots=Havoc Hoof (2re); Ring 1=Fate Knuckle (2re); Amulet=Corruption Clasp (2re); Belt=Loath Cord (1ex)
+saved F:/JAVA/POE2/reports/combo_eval4_char8.json

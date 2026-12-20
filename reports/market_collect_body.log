@@ -1,0 +1,6 @@
+base: {'total_dps': 2037.994, 'total_ehp': 1150.532, 'life': 691.0, 'energy_shield': 143.0, 'evasion': 168.0, 'evade_chance': 10.0, 'fire_resist': 49.0, 'cold_resist': 16.0, 'lightning_resist': 27.0, 'chaos_resist': 23.0, 'mana': 327.0, 'mana_net_sustain': -11.13}
+
+=== Body Armour armour.chest filters={'min_ev': 320} stats=['life>=55', 'res>=25']
+  exalted 1-1: total=28 fetch=18
+  exalted 2-2: total=10 fetch=10
+  exalted 3-4: total=16 fetch=16

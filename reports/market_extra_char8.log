@@ -1,0 +1,29 @@
+
+=== Boots armour.boots {'min_ev': 80} ['movespeed>=15', 'life>=25']
+  exalted: total=420 fetched=20 new=20
+  regal: total=5 fetched=5 new=5
+  alch: total=1 fetched=1 new=1
+
+=== Boots armour.boots {} ['movespeed>=20']
+  regal: total=49 fetched=20 new=20
+  alch: total=16 fetched=16 new=16
+
+=== Weapon 1 weapon.bow {'min_dps': 90, 'min_aps': 1.15} []
+  exalted: total=850 fetched=20 new=20
+  regal: total=21 fetched=20 new=20
+  alch: total=14 fetched=14 new=14
+
+=== Weapon 1 weapon.bow {} ['projectile skills>=1']
+  exalted: total=1101 fetched=20 new=20
+  regal: total=34 fetched=20 new=18
+  alch: total=14 fetched=14 new=13
+
+=== Belt accessory.belt {} ['life>=25', 'res>=25']
+  regal: total=9 fetched=9 new=9
+  alch: total=5 fetched=5 new=5
+   [stat] 'lightning damage to attacks>=1' -> explicit.stat_1754445556 (Adds # to # Lightning damage to Attacks); other matches: implicit.stat_1754445556 (Adds # to # Lightning damage to Attacks); explicit.stat_3111921451 (Adds # to # Lightning Damage to Attacks per 20 Intelligence)
+
+=== Weapon 2 armour.quiver {} ['lightning damage to attacks>=1']
+  regal: total=79 fetched=20 new=20
+  alch: total=45 fetched=20 new=20
+counts: {'Body Armour': 45, 'Helmet': 32, 'Gloves': 33, 'Ring 1': 45, 'Amulet': 54, 'Belt': 33, 'Weapon 2': 68, 'Boots': 62, 'Weapon 1': 105}

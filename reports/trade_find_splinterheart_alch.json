@@ -1,0 +1,129 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "slot": null,
+ "equip": null,
+ "category": "weapon.bow",
+ "budget_ex": 4.0,
+ "config": "campaign",
+ "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOMQ7DMAhF78Icderka3Ssooo4NEFybJdgpZHlu9dul2QoE_A-6GVYFTWtYDKEqBw8GFjJJsHBEZTuyyu-Z9A9UqXoR-jgyU5JGuhL34HHpbFbdOzrfiYUPaZ-14_DfGgtKk1B9pPERhiDvwxhaxaCwnoOJM-vVBVLxSo4_vsehS2dLtHZucot-AZzLa0-P_HwoAcBAAA",
+ "total_matches": 4,
+ "query": {
+  "status": {
+   "option": "securable"
+  },
+  "stats": [
+   {
+    "type": "and",
+    "filters": []
+   }
+  ],
+  "name": "Splinterheart",
+  "filters": {
+   "type_filters": {
+    "filters": {
+     "category": {
+      "option": "weapon.bow"
+     },
+     "rarity": {
+      "option": "unique"
+     }
+    }
+   },
+   "trade_filters": {
+    "filters": {
+     "price": {
+      "option": "alch",
+      "max": 4
+     }
+    }
+   }
+  }
+ },
+ "base": null,
+ "results": [
+  {
+   "name": "Splinterheart",
+   "base": "Recurve Bow",
+   "price_amount": 2.0,
+   "price_currency": "alch",
+   "price_exalted": 2.5365,
+   "req_level": 16,
+   "ilvl": 65,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "fcc1fd910e132187c033d91b5bebca52ca1c338ee584d1d3384e84ce6a574555",
+   "account": "Alenzy#0798",
+   "mods": [
+    "139% increased Physical Damage",
+    "+61 to Accuracy Rating",
+    "28% increased Projectile Speed",
+    "Projectiles Split towards +2 targets"
+   ],
+   "pob_text": "Rarity: UNIQUE\nSplinterheart\nRecurve Bow\nSockets: S S\nLevelReq: 16\nItem Level: 65\nImplicits: 0\n139% increased Physical Damage\n+61 to Accuracy Rating\n28% increased Projectile Speed\nProjectiles Split towards +2 targets"
+  },
+  {
+   "name": "Splinterheart",
+   "base": "Recurve Bow",
+   "price_amount": 2.0,
+   "price_currency": "alch",
+   "price_exalted": 2.5365,
+   "req_level": 30,
+   "ilvl": 72,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "d0920eeb0de38c2b188080bb65e912041f6d0b1390c0d756bbd926cab7ee80ca",
+   "account": "TGM_DrkWoLf88#3875",
+   "mods": [
+    "18% increased Physical Damage (rune)",
+    "Adds 13 to 16 Fire Damage (rune)",
+    "Bonded: 30% increased Ignite Magnitude (rune)",
+    "Bonded: 20% increased effect of Fully Broken Armour (rune)",
+    "127% increased Physical Damage",
+    "+56 to Accuracy Rating",
+    "23% increased Projectile Speed",
+    "Projectiles Split towards +2 targets"
+   ],
+   "pob_text": "Rarity: UNIQUE\nSplinterheart\nRecurve Bow\nSockets: S S\nRune: Greater Iron Rune\nRune: Greater Desert Rune\nLevelReq: 30\nItem Level: 72\nImplicits: 4\n{rune}18% increased Physical Damage\n{rune}Adds 13 to 16 Fire Damage\n{rune}Bonded: 30% increased Ignite Magnitude\n{rune}Bonded: 20% increased effect of Fully Broken Armour\n127% increased Physical Damage\n+56 to Accuracy Rating\n23% increased Projectile Speed\nProjectiles Split towards +2 targets"
+  },
+  {
+   "name": "Splinterheart",
+   "base": "Recurve Bow",
+   "price_amount": 3.0,
+   "price_currency": "alch",
+   "price_exalted": 3.8047,
+   "req_level": 16,
+   "ilvl": 74,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "3c70cb1e60c9ad499d189afafb0ef68e7ddbc519c6a6bc109312bc4ec3ab5b97",
+   "account": "uriko#1745",
+   "mods": [
+    "141% increased Physical Damage",
+    "+70 to Accuracy Rating",
+    "24% increased Projectile Speed",
+    "Projectiles Split towards +2 targets"
+   ],
+   "pob_text": "Rarity: UNIQUE\nSplinterheart\nRecurve Bow\nLevelReq: 16\nItem Level: 74\nImplicits: 0\n141% increased Physical Damage\n+70 to Accuracy Rating\n24% increased Projectile Speed\nProjectiles Split towards +2 targets"
+  },
+  {
+   "name": "Splinterheart",
+   "base": "Recurve Bow",
+   "price_amount": 3.0,
+   "price_currency": "alch",
+   "price_exalted": 3.8047,
+   "req_level": 16,
+   "ilvl": 48,
+   "online": false,
+   "sale_type": "securable",
+   "listing_id": "6b85fc1d44df99a68caf8746e85c5d14702a49a97bc1768ec933974e81f682fd",
+   "account": "SugarDaddy#1829",
+   "mods": [
+    "139% increased Physical Damage",
+    "+68 to Accuracy Rating",
+    "24% increased Projectile Speed",
+    "Projectiles Split towards +2 targets"
+   ],
+   "pob_text": "Rarity: UNIQUE\nSplinterheart\nRecurve Bow\nLevelReq: 16\nItem Level: 48\nImplicits: 0\n139% increased Physical Damage\n+68 to Accuracy Rating\n24% increased Projectile Speed\nProjectiles Split towards +2 targets"
+  }
+ ]
+}

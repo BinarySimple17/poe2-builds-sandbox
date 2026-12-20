@@ -1,0 +1,29 @@
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": []}], "type": "Cultist Bow", "filters": {"type_filters": {"filters": {"rarity": {"option": "magic"}}}, "trade_filters": {"filters": {"price": {"option": "exalted", "max": 300}}}}}
+matches=252 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOwQrCMAyGX0Vy7mHgrUd9DBkSuyiBbi1tihul775WEbqDOSV8_0f-DFFQUgSdwXlht4CGSCYFfFiCoj684lsG2TxVissECp5shUIDYxnVj12TFY5yurh3n_m69-7u1oCBZTsUmPHFBkqp7yXg9M_0gQ0dRFqx0tZvxhX0eRhKmx1wp6lY5gAAAA
+-- results (40 shown of 252 matches):
+#0  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=52 req=36
+      65% increased Elemental Damage with Attacks
+#1  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=36 req=33
+      Adds 5 to 10 Physical Damage
+      +2 to Level of all Projectile Skills
+#2  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=36 req=33
+      +166 to Accuracy Rating
+#3  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=39 req=None
+#4  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=38 req=33
+      22% increased Critical Hit Chance
+#5  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=45 req=33
+      +11% to Critical Damage Bonus
+#6  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=38 req=33
+      22% increased Physical Damage
+      +32 to Accuracy Rating
+      11% increased Critical Hit Chance
+#7  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=43 req=33
+      Adds 1 to 51 Lightning Damage
+      Gain 3 Mana per enemy killed
+#8  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=38 req=33
+      Adds 6 to 16 Physical Damage
+      +2 to Level of all Projectile Skills
+#9  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=36 req=33
+      43% increased Physical Damage
+      12% increased Attack Speed
+saved F:/JAVA/POE2/reports\trade_find_cultist_bow_magic.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOwQrCMAyGX0Vy7mHgrUd9DBkSuyiBbi1tihul775WEbqDOSV8_0f-DFFQUgSdwXlht4CGSCYFfFiCoj684lsG2TxVissECp5shUIDYxnVj12TFY5yurh3n_m69-7u1oCBZTsUmPHFBkqp7yXg9M_0gQ0dRFqx0tZvxhX0eRhKmx1wp6lY5gAAAA

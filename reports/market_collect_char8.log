@@ -1,0 +1,40 @@
+
+=== Body Armour armour.chest filters={'min_ev': 280} stats=['life>=45', 'res>=20']
+  exalted: total=244 fetched=28 new=28
+  regal: total=14 fetched=14 new=14
+  alch: total=3 fetched=3 new=3
+
+=== Helmet armour.helmet filters={'min_ev': 170} stats=['life>=35', 'res>=15']
+  exalted: total=136 fetched=28 new=28
+  regal: total=4 fetched=4 new=4
+  alch: 0 matches
+
+=== Gloves armour.gloves filters={'min_ev': 100} stats=['life>=25', 'res>=10']
+  exalted: total=173 fetched=28 new=28
+  regal: total=3 fetched=3 new=3
+  alch: total=2 fetched=2 new=2
+
+=== Boots armour.boots filters={'min_ev': 120} stats=['movespeed>=25', 'life>=25', 'res>=10']
+  exalted: 0 matches
+  regal: 0 matches
+  alch: 0 matches
+
+=== Ring 1 accessory.ring filters={} stats=['life>=25', 'res>=40']
+  exalted: total=1104 fetched=28 new=28
+  regal: total=9 fetched=9 new=9
+  alch: total=8 fetched=8 new=8
+
+=== Amulet accessory.amulet filters={} stats=['life>=25', 'res>=30']
+  exalted: total=1916 fetched=28 new=28
+  regal: total=20 fetched=20 new=20
+  alch: total=6 fetched=6 new=6
+
+=== Belt accessory.belt filters={} stats=['life>=35', 'res>=35']
+  exalted: total=18 fetched=18 new=18
+  regal: total=1 fetched=1 new=1
+  alch: 0 matches
+   [stat] 'lightning damage to attacks>=1' -> explicit.stat_1754445556 (Adds # to # Lightning damage to Attacks); other matches: implicit.stat_1754445556 (Adds # to # Lightning damage to Attacks); explicit.stat_3111921451 (Adds # to # Lightning Damage to Attacks per 20 Intelligence)
+
+=== Weapon 2 armour.quiver filters={} stats=['lightning damage to attacks>=1']
+  exalted: total=3114 fetched=28 new=28
+GGG rate limit for trade-search-request-limit. Waiting 291.4 seconds.

@@ -1,0 +1,76 @@
+query: {"status": {"option": "securable"}, "stats": [{"type": "and", "filters": []}], "type": "Cultist Bow", "filters": {"trade_filters": {"filters": {"price": {"option": "exalted", "max": 300}}}}}
+matches=3015 url=https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1XOwQrDIAwG4FcZ_9lDYTeP62OMMrI2BcFV0UhbxHevDgYup5AvIX9GFJIUoTOcF-M2aESeU6C3ZRT19crPDDk9V6VtgcJqrHBoMJVJ_WxMVkyU28Pt_U69DbTwqxt0rQ9m5r8AfFDV9uZDB_R9GEqrC0qU3betAAAA
+-- results (40 shown of 3015 matches):
+#0  Plague Reach               Cultist Bow      1 exalted ~1.0ex ilvl=38 req=33
+      Adds 16 to 22 Fire Damage
+      +128 to Accuracy Rating
+      17% increased Attack Speed
+      Gain 8 Mana per enemy killed
+#1  Beast Blast                Cultist Bow      1 exalted ~1.0ex ilvl=44 req=33
+      29% increased Physical Damage
+      Adds 6 to 11 Physical Damage
+      +51 to Accuracy Rating
+      20% reduced Attribute Requirements
+      Gain 9 Mana per enemy killed
+#2  Rift Guide                 Cultist Bow      1 exalted ~1.0ex ilvl=35 req=33
+      Adds 5 to 7 Cold Damage
+      Adds 1 to 19 Lightning Damage
+      +12% to Critical Damage Bonus
+      23% increased Critical Hit Chance
+#3  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=36 req=33
+      +166 to Accuracy Rating
+#4  Armageddon Wing            Cultist Bow      1 exalted ~1.0ex ilvl=54 req=43
+      Adds 2 to 5 Physical Damage
+      Adds 5 to 8 Fire Damage
+      Leeches 8.13% of Physical Damage as Life
+      Gain 6 Life per enemy killed
+      Leeches 6.25% of Physical Damage as Mana
+#5  Hate Stinger               Cultist Bow      1 exalted ~1.0ex ilvl=57 req=43
+      Adds 24 to 39 Cold Damage
+      67% increased Elemental Damage with Attacks
+      15% reduced Attribute Requirements
+      Gain 18 Mana per enemy killed
+#6  Empyrean Wing              Cultist Bow      1 exalted ~1.0ex ilvl=35 req=33
+      21% increased Physical Damage
+      Adds 14 to 23 Fire Damage
+      +23 to Accuracy Rating
+      58% increased Elemental Damage with Attacks
+      6% increased Attack Speed
+      Gain 12 Mana per enemy killed
+#7  (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=37 req=33
+      Adds 2 to 5 Physical Damage
+      +16% to Critical Damage Bonus
+#8  Miracle Wind               Cultist Bow      1 exalted ~1.0ex ilvl=36 req=33
+      57% increased Physical Damage
+      59% increased Elemental Damage with Attacks
+      11% increased Attack Speed
+#9  Havoc Arch                 Cultist Bow      1 exalted ~1.0ex ilvl=33 req=33
+      20% increased Physical Damage
+      Adds 6 to 15 Physical Damage
+      +31 to Accuracy Rating
+      15% reduced Attribute Requirements
+      Leeches 6.5% of Physical Damage as Life
+#10 (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=39 req=None
+#11 (no name)                  Cultist Bow      1 exalted ~1.0ex ilvl=44 req=33
+      16% increased Physical Damage
+      +18 to Accuracy Rating
+      +11% to Critical Damage Bonus
+#12 Wrath Volley               Cultist Bow      1 exalted ~1.0ex ilvl=40 req=33
+      Adds 7 to 19 Fire Damage
+      Adds 8 to 12 Cold Damage
+      +119 to Accuracy Rating
+      Gain 9 Life per enemy killed
+      Gain 10 Mana per enemy killed
+      5% increased Light Radius
+#13 Ghoul Mark                 Cultist Bow      1 exalted ~1.0ex ilvl=51 req=35
+      Adds 1 to 24 Lightning Damage
+      +18% to Critical Damage Bonus
+      13% increased Attack Speed
+      Gain 21 Life per enemy killed
+#14 Hypnotic Horn              Cultist Bow      1 exalted ~1.0ex ilvl=49 req=33
+      57% increased Physical Damage
+      35% increased Elemental Damage with Attacks
+      +11% to Critical Damage Bonus
+      +11 to Dexterity
+      31% increased Critical Hit Chance
+saved F:/JAVA/POE2/reports\trade_find_cultist_bow_ex.json url https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1XOwQrDIAwG4FcZ_9lDYTeP62OMMrI2BcFV0UhbxHevDgYup5AvIX9GFJIUoTOcF-M2aESeU6C3ZRT19crPDDk9V6VtgcJqrHBoMJVJ_WxMVkyU28Pt_U69DbTwqxt0rQ9m5r8AfFDV9uZDB_R9GEqrC0qU3betAAAA
