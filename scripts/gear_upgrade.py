@@ -19,7 +19,9 @@ Run with the project venv, e.g.:
 League, paths, default slot and main skill come from `poe2_config` (`.env`).
 """
 import argparse
+import base64
 import datetime as dt
+import gzip
 import json
 import os
 import re
@@ -33,12 +35,12 @@ import poe2_config as C  # noqa: E402
 import sniper_lib as L  # noqa: E402
 import sniper_stages as S  # noqa: E402
 from trade_find import flat_stats, resolve_stat, item_category, SLOT_CATEGORY  # noqa: E402
-from poe2brain.trade.link_builder import build_trade_link, build_prefilled_trade_url  # noqa: E402
-from poe2brain.trade.trade2_client import Trade2Client  # noqa: E402
+from poe2brain.trade.link_builder import build_trade_link  # noqa: E402
+from poe2brain.trade.trade2_client import Trade2Client, build_trade_url  # noqa: E402
 
 ROOT = C.root()
 REPORTS = C.reports_dir()
-CURRENCIES = ("exalted", "regal", "alch")
+CURRENCIES = ("exalted", "chaos", "regal", "alch")
 
 SLOT_ALIASES = {
     "helmet": "Helmet", "helm": "Helmet", "шлем": "Helmet", "шапка": "Helmet",
@@ -87,6 +89,8 @@ def norm_cur(word):
     if w in ("ex", "exa", "exalted", "exalts", "возвышение", "возвышения", "возвышений",
              "экзальт", "экзальты", "екз"):
         return "exalted"
+    if w in ("chaos", "c", "chaoses", "хаос", "хаоса", "хаосов"):
+        return "chaos"
     if w in ("regal", "reg", "regals", "царь", "царя", "царей", "регал", "регалы", "рег"):
         return "regal"
     if w in ("alch", "alchemy", "alchs", "алхимия", "алхимии", "алхимий", "алх"):
@@ -107,7 +111,7 @@ def parse_budget(args):
             found = True
         if not found:
             raise SystemExit("could not parse --budget; use e.g. '7regal,6alch'")
-    for attr, cur in (("ex", "exalted"), ("regal", "regal"), ("alch", "alch")):
+    for attr, cur in (("ex", "exalted"), ("chaos", "chaos"), ("regal", "regal"), ("alch", "alch")):
         val = getattr(args, attr)
         if val is not None:
             budgets[cur] = float(val)
@@ -346,6 +350,12 @@ def heuristic_score(h, base, objective):
     return defense + dmg * 0.8 + mana * 0.5
 
 
+def encode_trade_state(query):
+    """Encode a Trade2 query as the gzip+base64url state token used in web URLs."""
+    raw = json.dumps(query, separators=(",", ":"), ensure_ascii=True).encode("utf-8")
+    return base64.urlsafe_b64encode(gzip.compress(raw, mtime=0)).decode("ascii").rstrip("=")
+
+
 def make_listing_url(row, args, max_level):
     text = row.get("pob_text") or ""
     m = re.search(r"^Rarity:\s*(\w+)", text, re.M)
@@ -354,6 +364,7 @@ def make_listing_url(row, args, max_level):
         rarity = "rare"
     q = {
         "status": {"option": "securable"},
+        "stats": [{"type": "and", "filters": []}],
         "filters": {
             "type_filters": {"filters": {"rarity": {"option": rarity}}},
             "req_filters": {"filters": {"lvl": {"max": max_level}}},
@@ -375,8 +386,7 @@ def make_listing_url(row, args, max_level):
             q["type"] = row["base"]
     elif row.get("base"):
         q["type"] = row["base"]
-    payload = {"query": q, "sort": {"price": "asc"}}
-    return build_prefilled_trade_url(args.league, payload)
+    return build_trade_url(args.league, encode_trade_state(q))
 
 
 def score_measured(v, base, objective):
@@ -529,6 +539,7 @@ def main():
     ap.add_argument("--budget", default=None,
                     help="available currency, e.g. '7regal,6alch' or '4ex 13regal 7alch'")
     ap.add_argument("--ex", type=float, default=None, help="exalted budget (overrides --budget)")
+    ap.add_argument("--chaos", type=float, default=None, help="chaos budget (overrides --budget)")
     ap.add_argument("--regal", type=float, default=None, help="regal budget (overrides --budget)")
     ap.add_argument("--alch", type=float, default=None, help="alch budget (overrides --budget)")
     ap.add_argument("--objective", default="balanced", choices=["balanced", "dps", "ehp", "res", "mana"])

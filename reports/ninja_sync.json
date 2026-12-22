@@ -4,30 +4,30 @@
  "league": "conquerorsofwraeclast",
  "character": "soft_pickles",
  "model": {
-  "level": 43,
+  "level": 51,
   "class": "Deadeye",
   "account": "MEGAPIXAR9000#0826",
   "name": "soft_pickles",
   "league": "Conquerors of Wraeclast",
-  "updatedUtc": "2026-12-20T18:11:18.026063Z",
-  "lastCheckedUtc": "2026-12-20T18:11:18.026063Z",
+  "updatedUtc": "2026-12-22T16:39:53.810201Z",
+  "lastCheckedUtc": "2026-12-22T16:39:53.810201Z",
   "lastSeenUtc": null,
   "passiveCounts": {
-   "passives": 52,
+   "passives": 64,
    "anoints": 0,
    "ascendancy": 4,
    "bonusPassives": 0
   },
   "defensiveStats": {
-   "life": 1063,
+   "life": 1169,
    "energyShield": 0,
    "ward": 0,
-   "mana": 335,
+   "mana": 385,
    "spirit": 60,
    "movementSpeed": 124,
    "lifeRegen": 10,
-   "evasionRating": 2550,
-   "evadeChance": 22,
+   "evasionRating": 2899,
+   "evadeChance": 24,
    "evadeChanceMax": 95,
    "enemyAccuracy": 2114,
    "baseEvadeChance": 0,
@@ -41,27 +41,27 @@
    },
    "deflectChance": 3,
    "deflectChanceMax": 95,
-   "deflectionRating": 306,
+   "deflectionRating": 347,
    "deflectEffect": 40,
-   "strength": 22,
-   "dexterity": 92,
+   "strength": 27,
+   "dexterity": 120,
    "intelligence": 25,
    "enduranceCharges": 3,
    "frenzyCharges": 3,
    "powerCharges": 3,
-   "effectiveHealthPool": 1833,
-   "physicalMaximumHitTaken": 1083,
-   "fireMaximumHitTaken": 1563,
-   "coldMaximumHitTaken": 1933,
-   "lightningMaximumHitTaken": 1611,
-   "chaosMaximumHitTaken": 1063,
-   "fireResistance": 35,
+   "effectiveHealthPool": 2899,
+   "physicalMaximumHitTaken": 1210,
+   "fireMaximumHitTaken": 3542,
+   "coldMaximumHitTaken": 4175,
+   "lightningMaximumHitTaken": 3247,
+   "chaosMaximumHitTaken": 1169,
+   "fireResistance": 70,
    "fireResistanceOverCap": 0,
    "fireResistanceMax": 75,
-   "coldResistance": 48,
-   "coldResistanceOverCap": 0,
+   "coldResistance": 75,
+   "coldResistanceOverCap": 8,
    "coldResistanceMax": 75,
-   "lightningResistance": 37,
+   "lightningResistance": 67,
    "lightningResistanceOverCap": 0,
    "lightningResistanceMax": 75,
    "chaosResistance": 0,
@@ -98,7 +98,7 @@
      "takenAsFromHits": null,
      "attackMult": 1,
      "spellMult": 1,
-     "dotMult": 0.65,
+     "dotMult": 0.3,
      "flat": null,
      "esBypass": null,
      "momShare": 0
@@ -108,7 +108,7 @@
      "takenAsFromHits": null,
      "attackMult": 1,
      "spellMult": 1,
-     "dotMult": 0.52,
+     "dotMult": 0.25,
      "flat": null,
      "esBypass": null,
      "momShare": 0
@@ -118,7 +118,7 @@
      "takenAsFromHits": null,
      "attackMult": 1,
      "spellMult": 1,
-     "dotMult": 0.63,
+     "dotMult": 0.33,
      "flat": null,
      "esBypass": null,
      "momShare": 0
@@ -129,7 +129,7 @@
     "regen": {
      "life": 10,
      "energyShield": 0,
-     "mana": 16
+     "mana": 18
     },
     "overleech": false,
     "recharge": null,
@@ -140,24 +140,24 @@
    },
    "lifeLossPrevention": null,
    "companionRedirect": null,
-   "lowestMaximumHitTaken": 1063
+   "lowestMaximumHitTaken": 1169
   }
  },
  "snapshot": {
-  "slot": "ninja_char10",
-  "number": 10,
-  "changed": true,
-  "prev_number": 9,
-  "code_len": 8628,
-  "xml_bytes": 32203
+  "slot": "ninja_char12",
+  "number": 12,
+  "changed": false,
+  "prev_number": 11,
+  "code_len": 11188,
+  "xml_bytes": 41088
  },
  "main_skill_requested": "Lightning Arrow",
  "main_skill_group": 7,
  "build": {
-  "level": 43,
+  "level": 51,
   "class": "Ranger",
   "ascendancy": "Deadeye",
-  "main_socket_group": "3"
+  "main_socket_group": "8"
  },
  "items": {
   "Weapon 1": {
@@ -221,12 +221,12 @@
    "rarity": "MAGIC"
   },
   "Flask 1": {
-   "name": "Undiluted Colossal Life Flask of the Practitioner",
+   "name": "Hearty Gargantuan Life Flask of the Mixologist",
    "base": "?",
    "rarity": "MAGIC"
   },
   "Flask 2": {
-   "name": "Undiluted Colossal Mana Flask of the Wide",
+   "name": "Compact Gargantuan Mana Flask of the Copious",
    "base": "?",
    "rarity": "MAGIC"
   }
@@ -241,7 +241,7 @@
    "gems": [
     {
      "name": "Bow Shot",
-     "level": "11",
+     "level": "12",
      "quality": "0",
      "enabled": "true"
     },
@@ -283,12 +283,12 @@
    "gems": [
     {
      "name": "Electrocuting Arrow",
-     "level": "10",
+     "level": "12",
      "quality": "0",
      "enabled": "true"
     },
     {
-     "name": "Rapid Attacks I",
+     "name": "Rapid Attacks II",
      "level": "1",
      "quality": "0",
      "enabled": "true"
@@ -310,7 +310,7 @@
    "gems": [
     {
      "name": "Herald of Thunder",
-     "level": "10",
+     "level": "11",
      "quality": "0",
      "enabled": "true"
     },
@@ -343,7 +343,7 @@
    "gems": [
     {
      "name": "Barrage",
-     "level": "9",
+     "level": "11",
      "quality": "0",
      "enabled": "true"
     },
@@ -364,7 +364,19 @@
    "gems": [
     {
      "name": "Voltaic Mark",
-     "level": "9",
+     "level": "11",
+     "quality": "0",
+     "enabled": "true"
+    },
+    {
+     "name": "Eternal Mark",
+     "level": "1",
+     "quality": "0",
+     "enabled": "true"
+    },
+    {
+     "name": "Prolonged Duration II",
+     "level": "1",
      "quality": "0",
      "enabled": "true"
     }
@@ -379,7 +391,7 @@
    "gems": [
     {
      "name": "Lightning Rod",
-     "level": "9",
+     "level": "11",
      "quality": "0",
      "enabled": "true"
     },
@@ -412,8 +424,8 @@
    "gems": [
     {
      "name": "Lightning Arrow",
-     "level": "9",
-     "quality": "10",
+     "level": "12",
+     "quality": "20",
      "enabled": "true"
     },
     {
@@ -423,13 +435,19 @@
      "enabled": "true"
     },
     {
-     "name": "Rapid Attacks I",
+     "name": "Rapid Attacks II",
      "level": "1",
      "quality": "0",
      "enabled": "true"
     },
     {
      "name": "Innervate",
+     "level": "1",
+     "quality": "0",
+     "enabled": "true"
+    },
+    {
+     "name": "Fork",
      "level": "1",
      "quality": "0",
      "enabled": "true"
@@ -458,18 +476,27 @@
   "4313",
   "5305",
   "6789",
+  "7855",
+  "9654",
   "11825",
   "12033",
   "12611",
+  "13624",
+  "14354",
   "15625",
+  "17386",
   "17854",
   "18818",
   "20649",
+  "21314",
+  "21746",
   "22049",
   "22795",
   "22811",
+  "22820",
   "23253",
   "24287",
+  "24786",
   "25055",
   "25700",
   "26068",
@@ -477,17 +504,25 @@
   "28044",
   "28050",
   "28061",
+  "28258",
   "28835",
   "28992",
   "29517",
+  "30372",
+  "30657",
+  "30762",
+  "31345",
   "31433",
   "32155",
+  "32701",
   "34015",
+  "34570",
   "35234",
   "35878",
   "35901",
   "36364",
   "36576",
+  "36927",
   "37389",
   "41096",
   "41580",
@@ -495,34 +530,55 @@
   "42781",
   "42794",
   "43082",
+  "43877",
+  "44756",
+  "44841",
+  "45390",
+  "46213",
+  "46782",
   "46854",
   "46990",
   "48116",
+  "49123",
+  "49308",
   "50459",
   "50884",
+  "50912",
+  "51522",
+  "52660",
+  "53698",
   "54984",
+  "55400",
   "55429",
+  "56493",
   "56651",
   "56847",
+  "59064",
   "60505",
   "61461",
+  "61559",
   "62464",
   "62998",
   "63600",
+  "63830",
   "63888",
   "65009"
  ],
  "attr_override": {
   "strNodes": [
    "2582",
+   "11825",
    "27500",
    "48116"
   ],
   "dexNodes": [
-   "11825",
+   "21746",
    "24287",
+   "24786",
    "28050",
    "29517",
+   "30657",
+   "32701",
    "34015",
    "35901",
    "54984",
@@ -533,9 +589,9 @@
   "intNodes": []
  },
  "stats": {
-  "level": 43,
+  "level": 51,
   "main_skill": "Lightning Arrow",
-  "source_skill_group": 3,
+  "source_skill_group": 8,
   "skill_groups": {
    "1": "Wind Dancer",
    "2": "Electrocuting Arrow",
@@ -547,36 +603,36 @@
    "8": "Thorns"
   },
   "full_dps": 0.0,
-  "total_dps": 4766.886977592,
-  "combined_dps": 4887.4708638381,
-  "total_ehp": 5213.9814081235,
-  "life": 1063.0,
+  "total_dps": 7620.2144093527,
+  "combined_dps": 7775.138465306,
+  "total_ehp": 4984.6854125433,
+  "life": 1169.0,
   "energy_shield": 0.0,
-  "mana": 335.0,
-  "mana_cost": 18.0,
-  "mana_net_sustain": -11.4,
+  "mana": 385.0,
+  "mana_cost": 27.0,
+  "mana_net_sustain": -31.51,
   "mana_sustainable": false,
   "spirit_total": 60,
   "spirit_reserved": 60,
-  "fire_resist": 75.0,
+  "fire_resist": 65.0,
   "cold_resist": 75.0,
-  "lightning_resist": 75.0,
+  "lightning_resist": 69.0,
   "chaos_resist": 0.0,
-  "evade_chance": 56.0,
-  "deflect_chance": 11.0,
-  "evasion": 2550.0,
+  "evade_chance": 53.0,
+  "deflect_chance": 10.0,
+  "evasion": 3216.0,
   "armour": 0.0,
-  "str_total": 22,
-  "dex_total": 92,
+  "str_total": 27,
+  "dex_total": 115,
   "int_total": 25,
-  "req_str": 20,
-  "req_dex": 65,
-  "req_int": 15,
+  "req_str": 25,
+  "req_dex": 82,
+  "req_int": 20,
   "attributes_met": true,
-  "attack_cast_speed": 1.728,
-  "crit_chance": 8.65,
+  "attack_cast_speed": 2.004,
+  "crit_chance": 8.32,
   "crit_multiplier": 2.0,
-  "allocated_nodes": 58,
+  "allocated_nodes": 80,
   "notables": [
    "Harness the Elements",
    "Escape Velocity",
@@ -588,7 +644,11 @@
    "Maiming Strike",
    "Clean Shot",
    "Acceleration",
-   "Primal Sundering"
+   "Marked Agility",
+   "Primal Sundering",
+   "Imbibed Power",
+   "Agile Succession",
+   "Marked for Sickness"
   ],
   "ascendancy_notables": [
    "Endless Munitions",
@@ -606,50 +666,55 @@
    "Thorns"
   ],
   "import_warnings": [
+   "unmodeled_1_0_elements: Build contains PoE2 1.0.0 element(s) not yet natively modeled in upstream PoB2 data (unknown_passive_nodes:12).",
    "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
   ],
-  "unmodeled_1_0_elements": [],
+  "unmodeled_1_0_elements": [
+   "unknown_passive_nodes:12"
+  ],
   "unresolved_equipment_slots": [],
   "movement_speed_mod": 1.242,
-  "phys_max_hit": 1104.0,
-  "fire_max_hit": 4252.0,
-  "cold_max_hit": 4252.0,
-  "lightning_max_hit": 4252.0,
-  "chaos_max_hit": 1063.0
+  "phys_max_hit": 1212.0,
+  "fire_max_hit": 3340.0,
+  "cold_max_hit": 4676.0,
+  "lightning_max_hit": 3771.0,
+  "chaos_max_hit": 1169.0
  },
  "extra": {
-  "life_regen": 10.5,
-  "mana_regen": 19.7,
-  "mana_per_second_cost": 31.104,
+  "life_regen": 10.4,
+  "mana_regen": 22.6,
+  "mana_per_second_cost": 54.108,
   "mana_payable": true,
-  "evade_chance": 56.0,
+  "evade_chance": 53.0,
   "movement_speed_mod": 1.242,
   "spirit_unreserved": 0,
-  "total_dps": 4766.886977592,
-  "player_skill_dps": 4887.4708638381
+  "total_dps": 7620.2144093527,
+  "player_skill_dps": 7775.138465306
  },
  "config": {
   "enemyIsBoss": "None",
   "conditionEnemyShocked": false,
   "enemyDistance": 10,
   "useFrenzyCharges": false,
-  "resistancePenalty": -20,
+  "resistancePenalty": -30,
   "questAct 1ClearfellBeira": true,
   "questAct 1FreythornKing In The Mists": true,
   "questAct 1Ogham ManorCandlemass": true,
   "questAct 2Spires of DesharSisters of Garukhan Shrine": true,
   "questAct 3Azak BogIgnagduk": true,
   "questAct 3Jiquani's MachinariumBlackjaw": true,
-  "questAct 4Eye of HinekoraSilent Hall": false,
+  "questAct 4Eye of HinekoraSilent Hall": true,
   "questInterlude 3Kriar VillageLythara": false,
   "questInterlude 2Khari CrossingMolten Shrine": false,
   "questAct 2Valley of the TitansMedallion": "30% increased Charm Charges Gained\n\t+1 Charm Slot",
-  "questAct 3Venom CryptsVenom Draught": "25% increased Mana Regeneration Rate"
+  "questAct 3Venom CryptsVenom Draught": "25% increased Mana Regeneration Rate",
+  "questAct 4Abandoned PrisonGoddess of Justice": "30% increased Mana Recovery from Flasks",
+  "questAct 4Eye of HinekoraTribal Medicine": "30% increased Global Armour, Evasion and Energy Shield"
  },
  "prev_stats": {
-  "level": 38,
+  "level": 51,
   "main_skill": "Lightning Arrow",
-  "source_skill_group": 3,
+  "source_skill_group": 8,
   "skill_groups": {
    "1": "Wind Dancer",
    "2": "Electrocuting Arrow",
@@ -661,48 +726,55 @@
    "8": "Thorns"
   },
   "full_dps": 0.0,
-  "total_dps": 4109.1714411565,
-  "combined_dps": 4236.6191195971,
-  "total_ehp": 4328.7776693136,
-  "life": 1003.0,
+  "total_dps": 6380.6841202529,
+  "combined_dps": 6507.8581929782,
+  "total_ehp": 4942.0448187662,
+  "life": 1159.0,
   "energy_shield": 0.0,
-  "mana": 315.0,
+  "mana": 385.0,
   "mana_cost": 18.0,
-  "mana_net_sustain": -10.23,
+  "mana_net_sustain": -12.39,
   "mana_sustainable": false,
   "spirit_total": 60,
   "spirit_reserved": 60,
-  "fire_resist": 75.0,
+  "fire_resist": 65.0,
   "cold_resist": 75.0,
-  "lightning_resist": 75.0,
+  "lightning_resist": 69.0,
   "chaos_resist": 0.0,
-  "evade_chance": 52.0,
-  "deflect_chance": 0.0,
-  "evasion": 1745.0,
+  "evade_chance": 53.0,
+  "deflect_chance": 10.0,
+  "evasion": 3216.0,
   "armour": 0.0,
   "str_total": 22,
-  "dex_total": 82,
+  "dex_total": 102,
   "int_total": 25,
   "req_str": 20,
-  "req_dex": 60,
+  "req_dex": 74,
   "req_int": 15,
   "attributes_met": true,
-  "attack_cast_speed": 1.596,
-  "crit_chance": 8.65,
+  "attack_cast_speed": 1.944,
+  "crit_chance": 8.32,
   "crit_multiplier": 2.0,
-  "allocated_nodes": 51,
+  "allocated_nodes": 80,
   "notables": [
    "Harness the Elements",
    "Escape Velocity",
+   "The Wild Cat",
+   "Coming Calamity",
    "Honed Instincts",
    "Catalysis",
    "Electrocution",
    "Maiming Strike",
    "Clean Shot",
    "Acceleration",
-   "Primal Sundering"
+   "Marked Agility",
+   "Primal Sundering",
+   "Imbibed Power",
+   "Agile Succession",
+   "Marked for Sickness"
   ],
   "ascendancy_notables": [
+   "Endless Munitions",
    "Point Blank"
   ],
   "keystones": [],
@@ -717,30 +789,46 @@
    "Thorns"
   ],
   "import_warnings": [
+   "unmodeled_1_0_elements: Build contains PoE2 1.0.0 element(s) not yet natively modeled in upstream PoB2 data (unknown_passive_nodes:11).",
    "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
   ],
-  "unmodeled_1_0_elements": [],
+  "unmodeled_1_0_elements": [
+   "unknown_passive_nodes:11"
+  ],
   "unresolved_equipment_slots": [],
   "movement_speed_mod": 1.242,
-  "phys_max_hit": 1043.0,
-  "fire_max_hit": 4012.0,
-  "cold_max_hit": 4012.0,
-  "lightning_max_hit": 4012.0,
-  "chaos_max_hit": 1003.0
+  "phys_max_hit": 1201.0,
+  "fire_max_hit": 3311.0,
+  "cold_max_hit": 4636.0,
+  "lightning_max_hit": 3739.0,
+  "chaos_max_hit": 1159.0
  },
  "audit": {
-  "dps_inflation_pct": 96.63,
-  "unparsed_modifiers": [],
+  "dps_inflation_pct": 65.65,
+  "unparsed_modifiers": [
+   {
+    "source": "Charm 1",
+    "item_name": "Blooming Ruby Charm of the Plentiful",
+    "line": "Recover (63-92) Life when Used"
+   },
+   {
+    "source": "Charm 2",
+    "item_name": "Blooming Antidote Charm of the Verdant",
+    "line": "Recover (63-92) Life when Used"
+   }
+  ],
   "warnings": [
-   "Configured DPS is inflated by +96.6% above sustainable Pinnacle Boss baseline.",
-   "Configured EHP is inflated by +122.9% above sustainable Pinnacle Boss baseline.",
+   "unmodeled_1_0_elements: Build contains PoE2 1.0.0 element(s) not yet natively modeled in upstream PoB2 data (unknown_passive_nodes:12).",
+   "Configured DPS is inflated by +65.7% above sustainable Pinnacle Boss baseline.",
+   "Configured EHP is inflated by +92.9% above sustainable Pinnacle Boss baseline.",
    "PoB2 kept skill group #7 on Weapon Set 1. No separate calculation for Weapon Set 2.",
-   "Uncapped Fire Resistance (50% / 75%)",
-   "Thin Elemental Resist Overcap (< +30%: Lightning +2%, Cold +13%) — Capped elemental resistance overcap (Lightning +2%, Cold +13%) is below the +30% target. Overcap buffers resistance reductions from Exposure (-30%) and curses. Penetration applies separately to Hits after the cap.",
-   "5 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: Deadeye) — Equipped items (Weapon 1 (Damnation Arch, Cultist Bow: Storm Rune, Lesser Storm Rune), Helmet (Rage Shelter, Hunter Hood: Lesser Mind Rune), Body Armour (Carrion Suit, Serpentscale Coat: Iron Rune, Lesser Rebirth Rune), Gloves (Agony Hold, Spined Bracers: Lesser Iron Rune), Boots (Havoc Hoof, Lizardscale Boots: Lesser Body Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).",
-   "1.0: Corrupted Blood 2x Stored Burst Risk (Cap 532 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 532 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]",
+   "Uncapped Fire Resistance (40% / 75%)",
+   "Uncapped Lightning Resistance (69% / 75%)",
+   "Thin Elemental Resist Overcap (< +30%: Cold +4%) — Capped elemental resistance overcap (Cold +4%) is below the +30% target. Overcap buffers resistance reductions from Exposure (-30%) and curses. Penetration applies separately to Hits after the cap.",
+   "5 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: Deadeye) — Equipped items (Weapon 1 (Damnation Arch, Cultist Bow: Greater Storm Rune, Storm Rune), Helmet (Rage Shelter, Hunter Hood: Lesser Mind Rune), Body Armour (Carrion Suit, Serpentscale Coat: Iron Rune, Lesser Rebirth Rune), Gloves (Agony Hold, Spined Bracers: Lesser Iron Rune), Boots (Havoc Hoof, Lizardscale Boots: Lesser Body Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).",
+   "1.0: Corrupted Blood 2x Stored Burst Risk (Cap 584 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 584 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]",
    "1.0: 2/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]",
-   "Multi-part skill (Lightning Arrow: Projectile: 2,486, Beam: 2,486) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher."
+   "Multi-part skill (Lightning Arrow: Projectile: 4,694, Beam: 4,694) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher."
   ]
  }
 }

@@ -1,0 +1,556 @@
+{
+ "created": "2026-12-22T19:25:12",
+ "snapshot": "ninja_char12",
+ "slot": "ninja_char12",
+ "base": {
+  "total_dps": 7620.2144093527,
+  "total_ehp": 4984.6854125433,
+  "life": 1169.0,
+  "energy_shield": 0.0,
+  "evasion": 3216.0,
+  "evade_chance": 53.0,
+  "fire_resist": 65.0,
+  "fire_resist_overcap": 0.0,
+  "cold_resist": 75.0,
+  "cold_resist_overcap": 4.0,
+  "lightning_resist": 69.0,
+  "lightning_resist_overcap": 0.0,
+  "chaos_resist": 0.0,
+  "mana": 385.0,
+  "mana_net_sustain": -31.51,
+  "spirit_total": 60,
+  "movement_speed_mod": 1.242,
+  "attributes_met": true,
+  "str_total": 27,
+  "dex_total": 115,
+  "int_total": 25,
+  "req_str": 25,
+  "req_dex": 82,
+  "req_int": 20
+ },
+ "combos": {
+  "A_dps_quiver_apoc": {
+   "items": [
+    {
+     "slot": "Ring 2",
+     "name": "Wrath Finger",
+     "base": "Topaz Ring",
+     "price_amount": 20.0,
+     "price_currency": "exalted",
+     "mods": [
+      "+24% to Lightning Resistance (implicit)",
+      "+61 to maximum Life",
+      "+12% to all Elemental Resistances",
+      "55% increased Mana Regeneration Rate",
+      "Leech 6.63% of Physical Attack Damage as Mana"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22PublicSkool%232727%22%7D%7D%7D%7D%2C%22type%22%3A%22Topaz%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Weapon 2",
+     "name": "Apocalypse Bite",
+     "base": "Sacral Quiver",
+     "price_amount": 4.0,
+     "price_currency": "chaos",
+     "mods": [
+      "Gain 3 Life per Enemy Hit with Attacks (implicit)",
+      "Adds 12 to 24 Fire damage to Attacks",
+      "Adds 12 to 20 Cold damage to Attacks",
+      "Adds 1 to 43 Lightning damage to Attacks",
+      "14% increased Attack Speed",
+      "+25 to Dexterity"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22Akakabootoo%232272%22%7D%7D%7D%7D%2C%22type%22%3A%22Sacral%20Quiver%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Gloves",
+     "name": "Miracle Touch",
+     "base": "Goldcast Cuffs",
+     "price_amount": 13.0,
+     "price_currency": "regal",
+     "mods": [
+      "Adds 5 to 11 Physical Damage to Attacks",
+      "Adds 8 to 12 Fire damage to Attacks",
+      "+90 to maximum Life",
+      "+6 to Strength",
+      "+24% to Lightning Resistance",
+      "Gain 5 Life per enemy killed"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A13%2C%22max%22%3A13%7D%2C%22account%22%3A%7B%22input%22%3A%22puffdeda%235906%22%7D%7D%7D%7D%2C%22type%22%3A%22Goldcast%20Cuffs%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    }
+   ],
+   "cost": {
+    "exalted": 20.0,
+    "chaos": 4.0,
+    "regal": 13.0
+   },
+   "stats": {
+    "total_dps": 8700.5328031786,
+    "total_ehp": 5923.1624332554,
+    "life": 1261.0,
+    "energy_shield": 20.0,
+    "evasion": 2885.0,
+    "evade_chance": 51.0,
+    "fire_resist": 75.0,
+    "fire_resist_overcap": 2.0,
+    "cold_resist": 75.0,
+    "cold_resist_overcap": 2.0,
+    "lightning_resist": 75.0,
+    "lightning_resist_overcap": 7.0,
+    "chaos_resist": 0.0,
+    "mana": 372.0,
+    "mana_net_sustain": -25.63,
+    "spirit_total": 60,
+    "movement_speed_mod": 1.242,
+    "attributes_met": true,
+    "str_total": 33,
+    "dex_total": 122,
+    "int_total": 25,
+    "req_str": 25,
+    "req_dex": 82,
+    "req_int": 24
+   },
+   "delta_pct": {
+    "dps": 14.2,
+    "ehp": 18.8
+   }
+  },
+  "B_tanky_boots_vortex": {
+   "items": [
+    {
+     "slot": "Ring 2",
+     "name": "Wrath Finger",
+     "base": "Topaz Ring",
+     "price_amount": 20.0,
+     "price_currency": "exalted",
+     "mods": [
+      "+24% to Lightning Resistance (implicit)",
+      "+61 to maximum Life",
+      "+12% to all Elemental Resistances",
+      "55% increased Mana Regeneration Rate",
+      "Leech 6.63% of Physical Attack Damage as Mana"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22PublicSkool%232727%22%7D%7D%7D%7D%2C%22type%22%3A%22Topaz%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Boots",
+     "name": "Vortex Sole",
+     "base": "Flared Boots",
+     "price_amount": 4.0,
+     "price_currency": "chaos",
+     "mods": [
+      "27% increased Evasion Rating",
+      "+151 to maximum Life",
+      "+29% to Fire Resistance",
+      "+26% to Cold Resistance",
+      "Gain Deflection Rating equal to 18% of Evasion Rating",
+      "+53 to Stun Threshold",
+      "20% increased Movement Speed (desecrated)"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22Abugslife%231364%22%7D%7D%7D%7D%2C%22type%22%3A%22Flared%20Boots%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Gloves",
+     "name": "Miracle Touch",
+     "base": "Goldcast Cuffs",
+     "price_amount": 13.0,
+     "price_currency": "regal",
+     "mods": [
+      "Adds 5 to 11 Physical Damage to Attacks",
+      "Adds 8 to 12 Fire damage to Attacks",
+      "+90 to maximum Life",
+      "+6 to Strength",
+      "+24% to Lightning Resistance",
+      "Gain 5 Life per enemy killed"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A13%2C%22max%22%3A13%7D%2C%22account%22%3A%7B%22input%22%3A%22puffdeda%235906%22%7D%7D%7D%7D%2C%22type%22%3A%22Goldcast%20Cuffs%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    }
+   ],
+   "cost": {
+    "exalted": 20.0,
+    "chaos": 4.0,
+    "regal": 13.0
+   },
+   "stats": {
+    "total_dps": 7626.5415100339,
+    "total_ehp": 7000.8220589078,
+    "life": 1382.0,
+    "energy_shield": 20.0,
+    "evasion": 3010.0,
+    "evade_chance": 52.0,
+    "fire_resist": 75.0,
+    "fire_resist_overcap": 31.0,
+    "cold_resist": 75.0,
+    "cold_resist_overcap": 10.0,
+    "lightning_resist": 75.0,
+    "lightning_resist_overcap": 7.0,
+    "chaos_resist": 0.0,
+    "mana": 344.0,
+    "mana_net_sustain": -26.31,
+    "spirit_total": 60,
+    "movement_speed_mod": 1.242,
+    "attributes_met": true,
+    "str_total": 33,
+    "dex_total": 108,
+    "int_total": 25,
+    "req_str": 25,
+    "req_dex": 82,
+    "req_int": 24
+   },
+   "delta_pct": {
+    "dps": 0.1,
+    "ehp": 40.4
+   }
+  },
+  "C_mana_quiver_agony": {
+   "items": [
+    {
+     "slot": "Ring 2",
+     "name": "Wrath Finger",
+     "base": "Topaz Ring",
+     "price_amount": 20.0,
+     "price_currency": "exalted",
+     "mods": [
+      "+24% to Lightning Resistance (implicit)",
+      "+61 to maximum Life",
+      "+12% to all Elemental Resistances",
+      "55% increased Mana Regeneration Rate",
+      "Leech 6.63% of Physical Attack Damage as Mana"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22PublicSkool%232727%22%7D%7D%7D%7D%2C%22type%22%3A%22Topaz%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Weapon 2",
+     "name": "Agony Nails",
+     "base": "Primed Quiver",
+     "price_amount": 4.0,
+     "price_currency": "chaos",
+     "mods": [
+      "8% increased Attack Speed (implicit)",
+      "Adds 15 to 31 Fire damage to Attacks",
+      "Adds 9 to 16 Cold damage to Attacks",
+      "Adds 2 to 40 Lightning damage to Attacks",
+      "+22 to Dexterity",
+      "Gain 34 Life per enemy killed",
+      "13% increased Critical Hit Chance for Attacks (desecrated)"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22heyytao%237067%22%7D%7D%7D%7D%2C%22type%22%3A%22Primed%20Quiver%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Gloves",
+     "name": "Miracle Touch",
+     "base": "Goldcast Cuffs",
+     "price_amount": 13.0,
+     "price_currency": "regal",
+     "mods": [
+      "Adds 5 to 11 Physical Damage to Attacks",
+      "Adds 8 to 12 Fire damage to Attacks",
+      "+90 to maximum Life",
+      "+6 to Strength",
+      "+24% to Lightning Resistance",
+      "Gain 5 Life per enemy killed"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A13%2C%22max%22%3A13%7D%2C%22account%22%3A%7B%22input%22%3A%22puffdeda%235906%22%7D%7D%7D%7D%2C%22type%22%3A%22Goldcast%20Cuffs%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    }
+   ],
+   "cost": {
+    "exalted": 20.0,
+    "chaos": 4.0,
+    "regal": 13.0
+   },
+   "stats": {
+    "total_dps": 8500.0348219889,
+    "total_ehp": 5923.1624332554,
+    "life": 1261.0,
+    "energy_shield": 20.0,
+    "evasion": 2885.0,
+    "evade_chance": 51.0,
+    "fire_resist": 75.0,
+    "fire_resist_overcap": 2.0,
+    "cold_resist": 75.0,
+    "cold_resist_overcap": 2.0,
+    "lightning_resist": 75.0,
+    "lightning_resist_overcap": 7.0,
+    "chaos_resist": 0.0,
+    "mana": 372.0,
+    "mana_net_sustain": -23.68,
+    "spirit_total": 60,
+    "movement_speed_mod": 1.242,
+    "attributes_met": true,
+    "str_total": 33,
+    "dex_total": 119,
+    "int_total": 25,
+    "req_str": 25,
+    "req_dex": 82,
+    "req_int": 24
+   },
+   "delta_pct": {
+    "dps": 11.5,
+    "ehp": 18.8
+   }
+  },
+  "D_glass_bow_bramble": {
+   "items": [
+    {
+     "slot": "Ring 2",
+     "name": "Wrath Finger",
+     "base": "Topaz Ring",
+     "price_amount": 20.0,
+     "price_currency": "exalted",
+     "mods": [
+      "+24% to Lightning Resistance (implicit)",
+      "+61 to maximum Life",
+      "+12% to all Elemental Resistances",
+      "55% increased Mana Regeneration Rate",
+      "Leech 6.63% of Physical Attack Damage as Mana"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22PublicSkool%232727%22%7D%7D%7D%7D%2C%22type%22%3A%22Topaz%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Weapon 1",
+     "name": "Bramble Wind",
+     "base": "Artillery Bow",
+     "price_amount": 4.0,
+     "price_currency": "chaos",
+     "mods": [
+      "16% increased Physical Damage (rune)",
+      "Adds 1 to 20 Lightning Damage (rune)",
+      "Bonded: 20% increased effect of Fully Broken Armour (rune)",
+      "Bonded: 30% increased Magnitude of Shock you inflict (rune)",
+      "Bow Rain Skills fire 50% increased number of Projectiles (implicit)",
+      "Grants 5 Life per Enemy Hit (fractured)",
+      "Adds 20 to 33 Fire Damage",
+      "Adds 2 to 44 Lightning Damage",
+      "43% increased Elemental Damage with Attacks",
+      "+2 to Level of all Projectile Skills",
+      "14% increased Attack Speed (desecrated)"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22Kuruseida%232288%22%7D%7D%7D%7D%2C%22type%22%3A%22Artillery%20Bow%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Gloves",
+     "name": "Miracle Touch",
+     "base": "Goldcast Cuffs",
+     "price_amount": 13.0,
+     "price_currency": "regal",
+     "mods": [
+      "Adds 5 to 11 Physical Damage to Attacks",
+      "Adds 8 to 12 Fire damage to Attacks",
+      "+90 to maximum Life",
+      "+6 to Strength",
+      "+24% to Lightning Resistance",
+      "Gain 5 Life per enemy killed"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A13%2C%22max%22%3A13%7D%2C%22account%22%3A%7B%22input%22%3A%22puffdeda%235906%22%7D%7D%7D%7D%2C%22type%22%3A%22Goldcast%20Cuffs%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    }
+   ],
+   "cost": {
+    "exalted": 20.0,
+    "chaos": 4.0,
+    "regal": 13.0
+   },
+   "stats": {
+    "total_dps": 9288.8786550504,
+    "total_ehp": 5923.1624332554,
+    "life": 1261.0,
+    "energy_shield": 20.0,
+    "evasion": 2885.0,
+    "evade_chance": 51.0,
+    "fire_resist": 75.0,
+    "fire_resist_overcap": 2.0,
+    "cold_resist": 75.0,
+    "cold_resist_overcap": 2.0,
+    "lightning_resist": 75.0,
+    "lightning_resist_overcap": 7.0,
+    "chaos_resist": 0.0,
+    "mana": 372.0,
+    "mana_net_sustain": -42.09,
+    "spirit_total": 60,
+    "movement_speed_mod": 1.242,
+    "attributes_met": true,
+    "str_total": 33,
+    "dex_total": 115,
+    "int_total": 25,
+    "req_str": 25,
+    "req_dex": 82,
+    "req_int": 24
+   },
+   "delta_pct": {
+    "dps": 21.9,
+    "ehp": 18.8
+   }
+  },
+  "E_mana_helmet_beast": {
+   "items": [
+    {
+     "slot": "Ring 2",
+     "name": "Wrath Finger",
+     "base": "Topaz Ring",
+     "price_amount": 20.0,
+     "price_currency": "exalted",
+     "mods": [
+      "+24% to Lightning Resistance (implicit)",
+      "+61 to maximum Life",
+      "+12% to all Elemental Resistances",
+      "55% increased Mana Regeneration Rate",
+      "Leech 6.63% of Physical Attack Damage as Mana"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22PublicSkool%232727%22%7D%7D%7D%7D%2C%22type%22%3A%22Topaz%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Helmet",
+     "name": "Beast Peak",
+     "base": "Hunter Hood",
+     "price_amount": 4.0,
+     "price_currency": "chaos",
+     "mods": [
+      "37% increased Evasion Rating",
+      "+112 to maximum Life",
+      "+99 to maximum Mana",
+      "+30% to Fire Resistance",
+      "+17% to Cold Resistance",
+      "5.8 Life Regeneration per second"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22sangris92%230088%22%7D%7D%7D%7D%2C%22type%22%3A%22Hunter%20Hood%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Gloves",
+     "name": "Miracle Touch",
+     "base": "Goldcast Cuffs",
+     "price_amount": 13.0,
+     "price_currency": "regal",
+     "mods": [
+      "Adds 5 to 11 Physical Damage to Attacks",
+      "Adds 8 to 12 Fire damage to Attacks",
+      "+90 to maximum Life",
+      "+6 to Strength",
+      "+24% to Lightning Resistance",
+      "Gain 5 Life per enemy killed"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A13%2C%22max%22%3A13%7D%2C%22account%22%3A%7B%22input%22%3A%22puffdeda%235906%22%7D%7D%7D%7D%2C%22type%22%3A%22Goldcast%20Cuffs%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    }
+   ],
+   "cost": {
+    "exalted": 20.0,
+    "chaos": 4.0,
+    "regal": 13.0
+   },
+   "stats": {
+    "total_dps": 7626.5415100339,
+    "total_ehp": 5583.189453108,
+    "life": 1292.0,
+    "energy_shield": 20.0,
+    "evasion": 2435.0,
+    "evade_chance": 47.0,
+    "fire_resist": 75.0,
+    "fire_resist_overcap": 32.0,
+    "cold_resist": 75.0,
+    "cold_resist_overcap": 2.0,
+    "lightning_resist": 75.0,
+    "lightning_resist_overcap": 7.0,
+    "chaos_resist": 0.0,
+    "mana": 429.0,
+    "mana_net_sustain": -19.41,
+    "spirit_total": 60,
+    "movement_speed_mod": 1.242,
+    "attributes_met": true,
+    "str_total": 33,
+    "dex_total": 115,
+    "int_total": 25,
+    "req_str": 25,
+    "req_dex": 82,
+    "req_int": 24
+   },
+   "delta_pct": {
+    "dps": 0.1,
+    "ehp": 12.0
+   }
+  },
+  "F_es_amulet_foe": {
+   "items": [
+    {
+     "slot": "Ring 2",
+     "name": "Wrath Finger",
+     "base": "Topaz Ring",
+     "price_amount": 20.0,
+     "price_currency": "exalted",
+     "mods": [
+      "+24% to Lightning Resistance (implicit)",
+      "+61 to maximum Life",
+      "+12% to all Elemental Resistances",
+      "55% increased Mana Regeneration Rate",
+      "Leech 6.63% of Physical Attack Damage as Mana"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22PublicSkool%232727%22%7D%7D%7D%7D%2C%22type%22%3A%22Topaz%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Boots",
+     "name": "Vortex Sole",
+     "base": "Flared Boots",
+     "price_amount": 4.0,
+     "price_currency": "chaos",
+     "mods": [
+      "27% increased Evasion Rating",
+      "+151 to maximum Life",
+      "+29% to Fire Resistance",
+      "+26% to Cold Resistance",
+      "Gain Deflection Rating equal to 18% of Evasion Rating",
+      "+53 to Stun Threshold",
+      "20% increased Movement Speed (desecrated)"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22Abugslife%231364%22%7D%7D%7D%7D%2C%22type%22%3A%22Flared%20Boots%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    },
+    {
+     "slot": "Amulet",
+     "name": "Foe Choker",
+     "base": "Lunar Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "mods": [
+      "+29 to maximum Energy Shield (implicit)",
+      "+336 to Accuracy Rating",
+      "30% increased Evasion Rating",
+      "+114 to maximum Life",
+      "+17 to Strength"
+     ],
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22tommylu95%233038%22%7D%7D%7D%7D%2C%22type%22%3A%22Lunar%20Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D"
+    }
+   ],
+   "cost": {
+    "exalted": 20.0,
+    "chaos": 4.0,
+    "regal": 1.0
+   },
+   "stats": {
+    "total_dps": 7161.9944226007,
+    "total_ehp": 6708.055382773,
+    "life": 1324.0,
+    "energy_shield": 38.0,
+    "evasion": 3352.0,
+    "evade_chance": 54.0,
+    "fire_resist": 75.0,
+    "fire_resist_overcap": 16.0,
+    "cold_resist": 75.0,
+    "cold_resist_overcap": 4.0,
+    "lightning_resist": 75.0,
+    "lightning_resist_overcap": 7.0,
+    "chaos_resist": 0.0,
+    "mana": 344.0,
+    "mana_net_sustain": -26.31,
+    "spirit_total": 60,
+    "movement_speed_mod": 1.242,
+    "attributes_met": true,
+    "str_total": 44,
+    "dex_total": 108,
+    "int_total": 25,
+    "req_str": 25,
+    "req_dex": 82,
+    "req_int": 20
+   },
+   "delta_pct": {
+    "dps": -6.0,
+    "ehp": 34.6
+   }
+  }
+ }
+}
