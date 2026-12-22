@@ -1,0 +1,7099 @@
+{
+ "slot": "ninja_char10",
+ "league": "Conquerors of Wraeclast",
+ "config": {
+  "enemyIsBoss": "None",
+  "enemyDistance": 10,
+  "conditionEnemyShocked": false,
+  "resistancePenalty": -20
+ },
+ "char_level": 43,
+ "base": {
+  "dps": 4766.9,
+  "combined_dps": 4887.5,
+  "ehp": 5214.0,
+  "life": 1063,
+  "es": 0,
+  "evasion": 2550,
+  "evade_pct": 56.0,
+  "res": [
+   75,
+   75,
+   75,
+   0
+  ],
+  "res_overcap": [
+   0,
+   0,
+   0
+  ],
+  "mana": 335,
+  "mana_s": -11.4,
+  "mana_sustainable": false,
+  "spirit": [
+   60,
+   60
+  ],
+  "attrs_met": true,
+  "str_dex_int": [
+   22,
+   92,
+   25
+  ],
+  "req": [
+   20,
+   65,
+   15
+  ],
+  "movement": 1.242,
+  "phys_max_hit": 1104,
+  "fire_max_hit": 4252,
+  "cold_max_hit": 4252,
+  "lightning_max_hit": 4252,
+  "chaos_max_hit": 1063
+ },
+ "base_raw": {
+  "level": 43,
+  "main_skill": "Lightning Arrow",
+  "source_skill_group": 3,
+  "skill_groups": {
+   "1": "Wind Dancer",
+   "2": "Electrocuting Arrow",
+   "3": "Herald of Thunder",
+   "4": "Barrage",
+   "5": "Voltaic Mark",
+   "6": "Lightning Rod",
+   "7": "Lightning Arrow",
+   "8": "Thorns"
+  },
+  "full_dps": 0.0,
+  "total_dps": 4766.886977592,
+  "combined_dps": 4887.4708638381,
+  "total_ehp": 5213.9814081235,
+  "life": 1063.0,
+  "energy_shield": 0.0,
+  "mana": 335.0,
+  "mana_cost": 18.0,
+  "mana_net_sustain": -11.4,
+  "mana_sustainable": false,
+  "spirit_total": 60,
+  "spirit_reserved": 60,
+  "fire_resist": 75.0,
+  "cold_resist": 75.0,
+  "lightning_resist": 75.0,
+  "chaos_resist": 0.0,
+  "evade_chance": 56.0,
+  "deflect_chance": 11.0,
+  "evasion": 2550.0,
+  "armour": 0.0,
+  "str_total": 22,
+  "dex_total": 92,
+  "int_total": 25,
+  "req_str": 20,
+  "req_dex": 65,
+  "req_int": 15,
+  "attributes_met": true,
+  "attack_cast_speed": 1.728,
+  "crit_chance": 8.65,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 58,
+  "notables": [
+   "Harness the Elements",
+   "Escape Velocity",
+   "The Wild Cat",
+   "Coming Calamity",
+   "Honed Instincts",
+   "Catalysis",
+   "Electrocution",
+   "Maiming Strike",
+   "Clean Shot",
+   "Acceleration",
+   "Primal Sundering"
+  ],
+  "ascendancy_notables": [
+   "Endless Munitions",
+   "Point Blank"
+  ],
+  "keystones": [],
+  "active_skills": [
+   "Wind Dancer",
+   "Electrocuting Arrow",
+   "Herald of Thunder",
+   "Barrage",
+   "Voltaic Mark",
+   "Lightning Rod",
+   "Lightning Arrow",
+   "Thorns"
+  ],
+  "import_warnings": [
+   "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
+  ],
+  "unmodeled_1_0_elements": [],
+  "unresolved_equipment_slots": [],
+  "movement_speed_mod": 1.242,
+  "phys_max_hit": 1104.0,
+  "fire_max_hit": 4252.0,
+  "cold_max_hit": 4252.0,
+  "lightning_max_hit": 4252.0,
+  "chaos_max_hit": 1063.0
+ },
+ "items": [
+  {
+   "key": "belt0",
+   "num": 0,
+   "name_ru": "Душевная плеть",
+   "base": "Linen Belt",
+   "slot": "Belt",
+   "req_level": 2,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Soulful Lash",
+    "base_type": "Linen Belt",
+    "item_level": 15,
+    "mods": 7,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "36% increased Mana Recovery from Flasks",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_2222186378"
+      ]
+     },
+     {
+      "text": "Has 1 Charm Slot",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_1416292992"
+      ]
+     },
+     {
+      "text": "1 to 3 Physical Thorns damage",
+      "domain": "explicit",
+      "affix": "Thorny",
+      "tier": 7,
+      "tids": [
+       "explicit.stat_2881298780"
+      ]
+     },
+     {
+      "text": "+14 to maximum Mana",
+      "domain": "explicit",
+      "affix": "Beryl",
+      "tier": 9,
+      "tids": [
+       "explicit.stat_1050105434"
+      ]
+     },
+     {
+      "text": "+10% to Cold Resistance",
+      "domain": "explicit",
+      "affix": "of the Seal",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_4220027924"
+      ]
+     },
+     {
+      "text": "10% reduced Charm Charges used",
+      "domain": "explicit",
+      "affix": "of Austerity",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_1570770415"
+      ]
+     },
+     {
+      "text": "1.9 Life Regeneration per second",
+      "domain": "explicit",
+      "affix": "of the Newt",
+      "tier": 9,
+      "tids": [
+       "explicit.stat_3325883026"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4766.9,
+     "combined_dps": 4887.5,
+     "ehp": 4376.2,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      56,
+      75,
+      54,
+      0
+     ],
+     "res_overcap": [
+      0,
+      23,
+      0
+     ],
+     "mana": 349,
+     "mana_s": -10.6,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1097,
+     "fire_max_hit": 2416,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 2311,
+     "chaos_max_hit": 1063,
+     "dps_pct": 0.0,
+     "ehp_pct": -16.07,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 14,
+     "d_mana_s": 0.8,
+     "d_res": [
+      -19,
+      0,
+      -21,
+      0
+     ],
+     "d_overcap": [
+      0,
+      23,
+      0
+     ],
+     "slot_tested": "Belt"
+    },
+    "all_slots": [
+     {
+      "dps": 4766.9,
+      "combined_dps": 4887.5,
+      "ehp": 4376.2,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       56,
+       75,
+       54,
+       0
+      ],
+      "res_overcap": [
+       0,
+       23,
+       0
+      ],
+      "mana": 349,
+      "mana_s": -10.6,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1097,
+      "fire_max_hit": 2416,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 2311,
+      "chaos_max_hit": 1063,
+      "dps_pct": 0.0,
+      "ehp_pct": -16.07,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 14,
+      "d_mana_s": 0.8,
+      "d_res": [
+       -19,
+       0,
+       -21,
+       0
+      ],
+      "d_overcap": [
+       0,
+       23,
+       0
+      ],
+      "slot_tested": "Belt"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nSoulful Lash\nLinen Belt\nItem Level: 15\nLevelReq: 2\nImplicits: 2\n{implicit}36% increased Mana Recovery from Flasks\n{implicit}Has 1 Charm Slot\n1 to 3 Physical Thorns damage\n+14 to maximum Mana\n+10% to Cold Resistance\n10% reduced Charm Charges used\n1.9 Life Regeneration per second\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 1.0,
+    "recommended_market_value_exalted": 1.0,
+    "alchemy": 0.9633,
+    "chaos": 0.0916,
+    "price_basis": "manual_comparables_refined",
+    "note": "514 лотов Linen Belt rare lvl<=10: median 1 ex (min 0.758).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 0.9731,
+    "recommended_market_value_exalted": 1.0,
+    "price_basis": "securable_median",
+    "total_matches": 691,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 0.758,
+     "securable_min_exalted": 0.758,
+     "p25_exalted": 0.879,
+     "median_exalted": 1.0,
+     "securable_median_exalted": 1.0,
+     "p75_exalted": 1.0,
+     "count_whisper": 0
+    },
+    "query_strategy": "smart_core",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "36% increased Mana Recovery from Flasks",
+     "Has 1 Charm Slot",
+     "+14 to maximum Mana",
+     "+10% to Cold Resistance",
+     "1.9 Life Regeneration per second"
+    ],
+    "dropped_filters": [
+     "1 to 3 Physical Thorns damage (filler)",
+     "10% reduced Charm Charges used (filler)"
+    ],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WR0YrDIBBF_8XnEMyYJrG_spRijV0EE7Ojli3Bf99J-7AJaQYEnevxDteZhahiCuw8Mz9F60d2ZsHohOrmDMvFSyf5a2bxORlS1dizgt2tiwbfgu2pbYfJWW1juQBXoKq6RrQd3X0ol8ziMFh6XkDOxUeoqqsGJEgJO6j6Z8zvhuEnTqsW9Z6BI6gG4BxaCXtIHjFCwKnrBIdmb1S2NN8lX1axvOO6rs6rrVbRfHt8blJXWpsQqFvejItL9KjQxu2l0Y9ptD9knmlQsg_6yMMjpimafsPflQuvbx0sosfP6lJ_oYHt8xkCAAA",
+    "listings": [
+     {
+      "name": "Apocalypse Locket",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 38,
+      "req_level": 26,
+      "account": "Dhagon#5340",
+      "indexed_at": "2026-12-22T04:25:14Z"
+     },
+     {
+      "name": "Phoenix Trap",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 66,
+      "req_level": 36,
+      "account": "sirAkiSama#2120",
+      "indexed_at": "2026-12-21T17:50:06Z"
+     },
+     {
+      "name": "Sorrow Girdle",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 38,
+      "req_level": 26,
+      "account": "PrimeOpusDx#6220",
+      "indexed_at": "2026-12-22T01:25:10Z"
+     },
+     {
+      "name": "Nemesis Thread",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 39,
+      "req_level": 20,
+      "account": "redxiii95#9604",
+      "indexed_at": "2026-12-22T05:06:53Z"
+     },
+     {
+      "name": "Morbid Bond",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 68,
+      "req_level": 54,
+      "account": "ACone709#1617",
+      "indexed_at": "2026-12-17T19:46:59Z"
+     },
+     {
+      "name": "Brimstone Lash",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 68,
+      "req_level": 12,
+      "account": "Try4Hard#7056",
+      "indexed_at": "2026-12-18T12:27:44Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "ring1",
+   "num": 1,
+   "name_ru": "Кровавый кастет",
+   "base": "Iron Ring",
+   "slot": "Ring",
+   "req_level": 4,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Bloody Knuckle",
+    "base_type": "Iron Ring",
+    "item_level": 5,
+    "mods": 7,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "Adds 1 to 4 Physical Damage to Attacks",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_3032590688"
+      ]
+     },
+     {
+      "text": "+16 to Accuracy Rating",
+      "domain": "explicit",
+      "affix": "Precise",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_691932474",
+       "explicit.stat_803737631"
+      ]
+     },
+     {
+      "text": "Adds 1 to 3 Physical Damage to Attacks",
+      "domain": "explicit",
+      "affix": "Glinting",
+      "tier": 9,
+      "tids": [
+       "explicit.stat_3032590688"
+      ]
+     },
+     {
+      "text": "Adds 1 to 3 Fire Damage to Attacks",
+      "domain": "explicit",
+      "affix": "Heated",
+      "tier": 9,
+      "tids": [
+       "explicit.stat_1573130764"
+      ]
+     },
+     {
+      "text": "+10% to Fire Resistance",
+      "domain": "explicit",
+      "affix": "of the Whelpling",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_3372524247"
+      ]
+     },
+     {
+      "text": "+5 to Strength",
+      "domain": "explicit",
+      "affix": "of the Brute",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_4080418644"
+      ]
+     },
+     {
+      "text": "2.5 Life Regeneration per second",
+      "domain": "explicit",
+      "affix": "of the Lizard",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_3325883026"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4651.5,
+     "combined_dps": 4780.9,
+     "ehp": 4626.4,
+     "life": 1038,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      54,
+      0
+     ],
+     "res_overcap": [
+      10,
+      13,
+      0
+     ],
+     "mana": 322,
+     "mana_s": -12.2,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1076,
+     "fire_max_hit": 4152,
+     "cold_max_hit": 4152,
+     "lightning_max_hit": 2257,
+     "chaos_max_hit": 1038,
+     "dps_pct": -2.42,
+     "ehp_pct": -11.27,
+     "d_life": -25,
+     "d_es": 0,
+     "d_mana": -13,
+     "d_mana_s": -0.8,
+     "d_res": [
+      0,
+      0,
+      -21,
+      0
+     ],
+     "d_overcap": [
+      10,
+      13,
+      0
+     ],
+     "slot_tested": "Ring 2"
+    },
+    "all_slots": [
+     {
+      "dps": 4680.8,
+      "combined_dps": 4810.3,
+      "ehp": 4423.0,
+      "life": 1001,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       58,
+       69,
+       0
+      ],
+      "res_overcap": [
+       2,
+       0,
+       0
+      ],
+      "mana": 299,
+      "mana_s": -16.1,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": false,
+      "str_dex_int": [
+       27,
+       92,
+       7
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1037,
+      "fire_max_hit": 4004,
+      "cold_max_hit": 2383,
+      "lightning_max_hit": 3229,
+      "chaos_max_hit": 1001,
+      "dps_pct": -1.81,
+      "ehp_pct": -15.17,
+      "d_life": -62,
+      "d_es": 0,
+      "d_mana": -36,
+      "d_mana_s": -4.7,
+      "d_res": [
+       0,
+       -17,
+       -6,
+       0
+      ],
+      "d_overcap": [
+       2,
+       0,
+       0
+      ],
+      "slot_tested": "Ring 1"
+     },
+     {
+      "dps": 4651.5,
+      "combined_dps": 4780.9,
+      "ehp": 4626.4,
+      "life": 1038,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       54,
+       0
+      ],
+      "res_overcap": [
+       10,
+       13,
+       0
+      ],
+      "mana": 322,
+      "mana_s": -12.2,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       27,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1076,
+      "fire_max_hit": 4152,
+      "cold_max_hit": 4152,
+      "lightning_max_hit": 2257,
+      "chaos_max_hit": 1038,
+      "dps_pct": -2.42,
+      "ehp_pct": -11.27,
+      "d_life": -25,
+      "d_es": 0,
+      "d_mana": -13,
+      "d_mana_s": -0.8,
+      "d_res": [
+       0,
+       0,
+       -21,
+       0
+      ],
+      "d_overcap": [
+       10,
+       13,
+       0
+      ],
+      "slot_tested": "Ring 2"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nBloody Knuckle\nIron Ring\nItem Level: 5\nLevelReq: 4\nImplicits: 1\n{implicit}Adds 1 to 4 Physical Damage to Attacks\n+16 to Accuracy Rating\nAdds 1 to 3 Physical Damage to Attacks\nAdds 1 to 3 Fire Damage to Attacks\n+10% to Fire Resistance\n+5 to Strength\n2.5 Life Regeneration per second\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 1.0,
+    "recommended_market_value_exalted": 1.0,
+    "alchemy": 0.9633,
+    "chaos": 0.0916,
+    "price_basis": "manual_comparables_refined",
+    "note": "1855 лотов Iron Ring rare lvl<=12: median 1 ex (min 0.758).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 1.0,
+    "recommended_market_value_exalted": 1.0,
+    "price_basis": "securable_median",
+    "total_matches": 8510,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 1.0,
+     "securable_min_exalted": 1.0,
+     "p25_exalted": 1.0,
+     "median_exalted": 1.0,
+     "securable_median_exalted": 1.0,
+     "p75_exalted": 1.0,
+     "count_whisper": 0
+    },
+    "query_strategy": "relaxed_core",
+    "relaxation_steps": 1,
+    "matched_filters": [
+     "Adds 1 to 4 Physical Damage to Attacks",
+     "Adds 1 to 3 Physical Damage to Attacks",
+     "Adds 1 to 3 Fire Damage to Attacks"
+    ],
+    "dropped_filters": [
+     "+16 to Accuracy Rating (tertiary)",
+     "+10% to Fire Resistance (secondary_driver)",
+     "+5 to Strength (secondary_driver)",
+     "2.5 Life Regeneration per second (tertiary)"
+    ],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA42Q3QrCMAyF3yXXQzbn_6uISO2iBLp2pqkoo-9upl5soGCv2px8OenpIYqRFGHXQ-iEgocdRLSJzckh5OKlq7zvQR4dqmp8AwWcyQnyW6BGy9R2jizJbACOdVnPl9tytdlo7824hINDSzp-nnPxYfD-J1P9Yqrluq7qcr1afGMO-TDa9P2D4-g9ulojeAn8mARhrMUYtTpj8pchDTZMMm3ywSdPV3XOuqV6R_vLIzCnTrCZ8Gfj4ivplpgDf1eH8wSKcqswrAEAAA",
+    "listings": [
+     {
+      "name": "Sorrow Hold",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 82,
+      "req_level": 36,
+      "account": "Mephistia#1623",
+      "indexed_at": "2026-12-21T19:06:12Z"
+     },
+     {
+      "name": "Golem Twirl",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 79,
+      "req_level": 56,
+      "account": "암살즈아#5970",
+      "indexed_at": "2026-12-22T07:28:55Z"
+     },
+     {
+      "name": "Dire Loop",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 53,
+      "req_level": 36,
+      "account": "Norbzy#9866",
+      "indexed_at": "2026-12-22T00:22:15Z"
+     },
+     {
+      "name": "Storm Gyre",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 78,
+      "req_level": 52,
+      "account": "sweetcheeks1995#8651",
+      "indexed_at": "2026-12-20T06:17:17Z"
+     },
+     {
+      "name": "Rune Loop",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 70,
+      "req_level": 48,
+      "account": "Nusiek#7413",
+      "indexed_at": "2026-12-21T09:48:04Z"
+     },
+     {
+      "name": "Tempest Coil",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 81,
+      "req_level": 43,
+      "account": "sin2#3434",
+      "indexed_at": "2026-12-22T10:49:36Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "amulet2",
+   "num": 2,
+   "name_ru": "Драконий медальон",
+   "base": "Crimson Amulet",
+   "slot": "Amulet",
+   "req_level": 12,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Dragon Medallion",
+    "base_type": "Crimson Amulet",
+    "item_level": 18,
+    "mods": 5,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "3.9 Life Regeneration per second",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_3325883026"
+      ]
+     },
+     {
+      "text": "+21 to maximum Energy Shield",
+      "domain": "explicit",
+      "affix": "Glittering",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_3489782002",
+       "explicit.stat_4052037485"
+      ]
+     },
+     {
+      "text": "+29 to maximum Mana",
+      "domain": "explicit",
+      "affix": "Azure",
+      "tier": 11,
+      "tids": [
+       "explicit.stat_1050105434"
+      ]
+     },
+     {
+      "text": "+1 to Level of all Spell Skills",
+      "domain": "explicit",
+      "affix": "of the Mage",
+      "tier": 11,
+      "tids": [
+       "explicit.stat_124131830"
+      ]
+     },
+     {
+      "text": "+4% to all Elemental Resistances",
+      "domain": "explicit",
+      "affix": "of the Crystal",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_2901986750"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4766.9,
+     "combined_dps": 4887.5,
+     "ehp": 3998.8,
+     "life": 923,
+     "es": 21,
+     "evasion": 2247,
+     "evade_pct": 53.0,
+     "res": [
+      64,
+      72,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      0,
+      6
+     ],
+     "mana": 364,
+     "mana_s": -9.7,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 978,
+     "fire_max_hit": 2622,
+     "cold_max_hit": 3371,
+     "lightning_max_hit": 3776,
+     "chaos_max_hit": 934,
+     "dps_pct": 0.0,
+     "ehp_pct": -23.31,
+     "d_life": -140,
+     "d_es": 21,
+     "d_mana": 29,
+     "d_mana_s": 1.7,
+     "d_res": [
+      -11,
+      -3,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      0,
+      6
+     ],
+     "slot_tested": "Amulet"
+    },
+    "all_slots": [
+     {
+      "dps": 4766.9,
+      "combined_dps": 4887.5,
+      "ehp": 3998.8,
+      "life": 923,
+      "es": 21,
+      "evasion": 2247,
+      "evade_pct": 53.0,
+      "res": [
+       64,
+       72,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       0,
+       6
+      ],
+      "mana": 364,
+      "mana_s": -9.7,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 978,
+      "fire_max_hit": 2622,
+      "cold_max_hit": 3371,
+      "lightning_max_hit": 3776,
+      "chaos_max_hit": 934,
+      "dps_pct": 0.0,
+      "ehp_pct": -23.31,
+      "d_life": -140,
+      "d_es": 21,
+      "d_mana": 29,
+      "d_mana_s": 1.7,
+      "d_res": [
+       -11,
+       -3,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       0,
+       6
+      ],
+      "slot_tested": "Amulet"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nDragon Medallion\nCrimson Amulet\nItem Level: 18\nLevelReq: 12\nImplicits: 1\n{implicit}3.9 Life Regeneration per second\n+21 to maximum Energy Shield\n+29 to maximum Mana\n+1 to Level of all Spell Skills\n+4% to all Elemental Resistances\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 20.0,
+    "recommended_market_value_exalted": 20.0,
+    "alchemy": 19.2667,
+    "chaos": 1.8327,
+    "price_basis": "manual_comparables_refined",
+    "note": "206 лотов Crimson Amulet rare lvl<=20 с +1 Spell Skills: median 20 ex (~1.8 chaos), min 1 chaos, p75 2 chaos.",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 1246.1714,
+    "recommended_market_value_exalted": 601.6,
+    "price_basis": "securable_median",
+    "total_matches": 16,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 32.7391,
+     "securable_min_exalted": 32.7391,
+     "p25_exalted": 204.9651,
+     "median_exalted": 601.6,
+     "securable_median_exalted": 601.6,
+     "p75_exalted": 1504.0,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "3.9 Life Regeneration per second",
+     "+21 to maximum Energy Shield",
+     "+29 to maximum Mana",
+     "+1 to Level of all Spell Skills",
+     "+4% to all Elemental Resistances"
+    ],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WS24rDIBCG38XrUIyHxPRVllBcYxfBaNZD2RJ89520vUhIIgg6v9_8o-OMYpIpR3SdkZ-S8Q5dUdQqB_ltNSrVSwf5a0bpOWlQpRtQhe7GJh3eghkgbMbJGmXSZQFulBIuBMWkgbMPabNeHEYD6emF16VUH0z_rbEacwyTUbbDSHMKEVbTGsx2zKkP6XDdiable4aW0i_U57bKZ5cOEh-8wNaCMtG1gmBM9rQ4q4thTjBtmeCHUF_6le-7xttqv1oqmfSPD89NY6VSOkaIXuSYrU5Lf4MMJm2POe-yM79gXqBQsI_qzMWHkKekhw1_lza-_s5oQvDhWF3GPzseCa5-AgAA",
+    "listings": [
+     {
+      "name": "Eagle Scarab",
+      "base": "Crimson Amulet",
+      "price_amount": 3.0,
+      "price_currency": "chaos",
+      "price_exalted": 32.7391,
+      "ilvl": 76,
+      "req_level": 54,
+      "account": "K1mo#3665",
+      "indexed_at": "2026-12-17T13:17:18Z"
+     },
+     {
+      "name": "Dusk Rosary",
+      "base": "Crimson Amulet",
+      "price_amount": 5.0,
+      "price_currency": "chaos",
+      "price_exalted": 54.5651,
+      "ilvl": 71,
+      "req_level": 43,
+      "account": "thpaze#7990",
+      "indexed_at": "2026-12-21T02:14:20Z"
+     },
+     {
+      "name": "Eagle Medallion",
+      "base": "Crimson Amulet",
+      "price_amount": 95.0,
+      "price_currency": "exalted",
+      "price_exalted": 95.0,
+      "ilvl": 79,
+      "req_level": 52,
+      "account": "rydick#5747",
+      "indexed_at": "2026-12-22T01:28:52Z"
+     },
+     {
+      "name": "Beast Heart",
+      "base": "Crimson Amulet",
+      "price_amount": 10.0,
+      "price_currency": "chaos",
+      "price_exalted": 109.1302,
+      "ilvl": 82,
+      "req_level": 54,
+      "account": "Isac001#1734",
+      "indexed_at": "2026-12-15T21:19:15Z"
+     },
+     {
+      "name": "Dusk Heart",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 300.8,
+      "ilvl": 50,
+      "req_level": 36,
+      "account": "QG-_-Dave83#4647",
+      "indexed_at": "2026-12-19T05:24:08Z"
+     },
+     {
+      "name": "Pain Charm",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 300.8,
+      "ilvl": 80,
+      "req_level": 60,
+      "account": "Gleebus#7796",
+      "indexed_at": "2026-12-19T16:56:18Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "bow3",
+   "num": 3,
+   "name_ru": "Тяжёлый застрельщик",
+   "base": "Dualstring Bow",
+   "slot": "Weapon 1",
+   "req_level": 28,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Heavy Striker",
+    "base_type": "Dualstring Bow",
+    "item_level": 28,
+    "mods": 5,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": true,
+    "mods_list": [
+     {
+      "text": "Adds 2 to 20 Lightning Damage",
+      "domain": "rune",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "rune.stat_3336890334"
+      ]
+     },
+     {
+      "text": "Adds 12 to 20 Physical Damage",
+      "domain": "fractured",
+      "affix": "Gleaming",
+      "tier": 5,
+      "tids": [
+       "fractured.stat_1940865751"
+      ]
+     },
+     {
+      "text": "26% increased Critical Hit Chance",
+      "domain": "explicit",
+      "affix": "of Havoc",
+      "tier": 5,
+      "tids": [
+       "explicit.stat_587431675"
+      ]
+     },
+     {
+      "text": "+13% to Critical Damage Bonus",
+      "domain": "explicit",
+      "affix": "of Anger",
+      "tier": 5,
+      "tids": [
+       "explicit.stat_2694482655"
+      ]
+     },
+     {
+      "text": "Gain 8 Mana per enemy killed",
+      "domain": "explicit",
+      "affix": "of Infusion",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_1368271171"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 3117.1,
+     "combined_dps": 3149.5,
+     "ehp": 5214.0,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      2
+     ],
+     "mana": 335,
+     "mana_s": -10.11,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1104,
+     "fire_max_hit": 4252,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 4252,
+     "chaos_max_hit": 1063,
+     "dps_pct": -34.61,
+     "ehp_pct": 0.0,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": 1.29,
+     "d_res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      2
+     ],
+     "slot_tested": "Weapon 1"
+    },
+    "all_slots": [
+     {
+      "dps": 3117.1,
+      "combined_dps": 3149.5,
+      "ehp": 5214.0,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       2
+      ],
+      "mana": 335,
+      "mana_s": -10.11,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1104,
+      "fire_max_hit": 4252,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 4252,
+      "chaos_max_hit": 1063,
+      "dps_pct": -34.61,
+      "ehp_pct": 0.0,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": 1.29,
+      "d_res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       2
+      ],
+      "slot_tested": "Weapon 1"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nHeavy Striker\nDualstring Bow\nQuality: 20\nSockets: S S\nItem Level: 28\nLevelReq: 28\nImplicits: 1\n{rune}Adds 2 to 20 Lightning Damage\n{fractured}Adds 12 to 20 Physical Damage\n26% increased Critical Hit Chance\n+13% to Critical Damage Bonus\nGain 8 Mana per enemy killed\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 10.0,
+    "recommended_market_value_exalted": 10.0,
+    "alchemy": 9.6333,
+    "chaos": 0.9163,
+    "price_basis": "manual_comparables_refined",
+    "note": "201 лот Dualstring Bow rare с fractured phys>=11: cheapest 1-5 ex, median первых 20 ~50 ex; наш ролл 12-20 phys + крит — оценка ~10 ex.",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 0.9731,
+    "recommended_market_value_exalted": 1.0,
+    "price_basis": "securable_median",
+    "total_matches": 10000,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 0.758,
+     "securable_min_exalted": 0.758,
+     "p25_exalted": 0.879,
+     "median_exalted": 1.0,
+     "securable_median_exalted": 1.0,
+     "p75_exalted": 1.0,
+     "count_whisper": 0
+    },
+    "query_strategy": "base_floor",
+    "relaxation_steps": 3,
+    "matched_filters": [
+     "Adds 12 to 20 Physical Damage"
+    ],
+    "dropped_filters": [
+     "26% increased Critical Hit Chance (core_driver)",
+     "+13% to Critical Damage Bonus (core_driver)",
+     "Gain 8 Mana per enemy killed (filler)"
+    ],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPSwrDMAxE76J1KQ30m6uUEFRHKQLHdmW5H4LvXqfZJIvuJL3RjDRCVNQUoR7BB2XvoIZIJgneLEHe_HjB1xH0E6hQdB1soGerJDPgrozpHSwb1u200FaX_e58PJwOVdE-0SaaEgYu9lWVc5ObhcVs3S76RWlQ6e7ls7rwRRi82978azpRUFjXAuddcvwosTkXxcDR_PP3Iikodav9Hm38vT-wiJd_tBc0mgpuWWlYaVTm8Jy_iZcs0GQBAAA",
+    "listings": [
+     {
+      "name": "Wrath Song",
+      "base": "Heavy Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 62,
+      "req_level": 61,
+      "account": "AvengedX13#8619",
+      "indexed_at": "2026-12-20T17:52:33Z"
+     },
+     {
+      "name": "Cataclysm Volley",
+      "base": "Cultist Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 34,
+      "req_level": 33,
+      "account": "TenaciousSTD#4662",
+      "indexed_at": "2026-12-22T06:33:04Z"
+     },
+     {
+      "name": "Rune Bane",
+      "base": "Greatbow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 58,
+      "req_level": 58,
+      "account": "Ploder#5980",
+      "indexed_at": "2026-12-22T07:51:13Z"
+     },
+     {
+      "name": "Rune Breeze",
+      "base": "Greatbow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 61,
+      "req_level": 58,
+      "account": "NastyNev301#7032",
+      "indexed_at": "2026-12-22T10:36:26Z"
+     },
+     {
+      "name": "Storm Reach",
+      "base": "Greatbow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 58,
+      "req_level": 58,
+      "account": "Enforcer#3484",
+      "indexed_at": "2026-12-20T14:20:09Z"
+     },
+     {
+      "name": "Rage Nock",
+      "base": "Tribal Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 51,
+      "req_level": 50,
+      "account": "RildusFTW#6210",
+      "indexed_at": "2026-12-14T10:21:30Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "bow4",
+   "num": 4,
+   "name_ru": "Фениксовый гром",
+   "base": "Dualstring Bow",
+   "slot": "Weapon 1",
+   "req_level": 48,
+   "usable_now": false,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Phoenix Thunder",
+    "base_type": "Dualstring Bow",
+    "item_level": 28,
+    "mods": 7,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "70% increased Physical Damage",
+      "domain": "explicit",
+      "affix": "Wicked",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_1509134228"
+      ]
+     },
+     {
+      "text": "23% increased Physical Damage",
+      "domain": "explicit",
+      "affix": "Journeyman's",
+      "tier": 7,
+      "tids": [
+       "explicit.stat_1509134228"
+      ]
+     },
+     {
+      "text": "+44 to Accuracy Rating",
+      "domain": "explicit",
+      "affix": "Journeyman's",
+      "tier": 7,
+      "tids": [
+       "explicit.stat_691932474",
+       "explicit.stat_803737631"
+      ]
+     },
+     {
+      "text": "Adds 6 to 85 Lightning Damage",
+      "domain": "explicit",
+      "affix": "Shocking",
+      "tier": 4,
+      "tids": [
+       "explicit.stat_3336890334"
+      ]
+     },
+     {
+      "text": "Gain 6 Mana per enemy killed",
+      "domain": "explicit",
+      "affix": "of Infusion",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_1368271171"
+      ]
+     },
+     {
+      "text": "9% increased Attack Speed",
+      "domain": "explicit",
+      "affix": "of Ease",
+      "tier": 4,
+      "tids": [
+       "explicit.stat_210067635",
+       "explicit.stat_681332047"
+      ]
+     },
+     {
+      "text": "+13 to Dexterity",
+      "domain": "explicit",
+      "affix": "of the Fox",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_3261801346"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4437.5,
+     "combined_dps": 4469.6,
+     "ehp": 5214.0,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      2
+     ],
+     "mana": 335,
+     "mana_s": -12.7,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      105,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1104,
+     "fire_max_hit": 4252,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 4252,
+     "chaos_max_hit": 1063,
+     "dps_pct": -6.91,
+     "ehp_pct": 0.0,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": -1.3,
+     "d_res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      2
+     ],
+     "slot_tested": "Weapon 1"
+    },
+    "all_slots": [
+     {
+      "dps": 4437.5,
+      "combined_dps": 4469.6,
+      "ehp": 5214.0,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       2
+      ],
+      "mana": 335,
+      "mana_s": -12.7,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       105,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1104,
+      "fire_max_hit": 4252,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 4252,
+      "chaos_max_hit": 1063,
+      "dps_pct": -6.91,
+      "ehp_pct": 0.0,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": -1.3,
+      "d_res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       2
+      ],
+      "slot_tested": "Weapon 1"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nPhoenix Thunder\nDualstring Bow\nQuality: 7\nItem Level: 28\nLevelReq: 48\nImplicits: 0\n70% increased Physical Damage\n23% increased Physical Damage\n+44 to Accuracy Rating\nAdds 6 to 85 Lightning Damage\nGain 6 Mana per enemy killed\n9% increased Attack Speed\n+13 to Dexterity\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 54.5651,
+    "recommended_market_value_exalted": 54.5651,
+    "alchemy": 52.5645,
+    "chaos": 5.0,
+    "price_basis": "manual_comparables_refined",
+    "note": "41 лот Dualstring Bow rare phys>=70 + light>=6 + APS>=9: цены от 10 ex до ~1 div+, медиана ~1 div; наш 6-85 light + 9% APS — оценка ~5 chaos.",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 11.3098,
+    "recommended_market_value_exalted": 10.913,
+    "price_basis": "securable_median",
+    "total_matches": 236,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 1.0,
+     "securable_min_exalted": 1.0,
+     "p25_exalted": 10.0,
+     "median_exalted": 10.913,
+     "securable_median_exalted": 10.913,
+     "p75_exalted": 12.9565,
+     "count_whisper": 0
+    },
+    "query_strategy": "smart_core",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "70% increased Physical Damage",
+     "23% increased Physical Damage",
+     "+44 to Accuracy Rating",
+     "Adds 6 to 85 Lightning Damage",
+     "9% increased Attack Speed",
+     "+13 to Dexterity"
+    ],
+    "dropped_filters": [
+     "Gain 6 Mana per enemy killed (filler)"
+    ],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA62S32rDIBTG38XrUNSTGtNXGaFYY4eQauafdSX47tN2FwlJGIN5pX7nd75PORPyQYTo0WlCdgzaGnRCXsnoxGVQKFVPPctvEwqPUWVVmB5V6KqHoNxL0H2-Vl_joKUOhwKcyRG3BGpKea79FENUxeGmc3sGKVV_hSjegwCA8RYD1Cuo3ocoIxxnL7aCCEmpK9jPc6WNJqyr0q9fwFrSAq2bdS5o93JxDA00DMgm8y-xKMGYZYvjCuZ7qRgnABTXzRbSpW7m-cp3np1nWymCerfusRi2uxKjNYeLvZdpc8LpsCww1kSjP7JrygGzr5d7_a1zcQyqX_BXMfjnJN-0c9Ztq2V9A3VbF44MAwAA",
+    "listings": [
+     {
+      "name": "Mind Mark",
+      "base": "Warmonger Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 78,
+      "req_level": 77,
+      "account": "Haumar#5713",
+      "indexed_at": "2026-12-21T14:13:07Z"
+     },
+     {
+      "name": "Pain Arch",
+      "base": "Warmonger Bow",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 79,
+      "req_level": 77,
+      "account": "MrPan#0311",
+      "indexed_at": "2026-12-21T19:24:58Z"
+     },
+     {
+      "name": "Tempest Strike",
+      "base": "Warmonger Bow",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 80,
+      "req_level": 77,
+      "account": "SHIBA#5481",
+      "indexed_at": "2026-12-18T13:46:34Z"
+     },
+     {
+      "name": "Dragon Fletch",
+      "base": "Warmonger Bow",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 81,
+      "req_level": 77,
+      "account": "MOI#0388",
+      "indexed_at": "2026-12-22T07:31:51Z"
+     },
+     {
+      "name": "Behemoth Blast",
+      "base": "Heavy Bow",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 76,
+      "req_level": 61,
+      "account": "あつにゃん#6687",
+      "indexed_at": "2026-12-22T05:49:35Z"
+     },
+     {
+      "name": "Soul Siege",
+      "base": "Gemini Bow",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 80,
+      "req_level": 78,
+      "account": "수로장군#2768",
+      "indexed_at": "2026-12-21T13:46:01Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "gloves5",
+   "num": 5,
+   "name_ru": "Орлиные кулаки",
+   "base": "Firm Bracers",
+   "slot": "Gloves",
+   "req_level": 12,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Eagle Fists",
+    "base_type": "Firm Bracers",
+    "item_level": 27,
+    "mods": 5,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": true,
+    "mods_list": [
+     {
+      "text": "14% increased Armour, Evasion and Energy Shield",
+      "domain": "rune",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "rune.stat_3523867985"
+      ]
+     },
+     {
+      "text": "Adds 3 to 7 Physical Damage to Attacks",
+      "domain": "fractured",
+      "affix": "Polished",
+      "tier": 7,
+      "tids": [
+       "fractured.stat_3032590688"
+      ]
+     },
+     {
+      "text": "+4% to Chaos Resistance",
+      "domain": "explicit",
+      "affix": "of the Lost",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_2923486259"
+      ]
+     },
+     {
+      "text": "+6% to Fire Resistance",
+      "domain": "explicit",
+      "affix": "of the Whelpling",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_3372524247"
+      ]
+     },
+     {
+      "text": "+12% to Cold Resistance",
+      "domain": "crafted",
+      "affix": "of the Penguin",
+      "tier": 7,
+      "tids": [
+       "crafted.stat_4220027924"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4692.9,
+     "combined_dps": 4813.5,
+     "ehp": 4427.5,
+     "life": 1027,
+     "es": 0,
+     "evasion": 2369,
+     "evade_pct": 54.0,
+     "res": [
+      75,
+      75,
+      55,
+      4
+     ],
+     "res_overcap": [
+      6,
+      12,
+      0
+     ],
+     "mana": 335,
+     "mana_s": -11.4,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1064,
+     "fire_max_hit": 4108,
+     "cold_max_hit": 4108,
+     "lightning_max_hit": 2282,
+     "chaos_max_hit": 1070,
+     "dps_pct": -1.55,
+     "ehp_pct": -15.08,
+     "d_life": -36,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": 0.0,
+     "d_res": [
+      0,
+      0,
+      -20,
+      4
+     ],
+     "d_overcap": [
+      6,
+      12,
+      0
+     ],
+     "slot_tested": "Gloves"
+    },
+    "all_slots": [
+     {
+      "dps": 4692.9,
+      "combined_dps": 4813.5,
+      "ehp": 4427.5,
+      "life": 1027,
+      "es": 0,
+      "evasion": 2369,
+      "evade_pct": 54.0,
+      "res": [
+       75,
+       75,
+       55,
+       4
+      ],
+      "res_overcap": [
+       6,
+       12,
+       0
+      ],
+      "mana": 335,
+      "mana_s": -11.4,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1064,
+      "fire_max_hit": 4108,
+      "cold_max_hit": 4108,
+      "lightning_max_hit": 2282,
+      "chaos_max_hit": 1070,
+      "dps_pct": -1.55,
+      "ehp_pct": -15.08,
+      "d_life": -36,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": 0.0,
+      "d_res": [
+       0,
+       0,
+       -20,
+       4
+      ],
+      "d_overcap": [
+       6,
+       12,
+       0
+      ],
+      "slot_tested": "Gloves"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nEagle Fists\nFirm Bracers\nSockets: S\nItem Level: 27\nLevelReq: 12\nImplicits: 1\n{rune}14% increased Armour, Evasion and Energy Shield\n{fractured}Adds 3 to 7 Physical Damage to Attacks\n+4% to Chaos Resistance\n+6% to Fire Resistance\n{crafted}+12% to Cold Resistance\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 2.0,
+    "recommended_market_value_exalted": 2.0,
+    "alchemy": 1.9267,
+    "chaos": 0.1833,
+    "price_basis": "manual_comparables_refined",
+    "note": "633 fractured gloves lvl<=30: median 2 ex (min 1, p75 3).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 167.011,
+    "recommended_market_value_exalted": 109.1302,
+    "price_basis": "securable_median",
+    "total_matches": 138,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 10.0,
+     "securable_min_exalted": 10.0,
+     "p25_exalted": 49.1086,
+     "median_exalted": 109.1302,
+     "securable_median_exalted": 109.1302,
+     "p75_exalted": 300.8,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "Adds 3 to 7 Physical Damage to Attacks",
+     "+4% to Chaos Resistance",
+     "+6% to Fire Resistance",
+     "+12% to Cold Resistance"
+    ],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WR3Y6DIBCF34Vr07iIVfsqm8awOBqyCHYYmjaGd1-02WyNKzf8nPNxhmFmniQFzy4zcxNpZ9mFeVAB5ZcBFrNVT_LnzOg5QVKl7VjGem0I8CXoLh3DYzJaaTotQFvkBS-b_FzXyXuXJsCSMOp0vYgx-5fhDS9EfU7cjimOmKKoeMkFF9WOKY8YwXme86rhYsd85DFe4_Xtea9nt2_7t6WSBIPD56Z7EkcX8DQYdwe_dBAlatp6rLPB6ltKjqnKlO3VUYRDDBNBt-F7afz6O6NGdHik9igVhSS3mmDceAh_w-EW9DSCpYMKyJE0rQzD6vFOfQP5v46lGuQjzXEZPx5UhuFPAgAA",
+    "listings": [
+     {
+      "name": "Dragon Touch",
+      "base": "Kalguuran Cuffs",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 53,
+      "req_level": 45,
+      "account": "RuhjOriginal#7929",
+      "indexed_at": "2026-12-21T22:37:14Z"
+     },
+     {
+      "name": "Horror Caress",
+      "base": "Detailed Mitts",
+      "price_amount": 2.0,
+      "price_currency": "chaos",
+      "price_exalted": 21.826,
+      "ilvl": 46,
+      "req_level": 45,
+      "account": "Nelzard#7803",
+      "indexed_at": "2026-12-21T23:19:08Z"
+     },
+     {
+      "name": "Entropy Vise",
+      "base": "Plate Gauntlets",
+      "price_amount": 3.0,
+      "price_currency": "chaos",
+      "price_exalted": 32.7391,
+      "ilvl": 60,
+      "req_level": 45,
+      "account": "dexm89#5195",
+      "indexed_at": "2026-12-19T15:37:45Z"
+     },
+     {
+      "name": "Entropy Grip",
+      "base": "Vaal Mitts",
+      "price_amount": 4.0,
+      "price_currency": "chaos",
+      "price_exalted": 43.6521,
+      "ilvl": 81,
+      "req_level": 75,
+      "account": "Suchaaar#5218",
+      "indexed_at": "2026-12-21T20:47:46Z"
+     },
+     {
+      "name": "Corruption Claw",
+      "base": "Blacksteel Gauntlets",
+      "price_amount": 5.0,
+      "price_currency": "chaos",
+      "price_exalted": 54.5651,
+      "ilvl": 81,
+      "req_level": 80,
+      "account": "Hidorjen#1333",
+      "indexed_at": "2026-12-20T10:31:00Z"
+     },
+     {
+      "name": "Glyph Claw",
+      "base": "Engraved Bracers",
+      "price_amount": 8.0,
+      "price_currency": "chaos",
+      "price_exalted": 87.3042,
+      "ilvl": 63,
+      "req_level": 61,
+      "account": "wullys#3120",
+      "indexed_at": "2026-12-15T05:20:10Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "body6",
+   "num": 6,
+   "name_ru": "Передник Эмирана",
+   "base": "Hermit Garb",
+   "slot": "Body Armour",
+   "req_level": 12,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "unique",
+    "name": "Apron of Emiran",
+    "base_type": "Hermit Garb",
+    "item_level": 12,
+    "mods": 7,
+    "unrecognized_mods": [],
+    "granted_skills": [
+     "Level 4 Guillotine"
+    ],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "+6 to Strength",
+      "domain": "rune",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "rune.stat_4080418644"
+      ]
+     },
+     {
+      "text": "+10% to Lightning Resistance",
+      "domain": "rune",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "rune.stat_1671376347"
+      ]
+     },
+     {
+      "text": "103% increased Evasion and Energy Shield",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_1999113824"
+      ]
+     },
+     {
+      "text": "+52 to maximum Life",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_3299347043"
+      ]
+     },
+     {
+      "text": "+20 to Dexterity",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_3261801346"
+      ]
+     },
+     {
+      "text": "Bleeding you inflict is Aggravated",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_841429130"
+      ]
+     },
+     {
+      "text": "Grants Skill: Level 4 Guillotine",
+      "domain": "skill",
+      "affix": null,
+      "tier": null,
+      "tids": []
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4766.9,
+     "combined_dps": 4887.5,
+     "ehp": 3828.7,
+     "life": 1054,
+     "es": 39,
+     "evasion": 1620,
+     "evade_pct": 45.0,
+     "res": [
+      57,
+      75,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      1
+     ],
+     "mana": 335,
+     "mana_s": -11.4,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      28,
+      112,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1132,
+     "fire_max_hit": 2542,
+     "cold_max_hit": 4372,
+     "lightning_max_hit": 4372,
+     "chaos_max_hit": 1074,
+     "dps_pct": 0.0,
+     "ehp_pct": -26.57,
+     "d_life": -9,
+     "d_es": 39,
+     "d_mana": 0,
+     "d_mana_s": 0.0,
+     "d_res": [
+      -18,
+      0,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      1
+     ],
+     "slot_tested": "Body Armour"
+    },
+    "all_slots": [
+     {
+      "dps": 4766.9,
+      "combined_dps": 4887.5,
+      "ehp": 3828.7,
+      "life": 1054,
+      "es": 39,
+      "evasion": 1620,
+      "evade_pct": 45.0,
+      "res": [
+       57,
+       75,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       1
+      ],
+      "mana": 335,
+      "mana_s": -11.4,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       28,
+       112,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1132,
+      "fire_max_hit": 2542,
+      "cold_max_hit": 4372,
+      "lightning_max_hit": 4372,
+      "chaos_max_hit": 1074,
+      "dps_pct": 0.0,
+      "ehp_pct": -26.57,
+      "d_life": -9,
+      "d_es": 39,
+      "d_mana": 0,
+      "d_mana_s": 0.0,
+      "d_res": [
+       -18,
+       0,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       1
+      ],
+      "slot_tested": "Body Armour"
+     }
+    ],
+    "pob_text": "Rarity: UNIQUE\nApron of Emiran\nHermit Garb\nQuality: 20\nSockets: S S\nItem Level: 12\nLevelReq: 12\nImplicits: 3\n{rune}+6 to Strength\n{rune}+10% to Lightning Resistance\n{implicit}Grants Skill: Level 4 Guillotine\n103% increased Evasion and Energy Shield\n+52 to maximum Life\n+20 to Dexterity\nBleeding you inflict is Aggravated\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 2.0,
+    "recommended_market_value_exalted": 2.0,
+    "alchemy": 1.9267,
+    "chaos": 0.1833,
+    "price_basis": "manual_comparables_refined",
+    "note": "3693 лота Apron of Emiran (unique): median 2 ex (min 1).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 2.0,
+    "recommended_market_value_exalted": 2.0,
+    "price_basis": "securable_single",
+    "total_matches": 1,
+    "distribution": {
+     "count_total": 1,
+     "count_securable": 1,
+     "min_exalted": 2.0,
+     "securable_min_exalted": 2.0,
+     "p25_exalted": 2.0,
+     "median_exalted": 2.0,
+     "securable_median_exalted": 2.0,
+     "p75_exalted": 2.0,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "+6 to Strength",
+     "+10% to Lightning Resistance",
+     "103% increased Evasion and Energy Shield",
+     "+52 to maximum Life",
+     "+20 to Dexterity",
+     "Bleeding you inflict is Aggravated"
+    ],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WR326DIBTGX8VwbRYRptK7XizbOyyNoYoLGQKFw9LG8O7D1mw2Rm74c77fd04-JuSBQ_DoMCFjQRqNDsiLLjh-VgLF_F5P5c8Jwc2KVOW6RzkapALhHgXZp2cXtHiZxS0tmoLipqI06X64CmJ2H2Wyfo0x3-hxVWNSV4TWGz3714urVbKTsDCMMYxJU257sHIPIiVjqUtByQai1T5U4abAhFYbCDd7UEMxLRkmBYqneMqR5uMc3dE6ozMzZG-jdFwnwyXTD-FGCdk7d-d1to_M29V9dXTcSbg9fVzQ8pLmi2msNKHvdsjOOBcsiP4JHrjyCysuQdpRaNgxAANctTx83TXedN8C_F8sZWrOr2mP8_oFn3Iss2ICAAA",
+    "listings": [
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 76,
+      "req_level": 30,
+      "account": "sen0rdingdong#0620",
+      "indexed_at": "2026-12-22T10:05:31Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "helm7",
+   "num": 7,
+   "name_ru": "Пожирающая диадема",
+   "base": "Wicker Tiara",
+   "slot": "Helmet",
+   "req_level": 10,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "unique",
+    "name": "The Devouring Diadem",
+    "base_type": "Wicker Tiara",
+    "item_level": 11,
+    "mods": 6,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "14% increased Armour, Evasion and Energy Shield",
+      "domain": "rune",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "rune.stat_3523867985"
+      ]
+     },
+     {
+      "text": "82% increased Energy Shield",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_4015621042"
+      ]
+     },
+     {
+      "text": "+46 to maximum Life",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_3299347043"
+      ]
+     },
+     {
+      "text": "+20 to Intelligence",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_328541901"
+      ]
+     },
+     {
+      "text": "+19% to Chaos Resistance",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_2923486259"
+      ]
+     },
+     {
+      "text": "Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_3764198549"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4766.9,
+     "combined_dps": 4887.5,
+     "ehp": 4331.8,
+     "life": 1028,
+     "es": 68,
+     "evasion": 1693,
+     "evade_pct": 46.0,
+     "res": [
+      75,
+      70,
+      75,
+      19
+     ],
+     "res_overcap": [
+      0,
+      0,
+      2
+     ],
+     "mana": 331,
+     "mana_s": -11.6,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      45
+     ],
+     "req": [
+      20,
+      65,
+      17
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1137,
+     "fire_max_hit": 4384,
+     "cold_max_hit": 3653,
+     "lightning_max_hit": 4384,
+     "chaos_max_hit": 1311,
+     "dps_pct": 0.0,
+     "ehp_pct": -16.92,
+     "d_life": -35,
+     "d_es": 68,
+     "d_mana": -4,
+     "d_mana_s": -0.2,
+     "d_res": [
+      0,
+      -5,
+      0,
+      19
+     ],
+     "d_overcap": [
+      0,
+      0,
+      2
+     ],
+     "slot_tested": "Helmet"
+    },
+    "all_slots": [
+     {
+      "dps": 4766.9,
+      "combined_dps": 4887.5,
+      "ehp": 4331.8,
+      "life": 1028,
+      "es": 68,
+      "evasion": 1693,
+      "evade_pct": 46.0,
+      "res": [
+       75,
+       70,
+       75,
+       19
+      ],
+      "res_overcap": [
+       0,
+       0,
+       2
+      ],
+      "mana": 331,
+      "mana_s": -11.6,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       45
+      ],
+      "req": [
+       20,
+       65,
+       17
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1137,
+      "fire_max_hit": 4384,
+      "cold_max_hit": 3653,
+      "lightning_max_hit": 4384,
+      "chaos_max_hit": 1311,
+      "dps_pct": 0.0,
+      "ehp_pct": -16.92,
+      "d_life": -35,
+      "d_es": 68,
+      "d_mana": -4,
+      "d_mana_s": -0.2,
+      "d_res": [
+       0,
+       -5,
+       0,
+       19
+      ],
+      "d_overcap": [
+       0,
+       0,
+       2
+      ],
+      "slot_tested": "Helmet"
+     }
+    ],
+    "pob_text": "Rarity: UNIQUE\nThe Devouring Diadem\nWicker Tiara\nQuality: 20\nSockets: S\nItem Level: 11\nLevelReq: 10\nImplicits: 1\n{rune}14% increased Armour, Evasion and Energy Shield\n82% increased Energy Shield\n+46 to maximum Life\n+20 to Intelligence\n+19% to Chaos Resistance\nEvery 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 1.0,
+    "recommended_market_value_exalted": 1.0,
+    "alchemy": 0.9633,
+    "chaos": 0.0916,
+    "price_basis": "manual_comparables_refined",
+    "note": "5354 лота The Devouring Diadem: floor 1 regal (~0.76 ex); наш ролл высокий (20 Int / 19 chaos / 82% ES) — оценка ~1 ex.",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 10.913,
+    "recommended_market_value_exalted": 10.913,
+    "price_basis": "securable_median",
+    "total_matches": 7,
+    "distribution": {
+     "count_total": 7,
+     "count_securable": 7,
+     "min_exalted": 1.0,
+     "securable_min_exalted": 1.0,
+     "p25_exalted": 3.0,
+     "median_exalted": 10.913,
+     "securable_median_exalted": 10.913,
+     "p75_exalted": 10.913,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "14% increased Armour, Evasion and Energy Shield",
+     "82% increased Energy Shield",
+     "+46 to maximum Life",
+     "+20 to Intelligence",
+     "+19% to Chaos Resistance",
+     "Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life"
+    ],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WR227CMAyGXwXlupraJD1xzSMgcTGhymsNs9amJQcEQn33uYA0UNfc5GB__v_YN-E8-ODE-ib6wVNvxFo4rIOFrxbFGN3jHP68CX8dkKNgGhGJA7Ue7SNADT_bYPBjSq5UKlWR5WWRct4Z2oBT9Y64dCLHMXoCeBlaqsk_IB0naSaTWMsZlKslSMmyVDqPtZpBOlmGilQnZZzM3RVLjCyl0kUm03IO5YtCecY6LPYPxEr7cR8JA93U0-03rjZ47oMlc1xtCBrsGHp2fEf1D9rVlsDCa-sfI6le7i9HC5b89W2uwdCJTYxsmG24eoGse2vD4LF5gw_QuieLp0BDh8YvFPC9h7aCcLznuJ7de_f3dxaHC-_jtH4BUxDuA4ECAAA",
+    "listings": [
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 81,
+      "req_level": 30,
+      "account": "Garuha228#0028",
+      "indexed_at": "2026-12-21T20:38:50Z"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 81,
+      "req_level": 30,
+      "account": "Ozyr#4738",
+      "indexed_at": "2026-12-19T03:35:01Z"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 4.0,
+      "price_currency": "exalted",
+      "price_exalted": 4.0,
+      "ilvl": 35,
+      "req_level": 10,
+      "account": "Berkayal12#5284",
+      "indexed_at": "2026-12-21T14:17:23Z"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 81,
+      "req_level": 30,
+      "account": "겸댕잉#2608",
+      "indexed_at": "2026-12-17T14:07:29Z"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 81,
+      "req_level": 30,
+      "account": "Grzegorz#1366",
+      "indexed_at": "2026-12-17T08:55:29Z"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 78,
+      "req_level": 30,
+      "account": "kimpart#0812",
+      "indexed_at": "2026-12-21T13:17:28Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "boots8",
+   "num": 8,
+   "name_ru": "Фениксовая поступь",
+   "base": "Threaded Shoes",
+   "slot": "Boots",
+   "req_level": 16,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Phoenix Pace",
+    "base_type": "Threaded Shoes",
+    "item_level": 17,
+    "mods": 7,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "+14% to Fire Resistance",
+      "domain": "rune",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "rune.stat_3372524247"
+      ]
+     },
+     {
+      "text": "15% increased Movement Speed",
+      "domain": "explicit",
+      "affix": "Sprinter's",
+      "tier": 5,
+      "tids": [
+       "explicit.stat_2250533757"
+      ]
+     },
+     {
+      "text": "+27 to maximum Mana",
+      "domain": "explicit",
+      "affix": "Azure",
+      "tier": 7,
+      "tids": [
+       "explicit.stat_1050105434"
+      ]
+     },
+     {
+      "text": "+22 to maximum Life",
+      "domain": "explicit",
+      "affix": "Healthy",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_3299347043"
+      ]
+     },
+     {
+      "text": "3.7 Life Regeneration per second",
+      "domain": "explicit",
+      "affix": "of the Flatworm",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_3325883026"
+      ]
+     },
+     {
+      "text": "+6 to Intelligence",
+      "domain": "explicit",
+      "affix": "of the Pupil",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_328541901"
+      ]
+     },
+     {
+      "text": "+6 to Dexterity",
+      "domain": "explicit",
+      "affix": "of the Mongoose",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_3261801346"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4766.9,
+     "combined_dps": 4887.5,
+     "ehp": 4765.2,
+     "life": 1055,
+     "es": 15,
+     "evasion": 2250,
+     "evade_pct": 53.0,
+     "res": [
+      75,
+      71,
+      75,
+      0
+     ],
+     "res_overcap": [
+      14,
+      0,
+      2
+     ],
+     "mana": 348,
+     "mana_s": -10.6,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      91,
+      31
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.193,
+     "phys_max_hit": 1111,
+     "fire_max_hit": 4280,
+     "cold_max_hit": 3690,
+     "lightning_max_hit": 4280,
+     "chaos_max_hit": 1063,
+     "dps_pct": 0.0,
+     "ehp_pct": -8.61,
+     "d_life": -8,
+     "d_es": 15,
+     "d_mana": 13,
+     "d_mana_s": 0.8,
+     "d_res": [
+      0,
+      -4,
+      0,
+      0
+     ],
+     "d_overcap": [
+      14,
+      0,
+      2
+     ],
+     "slot_tested": "Boots"
+    },
+    "all_slots": [
+     {
+      "dps": 4766.9,
+      "combined_dps": 4887.5,
+      "ehp": 4765.2,
+      "life": 1055,
+      "es": 15,
+      "evasion": 2250,
+      "evade_pct": 53.0,
+      "res": [
+       75,
+       71,
+       75,
+       0
+      ],
+      "res_overcap": [
+       14,
+       0,
+       2
+      ],
+      "mana": 348,
+      "mana_s": -10.6,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       91,
+       31
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.193,
+      "phys_max_hit": 1111,
+      "fire_max_hit": 4280,
+      "cold_max_hit": 3690,
+      "lightning_max_hit": 4280,
+      "chaos_max_hit": 1063,
+      "dps_pct": 0.0,
+      "ehp_pct": -8.61,
+      "d_life": -8,
+      "d_es": 15,
+      "d_mana": 13,
+      "d_mana_s": 0.8,
+      "d_res": [
+       0,
+       -4,
+       0,
+       0
+      ],
+      "d_overcap": [
+       14,
+       0,
+       2
+      ],
+      "slot_tested": "Boots"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nPhoenix Pace\nThreaded Shoes\nSockets: S\nItem Level: 17\nLevelReq: 16\nImplicits: 1\n{rune}+14% to Fire Resistance\n15% increased Movement Speed\n+27 to maximum Mana\n+22 to maximum Life\n3.7 Life Regeneration per second\n+6 to Intelligence\n+6 to Dexterity\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 2.0,
+    "recommended_market_value_exalted": 2.0,
+    "alchemy": 1.9267,
+    "chaos": 0.1833,
+    "price_basis": "manual_comparables_refined",
+    "note": "59 лотов Threaded Shoes rare lvl<=20 с 15% MS и life>=22: median 2 ex (min 1, p75 4).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 32.7391,
+    "recommended_market_value_exalted": 32.7391,
+    "price_basis": "securable_median",
+    "total_matches": 3,
+    "distribution": {
+     "count_total": 3,
+     "count_securable": 3,
+     "min_exalted": 10.913,
+     "securable_min_exalted": 10.913,
+     "p25_exalted": 21.8261,
+     "median_exalted": 32.7391,
+     "securable_median_exalted": 32.7391,
+     "p75_exalted": 43.6521,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "15% increased Movement Speed",
+     "+27 to maximum Mana",
+     "+22 to maximum Life",
+     "3.7 Life Regeneration per second",
+     "+6 to Intelligence",
+     "+6 to Dexterity"
+    ],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WS3Y6DIBCF34VrY5CBqn2VTWOo0oasioWhaWN89x3txWqsJISfM9-cCcPIAmqMgZ1H5ga0rmdnFkwdvb62hk3JopP8MzJ8D4ZU3TcsYTfbovEfwTZ0bV5Da2uL6QxUQiiuAHKVU-xTt9HMDp2l9BlMU_IVyrjiNCXIHSTkEQSiLEHmXMLeqTyEQKiiAC5OOwhSOCwQRKFkVvJsR6lj5JQVPAO5dyLmMl1WT_l54mp1Xm1rjebu_HvTKe07F316dY56RM3y2lvchvSuj719kO9ENZJzqI8cnPdxQNNs-Jtuw_IROuu989_VObN5RDt0pseD9OhQt5WO9yUmuPrXYPjvFRnoF63TPP4AerBRcpcCAAA",
+    "listings": [
+     {
+      "name": "Damnation Track",
+      "base": "Charmed Shoes",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 79,
+      "req_level": 70,
+      "account": "Aeyw#7477",
+      "indexed_at": "2026-12-21T00:56:33Z"
+     },
+     {
+      "name": "Apocalypse Span",
+      "base": "Velour Shoes",
+      "price_amount": 3.0,
+      "price_currency": "chaos",
+      "price_exalted": 32.7391,
+      "ilvl": 66,
+      "req_level": 54,
+      "account": "LloydIrving25#3637",
+      "indexed_at": "2026-12-17T13:48:48Z"
+     },
+     {
+      "name": "Blight Sole",
+      "base": "Bladed Shoes",
+      "price_amount": 5.0,
+      "price_currency": "chaos",
+      "price_exalted": 54.5651,
+      "ilvl": 81,
+      "req_level": 61,
+      "account": "Bzh_Hagane#1629",
+      "indexed_at": "2026-12-21T06:08:04Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "quiver9",
+   "num": 9,
+   "name_ru": "Гипнотические гвозди",
+   "base": "Fire Quiver",
+   "slot": "Weapon 2",
+   "req_level": 12,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Hypnotic Nails",
+    "base_type": "Fire Quiver",
+    "item_level": 23,
+    "mods": 6,
+    "unrecognized_mods": [
+     "+14% Surpassing chance to Pierce a target"
+    ],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "Adds 3 to 5 Fire damage to Attacks",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_1573130764"
+      ]
+     },
+     {
+      "text": "Adds 1 to 10 Lightning Damage to Attacks",
+      "domain": "explicit",
+      "affix": "Buzzing",
+      "tier": 7,
+      "tids": [
+       "explicit.stat_1754445556"
+      ]
+     },
+     {
+      "text": "Adds 5 to 9 Cold Damage to Attacks",
+      "domain": "explicit",
+      "affix": "Icy",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_4067062424"
+      ]
+     },
+     {
+      "text": "Adds 1 to 3 Physical Damage to Attacks",
+      "domain": "explicit",
+      "affix": "Glinting",
+      "tier": 9,
+      "tids": [
+       "explicit.stat_3032590688"
+      ]
+     },
+     {
+      "text": "Gain 9 Life per enemy killed",
+      "domain": "explicit",
+      "affix": "of Victory",
+      "tier": 5,
+      "tids": [
+       "explicit.stat_3695891184"
+      ]
+     },
+     {
+      "text": "Gain 4 Mana per enemy killed",
+      "domain": "explicit",
+      "affix": "of Osmosis",
+      "tier": 5,
+      "tids": [
+       "explicit.stat_1368271171"
+      ]
+     },
+     {
+      "text": "+14% Surpassing chance to Pierce a target",
+      "domain": "explicit",
+      "affix": "of Piercing",
+      "tier": 5,
+      "tids": []
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 3905.7,
+     "combined_dps": 3980.3,
+     "ehp": 5214.0,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      2
+     ],
+     "mana": 335,
+     "mana_s": -9.46,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1104,
+     "fire_max_hit": 4252,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 4252,
+     "chaos_max_hit": 1063,
+     "dps_pct": -18.07,
+     "ehp_pct": 0.0,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": 1.94,
+     "d_res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      2
+     ],
+     "slot_tested": "Weapon 2"
+    },
+    "all_slots": [
+     {
+      "dps": 3905.7,
+      "combined_dps": 3980.3,
+      "ehp": 5214.0,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       2
+      ],
+      "mana": 335,
+      "mana_s": -9.46,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1104,
+      "fire_max_hit": 4252,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 4252,
+      "chaos_max_hit": 1063,
+      "dps_pct": -18.07,
+      "ehp_pct": 0.0,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": 1.94,
+      "d_res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       2
+      ],
+      "slot_tested": "Weapon 2"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nHypnotic Nails\nFire Quiver\nItem Level: 23\nLevelReq: 12\nImplicits: 1\n{implicit}Adds 3 to 5 Fire damage to Attacks\nAdds 1 to 10 Lightning Damage to Attacks\nAdds 5 to 9 Cold Damage to Attacks\nAdds 1 to 3 Physical Damage to Attacks\nGain 9 Life per enemy killed\nGain 4 Mana per enemy killed\n+14% Surpassing chance to Pierce a target\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 10.913,
+    "recommended_market_value_exalted": 10.913,
+    "alchemy": 10.5129,
+    "chaos": 1.0,
+    "price_basis": "manual_comparables_refined",
+    "note": "44 лота Fire Quiver rare lvl<=20: median 1 chaos (10.9 ex), min 1 ex, p75 35 ex.",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 1.0,
+    "recommended_market_value_exalted": 1.0,
+    "price_basis": "securable_median",
+    "total_matches": 10000,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 1.0,
+     "securable_min_exalted": 1.0,
+     "p25_exalted": 1.0,
+     "median_exalted": 1.0,
+     "securable_median_exalted": 1.0,
+     "p75_exalted": 1.0,
+     "count_whisper": 0
+    },
+    "query_strategy": "smart_core",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "Adds 1 to 10 Lightning Damage to Attacks",
+     "Adds 5 to 9 Cold Damage to Attacks",
+     "Adds 1 to 3 Physical Damage to Attacks"
+    ],
+    "dropped_filters": [
+     "Gain 9 Life per enemy killed (filler)",
+     "Gain 4 Mana per enemy killed (filler)"
+    ],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQ387CIAzF36XXi5kT8M-rGGP4tmqaMJilmM8svLtMb7aoXBVOf5z2jBDFSopwGCEMQsHDASK2ie2fQ8jVSy_ycQR5DFhU6zuo4EJOkN8CdeUZ_wdHLclqAs7rrVZKaa1N6b1bl3By6Kl8r3KuvjKqNtvaNKpRH4z5xWzqTaP3tdntPph1zqd8mk363uA8u8_K1gpeAz8WQVjuQ-LVLdEdeQqDLZMse3zwydOtGOcyZLGO7S-LwJwGwW7BX6yLr6B7Yg78XZ3OE1hQ4fSrAQAA",
+    "listings": [
+     {
+      "name": "Doom Bite",
+      "base": "Blunt Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 80,
+      "req_level": 52,
+      "account": "Runzelmonsta#5399",
+      "indexed_at": "2026-12-20T20:53:06Z"
+     },
+     {
+      "name": "Skull Flight",
+      "base": "Volant Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 78,
+      "req_level": 60,
+      "account": "bluewindtx#1771",
+      "indexed_at": "2026-12-20T15:50:20Z"
+     },
+     {
+      "name": "Miracle Arrow",
+      "base": "Penetrating Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 82,
+      "req_level": 55,
+      "account": "Soulflyer66#2374",
+      "indexed_at": "2026-12-19T17:49:04Z"
+     },
+     {
+      "name": "Woe Spire",
+      "base": "Volant Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 59,
+      "req_level": 60,
+      "account": "MagnusBZ#7150",
+      "indexed_at": "2026-12-22T01:13:37Z"
+     },
+     {
+      "name": "Sorrow Needle",
+      "base": "Blunt Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 54,
+      "req_level": 32,
+      "account": "H-E-L-L-CuRs3d#9823",
+      "indexed_at": "2026-12-20T19:34:52Z"
+     },
+     {
+      "name": "Demon Arrow",
+      "base": "Penetrating Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 57,
+      "req_level": 55,
+      "account": "Preache0#4934",
+      "indexed_at": "2026-12-20T16:25:18Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "bow10",
+   "num": 10,
+   "name_ru": "Планомерный Артиллерийский лук прилипалы",
+   "base": "Artillery Bow",
+   "slot": "Weapon 1",
+   "req_level": 45,
+   "usable_now": false,
+   "parsed": {
+    "rarity": "magic",
+    "name": "Consistent Artillery Bow of the Remora",
+    "base_type": "Artillery Bow",
+    "item_level": 47,
+    "mods": 2,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "+138 to Accuracy Rating",
+      "domain": "explicit",
+      "affix": "Consistent",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_691932474",
+       "explicit.stat_803737631"
+      ]
+     },
+     {
+      "text": "Leeches 7.03% of Physical Damage as Life",
+      "domain": "explicit",
+      "affix": "of the Remora",
+      "tier": 3,
+      "tids": [
+       "explicit.stat_55876295"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 2572.2,
+     "combined_dps": 2603.4,
+     "ehp": 5214.0,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      2
+     ],
+     "mana": 335,
+     "mana_s": -10.11,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      80,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1104,
+     "fire_max_hit": 4252,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 4252,
+     "chaos_max_hit": 1063,
+     "dps_pct": -46.04,
+     "ehp_pct": 0.0,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": 1.29,
+     "d_res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      2
+     ],
+     "slot_tested": "Weapon 1"
+    },
+    "all_slots": [
+     {
+      "dps": 2572.2,
+      "combined_dps": 2603.4,
+      "ehp": 5214.0,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       2
+      ],
+      "mana": 335,
+      "mana_s": -10.11,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       80,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1104,
+      "fire_max_hit": 4252,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 4252,
+      "chaos_max_hit": 1063,
+      "dps_pct": -46.04,
+      "ehp_pct": 0.0,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": 1.29,
+      "d_res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       2
+      ],
+      "slot_tested": "Weapon 1"
+     }
+    ],
+    "pob_text": "Rarity: MAGIC\nConsistent Artillery Bow of the Remora\nItem Level: 47\nLevelReq: 45\nImplicits: 0\n+138 to Accuracy Rating\nLeeches 7.03% of Physical Damage as Life\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 0.758,
+    "recommended_market_value_exalted": 0.758,
+    "alchemy": 0.7302,
+    "chaos": 0.0695,
+    "price_basis": "manual_comparables_refined",
+    "note": "2034 лота Artillery Bow с leech>=5%: median 0.758 ex (1 regal).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 0.758,
+    "recommended_market_value_exalted": 0.758,
+    "price_basis": "securable_median",
+    "total_matches": 9510,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 0.2062,
+     "securable_min_exalted": 0.2062,
+     "p25_exalted": 0.758,
+     "median_exalted": 0.758,
+     "securable_median_exalted": 0.758,
+     "p75_exalted": 0.758,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "+138 to Accuracy Rating",
+     "Leeches 7.03% of Physical Damage as Life"
+    ],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA4VR24rDIBD9F59D2MRcmv5KCcUauwxYtePYC8F_X21hSWiW9WmccxtmZuZJUPBsPzPrCKxhe-aVDChOWrFYvPAEH2ZGT6cSKszECnYGTQrfAEyprR5OgwQqs-DYtru-q4c2MW9CB5X9L5DMu5LzGMdY_PpJGwx98Kr4b0Y3VAOvm775FNdNzAkbot0X73nf8WpbNMZxkfue8bj4L0opSH1bfK5Wd1fCWVOe7D3vDgUCrQnGmmDgmnJjGjEle_mXv0UMjtS00p-F9q-7XADR4jaa3w_hlJDY2gEAAA",
+    "listings": [
+     {
+      "name": "Tempest Fletch",
+      "base": "Tribal Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 71,
+      "req_level": 50,
+      "account": "はるたんめん#4754",
+      "indexed_at": "2026-12-22T03:40:40Z"
+     },
+     {
+      "name": "Skull Wind",
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 65,
+      "req_level": 54,
+      "account": "kero970#1199",
+      "indexed_at": "2026-12-22T05:37:39Z"
+     },
+     {
+      "name": "Brimstone Breeze",
+      "base": "Ironwood Shortbow",
+      "price_amount": 3.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.6185,
+      "ilvl": 67,
+      "req_level": 67,
+      "account": "TheKioskarz#4727",
+      "indexed_at": "2026-12-21T18:13:22Z"
+     },
+     {
+      "name": "Damnation Wind",
+      "base": "Ironwood Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 79,
+      "req_level": 67,
+      "account": "soloskul#0541",
+      "indexed_at": "2026-12-21T23:10:13Z"
+     },
+     {
+      "name": "Bramble Wing",
+      "base": "Greatbow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 58,
+      "req_level": 58,
+      "account": "mumitroll#6193",
+      "indexed_at": "2026-12-18T23:14:14Z"
+     },
+     {
+      "name": "Morbid Mark",
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 55,
+      "req_level": 54,
+      "account": "Serenaide#4373",
+      "indexed_at": "2026-12-20T04:11:42Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "bow11",
+   "num": 11,
+   "name_ru": "Артиллерийский лук",
+   "base": "Artillery Bow",
+   "slot": "Weapon 1",
+   "req_level": 45,
+   "usable_now": false,
+   "parsed": {
+    "rarity": "normal",
+    "name": null,
+    "base_type": "Artillery Bow",
+    "item_level": 45,
+    "mods": 0,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": []
+   },
+   "pob": {
+    "best": {
+     "dps": 2572.2,
+     "combined_dps": 2603.4,
+     "ehp": 5214.0,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      2
+     ],
+     "mana": 335,
+     "mana_s": -10.11,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      80,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1104,
+     "fire_max_hit": 4252,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 4252,
+     "chaos_max_hit": 1063,
+     "dps_pct": -46.04,
+     "ehp_pct": 0.0,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": 1.29,
+     "d_res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      2
+     ],
+     "slot_tested": "Weapon 1"
+    },
+    "all_slots": [
+     {
+      "dps": 2572.2,
+      "combined_dps": 2603.4,
+      "ehp": 5214.0,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       2
+      ],
+      "mana": 335,
+      "mana_s": -10.11,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       80,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1104,
+      "fire_max_hit": 4252,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 4252,
+      "chaos_max_hit": 1063,
+      "dps_pct": -46.04,
+      "ehp_pct": 0.0,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": 1.29,
+      "d_res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       2
+      ],
+      "slot_tested": "Weapon 1"
+     }
+    ],
+    "pob_text": "Rarity: NORMAL\nArtillery Bow\nSockets: S\nItem Level: 45\nLevelReq: 45\nImplicits: 0\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 1.0,
+    "recommended_market_value_exalted": 1.0,
+    "alchemy": 0.9633,
+    "chaos": 0.0916,
+    "price_basis": "manual_comparables_refined",
+    "note": "414 лотов Artillery Bow normal: median 1 ex (min 0.62).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 0.4902,
+    "recommended_market_value_exalted": 0.4455,
+    "price_basis": "securable_median",
+    "total_matches": 10000,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 0.2227,
+     "securable_min_exalted": 0.2227,
+     "p25_exalted": 0.2227,
+     "median_exalted": 0.4455,
+     "securable_median_exalted": 0.4455,
+     "p75_exalted": 0.7131,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QqDMAxF_yXPMtirvzJEYo1Spk1NU5xI_32te1GYfUnDubk32SEoagxQ78BeLTuoIZCJgt1EkKqDZ_zaQTdPmaLroYLBTkpSQJOaU_uTtaf-9DWoNLJsl7SV0LN7dLyWOEGxehU4dtHZJeZ1UlbMNpg7fxaJXqm_zA84heOU2Yqw_KfFmZZo_UxOb-yVFacW43hoAps36QFmm52eOQA_uabyvrF1xxdZAQAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 64,
+      "req_level": 54,
+      "account": "Habkeinname#0525",
+      "indexed_at": "2026-12-21T15:21:03Z"
+     },
+     {
+      "name": "Onslaught Stinger",
+      "base": "Greatbow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 58,
+      "req_level": 58,
+      "account": "HeavwoGuy#0827",
+      "indexed_at": "2026-12-22T10:00:28Z"
+     },
+     {
+      "name": "Soul Song",
+      "base": "Heavy Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 62,
+      "req_level": 61,
+      "account": "Chillson_Wilson#2868",
+      "indexed_at": "2026-12-21T23:18:55Z"
+     },
+     {
+      "name": "Bramble Thunder",
+      "base": "Tribal Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 52,
+      "req_level": 50,
+      "account": "Arshing211#2817",
+      "indexed_at": "2026-12-20T20:45:46Z"
+     },
+     {
+      "name": "Rapture Mark",
+      "base": "Ironwood Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 67,
+      "req_level": 67,
+      "account": "ItalicMars8079#4382",
+      "indexed_at": "2026-12-22T10:15:52Z"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 2.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.4123,
+      "ilvl": 48,
+      "req_level": 39,
+      "account": "Hyf0905#3707",
+      "indexed_at": "2026-12-22T09:47:56Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "bow12",
+   "num": 12,
+   "name_ru": "Артиллерийский лук высокого качества",
+   "base": "Artillery Bow",
+   "slot": "Weapon 1",
+   "req_level": 45,
+   "usable_now": false,
+   "parsed": {
+    "rarity": "normal",
+    "name": null,
+    "base_type": "Artillery Bow",
+    "item_level": 48,
+    "mods": 0,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": []
+   },
+   "pob": {
+    "best": {
+     "dps": 2685.2,
+     "combined_dps": 2716.5,
+     "ehp": 5214.0,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      2
+     ],
+     "mana": 335,
+     "mana_s": -10.11,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      80,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1104,
+     "fire_max_hit": 4252,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 4252,
+     "chaos_max_hit": 1063,
+     "dps_pct": -43.67,
+     "ehp_pct": 0.0,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": 1.29,
+     "d_res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      2
+     ],
+     "slot_tested": "Weapon 1"
+    },
+    "all_slots": [
+     {
+      "dps": 2685.2,
+      "combined_dps": 2716.5,
+      "ehp": 5214.0,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       2
+      ],
+      "mana": 335,
+      "mana_s": -10.11,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       80,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1104,
+      "fire_max_hit": 4252,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 4252,
+      "chaos_max_hit": 1063,
+      "dps_pct": -43.67,
+      "ehp_pct": 0.0,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": 1.29,
+      "d_res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       2
+      ],
+      "slot_tested": "Weapon 1"
+     }
+    ],
+    "pob_text": "Rarity: NORMAL\nArtillery Bow\nQuality: 10\nItem Level: 48\nLevelReq: 45\nImplicits: 0\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 10.913,
+    "recommended_market_value_exalted": 10.913,
+    "alchemy": 10.5129,
+    "chaos": 1.0,
+    "price_basis": "manual_comparables_refined",
+    "note": "39 лотов Artillery Bow normal quality>=10: median 1 chaos (10.9 ex), min 1 ex.",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 0.304,
+    "recommended_market_value_exalted": 0.2227,
+    "price_basis": "securable_median",
+    "total_matches": 10000,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 11,
+     "min_exalted": 0.2062,
+     "securable_min_exalted": 0.2062,
+     "p25_exalted": 0.2227,
+     "median_exalted": 0.2227,
+     "securable_median_exalted": 0.2227,
+     "p75_exalted": 0.4123,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrDMAhF_8Xnsg_or4wybGpHII2ZMZQS-u9L2pcENp-8nKtXM0RFTRHGDBzUsocRIpkkODuCc7h4wc8MegQqFP0CA6zWKUkF0zk18ra9Gt20BpXeLEeXthMG9o-Z9xonKFZ7g2efvP2kcs5ZHJuN5t9-FklBaenmV3TxemWzIiy_aa0vAkZzNQ0BAAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 58,
+      "req_level": 54,
+      "account": "Leaf_Star#5552",
+      "indexed_at": "2026-12-20T10:00:56Z"
+     },
+     {
+      "name": "Blight Stinger",
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 66,
+      "req_level": 54,
+      "account": "audworltk1#3981",
+      "indexed_at": "2026-12-21T01:53:12Z"
+     },
+     {
+      "name": null,
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 60,
+      "req_level": 54,
+      "account": "RakeruUsagi#2600",
+      "indexed_at": "2026-12-21T20:35:04Z"
+     },
+     {
+      "name": "Tempest Rain",
+      "base": "Tribal Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 58,
+      "req_level": 50,
+      "account": "R0bertt#9444",
+      "indexed_at": "2026-12-20T11:38:16Z"
+     },
+     {
+      "name": null,
+      "base": "Tribal Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 52,
+      "req_level": 50,
+      "account": "Harrison123#5018",
+      "indexed_at": "2026-12-21T09:15:10Z"
+     },
+     {
+      "name": "Bramble Thunder",
+      "base": "Tribal Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 52,
+      "req_level": 50,
+      "account": "Arshing211#2817",
+      "indexed_at": "2026-12-20T20:45:46Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "bow13",
+   "num": 13,
+   "name_ru": "Лук подвижника",
+   "base": "Zealot Bow",
+   "slot": "Weapon 1",
+   "req_level": 39,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "normal",
+    "name": null,
+    "base_type": "Zealot Bow",
+    "item_level": 43,
+    "mods": 0,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": []
+   },
+   "pob": {
+    "best": {
+     "dps": 2556.0,
+     "combined_dps": 2587.6,
+     "ehp": 5214.0,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      2
+     ],
+     "mana": 335,
+     "mana_s": -11.4,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      70,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1104,
+     "fire_max_hit": 4252,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 4252,
+     "chaos_max_hit": 1063,
+     "dps_pct": -46.38,
+     "ehp_pct": 0.0,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": 0.0,
+     "d_res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      2
+     ],
+     "slot_tested": "Weapon 1"
+    },
+    "all_slots": [
+     {
+      "dps": 2556.0,
+      "combined_dps": 2587.6,
+      "ehp": 5214.0,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       2
+      ],
+      "mana": 335,
+      "mana_s": -11.4,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       70,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1104,
+      "fire_max_hit": 4252,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 4252,
+      "chaos_max_hit": 1063,
+      "dps_pct": -46.38,
+      "ehp_pct": 0.0,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": 0.0,
+      "d_res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       2
+      ],
+      "slot_tested": "Weapon 1"
+     }
+    ],
+    "pob_text": "Rarity: NORMAL\nZealot Bow\nItem Level: 43\nLevelReq: 39\nImplicits: 0\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 0.758,
+    "recommended_market_value_exalted": 0.758,
+    "alchemy": 0.7302,
+    "chaos": 0.0695,
+    "price_basis": "manual_comparables_refined",
+    "note": "331 лот Zealot Bow normal: median 0.758 ex (1 regal).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 0.304,
+    "recommended_market_value_exalted": 0.2227,
+    "price_basis": "securable_median",
+    "total_matches": 10000,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 11,
+     "min_exalted": 0.2062,
+     "securable_min_exalted": 0.2062,
+     "p25_exalted": 0.2227,
+     "median_exalted": 0.2227,
+     "securable_median_exalted": 0.2227,
+     "p75_exalted": 0.4123,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrDMAhF_8Xnsg_or4wybGpHII2ZMZQS-u9L2pcENp-8nKtXM0RFTRHGDBzUsocRIpkkODuCc7h4wc8MegQqFP0CA6zWKUkF0zk18ra9Gt20BpXeLEeXthMG9o-Z9xonKFZ7g2efvP2kcs5ZHJuN5t9-FklBaenmV3TxemWzIiy_aa0vAkZzNQ0BAAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 58,
+      "req_level": 54,
+      "account": "Leaf_Star#5552",
+      "indexed_at": "2026-12-20T10:00:56Z"
+     },
+     {
+      "name": "Blight Stinger",
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 66,
+      "req_level": 54,
+      "account": "audworltk1#3981",
+      "indexed_at": "2026-12-21T01:53:12Z"
+     },
+     {
+      "name": null,
+      "base": "Tribal Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 52,
+      "req_level": 50,
+      "account": "Harrison123#5018",
+      "indexed_at": "2026-12-21T09:15:10Z"
+     },
+     {
+      "name": null,
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 60,
+      "req_level": 54,
+      "account": "RakeruUsagi#2600",
+      "indexed_at": "2026-12-21T20:35:04Z"
+     },
+     {
+      "name": "Tempest Rain",
+      "base": "Tribal Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 58,
+      "req_level": 50,
+      "account": "R0bertt#9444",
+      "indexed_at": "2026-12-20T11:38:16Z"
+     },
+     {
+      "name": "Bramble Thunder",
+      "base": "Tribal Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 52,
+      "req_level": 50,
+      "account": "Arshing211#2817",
+      "indexed_at": "2026-12-20T20:45:46Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "belt14",
+   "num": 14,
+   "name_ru": "Бирюзовый Двойной ремень саламандры",
+   "base": "Double Belt",
+   "slot": "Belt",
+   "req_level": 44,
+   "usable_now": false,
+   "parsed": {
+    "rarity": "magic",
+    "name": "Turquoise Double Belt of the Salamander",
+    "base_type": "Double Belt",
+    "item_level": 48,
+    "mods": 4,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "23% increased Charm Charges gained",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_3585532255"
+      ]
+     },
+     {
+      "text": "Has 2 Charm Slots",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_1416292992"
+      ]
+     },
+     {
+      "text": "+35 to maximum Mana",
+      "domain": "explicit",
+      "affix": "Teal",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_1050105434"
+      ]
+     },
+     {
+      "text": "+11% to Fire Resistance",
+      "domain": "explicit",
+      "affix": "of the Salamander",
+      "tier": 7,
+      "tids": [
+       "explicit.stat_3372524247"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4766.9,
+     "combined_dps": 4887.5,
+     "ehp": 4578.5,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      67,
+      75,
+      54,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      0
+     ],
+     "mana": 370,
+     "mana_s": -9.3,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1099,
+     "fire_max_hit": 3221,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 2311,
+     "chaos_max_hit": 1063,
+     "dps_pct": 0.0,
+     "ehp_pct": -12.19,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 35,
+     "d_mana_s": 2.1,
+     "d_res": [
+      -8,
+      0,
+      -21,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      0
+     ],
+     "slot_tested": "Belt"
+    },
+    "all_slots": [
+     {
+      "dps": 4766.9,
+      "combined_dps": 4887.5,
+      "ehp": 4578.5,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       67,
+       75,
+       54,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       0
+      ],
+      "mana": 370,
+      "mana_s": -9.3,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1099,
+      "fire_max_hit": 3221,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 2311,
+      "chaos_max_hit": 1063,
+      "dps_pct": 0.0,
+      "ehp_pct": -12.19,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 35,
+      "d_mana_s": 2.1,
+      "d_res": [
+       -8,
+       0,
+       -21,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       0
+      ],
+      "slot_tested": "Belt"
+     }
+    ],
+    "pob_text": "Rarity: MAGIC\nTurquoise Double Belt of the Salamander\nItem Level: 48\nLevelReq: 44\nImplicits: 2\n{implicit}23% increased Charm Charges gained\n{implicit}Has 2 Charm Slots\n+35 to maximum Mana\n+11% to Fire Resistance\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 0.758,
+    "recommended_market_value_exalted": 0.758,
+    "alchemy": 0.7302,
+    "chaos": 0.0695,
+    "price_basis": "manual_comparables_refined",
+    "note": "2815 лотов Double Belt magic lvl<=48: median 0.758 ex (1 regal).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 0.758,
+    "recommended_market_value_exalted": 0.758,
+    "price_basis": "securable_median",
+    "total_matches": 10000,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 0.758,
+     "securable_min_exalted": 0.758,
+     "p25_exalted": 0.758,
+     "median_exalted": 0.758,
+     "securable_median_exalted": 0.758,
+     "p75_exalted": 0.758,
+     "count_whisper": 0
+    },
+    "query_strategy": "smart_core",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "Has 2 Charm Slots",
+     "+35 to maximum Mana",
+     "+11% to Fire Resistance"
+    ],
+    "dropped_filters": [
+     "23% increased Charm Charges gained (filler)"
+    ],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQ4arCMAyF36W_h7iuKvNVLiK1ixLo2t00FWX03c3UHxtqodDm5OtJz6gSW85J7UcVB8YY1F4lcJnsyYMq1VMX-W9UfB9AVBs6VakzegZ6CdhJGfvBo0NeTcCxNvVWt7pttfRerc8wOfQoz-tSqjcDtwWz3qxlm8Z8ME39C2qand5oo83uA2pLOZTDbNTXF46z--zoLMMl0n2RhHUOUpLq6gSepzjIEvKyKcSQA_6Lc5EpxTu5Xx6RKA8M3YI_W5-eUfdIFOm7Oq0HMEBvK60BAAA",
+    "listings": [
+     {
+      "name": "Anarchy Girdle",
+      "base": "Ornate Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 36,
+      "req_level": 31,
+      "account": "NemanjaM#5188",
+      "indexed_at": "2026-12-22T10:32:30Z"
+     },
+     {
+      "name": "Victory Shackle",
+      "base": "Double Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 57,
+      "req_level": 44,
+      "account": "Pinfla#6687",
+      "indexed_at": "2026-12-22T08:59:46Z"
+     },
+     {
+      "name": "Rage Cord",
+      "base": "Ornate Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 58,
+      "req_level": 38,
+      "account": "ShrikLxx#6103",
+      "indexed_at": "2026-12-22T05:52:19Z"
+     },
+     {
+      "name": "Maelström Cord",
+      "base": "Long Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 53,
+      "req_level": 36,
+      "account": "Dr0psNr17#6876",
+      "indexed_at": "2026-12-20T17:52:27Z"
+     },
+     {
+      "name": "Sol Harness",
+      "base": "Ornate Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 75,
+      "req_level": 59,
+      "account": "Lokifu#1865",
+      "indexed_at": "2026-12-22T06:32:01Z"
+     },
+     {
+      "name": "Pandemonium Cord",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 53,
+      "req_level": 36,
+      "account": "schmae#0281",
+      "indexed_at": "2026-12-21T20:38:32Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "amulet15",
+   "num": 15,
+   "name_ru": "Игниферис",
+   "base": "Crimson Amulet",
+   "slot": "Amulet",
+   "req_level": 35,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "unique",
+    "name": "Igniferis",
+    "base_type": "Crimson Amulet",
+    "item_level": 35,
+    "mods": 7,
+    "unrecognized_mods": [
+     "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration"
+    ],
+    "granted_skills": [
+     "Level 9 Warmth"
+    ],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "2.3 Life Regeneration per second",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_3325883026"
+      ]
+     },
+     {
+      "text": "+17% to Fire Resistance",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_3372524247"
+      ]
+     },
+     {
+      "text": "26% increased Mana Regeneration Rate",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_789117908"
+      ]
+     },
+     {
+      "text": "25% increased Light Radius",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_1263695895"
+      ]
+     },
+     {
+      "text": "Life Recovery from Regeneration is not applied",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "explicit.stat_3947672598"
+      ]
+     },
+     {
+      "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+      "domain": "explicit",
+      "affix": null,
+      "tier": null,
+      "tids": []
+     },
+     {
+      "text": "Grants Skill: Level 9 Warmth",
+      "domain": "skill",
+      "affix": null,
+      "tier": null,
+      "tids": []
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4766.9,
+     "combined_dps": 4887.5,
+     "ehp": 4082.0,
+     "life": 923,
+     "es": 0,
+     "evasion": 2247,
+     "evade_pct": 53.0,
+     "res": [
+      75,
+      68,
+      75,
+      0
+     ],
+     "res_overcap": [
+      2,
+      0,
+      2
+     ],
+     "mana": 335,
+     "mana_s": -7.9,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 958,
+     "fire_max_hit": 3692,
+     "cold_max_hit": 2884,
+     "lightning_max_hit": 3692,
+     "chaos_max_hit": 923,
+     "dps_pct": 0.0,
+     "ehp_pct": -21.71,
+     "d_life": -140,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": 3.5,
+     "d_res": [
+      0,
+      -7,
+      0,
+      0
+     ],
+     "d_overcap": [
+      2,
+      0,
+      2
+     ],
+     "slot_tested": "Amulet"
+    },
+    "all_slots": [
+     {
+      "dps": 4766.9,
+      "combined_dps": 4887.5,
+      "ehp": 4082.0,
+      "life": 923,
+      "es": 0,
+      "evasion": 2247,
+      "evade_pct": 53.0,
+      "res": [
+       75,
+       68,
+       75,
+       0
+      ],
+      "res_overcap": [
+       2,
+       0,
+       2
+      ],
+      "mana": 335,
+      "mana_s": -7.9,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 958,
+      "fire_max_hit": 3692,
+      "cold_max_hit": 2884,
+      "lightning_max_hit": 3692,
+      "chaos_max_hit": 923,
+      "dps_pct": 0.0,
+      "ehp_pct": -21.71,
+      "d_life": -140,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": 3.5,
+      "d_res": [
+       0,
+       -7,
+       0,
+       0
+      ],
+      "d_overcap": [
+       2,
+       0,
+       2
+      ],
+      "slot_tested": "Amulet"
+     }
+    ],
+    "pob_text": "Rarity: UNIQUE\nIgniferis\nCrimson Amulet\nItem Level: 35\nLevelReq: 35\nImplicits: 2\n{implicit}2.3 Life Regeneration per second\n{implicit}Grants Skill: Level 9 Warmth\n+17% to Fire Resistance\n26% increased Mana Regeneration Rate\n25% increased Light Radius\nLife Recovery from Regeneration is not applied\nEvery 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 2.0,
+    "recommended_market_value_exalted": 2.0,
+    "alchemy": 1.9267,
+    "chaos": 0.1833,
+    "price_basis": "manual_comparables_refined",
+    "note": "6886 лотов Igniferis unique: median 2 ex (min 1).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 2.0,
+    "recommended_market_value_exalted": 2.0,
+    "price_basis": "securable_median",
+    "total_matches": 2907,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 1.0,
+     "securable_min_exalted": 1.0,
+     "p25_exalted": 2.0,
+     "median_exalted": 2.0,
+     "securable_median_exalted": 2.0,
+     "p75_exalted": 2.0,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "2.3 Life Regeneration per second",
+     "+17% to Fire Resistance",
+     "26% increased Mana Regeneration Rate",
+     "25% increased Light Radius",
+     "Life Recovery from Regeneration is not applied"
+    ],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WRTW6DMBCFr1LNGkVgY2xnF3XVM1RR5IKpRjKG-qdqhHz3miQLEGLnmTffzNPzDD6oED2cZxingKOFM3jdRqe-jIZUPPQsf84Q7pPOqrIdFNCjCdo9BexyG4fJYIvhtAA3SgkTgpakybO_ykS9XBgwryenkqdUvDD9t8U4YaQmNd9hFTuCuJBVxWUp9qfoEVORhjaSCcn2EDl0J2veZINSQLqmawFWDUsiH98We-3Q512vkN4dDn60b5chGh3WeT1zvK3q1dMph-G--Yxo8Se7S9lU9ufbA7IdnYtT0N0G7pXxDzalf8sgdxrqAQAA",
+    "listings": [
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 80,
+      "req_level": null,
+      "account": "Rikud0#3972",
+      "indexed_at": "2026-12-22T11:22:06Z"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 38,
+      "req_level": null,
+      "account": "botohare#5504",
+      "indexed_at": "2026-12-20T18:34:48Z"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 33,
+      "req_level": null,
+      "account": "SkiZel21#3178",
+      "indexed_at": "2026-12-21T19:21:43Z"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 68,
+      "req_level": null,
+      "account": "BigScaryWolf#2489",
+      "indexed_at": "2026-12-17T15:57:33Z"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 44,
+      "req_level": null,
+      "account": "Slommy#8660",
+      "indexed_at": "2026-12-22T05:28:44Z"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 70,
+      "req_level": null,
+      "account": "Fresh_XTRA#5040",
+      "indexed_at": "2026-12-22T04:40:39Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "ring16",
+   "num": 16,
+   "name_ru": "Кольцо без камня",
+   "base": "Unset Ring",
+   "slot": "Ring",
+   "req_level": 44,
+   "usable_now": false,
+   "parsed": {
+    "rarity": "normal",
+    "name": null,
+    "base_type": "Unset Ring",
+    "item_level": 46,
+    "mods": 1,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "Grants 1 additional Skill Slot",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_958696139"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4458.7,
+     "combined_dps": 4579.3,
+     "ehp": 4581.8,
+     "life": 1028,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      54,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      0
+     ],
+     "mana": 322,
+     "mana_s": -12.2,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1065,
+     "fire_max_hit": 4112,
+     "cold_max_hit": 4112,
+     "lightning_max_hit": 2235,
+     "chaos_max_hit": 1028,
+     "dps_pct": -6.47,
+     "ehp_pct": -12.13,
+     "d_life": -35,
+     "d_es": 0,
+     "d_mana": -13,
+     "d_mana_s": -0.8,
+     "d_res": [
+      0,
+      0,
+      -21,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      0
+     ],
+     "slot_tested": "Ring 2"
+    },
+    "all_slots": [
+     {
+      "dps": 4494.8,
+      "combined_dps": 4615.4,
+      "ehp": 4232.8,
+      "life": 991,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       67,
+       58,
+       69,
+       0
+      ],
+      "res_overcap": [
+       0,
+       0,
+       0
+      ],
+      "mana": 299,
+      "mana_s": -16.1,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": false,
+      "str_dex_int": [
+       22,
+       92,
+       7
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1025,
+      "fire_max_hit": 3003,
+      "cold_max_hit": 2360,
+      "lightning_max_hit": 3197,
+      "chaos_max_hit": 991,
+      "dps_pct": -5.71,
+      "ehp_pct": -18.82,
+      "d_life": -72,
+      "d_es": 0,
+      "d_mana": -36,
+      "d_mana_s": -4.7,
+      "d_res": [
+       -8,
+       -17,
+       -6,
+       0
+      ],
+      "d_overcap": [
+       0,
+       0,
+       0
+      ],
+      "slot_tested": "Ring 1"
+     },
+     {
+      "dps": 4458.7,
+      "combined_dps": 4579.3,
+      "ehp": 4581.8,
+      "life": 1028,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       54,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       0
+      ],
+      "mana": 322,
+      "mana_s": -12.2,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1065,
+      "fire_max_hit": 4112,
+      "cold_max_hit": 4112,
+      "lightning_max_hit": 2235,
+      "chaos_max_hit": 1028,
+      "dps_pct": -6.47,
+      "ehp_pct": -12.13,
+      "d_life": -35,
+      "d_es": 0,
+      "d_mana": -13,
+      "d_mana_s": -0.8,
+      "d_res": [
+       0,
+       0,
+       -21,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       0
+      ],
+      "slot_tested": "Ring 2"
+     }
+    ],
+    "pob_text": "Rarity: NORMAL\nUnset Ring\nItem Level: 46\nLevelReq: 44\nImplicits: 1\n{implicit}Grants 1 additional Skill Slot\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 0.758,
+    "recommended_market_value_exalted": 0.758,
+    "alchemy": 0.7302,
+    "chaos": 0.0695,
+    "price_basis": "manual_comparables_refined",
+    "note": "5817 лотов Unset Ring normal: median 0.758 ex (1 regal).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 0.758,
+    "recommended_market_value_exalted": 0.758,
+    "price_basis": "securable_median",
+    "total_matches": 10000,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 0.2062,
+     "securable_min_exalted": 0.2062,
+     "p25_exalted": 0.758,
+     "median_exalted": 0.758,
+     "securable_median_exalted": 0.758,
+     "p75_exalted": 0.758,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "Grants 1 additional Skill Slot"
+    ],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQ3QqDMAyF3yXXIhtjMn2VIdLVKoH-LU0HIn33tXqjsOWqyXdyTugKgQXHAN0KzjM6Cx0EJSOJl1aQqo1n_FyBF68yFXaECibUrGgHOOYxGq9RItdlYWjvj6Ztrrc2Sz9CR1UCDGb3S0p96g8Gu_Fw6A9PKVjNjpbTfUJKFUKe1oR2LkeSIOSzyDobLb5zckpZYTDIfxmOKHpW42l_EjpsH2CQyNFvWuoLn7VH6UMBAAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 73,
+      "req_level": 44,
+      "account": "1993Greed#1405",
+      "indexed_at": "2026-12-22T11:19:55Z"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 74,
+      "req_level": 44,
+      "account": "anakeevt#0555",
+      "indexed_at": "2026-12-22T05:46:44Z"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 72,
+      "req_level": 44,
+      "account": "twonight03#7257",
+      "indexed_at": "2026-12-21T15:46:22Z"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 64,
+      "req_level": 44,
+      "account": "GloriouslyIncandecent#6358",
+      "indexed_at": "2026-12-20T16:25:38Z"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 79,
+      "req_level": 44,
+      "account": "riririk#9714",
+      "indexed_at": "2026-12-22T07:42:35Z"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 50,
+      "req_level": 44,
+      "account": "Sangdraxz#6157",
+      "indexed_at": "2026-12-21T04:24:00Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "bow17",
+   "num": 17,
+   "name_ru": "Нежелающая осада",
+   "base": "Shortbow",
+   "slot": "Weapon 1",
+   "req_level": 8,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Loath Siege",
+    "base_type": "Shortbow",
+    "item_level": 8,
+    "mods": 7,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": true,
+    "mods_list": [
+     {
+      "text": "Adds 2 to 20 Lightning Damage",
+      "domain": "rune",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "rune.stat_3336890334"
+      ]
+     },
+     {
+      "text": "48% increased Physical Damage",
+      "domain": "explicit",
+      "affix": "Heavy",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_1509134228"
+      ]
+     },
+     {
+      "text": "Adds 4 to 8 Cold Damage",
+      "domain": "explicit",
+      "affix": "Chilled",
+      "tier": 9,
+      "tids": [
+       "explicit.stat_1037193709"
+      ]
+     },
+     {
+      "text": "Adds 2 to 4 Physical Damage",
+      "domain": "explicit",
+      "affix": "Glinting",
+      "tier": 9,
+      "tids": [
+       "explicit.stat_1940865751"
+      ]
+     },
+     {
+      "text": "Gain 3 Life per Enemy Hit with Attacks",
+      "domain": "fractured",
+      "affix": "of Restoration",
+      "tier": 3,
+      "tids": [
+       "fractured.stat_2797971005"
+      ]
+     },
+     {
+      "text": "5% increased Attack Speed",
+      "domain": "explicit",
+      "affix": "of Skill",
+      "tier": 5,
+      "tids": [
+       "explicit.stat_210067635",
+       "explicit.stat_681332047"
+      ]
+     },
+     {
+      "text": "+7 to Dexterity",
+      "domain": "explicit",
+      "affix": "of the Mongoose",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_3261801346"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 2869.7,
+     "combined_dps": 2902.2,
+     "ehp": 5214.0,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      2
+     ],
+     "mana": 335,
+     "mana_s": -14.26,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      99,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1104,
+     "fire_max_hit": 4252,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 4252,
+     "chaos_max_hit": 1063,
+     "dps_pct": -39.8,
+     "ehp_pct": 0.0,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": -2.86,
+     "d_res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      2
+     ],
+     "slot_tested": "Weapon 1"
+    },
+    "all_slots": [
+     {
+      "dps": 2869.7,
+      "combined_dps": 2902.2,
+      "ehp": 5214.0,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       2
+      ],
+      "mana": 335,
+      "mana_s": -14.26,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       99,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1104,
+      "fire_max_hit": 4252,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 4252,
+      "chaos_max_hit": 1063,
+      "dps_pct": -39.8,
+      "ehp_pct": 0.0,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": -2.86,
+      "d_res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       2
+      ],
+      "slot_tested": "Weapon 1"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nLoath Siege\nShortbow\nQuality: 20\nSockets: S S\nItem Level: 8\nLevelReq: 8\nImplicits: 1\n{rune}Adds 2 to 20 Lightning Damage\n48% increased Physical Damage\nAdds 4 to 8 Cold Damage\nAdds 2 to 4 Physical Damage\n{fractured}Gain 3 Life per Enemy Hit with Attacks\n5% increased Attack Speed\n+7 to Dexterity\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 1.0,
+    "recommended_market_value_exalted": 1.0,
+    "alchemy": 0.9633,
+    "chaos": 0.0916,
+    "price_basis": "manual_comparables_refined",
+    "note": "729 лотов Shortbow rare lvl<=10: median 1 ex (min 0.758).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   }
+  },
+  {
+   "key": "bow18",
+   "num": 18,
+   "name_ru": "Артиллерийский лук",
+   "base": "Artillery Bow",
+   "slot": "Weapon 1",
+   "req_level": 45,
+   "usable_now": false,
+   "parsed": {
+    "rarity": "normal",
+    "name": null,
+    "base_type": "Artillery Bow",
+    "item_level": 48,
+    "mods": 0,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": []
+   },
+   "pob": {
+    "best": {
+     "dps": 2572.2,
+     "combined_dps": 2603.4,
+     "ehp": 5214.0,
+     "life": 1063,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      75,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      2
+     ],
+     "mana": 335,
+     "mana_s": -10.11,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      80,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1104,
+     "fire_max_hit": 4252,
+     "cold_max_hit": 4252,
+     "lightning_max_hit": 4252,
+     "chaos_max_hit": 1063,
+     "dps_pct": -46.04,
+     "ehp_pct": 0.0,
+     "d_life": 0,
+     "d_es": 0,
+     "d_mana": 0,
+     "d_mana_s": 1.29,
+     "d_res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      2
+     ],
+     "slot_tested": "Weapon 1"
+    },
+    "all_slots": [
+     {
+      "dps": 2572.2,
+      "combined_dps": 2603.4,
+      "ehp": 5214.0,
+      "life": 1063,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       2
+      ],
+      "mana": 335,
+      "mana_s": -10.11,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       80,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1104,
+      "fire_max_hit": 4252,
+      "cold_max_hit": 4252,
+      "lightning_max_hit": 4252,
+      "chaos_max_hit": 1063,
+      "dps_pct": -46.04,
+      "ehp_pct": 0.0,
+      "d_life": 0,
+      "d_es": 0,
+      "d_mana": 0,
+      "d_mana_s": 1.29,
+      "d_res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       2
+      ],
+      "slot_tested": "Weapon 1"
+     }
+    ],
+    "pob_text": "Rarity: NORMAL\nArtillery Bow\nItem Level: 48\nLevelReq: 45\nImplicits: 0\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 1.0,
+    "recommended_market_value_exalted": 1.0,
+    "alchemy": 0.9633,
+    "chaos": 0.0916,
+    "price_basis": "manual_comparables_refined",
+    "note": "414 лотов Artillery Bow normal: median 1 ex (min 0.62).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 0.2227,
+    "recommended_market_value_exalted": 0.2227,
+    "price_basis": "securable_median",
+    "total_matches": 10000,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 12,
+     "min_exalted": 0.2062,
+     "securable_min_exalted": 0.2062,
+     "p25_exalted": 0.2186,
+     "median_exalted": 0.2227,
+     "securable_median_exalted": 0.2227,
+     "p75_exalted": 0.2701,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QrDMAhF_8Xnsg_or4wybGpHII2ZMZQS-u9L2pcENp-8nKtXM0RFTRHGDBzUsocRIpkkODuCc7h4wc8MegQqFP0CA6zWKUkF0zk18ra9Gt20BpXeLEeXthMG9o-Z9xonKFZ7g2efvP2kcs5ZHJuN5t9-FklBaenmV3TxemWzIiy_aa0vAkZzNQ0BAAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 58,
+      "req_level": 54,
+      "account": "Leaf_Star#5552",
+      "indexed_at": "2026-12-20T10:00:56Z"
+     },
+     {
+      "name": "Mind Guide",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 65,
+      "req_level": 52,
+      "account": "elnnos#8113",
+      "indexed_at": "2026-12-21T04:10:18Z"
+     },
+     {
+      "name": "Blight Stinger",
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 66,
+      "req_level": 54,
+      "account": "audworltk1#3981",
+      "indexed_at": "2026-12-21T01:53:12Z"
+     },
+     {
+      "name": null,
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 60,
+      "req_level": 54,
+      "account": "RakeruUsagi#2600",
+      "indexed_at": "2026-12-21T20:35:04Z"
+     },
+     {
+      "name": null,
+      "base": "Double Limb Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 64,
+      "req_level": 54,
+      "account": "Habkeinname#0525",
+      "indexed_at": "2026-12-21T15:21:03Z"
+     },
+     {
+      "name": "Tempest Rain",
+      "base": "Tribal Bow",
+      "price_amount": 1.0,
+      "price_currency": "aug",
+      "price_exalted": 0.2227,
+      "ilvl": 58,
+      "req_level": 50,
+      "account": "R0bertt#9444",
+      "indexed_at": "2026-12-20T11:38:16Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "ring19",
+   "num": 19,
+   "name_ru": "Сумрачная кайма",
+   "base": "Emerald Ring",
+   "slot": "Ring",
+   "req_level": 26,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Dusky Rim",
+    "base_type": "Emerald Ring",
+    "item_level": 38,
+    "mods": 5,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "+141 to Accuracy Rating",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_803737631"
+      ]
+     },
+     {
+      "text": "Adds 4 to 7 Physical Damage to Attacks",
+      "domain": "explicit",
+      "affix": "Polished",
+      "tier": 7,
+      "tids": [
+       "explicit.stat_3032590688"
+      ]
+     },
+     {
+      "text": "15% increased Fire Damage",
+      "domain": "explicit",
+      "affix": "Sizzling",
+      "tier": 5,
+      "tids": [
+       "explicit.stat_3962278098"
+      ]
+     },
+     {
+      "text": "+14% to Cold Resistance",
+      "domain": "explicit",
+      "affix": "of the Penguin",
+      "tier": 7,
+      "tids": [
+       "explicit.stat_4220027924"
+      ]
+     },
+     {
+      "text": "5.2 Life Regeneration per second",
+      "domain": "explicit",
+      "affix": "of the Starfish",
+      "tier": 4,
+      "tids": [
+       "explicit.stat_3325883026"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4648.3,
+     "combined_dps": 4774.2,
+     "ehp": 4581.8,
+     "life": 1028,
+     "es": 0,
+     "evasion": 2550,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      54,
+      0
+     ],
+     "res_overcap": [
+      0,
+      27,
+      0
+     ],
+     "mana": 322,
+     "mana_s": -12.2,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1065,
+     "fire_max_hit": 4112,
+     "cold_max_hit": 4112,
+     "lightning_max_hit": 2235,
+     "chaos_max_hit": 1028,
+     "dps_pct": -2.49,
+     "ehp_pct": -12.13,
+     "d_life": -35,
+     "d_es": 0,
+     "d_mana": -13,
+     "d_mana_s": -0.8,
+     "d_res": [
+      0,
+      0,
+      -21,
+      0
+     ],
+     "d_overcap": [
+      0,
+      27,
+      0
+     ],
+     "slot_tested": "Ring 2"
+    },
+    "all_slots": [
+     {
+      "dps": 4677.7,
+      "combined_dps": 4803.6,
+      "ehp": 4495.1,
+      "life": 991,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       67,
+       72,
+       69,
+       0
+      ],
+      "res_overcap": [
+       0,
+       0,
+       0
+      ],
+      "mana": 299,
+      "mana_s": -16.1,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": false,
+      "str_dex_int": [
+       22,
+       92,
+       7
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1027,
+      "fire_max_hit": 3003,
+      "cold_max_hit": 3539,
+      "lightning_max_hit": 3197,
+      "chaos_max_hit": 991,
+      "dps_pct": -1.87,
+      "ehp_pct": -13.79,
+      "d_life": -72,
+      "d_es": 0,
+      "d_mana": -36,
+      "d_mana_s": -4.7,
+      "d_res": [
+       -8,
+       -3,
+       -6,
+       0
+      ],
+      "d_overcap": [
+       0,
+       0,
+       0
+      ],
+      "slot_tested": "Ring 1"
+     },
+     {
+      "dps": 4648.3,
+      "combined_dps": 4774.2,
+      "ehp": 4581.8,
+      "life": 1028,
+      "es": 0,
+      "evasion": 2550,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       54,
+       0
+      ],
+      "res_overcap": [
+       0,
+       27,
+       0
+      ],
+      "mana": 322,
+      "mana_s": -12.2,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1065,
+      "fire_max_hit": 4112,
+      "cold_max_hit": 4112,
+      "lightning_max_hit": 2235,
+      "chaos_max_hit": 1028,
+      "dps_pct": -2.49,
+      "ehp_pct": -12.13,
+      "d_life": -35,
+      "d_es": 0,
+      "d_mana": -13,
+      "d_mana_s": -0.8,
+      "d_res": [
+       0,
+       0,
+       -21,
+       0
+      ],
+      "d_overcap": [
+       0,
+       27,
+       0
+      ],
+      "slot_tested": "Ring 2"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nDusky Rim\nEmerald Ring\nItem Level: 38\nLevelReq: 26\nImplicits: 1\n{implicit}+141 to Accuracy Rating\nAdds 4 to 7 Physical Damage to Attacks\n15% increased Fire Damage\n+14% to Cold Resistance\n5.2 Life Regeneration per second\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 10.913,
+    "recommended_market_value_exalted": 10.913,
+    "alchemy": 10.5129,
+    "chaos": 1.0,
+    "price_basis": "manual_comparables_refined",
+    "note": "Целевой запрос по 3 модам дал 4 лота (2 ex, 10.9 ex, две по 1 div); широкий exact-check 35 лотов median 10.9 ex (~1 chaos).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 15.3292,
+    "recommended_market_value_exalted": 10.913,
+    "price_basis": "securable_median",
+    "total_matches": 35,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 1.0,
+     "securable_min_exalted": 1.0,
+     "p25_exalted": 10.0,
+     "median_exalted": 10.913,
+     "securable_median_exalted": 10.913,
+     "p75_exalted": 27.2826,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "+141 to Accuracy Rating",
+     "Adds 4 to 7 Physical Damage to Attacks",
+     "15% increased Fire Damage",
+     "+14% to Cold Resistance",
+     "5.2 Life Regeneration per second"
+    ],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WR0Y6DIBRE_4VnYxBcxP7KpmlYpM1NENwLbLYx_Hux7YPGyhPc4TCTYSYhqpgCOc3ETxG8IycSjE6ofqwhuXrqRf6eSbxPpqjKDaQiV7DR4EuAoYxhnCxoiPUCXCTlHe8Eb8rVP2WTWQxGKK83TORcvSHzv4Y45eyrp0LKHdUeMr1grJO03zMNP4JaxihlXc_aD_EOnUo4KTllYp-uFjLncz6venn1dVmdV1utorl5vG9qV1qbEMq0RnC3pXtUCHF7yXmXHPwW81yCFvugjzw8YpqiGTb8Vdnw_NcRED1-Vpf1AGarFjkaAgAA",
+    "listings": [
+     {
+      "name": "Vengeance Whorl",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 77,
+      "req_level": 52,
+      "account": "Jvant#5797",
+      "indexed_at": "2026-12-22T10:44:40Z"
+     },
+     {
+      "name": "Apocalypse Spiral",
+      "base": "Emerald Ring",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 80,
+      "req_level": 56,
+      "account": "Rihner#5399",
+      "indexed_at": "2026-12-22T08:25:04Z"
+     },
+     {
+      "name": "Spirit Eye",
+      "base": "Emerald Ring",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 55,
+      "req_level": 43,
+      "account": "Vallakar#2105",
+      "indexed_at": "2026-12-18T19:41:14Z"
+     },
+     {
+      "name": "Behemoth Whorl",
+      "base": "Emerald Ring",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 67,
+      "req_level": 48,
+      "account": "Gwyn2#0826",
+      "indexed_at": "2026-12-15T22:30:36Z"
+     },
+     {
+      "name": "Spirit Hold",
+      "base": "Emerald Ring",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 68,
+      "req_level": 43,
+      "account": "szlyjyhblade#0913",
+      "indexed_at": "2026-12-20T13:23:05Z"
+     },
+     {
+      "name": "Rift Circle",
+      "base": "Emerald Ring",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 80,
+      "req_level": 60,
+      "account": "LalMiniona#5734",
+      "indexed_at": "2026-12-19T14:47:29Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "ring20",
+   "num": 20,
+   "name_ru": "Скорбная спираль",
+   "base": "Ruby Ring",
+   "slot": "Ring",
+   "req_level": 32,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Grievous Spiral",
+    "base_type": "Ruby Ring",
+    "item_level": 48,
+    "mods": 5,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "+20% to Fire Resistance",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_3372524247"
+      ]
+     },
+     {
+      "text": "Adds 10 to 16 Fire Damage to Attacks",
+      "domain": "explicit",
+      "affix": "Burning",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_1573130764"
+      ]
+     },
+     {
+      "text": "+9 to Evasion Rating",
+      "domain": "explicit",
+      "affix": "Agile",
+      "tier": 9,
+      "tids": [
+       "explicit.stat_2144192055",
+       "explicit.stat_53045048"
+      ]
+     },
+     {
+      "text": "+10% to all Elemental Resistances",
+      "domain": "explicit",
+      "affix": "of the Kaleidoscope",
+      "tier": 3,
+      "tids": [
+       "explicit.stat_2901986750"
+      ]
+     },
+     {
+      "text": "+25% to Fire Resistance",
+      "domain": "explicit",
+      "affix": "of the Kiln",
+      "tier": 5,
+      "tids": [
+       "explicit.stat_3372524247"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4840.8,
+     "combined_dps": 5014.8,
+     "ehp": 4790.1,
+     "life": 1028,
+     "es": 0,
+     "evasion": 2572,
+     "evade_pct": 56.0,
+     "res": [
+      75,
+      75,
+      64,
+      0
+     ],
+     "res_overcap": [
+      55,
+      23,
+      0
+     ],
+     "mana": 322,
+     "mana_s": -12.2,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1067,
+     "fire_max_hit": 4112,
+     "cold_max_hit": 4112,
+     "lightning_max_hit": 2856,
+     "chaos_max_hit": 1028,
+     "dps_pct": 1.55,
+     "ehp_pct": -8.13,
+     "d_life": -35,
+     "d_es": 0,
+     "d_mana": -13,
+     "d_mana_s": -0.8,
+     "d_res": [
+      0,
+      0,
+      -11,
+      0
+     ],
+     "d_overcap": [
+      55,
+      23,
+      0
+     ],
+     "slot_tested": "Ring 2"
+    },
+    "all_slots": [
+     {
+      "dps": 4871.2,
+      "combined_dps": 5045.1,
+      "ehp": 4703.3,
+      "life": 991,
+      "es": 0,
+      "evasion": 2572,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       68,
+       75,
+       0
+      ],
+      "res_overcap": [
+       47,
+       0,
+       4
+      ],
+      "mana": 299,
+      "mana_s": -16.1,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": false,
+      "str_dex_int": [
+       22,
+       92,
+       7
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1030,
+      "fire_max_hit": 3964,
+      "cold_max_hit": 3097,
+      "lightning_max_hit": 3964,
+      "chaos_max_hit": 991,
+      "dps_pct": 2.19,
+      "ehp_pct": -9.79,
+      "d_life": -72,
+      "d_es": 0,
+      "d_mana": -36,
+      "d_mana_s": -4.7,
+      "d_res": [
+       0,
+       -7,
+       0,
+       0
+      ],
+      "d_overcap": [
+       47,
+       0,
+       4
+      ],
+      "slot_tested": "Ring 1"
+     },
+     {
+      "dps": 4840.8,
+      "combined_dps": 5014.8,
+      "ehp": 4790.1,
+      "life": 1028,
+      "es": 0,
+      "evasion": 2572,
+      "evade_pct": 56.0,
+      "res": [
+       75,
+       75,
+       64,
+       0
+      ],
+      "res_overcap": [
+       55,
+       23,
+       0
+      ],
+      "mana": 322,
+      "mana_s": -12.2,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1067,
+      "fire_max_hit": 4112,
+      "cold_max_hit": 4112,
+      "lightning_max_hit": 2856,
+      "chaos_max_hit": 1028,
+      "dps_pct": 1.55,
+      "ehp_pct": -8.13,
+      "d_life": -35,
+      "d_es": 0,
+      "d_mana": -13,
+      "d_mana_s": -0.8,
+      "d_res": [
+       0,
+       0,
+       -11,
+       0
+      ],
+      "d_overcap": [
+       55,
+       23,
+       0
+      ],
+      "slot_tested": "Ring 2"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nGrievous Spiral\nRuby Ring\nItem Level: 48\nLevelReq: 32\nImplicits: 1\n{implicit}+20% to Fire Resistance\nAdds 10 to 16 Fire Damage to Attacks\n+9 to Evasion Rating\n+10% to all Elemental Resistances\n+25% to Fire Resistance\n"
+   },
+   "verdict_hint": [
+    "DPS +1.6%"
+   ],
+   "price": {
+    "estimated_exalted": 54.5651,
+    "recommended_market_value_exalted": 54.5651,
+    "alchemy": 52.5645,
+    "chaos": 5.0,
+    "price_basis": "manual_comparables_refined",
+    "note": "13 лотов Ruby Ring с fire>=10/allres>=10/fireres>=25/eva>=9 lvl<=45: 1c-15c, median первых 13 ~1 div; наша оценка ~5 chaos.",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 32.2174,
+    "recommended_market_value_exalted": 32.7391,
+    "price_basis": "securable_median",
+    "total_matches": 234,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 14,
+     "min_exalted": 5.0,
+     "securable_min_exalted": 5.0,
+     "p25_exalted": 21.826,
+     "median_exalted": 32.7391,
+     "securable_median_exalted": 32.7391,
+     "p75_exalted": 38.1848,
+     "count_whisper": 0
+    },
+    "query_strategy": "exact",
+    "relaxation_steps": 0,
+    "matched_filters": [
+     "+20% to Fire Resistance",
+     "Adds 10 to 16 Fire Damage to Attacks",
+     "+9 to Evasion Rating",
+     "+10% to all Elemental Resistances",
+     "+25% to Fire Resistance"
+    ],
+    "dropped_filters": [],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA32S0Y6DIBBF_4Vn0wBC1f7KxjQs0mYSBXeAzTaGf19s-6CrLk_AncO9MEzEBxWiJ5eJuDGAs-RCvNER1WdvSCqeepY_JhIeo8mqsh0pyA36YPAlQJe3YRh70BBOM3Aty4pLLriocu236qOZHQbIx7M6peINmZ8lxGRVspJWZ7GF2BHEG8qa-lxJuoGaI-afdJyn1M7Y-7baRRu2cdLOC_zJxYRgDadSbujDB5AlFZKKeo9oU7vwfOW7LtaLqVbB3B0-Vk1VWhvv8-4Jwd7nzqJCCOsi62y08JWdU86Yvb0-8nCIcQymW_E31fvnrxkA0eG-Oo9f4wCPyHgCAAA",
+    "listings": [
+     {
+      "name": "Phoenix Turn",
+      "base": "Ruby Ring",
+      "price_amount": 5.0,
+      "price_currency": "exalted",
+      "price_exalted": 5.0,
+      "ilvl": 82,
+      "req_level": 52,
+      "account": "Raymax#3665",
+      "indexed_at": "2026-12-22T04:13:50Z"
+     },
+     {
+      "name": "Victory Whorl",
+      "base": "Ruby Ring",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 80,
+      "req_level": 43,
+      "account": "DerICh23#1560",
+      "indexed_at": "2026-12-21T00:30:22Z"
+     },
+     {
+      "name": "Torment Loop",
+      "base": "Ruby Ring",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 81,
+      "req_level": 48,
+      "account": "purin#6585",
+      "indexed_at": "2026-12-22T10:07:03Z"
+     },
+     {
+      "name": "Corruption Nail",
+      "base": "Ruby Ring",
+      "price_amount": 2.0,
+      "price_currency": "chaos",
+      "price_exalted": 21.826,
+      "ilvl": 79,
+      "req_level": 52,
+      "account": "manhcomvp#7410",
+      "indexed_at": "2026-12-22T05:41:10Z"
+     },
+     {
+      "name": "Kraken Circle",
+      "base": "Ruby Ring",
+      "price_amount": 2.0,
+      "price_currency": "chaos",
+      "price_exalted": 21.826,
+      "ilvl": 83,
+      "req_level": 48,
+      "account": "RuluX#5676",
+      "indexed_at": "2026-12-21T15:36:10Z"
+     },
+     {
+      "name": "Dire Loop",
+      "base": "Ruby Ring",
+      "price_amount": 3.0,
+      "price_currency": "chaos",
+      "price_exalted": 32.7391,
+      "ilvl": 82,
+      "req_level": 56,
+      "account": "Owenge#2674",
+      "indexed_at": "2026-12-18T11:47:29Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "amulet21",
+   "num": 21,
+   "name_ru": "Мучительная неволя",
+   "base": "Pearlescent Amulet",
+   "slot": "Amulet",
+   "req_level": 36,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Painful Bond",
+    "base_type": "Pearlescent Amulet",
+    "item_level": 46,
+    "mods": 6,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "+9% to all Elemental Resistances",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_2901986750"
+      ]
+     },
+     {
+      "text": "+24 to maximum Energy Shield",
+      "domain": "explicit",
+      "affix": "Glittering",
+      "tier": 8,
+      "tids": [
+       "explicit.stat_3489782002",
+       "explicit.stat_4052037485"
+      ]
+     },
+     {
+      "text": "13% increased Rarity of Items found",
+      "domain": "explicit",
+      "affix": "Collector's",
+      "tier": 2,
+      "tids": [
+       "explicit.stat_3917489142",
+       "explicit.stat_2306002879"
+      ]
+     },
+     {
+      "text": "+46 to Spirit",
+      "domain": "explicit",
+      "affix": "Marchioness'",
+      "tier": 2,
+      "tids": [
+       "explicit.stat_2704225257",
+       "explicit.stat_3981240776"
+      ]
+     },
+     {
+      "text": "+8% to all Elemental Resistances",
+      "domain": "explicit",
+      "affix": "of the Prism",
+      "tier": 5,
+      "tids": [
+       "explicit.stat_2901986750"
+      ]
+     },
+     {
+      "text": "+13% to Chaos Resistance",
+      "domain": "explicit",
+      "affix": "of Eviction",
+      "tier": 4,
+      "tids": [
+       "explicit.stat_2923486259"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4766.9,
+     "combined_dps": 4887.5,
+     "ehp": 4385.1,
+     "life": 923,
+     "es": 24,
+     "evasion": 2247,
+     "evade_pct": 53.0,
+     "res": [
+      75,
+      75,
+      75,
+      13
+     ],
+     "res_overcap": [
+      2,
+      10,
+      19
+     ],
+     "mana": 335,
+     "mana_s": -11.4,
+     "mana_sustainable": false,
+     "spirit": [
+      106,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 984,
+     "fire_max_hit": 3788,
+     "cold_max_hit": 3788,
+     "lightning_max_hit": 3788,
+     "chaos_max_hit": 1075,
+     "dps_pct": 0.0,
+     "ehp_pct": -15.9,
+     "d_life": -140,
+     "d_es": 24,
+     "d_mana": 0,
+     "d_mana_s": 0.0,
+     "d_res": [
+      0,
+      0,
+      0,
+      13
+     ],
+     "d_overcap": [
+      2,
+      10,
+      19
+     ],
+     "slot_tested": "Amulet"
+    },
+    "all_slots": [
+     {
+      "dps": 4766.9,
+      "combined_dps": 4887.5,
+      "ehp": 4385.1,
+      "life": 923,
+      "es": 24,
+      "evasion": 2247,
+      "evade_pct": 53.0,
+      "res": [
+       75,
+       75,
+       75,
+       13
+      ],
+      "res_overcap": [
+       2,
+       10,
+       19
+      ],
+      "mana": 335,
+      "mana_s": -11.4,
+      "mana_sustainable": false,
+      "spirit": [
+       106,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 984,
+      "fire_max_hit": 3788,
+      "cold_max_hit": 3788,
+      "lightning_max_hit": 3788,
+      "chaos_max_hit": 1075,
+      "dps_pct": 0.0,
+      "ehp_pct": -15.9,
+      "d_life": -140,
+      "d_es": 24,
+      "d_mana": 0,
+      "d_mana_s": 0.0,
+      "d_res": [
+       0,
+       0,
+       0,
+       13
+      ],
+      "d_overcap": [
+       2,
+       10,
+       19
+      ],
+      "slot_tested": "Amulet"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nPainful Bond\nPearlescent Amulet\nItem Level: 46\nLevelReq: 36\nImplicits: 1\n{implicit}+9% to all Elemental Resistances\n+24 to maximum Energy Shield\n13% increased Rarity of Items found\n+46 to Spirit\n+8% to all Elemental Resistances\n+13% to Chaos Resistance\n"
+   },
+   "verdict_hint": [],
+   "price": {
+    "estimated_exalted": 163.6954,
+    "recommended_market_value_exalted": 163.6954,
+    "alchemy": 157.6935,
+    "chaos": 15.0,
+    "price_basis": "manual_comparables_refined",
+    "note": "70 лотов с +46 Spirit, total ele res>=43%, chaos>=11, ES/rarity: median 15 chaos (min 1-2 chaos).",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 225.7664,
+    "recommended_market_value_exalted": 163.6954,
+    "price_basis": "securable_median",
+    "total_matches": 70,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 10.913,
+     "securable_min_exalted": 10.913,
+     "p25_exalted": 109.1302,
+     "median_exalted": 163.6954,
+     "securable_median_exalted": 163.6954,
+     "p75_exalted": 300.8,
+     "count_whisper": 0
+    },
+    "query_strategy": "pseudo_resist_core",
+    "relaxation_steps": 1,
+    "matched_filters": [
+     "Total Elemental Resistance >= 43% (85% of 51%)",
+     "Total Chaos Resistance >= 11% (85% of 13%)",
+     "+24 to maximum Energy Shield",
+     "13% increased Rarity of Items found",
+     "+46 to Spirit"
+    ],
+    "dropped_filters": [
+     "+9% to all Elemental Resistances (collapsed into pseudo Total Ele Res)",
+     "+8% to all Elemental Resistances (collapsed into pseudo Total Ele Res)",
+     "+13% to Chaos Resistance (collapsed into pseudo Total Chaos Res)"
+    ],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA62S3W6EIBCF34VrYxCx6r5KYwzF2ZYEwYWh6cb47sW1SbXqXpUbfg5nvgOZkXgUGDy5jMQOqKwhF-JBBifeNJApeehRfh0J3geIqjAdSchVaQS3CKqLx4OH0Nl0mVq0KHQLGnow88qBV7GSkRC9n0IHmIm9ijieT1PypIj8ENY_K5BlvwXga9BKKkzn2G1eZyWv6oyzQ1Mz235eJW0wuL81Hbz0DyMCyopRumcwehaM04LRPGYrDk3_EoyVlDNWsKLcufP6_MeqjHFali-HpmZqVtwlY7var5ZSILxbd990lpASvI-nqeiDBpwbzAmncHvNWBOMukX4FINGvJdnFOtcGBC6jf8qtH80b6-cs-5Yncc3PIeXcP8CAAA",
+    "listings": [
+     {
+      "name": "Tempest Gorget",
+      "base": "Lapis Amulet",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 83,
+      "req_level": 65,
+      "account": "Williams482#6336",
+      "indexed_at": "2026-12-21T21:01:26Z"
+     },
+     {
+      "name": "Rage Rosary",
+      "base": "Amber Amulet",
+      "price_amount": 2.0,
+      "price_currency": "chaos",
+      "price_exalted": 21.826,
+      "ilvl": 80,
+      "req_level": 56,
+      "account": "hank870430#3885",
+      "indexed_at": "2026-12-21T16:02:28Z"
+     },
+     {
+      "name": "Phoenix Noose",
+      "base": "Lapis Amulet",
+      "price_amount": 2.0,
+      "price_currency": "chaos",
+      "price_exalted": 21.826,
+      "ilvl": 81,
+      "req_level": 52,
+      "account": "BoondockSaint#2040",
+      "indexed_at": "2026-12-22T05:55:20Z"
+     },
+     {
+      "name": "Morbid Torc",
+      "base": "Amber Amulet",
+      "price_amount": 10.0,
+      "price_currency": "chaos",
+      "price_exalted": 109.1302,
+      "ilvl": 81,
+      "req_level": 64,
+      "account": "heyu2#3723",
+      "indexed_at": "2026-12-22T10:54:08Z"
+     },
+     {
+      "name": "Maelström Medallion",
+      "base": "Jade Amulet",
+      "price_amount": 10.0,
+      "price_currency": "chaos",
+      "price_exalted": 109.1302,
+      "ilvl": 79,
+      "req_level": 56,
+      "account": "Cabbaged#6556",
+      "indexed_at": "2026-12-22T06:45:19Z"
+     },
+     {
+      "name": "Woe Beads",
+      "base": "Stellar Amulet",
+      "price_amount": 10.0,
+      "price_currency": "chaos",
+      "price_exalted": 109.1302,
+      "ilvl": 81,
+      "req_level": 56,
+      "account": "ArtsyCraftsy#1344",
+      "indexed_at": "2026-12-21T02:18:26Z"
+     }
+    ]
+   }
+  },
+  {
+   "key": "ring22",
+   "num": 22,
+   "name_ru": "Катастрофическая петля",
+   "base": "Emerald Ring",
+   "slot": "Ring",
+   "req_level": 37,
+   "usable_now": true,
+   "parsed": {
+    "rarity": "rare",
+    "name": "Catastrophic Loop",
+    "base_type": "Emerald Ring",
+    "item_level": 50,
+    "mods": 5,
+    "unrecognized_mods": [],
+    "granted_skills": [],
+    "fractured": false,
+    "mods_list": [
+     {
+      "text": "+144 to Accuracy Rating",
+      "domain": "implicit",
+      "affix": null,
+      "tier": null,
+      "tids": [
+       "implicit.stat_803737631"
+      ]
+     },
+     {
+      "text": "+86 to Evasion Rating",
+      "domain": "explicit",
+      "affix": "Blurred",
+      "tier": 5,
+      "tids": [
+       "explicit.stat_2144192055",
+       "explicit.stat_53045048"
+      ]
+     },
+     {
+      "text": "Adds 10 to 15 Fire Damage to Attacks",
+      "domain": "explicit",
+      "affix": "Burning",
+      "tier": 6,
+      "tids": [
+       "explicit.stat_1573130764"
+      ]
+     },
+     {
+      "text": "19% increased Rarity of Items found",
+      "domain": "explicit",
+      "affix": "Hoarder's",
+      "tier": 1,
+      "tids": [
+       "explicit.stat_3917489142",
+       "explicit.stat_2306002879"
+      ]
+     },
+     {
+      "text": "Leeches 7.46% of Physical Damage as Life",
+      "domain": "explicit",
+      "affix": "of the Remora",
+      "tier": 3,
+      "tids": [
+       "explicit.stat_55876295"
+      ]
+     }
+    ]
+   },
+   "pob": {
+    "best": {
+     "dps": 4826.6,
+     "combined_dps": 4997.6,
+     "ehp": 4821.6,
+     "life": 1028,
+     "es": 0,
+     "evasion": 2760,
+     "evade_pct": 58.0,
+     "res": [
+      75,
+      75,
+      54,
+      0
+     ],
+     "res_overcap": [
+      0,
+      13,
+      0
+     ],
+     "mana": 322,
+     "mana_s": -12.2,
+     "mana_sustainable": false,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      22,
+      92,
+      25
+     ],
+     "req": [
+      20,
+      65,
+      15
+     ],
+     "movement": 1.242,
+     "phys_max_hit": 1065,
+     "fire_max_hit": 4112,
+     "cold_max_hit": 4112,
+     "lightning_max_hit": 2235,
+     "chaos_max_hit": 1028,
+     "dps_pct": 1.25,
+     "ehp_pct": -7.53,
+     "d_life": -35,
+     "d_es": 0,
+     "d_mana": -13,
+     "d_mana_s": -0.8,
+     "d_res": [
+      0,
+      0,
+      -21,
+      0
+     ],
+     "d_overcap": [
+      0,
+      13,
+      0
+     ],
+     "slot_tested": "Ring 2"
+    },
+    "all_slots": [
+     {
+      "dps": 4856.0,
+      "combined_dps": 5027.0,
+      "ehp": 4454.3,
+      "life": 991,
+      "es": 0,
+      "evasion": 2760,
+      "evade_pct": 58.0,
+      "res": [
+       67,
+       58,
+       69,
+       0
+      ],
+      "res_overcap": [
+       0,
+       0,
+       0
+      ],
+      "mana": 299,
+      "mana_s": -16.1,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": false,
+      "str_dex_int": [
+       22,
+       92,
+       7
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1025,
+      "fire_max_hit": 3003,
+      "cold_max_hit": 2360,
+      "lightning_max_hit": 3197,
+      "chaos_max_hit": 991,
+      "dps_pct": 1.87,
+      "ehp_pct": -14.57,
+      "d_life": -72,
+      "d_es": 0,
+      "d_mana": -36,
+      "d_mana_s": -4.7,
+      "d_res": [
+       -8,
+       -17,
+       -6,
+       0
+      ],
+      "d_overcap": [
+       0,
+       0,
+       0
+      ],
+      "slot_tested": "Ring 1"
+     },
+     {
+      "dps": 4826.6,
+      "combined_dps": 4997.6,
+      "ehp": 4821.6,
+      "life": 1028,
+      "es": 0,
+      "evasion": 2760,
+      "evade_pct": 58.0,
+      "res": [
+       75,
+       75,
+       54,
+       0
+      ],
+      "res_overcap": [
+       0,
+       13,
+       0
+      ],
+      "mana": 322,
+      "mana_s": -12.2,
+      "mana_sustainable": false,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       22,
+       92,
+       25
+      ],
+      "req": [
+       20,
+       65,
+       15
+      ],
+      "movement": 1.242,
+      "phys_max_hit": 1065,
+      "fire_max_hit": 4112,
+      "cold_max_hit": 4112,
+      "lightning_max_hit": 2235,
+      "chaos_max_hit": 1028,
+      "dps_pct": 1.25,
+      "ehp_pct": -7.53,
+      "d_life": -35,
+      "d_es": 0,
+      "d_mana": -13,
+      "d_mana_s": -0.8,
+      "d_res": [
+       0,
+       0,
+       -21,
+       0
+      ],
+      "d_overcap": [
+       0,
+       13,
+       0
+      ],
+      "slot_tested": "Ring 2"
+     }
+    ],
+    "pob_text": "Rarity: RARE\nCatastrophic Loop\nEmerald Ring\nItem Level: 50\nLevelReq: 37\nImplicits: 1\n{implicit}+144 to Accuracy Rating\n+86 to Evasion Rating\nAdds 10 to 15 Fire Damage to Attacks\n19% increased Rarity of Items found\nLeeches 7.46% of Physical Damage as Life\n"
+   },
+   "verdict_hint": [
+    "DPS +1.2%"
+   ],
+   "price": {
+    "estimated_exalted": 10.913,
+    "recommended_market_value_exalted": 10.913,
+    "alchemy": 10.5129,
+    "chaos": 1.0,
+    "price_basis": "manual_comparables_refined",
+    "note": "21 лот Emerald Ring с fire>=10/eva>=80/rarity>=15: median 1 chaos (10.9 ex), p25 7 ex; наш leech 7.46% — оценка ~1 chaos.",
+    "source": "reports/stash_reprice_char10.json + targeted trade2 queries 2026-12-22"
+   },
+   "price_tool_exact": {
+    "estimated_exalted": 1.0,
+    "recommended_market_value_exalted": 1.0,
+    "price_basis": "securable_median",
+    "total_matches": 9074,
+    "distribution": {
+     "count_total": 15,
+     "count_securable": 15,
+     "min_exalted": 0.758,
+     "securable_min_exalted": 0.758,
+     "p25_exalted": 1.0,
+     "median_exalted": 1.0,
+     "securable_median_exalted": 1.0,
+     "p75_exalted": 1.0,
+     "count_whisper": 0
+    },
+    "query_strategy": "relaxed_core",
+    "relaxation_steps": 1,
+    "matched_filters": [
+     "+86 to Evasion Rating",
+     "Adds 10 to 15 Fire Damage to Attacks",
+     "19% increased Rarity of Items found"
+    ],
+    "dropped_filters": [
+     "+144 to Accuracy Rating (tertiary)",
+     "Leeches 7.46% of Physical Damage as Life (tertiary)"
+    ],
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA62S3YrDIBCF38XrUNRofvoqSyiusUWwmh21bAm-e7WFkpCUvVmvdM58cw6MM_JBhOjRcUZuCtpZdEReyQji2yiUqqee5a8ZhfuksirsiCp01iYoeAl6zGX1OxktdTgU4ER4W5Matw3LvTdhoioOV53HE5zSkKr3POmiDduu9KcHJYyRnmLON3TTpeKwA_EaM45Zt4v8S6y6Jy3resLoluafYtEaNxjTru13oSENC99XxtPivbhKEdTFwX21USGl8j5XD6DtpawVBOiwbrLORqt_snXKMbO5l588HECcghpX_FkY__wyVw3gYF8t5wFGcFNJdQIAAA",
+    "listings": [
+     {
+      "name": "Soul Knuckle",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 56,
+      "req_level": 37,
+      "account": "Steve147#8457",
+      "indexed_at": "2026-12-22T05:09:29Z"
+     },
+     {
+      "name": "Gloom Gyre",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 79,
+      "req_level": 60,
+      "account": "DameonVi#7667",
+      "indexed_at": "2026-12-19T13:16:50Z"
+     },
+     {
+      "name": "Brood Gyre",
+      "base": "Prismatic Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 55,
+      "req_level": 43,
+      "account": "aporkour#3671",
+      "indexed_at": "2026-12-21T19:18:15Z"
+     },
+     {
+      "name": "Victory Coil",
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 65,
+      "req_level": 52,
+      "account": "Prince#7921",
+      "indexed_at": "2026-12-17T23:46:29Z"
+     },
+     {
+      "name": "Mind Twirl",
+      "base": "Gold Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 81,
+      "req_level": 52,
+      "account": "chytryyy#7885",
+      "indexed_at": "2026-12-22T06:51:56Z"
+     },
+     {
+      "name": "Demon Eye",
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 80,
+      "req_level": 48,
+      "account": "zemoza#5569",
+      "indexed_at": "2026-12-21T18:41:57Z"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,6337 @@
+{
+ "0": {
+  "num": 0,
+  "name_ru": "Душевная плеть",
+  "base": "Linen Belt",
+  "slot": "Belt",
+  "req_level": 2,
+  "attempts": [
+   {
+    "label": "linen_belt_rare_lvl<=10",
+    "total_matches": 514,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.758,
+     "p25": 1.0,
+     "median": 1.0,
+     "p75": 1.0,
+     "max": 1.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQoCMQxFryJZF9Ftl669gQySqVEKtR2bjDiU3t1UEToLs0nyX_L5BVhQZgZbIE3iUwQLTG7OOAaCaj5c8amALBMpxXgBA1cfhHIDQx3Mjx19pLg5UJD-5Pt67vZudCh0S3lZJUDniFnV7di8NEbG7GV9pJImrA3S4497eIbW7vgCu9_VVm_rglJC8wAAAA",
+    "listings": [
+     {
+      "name": "Vengeance Bind",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 20,
+      "req": 8,
+      "account": "KACZA211375#1551"
+     },
+     {
+      "name": "Bramble Trap",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 14,
+      "req": 2,
+      "account": "songbj7164#5589"
+     },
+     {
+      "name": "Sol Clasp",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 11,
+      "req": 8,
+      "account": "whonftw#6972"
+     },
+     {
+      "name": "Plague Snare",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 5,
+      "req": null,
+      "account": "syphen959#1807"
+     },
+     {
+      "name": "Nemesis Clasp",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 56,
+      "req": 10,
+      "account": "Hyro#1452"
+     },
+     {
+      "name": "Havoc Lock",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 10,
+      "req": 8,
+      "account": "Vyrale#6187"
+     },
+     {
+      "name": "Oblivion Clasp",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 17,
+      "req": 9,
+      "account": "Static_#6467"
+     },
+     {
+      "name": "Loath Girdle",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 13,
+      "req": 8,
+      "account": "GrizDeath#5698"
+     },
+     {
+      "name": "Maelström Tether",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 41,
+      "req": 8,
+      "account": "주니워니#7328"
+     },
+     {
+      "name": "Morbid Lock",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 7,
+      "req": null,
+      "account": "BeardedViking102#2394"
+     },
+     {
+      "name": "Fate Harness",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 13,
+      "req": 8,
+      "account": "Bobbern90#8931"
+     },
+     {
+      "name": "Corruption Buckle",
+      "base": "Linen Belt",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 11,
+      "req": null,
+      "account": "Kitsunez#2396"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "linen_belt_rare_lvl<=10",
+   "total_matches": 514,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.758,
+    "p25": 1.0,
+    "median": 1.0,
+    "p75": 1.0,
+    "max": 1.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQoCMQxFryJZF9Ftl669gQySqVEKtR2bjDiU3t1UEToLs0nyX_L5BVhQZgZbIE3iUwQLTG7OOAaCaj5c8amALBMpxXgBA1cfhHIDQx3Mjx19pLg5UJD-5Pt67vZudCh0S3lZJUDniFnV7di8NEbG7GV9pJImrA3S4497eIbW7vgCu9_VVm_rglJC8wAAAA",
+   "listings": [
+    {
+     "name": "Vengeance Bind",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 20,
+     "req": 8,
+     "account": "KACZA211375#1551"
+    },
+    {
+     "name": "Bramble Trap",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 14,
+     "req": 2,
+     "account": "songbj7164#5589"
+    },
+    {
+     "name": "Sol Clasp",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 11,
+     "req": 8,
+     "account": "whonftw#6972"
+    },
+    {
+     "name": "Plague Snare",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 5,
+     "req": null,
+     "account": "syphen959#1807"
+    },
+    {
+     "name": "Nemesis Clasp",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 56,
+     "req": 10,
+     "account": "Hyro#1452"
+    },
+    {
+     "name": "Havoc Lock",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 10,
+     "req": 8,
+     "account": "Vyrale#6187"
+    },
+    {
+     "name": "Oblivion Clasp",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 17,
+     "req": 9,
+     "account": "Static_#6467"
+    },
+    {
+     "name": "Loath Girdle",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 13,
+     "req": 8,
+     "account": "GrizDeath#5698"
+    },
+    {
+     "name": "Maelström Tether",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 41,
+     "req": 8,
+     "account": "주니워니#7328"
+    },
+    {
+     "name": "Morbid Lock",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 7,
+     "req": null,
+     "account": "BeardedViking102#2394"
+    },
+    {
+     "name": "Fate Harness",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 13,
+     "req": 8,
+     "account": "Bobbern90#8931"
+    },
+    {
+     "name": "Corruption Buckle",
+     "base": "Linen Belt",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 11,
+     "req": null,
+     "account": "Kitsunez#2396"
+    }
+   ]
+  }
+ },
+ "1": {
+  "num": 1,
+  "name_ru": "Кровавый кастет",
+  "base": "Iron Ring",
+  "slot": "Ring",
+  "req_level": 4,
+  "attempts": [
+   {
+    "label": "iron_ring_rare_lvl<=12",
+    "total_matches": 1855,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.758,
+     "p25": 1.0,
+     "median": 1.0,
+     "p75": 1.0,
+     "max": 1.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQoCMQxFryJZF0GXvYFbtzJIrHEo1HZMM-JQendTRegszCbJf8nnF8iCMmewBdIkPkWwkMnNjJdAUM2HKz4VkGUipRivYODmgxA3MNTB_NiBU9wcfRz7i-_nudu70aHQmHhZBUDnKGdVt9y8NAUje1kfqaQBa4P0-OMenqG1O77A7va11Rso4WBh8gAAAA",
+    "listings": [
+     {
+      "name": "Phoenix Hold",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 20,
+      "req": 9,
+      "account": "Lienor#0183"
+     },
+     {
+      "name": "Corruption Circle",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 20,
+      "req": 12,
+      "account": "RAVAGE#3375"
+     },
+     {
+      "name": "Eagle Finger",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 23,
+      "req": 12,
+      "account": "7thDRXN#2434"
+     },
+     {
+      "name": "Phoenix Eye",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 44,
+      "req": 12,
+      "account": "take_me_home#7817"
+     },
+     {
+      "name": "Blight Finger",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 20,
+      "req": 8,
+      "account": "kuikkuliini#1658"
+     },
+     {
+      "name": "Blood Coil",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 20,
+      "req": 12,
+      "account": "PoisonMindz#9219"
+     },
+     {
+      "name": "Agony Turn",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 20,
+      "req": 8,
+      "account": "Silverjannin#7346"
+     },
+     {
+      "name": "Vengeance Twirl",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 20,
+      "req": 12,
+      "account": "Mehofer12#6105"
+     },
+     {
+      "name": "Golem Eye",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 14,
+      "req": 8,
+      "account": "ZuretHCll#8640"
+     },
+     {
+      "name": "Dragon Coil",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 12,
+      "req": 8,
+      "account": "Hii#8417"
+     },
+     {
+      "name": "Agony Whorl",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 17,
+      "req": 12,
+      "account": "MagnusMG#0269"
+     },
+     {
+      "name": "Rage Spiral",
+      "base": "Iron Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 38,
+      "req": 11,
+      "account": "Loggerguy#3099"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "iron_ring_rare_lvl<=12",
+   "total_matches": 1855,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.758,
+    "p25": 1.0,
+    "median": 1.0,
+    "p75": 1.0,
+    "max": 1.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOQQoCMQxFryJZF0GXvYFbtzJIrHEo1HZMM-JQendTRegszCbJf8nnF8iCMmewBdIkPkWwkMnNjJdAUM2HKz4VkGUipRivYODmgxA3MNTB_NiBU9wcfRz7i-_nudu70aHQmHhZBUDnKGdVt9y8NAUje1kfqaQBa4P0-OMenqG1O77A7va11Rso4WBh8gAAAA",
+   "listings": [
+    {
+     "name": "Phoenix Hold",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 20,
+     "req": 9,
+     "account": "Lienor#0183"
+    },
+    {
+     "name": "Corruption Circle",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 20,
+     "req": 12,
+     "account": "RAVAGE#3375"
+    },
+    {
+     "name": "Eagle Finger",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 23,
+     "req": 12,
+     "account": "7thDRXN#2434"
+    },
+    {
+     "name": "Phoenix Eye",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 44,
+     "req": 12,
+     "account": "take_me_home#7817"
+    },
+    {
+     "name": "Blight Finger",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 20,
+     "req": 8,
+     "account": "kuikkuliini#1658"
+    },
+    {
+     "name": "Blood Coil",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 20,
+     "req": 12,
+     "account": "PoisonMindz#9219"
+    },
+    {
+     "name": "Agony Turn",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 20,
+     "req": 8,
+     "account": "Silverjannin#7346"
+    },
+    {
+     "name": "Vengeance Twirl",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 20,
+     "req": 12,
+     "account": "Mehofer12#6105"
+    },
+    {
+     "name": "Golem Eye",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 14,
+     "req": 8,
+     "account": "ZuretHCll#8640"
+    },
+    {
+     "name": "Dragon Coil",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 12,
+     "req": 8,
+     "account": "Hii#8417"
+    },
+    {
+     "name": "Agony Whorl",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 17,
+     "req": 12,
+     "account": "MagnusMG#0269"
+    },
+    {
+     "name": "Rage Spiral",
+     "base": "Iron Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 38,
+     "req": 11,
+     "account": "Loggerguy#3099"
+    }
+   ]
+  }
+ },
+ "2": {
+  "num": 2,
+  "name_ru": "Драконий медальон",
+  "base": "Crimson Amulet",
+  "slot": "Amulet",
+  "req_level": 12,
+  "attempts": [
+   {
+    "label": "crimson_+1spell_lvl<=20",
+    "total_matches": 206,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 10.913,
+     "p25": 10.913,
+     "median": 20.0,
+     "p75": 21.826,
+     "max": 50.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP3QqDMAyFX2XkWsTOXQzvxh5jiGQ1G4X6szYVRfrui8pAL9ar9Jzky8kMnpGDh2KGrmfTtVCAJx0cPi1BTFZf7McMPPUkLrY1JPAylslthqlFprG3RhtOl4FKnS8qV9c8k9YBbaBlQWOErmIsY5n8aHdnGt-1p1sTLPEevC2sdv9dqZHp3bnpkBu1Ju9FTXGjSXyHzvCxTSS5LC4mff7w7WDXxDhCcc7i8r7Gtm8YKwEAAA",
+    "listings": [
+     {
+      "name": "Glyph Torc",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 41,
+      "req": 20,
+      "account": "MacTee#4644"
+     },
+     {
+      "name": "Morbid Rosary",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 80,
+      "req": 20,
+      "account": "Voranora#6518"
+     },
+     {
+      "name": "Miracle Noose",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 44,
+      "req": 17,
+      "account": "MageTheSage#7447"
+     },
+     {
+      "name": "Onslaught Gorget",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 18,
+      "req": 13,
+      "account": "Eminep#4377"
+     },
+     {
+      "name": "Damnation Beads",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 23,
+      "req": 17,
+      "account": "LiMoE#7856"
+     },
+     {
+      "name": "Rage Idol",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 23,
+      "req": 16,
+      "account": "xSpotOn#0069"
+     },
+     {
+      "name": "Dragon Choker",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 46,
+      "req": 8,
+      "account": "Eminep#4377"
+     },
+     {
+      "name": "Spirit Braid",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 54,
+      "req": 17,
+      "account": "구름#6600"
+     },
+     {
+      "name": "Viper Noose",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 60,
+      "req": 20,
+      "account": "mirekpapez#5356"
+     },
+     {
+      "name": "Pandemonium Scarab",
+      "base": "Crimson Amulet",
+      "price_amount": 15.0,
+      "price_currency": "exalted",
+      "price_exalted": 15.0,
+      "ilvl": 41,
+      "req": 19,
+      "account": "Dawrcy#3145"
+     },
+     {
+      "name": "Armageddon Idol",
+      "base": "Crimson Amulet",
+      "price_amount": 20.0,
+      "price_currency": "exalted",
+      "price_exalted": 20.0,
+      "ilvl": 70,
+      "req": 20,
+      "account": "Yahao#7382"
+     },
+     {
+      "name": "Grim Clasp",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "chaos",
+      "price_exalted": 21.826,
+      "ilvl": 47,
+      "req": 20,
+      "account": "troyman20111#6829"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "crimson_+1spell_lvl<=20",
+   "total_matches": 206,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 10.913,
+    "p25": 10.913,
+    "median": 20.0,
+    "p75": 21.826,
+    "max": 50.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP3QqDMAyFX2XkWsTOXQzvxh5jiGQ1G4X6szYVRfrui8pAL9ar9Jzky8kMnpGDh2KGrmfTtVCAJx0cPi1BTFZf7McMPPUkLrY1JPAylslthqlFprG3RhtOl4FKnS8qV9c8k9YBbaBlQWOErmIsY5n8aHdnGt-1p1sTLPEevC2sdv9dqZHp3bnpkBu1Ju9FTXGjSXyHzvCxTSS5LC4mff7w7WDXxDhCcc7i8r7Gtm8YKwEAAA",
+   "listings": [
+    {
+     "name": "Glyph Torc",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 41,
+     "req": 20,
+     "account": "MacTee#4644"
+    },
+    {
+     "name": "Morbid Rosary",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 80,
+     "req": 20,
+     "account": "Voranora#6518"
+    },
+    {
+     "name": "Miracle Noose",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 44,
+     "req": 17,
+     "account": "MageTheSage#7447"
+    },
+    {
+     "name": "Onslaught Gorget",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 18,
+     "req": 13,
+     "account": "Eminep#4377"
+    },
+    {
+     "name": "Damnation Beads",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 23,
+     "req": 17,
+     "account": "LiMoE#7856"
+    },
+    {
+     "name": "Rage Idol",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 23,
+     "req": 16,
+     "account": "xSpotOn#0069"
+    },
+    {
+     "name": "Dragon Choker",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 46,
+     "req": 8,
+     "account": "Eminep#4377"
+    },
+    {
+     "name": "Spirit Braid",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 54,
+     "req": 17,
+     "account": "구름#6600"
+    },
+    {
+     "name": "Viper Noose",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 60,
+     "req": 20,
+     "account": "mirekpapez#5356"
+    },
+    {
+     "name": "Pandemonium Scarab",
+     "base": "Crimson Amulet",
+     "price_amount": 15.0,
+     "price_currency": "exalted",
+     "price_exalted": 15.0,
+     "ilvl": 41,
+     "req": 19,
+     "account": "Dawrcy#3145"
+    },
+    {
+     "name": "Armageddon Idol",
+     "base": "Crimson Amulet",
+     "price_amount": 20.0,
+     "price_currency": "exalted",
+     "price_exalted": 20.0,
+     "ilvl": 70,
+     "req": 20,
+     "account": "Yahao#7382"
+    },
+    {
+     "name": "Grim Clasp",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "chaos",
+     "price_exalted": 21.826,
+     "ilvl": 47,
+     "req": 20,
+     "account": "troyman20111#6829"
+    }
+   ]
+  }
+ },
+ "3": {
+  "num": 3,
+  "name_ru": "Тяжёлый застрельщик",
+  "base": "Dualstring Bow",
+  "slot": "Weapon 1",
+  "req_level": 28,
+  "attempts": [
+   {
+    "label": "dualstring_fracphys_crit_lvl<=35",
+    "total_matches": 0,
+    "fetched": 0,
+    "summary": null,
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQ0Q6CMAxFf8X0mRhRJ8qj8S-MMQWqWTIZjk4lZP9uAU0gxj1tvT23t2uhZmRfQ9qCrVjbElKoKfcOM0MQol4X-dgCNxWJimUBEVy0YXKDoAspXxzm7B0V8444x7v1YrtRiYql-YHGUzfipsU_XoQQfSh6VUbnmgdIbZP1Kt4k6odZCnMKp-gb4uDR1Ox0eZ3t7XOcZ8h5Hr1H1xyZrtY1k3WfhJUt55n4yL4OneZpg5TkK0In0v2Ps3mYPiy-IF2p0J032Q_pN1wBAAA",
+    "listings": []
+   },
+   {
+    "label": "dualstring_rare_lvl<=35",
+    "total_matches": 3300,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.2062,
+     "p25": 0.758,
+     "median": 1.0,
+     "p75": 1.0,
+     "max": 1.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOTQrCMBCFryKzDm7ETZbiLaTItI4lEJOYTGxLyd2dKEK6cDbz8715vBUSI-cEegUf2HgHGhINOWJvCYr6cMGXFXgJJBTdDRTcjWWKFXSlUz92zmgTR-PG3clPrez7fm32ZhyQafRx2aSYCIN3-158JEbEaHgrkJMkLBXS84-zfdnaHjiDPhxLrTdmkljm8wAAAA",
+    "listings": [
+     {
+      "name": "Grim Horn",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 39,
+      "req": 30,
+      "account": "Grass-Hearts_4#7147"
+     },
+     {
+      "name": "Maelström Arch",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 29,
+      "req": 28,
+      "account": "Quattuor#1873"
+     },
+     {
+      "name": "Loath Reach",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 49,
+      "req": 32,
+      "account": "FrankNFurter_49#4878"
+     },
+     {
+      "name": "Blight Siege",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 29,
+      "req": 28,
+      "account": "Ellianna#1297"
+     },
+     {
+      "name": "Corpse Twine",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 41,
+      "req": 28,
+      "account": "Jefferey_J#5083"
+     },
+     {
+      "name": "Agony Wind",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 40,
+      "req": 28,
+      "account": "ebuchkaMOKKO#1459"
+     },
+     {
+      "name": "Blight Arch",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 32,
+      "req": 28,
+      "account": "Curiosh#5536"
+     },
+     {
+      "name": "Blight Guide",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 32,
+      "req": 28,
+      "account": "Sibirych#0717"
+     },
+     {
+      "name": "Sol Twine",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 35,
+      "req": 28,
+      "account": "pedroaltoe#5788"
+     },
+     {
+      "name": "Torment Nock",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 31,
+      "req": 28,
+      "account": "Eodibonya#2507"
+     },
+     {
+      "name": "Eagle Stinger",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 34,
+      "req": 28,
+      "account": "FidleSoul#1284"
+     },
+     {
+      "name": "Damnation Bane",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 29,
+      "req": 28,
+      "account": "Innomeni#2764"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "dualstring_rare_lvl<=35",
+   "total_matches": 3300,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.2062,
+    "p25": 0.758,
+    "median": 1.0,
+    "p75": 1.0,
+    "max": 1.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOTQrCMBCFryKzDm7ETZbiLaTItI4lEJOYTGxLyd2dKEK6cDbz8715vBUSI-cEegUf2HgHGhINOWJvCYr6cMGXFXgJJBTdDRTcjWWKFXSlUz92zmgTR-PG3clPrez7fm32ZhyQafRx2aSYCIN3-158JEbEaHgrkJMkLBXS84-zfdnaHjiDPhxLrTdmkljm8wAAAA",
+   "listings": [
+    {
+     "name": "Grim Horn",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.2062,
+     "ilvl": 39,
+     "req": 30,
+     "account": "Grass-Hearts_4#7147"
+    },
+    {
+     "name": "Maelström Arch",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 29,
+     "req": 28,
+     "account": "Quattuor#1873"
+    },
+    {
+     "name": "Loath Reach",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 49,
+     "req": 32,
+     "account": "FrankNFurter_49#4878"
+    },
+    {
+     "name": "Blight Siege",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 29,
+     "req": 28,
+     "account": "Ellianna#1297"
+    },
+    {
+     "name": "Corpse Twine",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 41,
+     "req": 28,
+     "account": "Jefferey_J#5083"
+    },
+    {
+     "name": "Agony Wind",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 40,
+     "req": 28,
+     "account": "ebuchkaMOKKO#1459"
+    },
+    {
+     "name": "Blight Arch",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 32,
+     "req": 28,
+     "account": "Curiosh#5536"
+    },
+    {
+     "name": "Blight Guide",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 32,
+     "req": 28,
+     "account": "Sibirych#0717"
+    },
+    {
+     "name": "Sol Twine",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 35,
+     "req": 28,
+     "account": "pedroaltoe#5788"
+    },
+    {
+     "name": "Torment Nock",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 31,
+     "req": 28,
+     "account": "Eodibonya#2507"
+    },
+    {
+     "name": "Eagle Stinger",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 34,
+     "req": 28,
+     "account": "FidleSoul#1284"
+    },
+    {
+     "name": "Damnation Bane",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 29,
+     "req": 28,
+     "account": "Innomeni#2764"
+    }
+   ]
+  }
+ },
+ "4": {
+  "num": 4,
+  "name_ru": "Фениксовый гром",
+  "base": "Dualstring Bow",
+  "slot": "Weapon 1",
+  "req_level": 48,
+  "attempts": [
+   {
+    "label": "dualstring_light_aps_lvl<=50",
+    "total_matches": 0,
+    "fetched": 0,
+    "summary": null,
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VQXQvCMAz8K5LnMTZtO7ZH8V-ISJxRCnWdXeYHo__dTBEmap6aXO56uQE6Ru47qAbwLVvfQAUd1X3AnSOIyRMXeD0A31sSFJs9JHCwjim8ALuXMd1aZ2vL6UjY5oVWSmmtjexe0PU0_nCyIm9iTH5y5nmWmcIs9Bel_EcxZV4u5qpQXxSVxbiJm-TtetWj6zjY5jhb-uv0gNdh20k_edbIdPTh_pHPlbD1TboTHQkoYLD8uSAjyS6OIJ3_KLuLe5rFG1RazEo9AKoOY7mNAQAA",
+    "listings": []
+   },
+   {
+    "label": "dualstring_light_lvl<=50",
+    "total_matches": 0,
+    "fetched": 0,
+    "summary": null,
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP3QqDMAxGX2XkWmQD68DLsbcYQ6JmUuisa-Mf0ndfVAZ6sV61OenJlxk8I3ceshlsy9o2kIGnsnNYGIIQrVzwYwaeWhKKTQURvLRhchvQlZRpbI0uNcfLh_xyVUmSKKVS6e3RdLRMeGvRpyE8wzP66e4dGs9ON_XpZoe9eZuY7967a4lMtXXTIfhA2NomLsQjyR06zccGKclSYYH0-WM2vVmz4giZOoflfAESIyIFJgEAAA",
+    "listings": []
+   },
+   {
+    "label": "dualstring_rare_all",
+    "total_matches": 3612,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.2062,
+     "p25": 0.758,
+     "median": 1.0,
+     "p75": 1.0,
+     "max": 1.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOUQqDMAyGrzLyXDyAj2O3GDKiZlIoTUlTRIp3N24INU9Jvj_hq5AVtWToK3BSzxF6yDQVwTEQ7O7HDb8r6JbIKMYZHHx9UJITDPvgLvYqGLKKj8vjyWsb-59_mrlpJ1RaWLabxUqYOHaj_TENQfF6D9jKDM86AN4ePIfGAAAA",
+    "listings": [
+     {
+      "name": "Grim Horn",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 39,
+      "req": 30,
+      "account": "Grass-Hearts_4#7147"
+     },
+     {
+      "name": "Blight Arch",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 32,
+      "req": 28,
+      "account": "Curiosh#5536"
+     },
+     {
+      "name": "Blight Siege",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 29,
+      "req": 28,
+      "account": "Ellianna#1297"
+     },
+     {
+      "name": "Loath Reach",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 49,
+      "req": 32,
+      "account": "FrankNFurter_49#4878"
+     },
+     {
+      "name": "Corpse Twine",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 41,
+      "req": 28,
+      "account": "Jefferey_J#5083"
+     },
+     {
+      "name": "Fate Breeze",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 57,
+      "req": 43,
+      "account": "MadFlavor#1407"
+     },
+     {
+      "name": "Maelström Arch",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 29,
+      "req": 28,
+      "account": "Quattuor#1873"
+     },
+     {
+      "name": "Agony Wind",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 40,
+      "req": 28,
+      "account": "ebuchkaMOKKO#1459"
+     },
+     {
+      "name": "Torment Mark",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 51,
+      "req": 36,
+      "account": "YouSlumpedZz#9476"
+     },
+     {
+      "name": "Horror Barrage",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 32,
+      "req": 28,
+      "account": "Voslarum#7234"
+     },
+     {
+      "name": "Foe Fletch",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 34,
+      "req": 28,
+      "account": "Sashkens#0134"
+     },
+     {
+      "name": "Loath Song",
+      "base": "Dualstring Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 34,
+      "req": 28,
+      "account": "King_Kev#0619"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "dualstring_rare_all",
+   "total_matches": 3612,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.2062,
+    "p25": 0.758,
+    "median": 1.0,
+    "p75": 1.0,
+    "max": 1.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOUQqDMAyGrzLyXDyAj2O3GDKiZlIoTUlTRIp3N24INU9Jvj_hq5AVtWToK3BSzxF6yDQVwTEQ7O7HDb8r6JbIKMYZHHx9UJITDPvgLvYqGLKKj8vjyWsb-59_mrlpJ1RaWLabxUqYOHaj_TENQfF6D9jKDM86AN4ePIfGAAAA",
+   "listings": [
+    {
+     "name": "Grim Horn",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.2062,
+     "ilvl": 39,
+     "req": 30,
+     "account": "Grass-Hearts_4#7147"
+    },
+    {
+     "name": "Blight Arch",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 32,
+     "req": 28,
+     "account": "Curiosh#5536"
+    },
+    {
+     "name": "Blight Siege",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 29,
+     "req": 28,
+     "account": "Ellianna#1297"
+    },
+    {
+     "name": "Loath Reach",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 49,
+     "req": 32,
+     "account": "FrankNFurter_49#4878"
+    },
+    {
+     "name": "Corpse Twine",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 41,
+     "req": 28,
+     "account": "Jefferey_J#5083"
+    },
+    {
+     "name": "Fate Breeze",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 57,
+     "req": 43,
+     "account": "MadFlavor#1407"
+    },
+    {
+     "name": "Maelström Arch",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 29,
+     "req": 28,
+     "account": "Quattuor#1873"
+    },
+    {
+     "name": "Agony Wind",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 40,
+     "req": 28,
+     "account": "ebuchkaMOKKO#1459"
+    },
+    {
+     "name": "Torment Mark",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 51,
+     "req": 36,
+     "account": "YouSlumpedZz#9476"
+    },
+    {
+     "name": "Horror Barrage",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 32,
+     "req": 28,
+     "account": "Voslarum#7234"
+    },
+    {
+     "name": "Foe Fletch",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 34,
+     "req": 28,
+     "account": "Sashkens#0134"
+    },
+    {
+     "name": "Loath Song",
+     "base": "Dualstring Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 34,
+     "req": 28,
+     "account": "King_Kev#0619"
+    }
+   ]
+  }
+ },
+ "5": {
+  "num": 5,
+  "name_ru": "Орлиные кулаки",
+  "base": "Firm Bracers",
+  "slot": "Gloves",
+  "req_level": 12,
+  "attempts": [
+   {
+    "label": "gloves_fractured_phys_lvl<=30",
+    "total_matches": 633,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 1.0,
+     "p25": 2.0,
+     "median": 2.0,
+     "p75": 3.0,
+     "max": 3.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QqDMAxF_yXPIjLZcP7KEMlqlEK1Lk1lIv33VYWhD741Obf33izgBMU7KBewo2g7QAmOlGd8G4KQbDzi1wIyjxQpDg0k0GojxDvQTVy3jEo8U5OuP-o8y2_3Z_Yoiiie0HhaI3od_fMQqlAdLHbr-jAfngqFOsvzqSFybz2nnbETubUlI2s5a-IqHhBWSJ8LczOZrRZ-Y61sE_faqQv1_8RaC_WnMGG_hYXwA2lnSl5SAQAA",
+    "listings": [
+     {
+      "name": "Brood Palm",
+      "base": "Tempered Mitts",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 17,
+      "req": 16,
+      "account": "Miechees#1894"
+     },
+     {
+      "name": "Pandemonium Hold",
+      "base": "Ringmail Gauntlets",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 20,
+      "req": 12,
+      "account": "wis#6840"
+     },
+     {
+      "name": "Gale Claw",
+      "base": "Sectioned Bracers",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 35,
+      "req": 28,
+      "account": "Bloodwolf113#8619"
+     },
+     {
+      "name": "Rift Palm",
+      "base": "Firm Bracers",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 17,
+      "req": 12,
+      "account": "Spellbones#5704"
+     },
+     {
+      "name": "Corpse Mitts",
+      "base": "Tempered Mitts",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 17,
+      "req": 16,
+      "account": "ROBOnehanded#3779"
+     },
+     {
+      "name": "Miracle Knuckle",
+      "base": "Sombre Gloves",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 25,
+      "req": 16,
+      "account": "JudqeLion#6856"
+     },
+     {
+      "name": "Blight Hand",
+      "base": "Bound Bracers",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 19,
+      "req": 16,
+      "account": "BitolaNorris#5958"
+     },
+     {
+      "name": "Gloom Fist",
+      "base": "Bolstered Mitts",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 32,
+      "req": 27,
+      "account": "YehuYehu#0524"
+     },
+     {
+      "name": "Onslaught Nails",
+      "base": "Layered Gauntlets",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 24,
+      "req": 16,
+      "account": "WasylStyle#2449"
+     },
+     {
+      "name": "Loath Hold",
+      "base": "Layered Gauntlets",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 20,
+      "req": 16,
+      "account": "Musici4n#3561"
+     },
+     {
+      "name": "Brimstone Hold",
+      "base": "Layered Gauntlets",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 20,
+      "req": 16,
+      "account": "DerezQ#4281"
+     },
+     {
+      "name": "Onslaught Talons",
+      "base": "Linen Wraps",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 20,
+      "req": 16,
+      "account": "Nikko085#7547"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "gloves_fractured_phys_lvl<=30",
+   "total_matches": 633,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 1.0,
+    "p25": 2.0,
+    "median": 2.0,
+    "p75": 3.0,
+    "max": 3.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WP0QqDMAxF_yXPIjLZcP7KEMlqlEK1Lk1lIv33VYWhD741Obf33izgBMU7KBewo2g7QAmOlGd8G4KQbDzi1wIyjxQpDg0k0GojxDvQTVy3jEo8U5OuP-o8y2_3Z_Yoiiie0HhaI3od_fMQqlAdLHbr-jAfngqFOsvzqSFybz2nnbETubUlI2s5a-IqHhBWSJ8LczOZrRZ-Y61sE_faqQv1_8RaC_WnMGG_hYXwA2lnSl5SAQAA",
+   "listings": [
+    {
+     "name": "Brood Palm",
+     "base": "Tempered Mitts",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 17,
+     "req": 16,
+     "account": "Miechees#1894"
+    },
+    {
+     "name": "Pandemonium Hold",
+     "base": "Ringmail Gauntlets",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 20,
+     "req": 12,
+     "account": "wis#6840"
+    },
+    {
+     "name": "Gale Claw",
+     "base": "Sectioned Bracers",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 35,
+     "req": 28,
+     "account": "Bloodwolf113#8619"
+    },
+    {
+     "name": "Rift Palm",
+     "base": "Firm Bracers",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 17,
+     "req": 12,
+     "account": "Spellbones#5704"
+    },
+    {
+     "name": "Corpse Mitts",
+     "base": "Tempered Mitts",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 17,
+     "req": 16,
+     "account": "ROBOnehanded#3779"
+    },
+    {
+     "name": "Miracle Knuckle",
+     "base": "Sombre Gloves",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 25,
+     "req": 16,
+     "account": "JudqeLion#6856"
+    },
+    {
+     "name": "Blight Hand",
+     "base": "Bound Bracers",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 19,
+     "req": 16,
+     "account": "BitolaNorris#5958"
+    },
+    {
+     "name": "Gloom Fist",
+     "base": "Bolstered Mitts",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 32,
+     "req": 27,
+     "account": "YehuYehu#0524"
+    },
+    {
+     "name": "Onslaught Nails",
+     "base": "Layered Gauntlets",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 24,
+     "req": 16,
+     "account": "WasylStyle#2449"
+    },
+    {
+     "name": "Loath Hold",
+     "base": "Layered Gauntlets",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 20,
+     "req": 16,
+     "account": "Musici4n#3561"
+    },
+    {
+     "name": "Brimstone Hold",
+     "base": "Layered Gauntlets",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 20,
+     "req": 16,
+     "account": "DerezQ#4281"
+    },
+    {
+     "name": "Onslaught Talons",
+     "base": "Linen Wraps",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 20,
+     "req": 16,
+     "account": "Nikko085#7547"
+    }
+   ]
+  }
+ },
+ "6": {
+  "num": 6,
+  "name_ru": "Передник Эмирана",
+  "base": "Hermit Garb",
+  "slot": "Body Armour",
+  "req_level": 12,
+  "attempts": [
+   {
+    "label": "apron_unique",
+    "total_matches": 3693,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 1.0,
+     "p25": 2.0,
+     "median": 2.0,
+     "p75": 2.0,
+     "max": 2.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOMQrDMAxFrxI0mx4gW4eeooSiukpriCVXlocQcvfY7eJo-uL9D2-DbGglw7iBJAvCMEImXxSfC8Hufrzi-wa2JqoU-QUO5rAYaQPTPjlgjI1dkwoPMg-3GBS57_33j-7vokejt-h60kCNUvTiP5StmShqsHOlcPiWqtnuAA460yLLAAAA",
+    "listings": [
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 70,
+      "req": 30,
+      "account": "Johnnyblue2918#4109"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 67,
+      "req": 30,
+      "account": "NotoriousKvng#1186"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 66,
+      "req": null,
+      "account": "rafo#5828"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 68,
+      "req": null,
+      "account": "PinTul#4329"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 40,
+      "req": null,
+      "account": "enomandurist#3956"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 74,
+      "req": null,
+      "account": "drywater#7627"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 65,
+      "req": null,
+      "account": "7GH#6571"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 68,
+      "req": null,
+      "account": "uburnme#5635"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 44,
+      "req": null,
+      "account": "miloooszzz#6028"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 66,
+      "req": null,
+      "account": "YasuoMainUwU#6332"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 66,
+      "req": null,
+      "account": "fibemini55#7505"
+     },
+     {
+      "name": "Apron of Emiran",
+      "base": "Hermit Garb",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 70,
+      "req": null,
+      "account": "NickkQ#7895"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "apron_unique",
+   "total_matches": 3693,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 1.0,
+    "p25": 2.0,
+    "median": 2.0,
+    "p75": 2.0,
+    "max": 2.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOMQrDMAxFrxI0mx4gW4eeooSiukpriCVXlocQcvfY7eJo-uL9D2-DbGglw7iBJAvCMEImXxSfC8Hufrzi-wa2JqoU-QUO5rAYaQPTPjlgjI1dkwoPMg-3GBS57_33j-7vokejt-h60kCNUvTiP5StmShqsHOlcPiWqtnuAA460yLLAAAA",
+   "listings": [
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 70,
+     "req": 30,
+     "account": "Johnnyblue2918#4109"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 67,
+     "req": 30,
+     "account": "NotoriousKvng#1186"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 66,
+     "req": null,
+     "account": "rafo#5828"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 68,
+     "req": null,
+     "account": "PinTul#4329"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 40,
+     "req": null,
+     "account": "enomandurist#3956"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 74,
+     "req": null,
+     "account": "drywater#7627"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 65,
+     "req": null,
+     "account": "7GH#6571"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 68,
+     "req": null,
+     "account": "uburnme#5635"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 44,
+     "req": null,
+     "account": "miloooszzz#6028"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 66,
+     "req": null,
+     "account": "YasuoMainUwU#6332"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 66,
+     "req": null,
+     "account": "fibemini55#7505"
+    },
+    {
+     "name": "Apron of Emiran",
+     "base": "Hermit Garb",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 70,
+     "req": null,
+     "account": "NickkQ#7895"
+    }
+   ]
+  }
+ },
+ "7": {
+  "num": 7,
+  "name_ru": "Пожирающая диадема",
+  "base": "Wicker Tiara",
+  "slot": "Helmet",
+  "req_level": 10,
+  "attempts": [
+   {
+    "label": "diadem_unique",
+    "total_matches": 5354,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.758,
+     "p25": 0.758,
+     "median": 0.758,
+     "p75": 0.758,
+     "max": 0.758
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOSwrDMAxErxK0Nj1A1jlCdyUUNVESgT-pLBeCyd1rtxtHqxFvGF6GqKgpQp8h7MrBQw-RpiT4sgSn-fGCHxn02KlQ9DMYWNgqSQXjORrw6Cq7b9QN9AlJ2K_dwDiTa8v_kWfzN3FCpTXIcXFBcWXttpF1pNVHUFivneT5nYpsvS-EUlsD0QAAAA",
+    "listings": [
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 21,
+      "req": 10,
+      "account": "dawasamaru#5443"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 65,
+      "req": 10,
+      "account": "Liera94#2425"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 65,
+      "req": 10,
+      "account": "Dobby#4843"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 71,
+      "req": 10,
+      "account": "Clementine#4897"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 80,
+      "req": 10,
+      "account": "leonardox13#6253"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 72,
+      "req": 10,
+      "account": "Zard__00#0325"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 80,
+      "req": 10,
+      "account": "Logeeker#7916"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 39,
+      "req": 10,
+      "account": "Pulandecal#3243"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 49,
+      "req": 10,
+      "account": "WolfSensei#6157"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 60,
+      "req": 10,
+      "account": "srokac#7786"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 64,
+      "req": 10,
+      "account": "PANZERD4RK#8616"
+     },
+     {
+      "name": "The Devouring Diadem",
+      "base": "Wicker Tiara",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 33,
+      "req": 10,
+      "account": "Bakum#5144"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "diadem_unique",
+   "total_matches": 5354,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.758,
+    "p25": 0.758,
+    "median": 0.758,
+    "p75": 0.758,
+    "max": 0.758
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOSwrDMAxErxK0Nj1A1jlCdyUUNVESgT-pLBeCyd1rtxtHqxFvGF6GqKgpQp8h7MrBQw-RpiT4sgSn-fGCHxn02KlQ9DMYWNgqSQXjORrw6Cq7b9QN9AlJ2K_dwDiTa8v_kWfzN3FCpTXIcXFBcWXttpF1pNVHUFivneT5nYpsvS-EUlsD0QAAAA",
+   "listings": [
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 21,
+     "req": 10,
+     "account": "dawasamaru#5443"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 65,
+     "req": 10,
+     "account": "Liera94#2425"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 65,
+     "req": 10,
+     "account": "Dobby#4843"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 71,
+     "req": 10,
+     "account": "Clementine#4897"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 80,
+     "req": 10,
+     "account": "leonardox13#6253"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 72,
+     "req": 10,
+     "account": "Zard__00#0325"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 80,
+     "req": 10,
+     "account": "Logeeker#7916"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 39,
+     "req": 10,
+     "account": "Pulandecal#3243"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 49,
+     "req": 10,
+     "account": "WolfSensei#6157"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 60,
+     "req": 10,
+     "account": "srokac#7786"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 64,
+     "req": 10,
+     "account": "PANZERD4RK#8616"
+    },
+    {
+     "name": "The Devouring Diadem",
+     "base": "Wicker Tiara",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 33,
+     "req": 10,
+     "account": "Bakum#5144"
+    }
+   ]
+  }
+ },
+ "8": {
+  "num": 8,
+  "name_ru": "Фениксовая поступь",
+  "base": "Threaded Shoes",
+  "slot": "Boots",
+  "req_level": 16,
+  "attempts": [
+   {
+    "label": "threaded_ms_life_lvl<=20",
+    "total_matches": 59,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 1.0,
+     "p25": 2.0,
+     "median": 2.0,
+     "p75": 4.0,
+     "max": 5.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQ0Q6CMAxFf8X0mRDcIAR-Q98MIQWqLpkOxzASsn-3QEwg6p62nt723o3QOXR9B_kIpnXK3CGHjureYqUJfDBzxqcR3NASU7w3EMBZaUd2AarhMr1arWrlwklQCpFEiZRpknLvE3VP04ab4vH7xPvgp0iKLJNxGsXySySE94Uvgo-J49USNtTsDldD3drP4rNcvVfXGh1djB02cdHeTG_DyhgOyoktWuW2LVziz_ATpMef2fqpZ7v4YruRn84b4luFnl4BAAA",
+    "listings": [
+     {
+      "name": "Domination Goad",
+      "base": "Threaded Shoes",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 18,
+      "req": 16,
+      "account": "Xerxeth#2191"
+     },
+     {
+      "name": "Cataclysm Trail",
+      "base": "Threaded Shoes",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 17,
+      "req": 16,
+      "account": "mi2b228#4108"
+     },
+     {
+      "name": "Brood League",
+      "base": "Threaded Shoes",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 25,
+      "req": 19,
+      "account": "Putevoy#6680"
+     },
+     {
+      "name": "Horror Track",
+      "base": "Threaded Shoes",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 22,
+      "req": 16,
+      "account": "Zed350DPSer#2527"
+     },
+     {
+      "name": "Bramble Tread",
+      "base": "Threaded Shoes",
+      "price_amount": 2.0,
+      "price_currency": "regal",
+      "price_exalted": 1.516,
+      "ilvl": 20,
+      "req": 16,
+      "account": "bp222539#3359"
+     },
+     {
+      "name": "Dread Hoof",
+      "base": "Threaded Shoes",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 18,
+      "req": 16,
+      "account": "Flashximus#1034"
+     },
+     {
+      "name": "Woe Goad",
+      "base": "Threaded Shoes",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 18,
+      "req": 16,
+      "account": "Potato_Street#4847"
+     },
+     {
+      "name": "Damnation Dash",
+      "base": "Threaded Shoes",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 19,
+      "req": 16,
+      "account": "Ptail0831#5088"
+     },
+     {
+      "name": "Torment Track",
+      "base": "Threaded Shoes",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 17,
+      "req": 16,
+      "account": "waptin_woz#5067"
+     },
+     {
+      "name": "Plague Pace",
+      "base": "Threaded Shoes",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 23,
+      "req": 16,
+      "account": "zhuming#0627"
+     },
+     {
+      "name": "Brimstone Urge",
+      "base": "Threaded Shoes",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 17,
+      "req": 16,
+      "account": "Simh4x0rX#9150"
+     },
+     {
+      "name": "Armageddon Span",
+      "base": "Threaded Shoes",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 22,
+      "req": 16,
+      "account": "FIXFlint#0698"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "threaded_ms_life_lvl<=20",
+   "total_matches": 59,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 1.0,
+    "p25": 2.0,
+    "median": 2.0,
+    "p75": 4.0,
+    "max": 5.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQ0Q6CMAxFf8X0mRDcIAR-Q98MIQWqLpkOxzASsn-3QEwg6p62nt723o3QOXR9B_kIpnXK3CGHjureYqUJfDBzxqcR3NASU7w3EMBZaUd2AarhMr1arWrlwklQCpFEiZRpknLvE3VP04ab4vH7xPvgp0iKLJNxGsXySySE94Uvgo-J49USNtTsDldD3drP4rNcvVfXGh1djB02cdHeTG_DyhgOyoktWuW2LVziz_ATpMef2fqpZ7v4YruRn84b4luFnl4BAAA",
+   "listings": [
+    {
+     "name": "Domination Goad",
+     "base": "Threaded Shoes",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 18,
+     "req": 16,
+     "account": "Xerxeth#2191"
+    },
+    {
+     "name": "Cataclysm Trail",
+     "base": "Threaded Shoes",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 17,
+     "req": 16,
+     "account": "mi2b228#4108"
+    },
+    {
+     "name": "Brood League",
+     "base": "Threaded Shoes",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 25,
+     "req": 19,
+     "account": "Putevoy#6680"
+    },
+    {
+     "name": "Horror Track",
+     "base": "Threaded Shoes",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 22,
+     "req": 16,
+     "account": "Zed350DPSer#2527"
+    },
+    {
+     "name": "Bramble Tread",
+     "base": "Threaded Shoes",
+     "price_amount": 2.0,
+     "price_currency": "regal",
+     "price_exalted": 1.516,
+     "ilvl": 20,
+     "req": 16,
+     "account": "bp222539#3359"
+    },
+    {
+     "name": "Dread Hoof",
+     "base": "Threaded Shoes",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 18,
+     "req": 16,
+     "account": "Flashximus#1034"
+    },
+    {
+     "name": "Woe Goad",
+     "base": "Threaded Shoes",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 18,
+     "req": 16,
+     "account": "Potato_Street#4847"
+    },
+    {
+     "name": "Damnation Dash",
+     "base": "Threaded Shoes",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 19,
+     "req": 16,
+     "account": "Ptail0831#5088"
+    },
+    {
+     "name": "Torment Track",
+     "base": "Threaded Shoes",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 17,
+     "req": 16,
+     "account": "waptin_woz#5067"
+    },
+    {
+     "name": "Plague Pace",
+     "base": "Threaded Shoes",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 23,
+     "req": 16,
+     "account": "zhuming#0627"
+    },
+    {
+     "name": "Brimstone Urge",
+     "base": "Threaded Shoes",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 17,
+     "req": 16,
+     "account": "Simh4x0rX#9150"
+    },
+    {
+     "name": "Armageddon Span",
+     "base": "Threaded Shoes",
+     "price_amount": 3.0,
+     "price_currency": "exalted",
+     "price_exalted": 3.0,
+     "ilvl": 22,
+     "req": 16,
+     "account": "FIXFlint#0698"
+    }
+   ]
+  }
+ },
+ "9": {
+  "num": 9,
+  "name_ru": "Гипнотические гвозди",
+  "base": "Fire Quiver",
+  "slot": "Weapon 2",
+  "req_level": 12,
+  "attempts": [
+   {
+    "label": "fire_quiver_rare_lvl<=20",
+    "total_matches": 44,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 1.0,
+     "p25": 10.913,
+     "median": 10.913,
+     "p75": 35.0,
+     "max": 109.1302
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQ0QrCMAxFf0XyXMY22gn7AN99liF1Rgl0dmbtcIz-u61DmKh9anNyb246w-C08wPUM9jekb1BDQO2nvXJIATx4hEfZnBTj5Hq2xkEXMg45AXQOZbx0RtqyWVJcCy2SkqplKpi76iNxzSho2hfhCB-amRebfOqlKX80qgQmtCId4QdMW72nkbkdZQl4nH1Xl1b7fBqefrYVHNnPWf3xSpuy5rJffbEUvyIkCDe_5ib0byy6gfUZR7SeQKZttpsWgEAAA",
+    "listings": [
+     {
+      "name": "Beast Stinger",
+      "base": "Fire Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 22,
+      "req": 8,
+      "account": "Zuece99#1564"
+     },
+     {
+      "name": "Rapture Stinger",
+      "base": "Fire Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 23,
+      "req": 14,
+      "account": "BluEngine#9186"
+     },
+     {
+      "name": "Corruption Spire",
+      "base": "Fire Quiver",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 13,
+      "req": 8,
+      "account": "AngkorLegends#2871"
+     },
+     {
+      "name": "Kraken Nails",
+      "base": "Fire Quiver",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 27,
+      "req": 20,
+      "account": "tihysha12#2244"
+     },
+     {
+      "name": "Hypnotic Spear",
+      "base": "Fire Quiver",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 24,
+      "req": 18,
+      "account": "Senor_Gaming#5877"
+     },
+     {
+      "name": "Torment Skewer",
+      "base": "Fire Quiver",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 24,
+      "req": 12,
+      "account": "Kota444#6034"
+     },
+     {
+      "name": "Sol Brand",
+      "base": "Fire Quiver",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 14,
+      "req": 9,
+      "account": "Onyx_84#4105"
+     },
+     {
+      "name": "Eagle Shot",
+      "base": "Fire Quiver",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 30,
+      "req": 16,
+      "account": "pentamima#5476"
+     },
+     {
+      "name": "Eagle Spire",
+      "base": "Fire Quiver",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 15,
+      "req": 11,
+      "account": "IKessedi#5096"
+     },
+     {
+      "name": "Ghoul Quill",
+      "base": "Fire Quiver",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 12,
+      "req": 8,
+      "account": "sadarica#7870"
+     },
+     {
+      "name": "Entropy Bite",
+      "base": "Fire Quiver",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 11,
+      "req": 8,
+      "account": "ZUMO0101#1864"
+     },
+     {
+      "name": "Sorrow Skewer",
+      "base": "Fire Quiver",
+      "price_amount": 2.0,
+      "price_currency": "chaos",
+      "price_exalted": 21.826,
+      "ilvl": 11,
+      "req": 8,
+      "account": "suspectuno#1695"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "fire_quiver_rare_lvl<=20",
+   "total_matches": 44,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 1.0,
+    "p25": 10.913,
+    "median": 10.913,
+    "p75": 35.0,
+    "max": 109.1302
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WQ0QrCMAxFf0XyXMY22gn7AN99liF1Rgl0dmbtcIz-u61DmKh9anNyb246w-C08wPUM9jekb1BDQO2nvXJIATx4hEfZnBTj5Hq2xkEXMg45AXQOZbx0RtqyWVJcCy2SkqplKpi76iNxzSho2hfhCB-amRebfOqlKX80qgQmtCId4QdMW72nkbkdZQl4nH1Xl1b7fBqefrYVHNnPWf3xSpuy5rJffbEUvyIkCDe_5ib0byy6gfUZR7SeQKZttpsWgEAAA",
+   "listings": [
+    {
+     "name": "Beast Stinger",
+     "base": "Fire Quiver",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 22,
+     "req": 8,
+     "account": "Zuece99#1564"
+    },
+    {
+     "name": "Rapture Stinger",
+     "base": "Fire Quiver",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 23,
+     "req": 14,
+     "account": "BluEngine#9186"
+    },
+    {
+     "name": "Corruption Spire",
+     "base": "Fire Quiver",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 13,
+     "req": 8,
+     "account": "AngkorLegends#2871"
+    },
+    {
+     "name": "Kraken Nails",
+     "base": "Fire Quiver",
+     "price_amount": 3.0,
+     "price_currency": "exalted",
+     "price_exalted": 3.0,
+     "ilvl": 27,
+     "req": 20,
+     "account": "tihysha12#2244"
+    },
+    {
+     "name": "Hypnotic Spear",
+     "base": "Fire Quiver",
+     "price_amount": 3.0,
+     "price_currency": "exalted",
+     "price_exalted": 3.0,
+     "ilvl": 24,
+     "req": 18,
+     "account": "Senor_Gaming#5877"
+    },
+    {
+     "name": "Torment Skewer",
+     "base": "Fire Quiver",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 24,
+     "req": 12,
+     "account": "Kota444#6034"
+    },
+    {
+     "name": "Sol Brand",
+     "base": "Fire Quiver",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 14,
+     "req": 9,
+     "account": "Onyx_84#4105"
+    },
+    {
+     "name": "Eagle Shot",
+     "base": "Fire Quiver",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 30,
+     "req": 16,
+     "account": "pentamima#5476"
+    },
+    {
+     "name": "Eagle Spire",
+     "base": "Fire Quiver",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 15,
+     "req": 11,
+     "account": "IKessedi#5096"
+    },
+    {
+     "name": "Ghoul Quill",
+     "base": "Fire Quiver",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 12,
+     "req": 8,
+     "account": "sadarica#7870"
+    },
+    {
+     "name": "Entropy Bite",
+     "base": "Fire Quiver",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 11,
+     "req": 8,
+     "account": "ZUMO0101#1864"
+    },
+    {
+     "name": "Sorrow Skewer",
+     "base": "Fire Quiver",
+     "price_amount": 2.0,
+     "price_currency": "chaos",
+     "price_exalted": 21.826,
+     "ilvl": 11,
+     "req": 8,
+     "account": "suspectuno#1695"
+    }
+   ]
+  }
+ },
+ "10": {
+  "num": 10,
+  "name_ru": "Планомерный Артиллерийский лук прилипалы",
+  "base": "Artillery Bow",
+  "slot": "Weapon 1",
+  "req_level": 45,
+  "attempts": [
+   {
+    "label": "artillery_bow_leech_lvl<=55",
+    "total_matches": 2034,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.4455,
+     "p25": 0.758,
+     "median": 0.758,
+     "p75": 0.758,
+     "max": 0.758
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOyw6CQAxFf8V0TViYjA92-huGkAGraVKZcSivkPl3C8QEF86q09uengkasdI2kE3gvJCrIYMGqzbYkhFisuQa3yaQ0aOmtr5DAg9iwbAGdNc2Dp6pIknnhcKY0_GwPxud7Cy3OPNfpHATYx7z5Au7BCFmDOPu6votdj1XbP6bsrKCTxfGH-serXd1WionRhUP-P6zzh0vPnZQHxXS9wE8CFNACAEAAA",
+    "listings": [
+     {
+      "name": "Brood Guide",
+      "base": "Artillery Bow",
+      "price_amount": 2.0,
+      "price_currency": "aug",
+      "price_exalted": 0.4455,
+      "ilvl": 57,
+      "req": 45,
+      "account": "RecursiveMethod#2107"
+     },
+     {
+      "name": "Pain Horn",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 51,
+      "req": 45,
+      "account": "FenixFR#1384"
+     },
+     {
+      "name": "Maelström Mark",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 47,
+      "req": 45,
+      "account": "FlyzzAU#0886"
+     },
+     {
+      "name": "Gale Twine",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 51,
+      "req": 45,
+      "account": "Voulit#4740"
+     },
+     {
+      "name": "Grim Bane",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 51,
+      "req": 45,
+      "account": "AlanXanderTheGr8#4385"
+     },
+     {
+      "name": "Blight Volley",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 47,
+      "req": 45,
+      "account": "megabig3#8054"
+     },
+     {
+      "name": "Sorrow Guide",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 48,
+      "req": 45,
+      "account": "xRaom#6309"
+     },
+     {
+      "name": "Armageddon Strike",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 67,
+      "req": 45,
+      "account": "Khijo#8595"
+     },
+     {
+      "name": "Rift Stinger",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 49,
+      "req": 45,
+      "account": "LightsAura#3843"
+     },
+     {
+      "name": "Morbid Barrage",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 45,
+      "req": 45,
+      "account": "HiddeOnUwU#0991"
+     },
+     {
+      "name": "Torment Bane",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 49,
+      "req": 45,
+      "account": "d-jir#8752"
+     },
+     {
+      "name": "Eagle Breeze",
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 51,
+      "req": 45,
+      "account": "exevir#7515"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "artillery_bow_leech_lvl<=55",
+   "total_matches": 2034,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.4455,
+    "p25": 0.758,
+    "median": 0.758,
+    "p75": 0.758,
+    "max": 0.758
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOyw6CQAxFf8V0TViYjA92-huGkAGraVKZcSivkPl3C8QEF86q09uengkasdI2kE3gvJCrIYMGqzbYkhFisuQa3yaQ0aOmtr5DAg9iwbAGdNc2Dp6pIknnhcKY0_GwPxud7Cy3OPNfpHATYx7z5Au7BCFmDOPu6votdj1XbP6bsrKCTxfGH-serXd1WionRhUP-P6zzh0vPnZQHxXS9wE8CFNACAEAAA",
+   "listings": [
+    {
+     "name": "Brood Guide",
+     "base": "Artillery Bow",
+     "price_amount": 2.0,
+     "price_currency": "aug",
+     "price_exalted": 0.4455,
+     "ilvl": 57,
+     "req": 45,
+     "account": "RecursiveMethod#2107"
+    },
+    {
+     "name": "Pain Horn",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 51,
+     "req": 45,
+     "account": "FenixFR#1384"
+    },
+    {
+     "name": "Maelström Mark",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 47,
+     "req": 45,
+     "account": "FlyzzAU#0886"
+    },
+    {
+     "name": "Gale Twine",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 51,
+     "req": 45,
+     "account": "Voulit#4740"
+    },
+    {
+     "name": "Grim Bane",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 51,
+     "req": 45,
+     "account": "AlanXanderTheGr8#4385"
+    },
+    {
+     "name": "Blight Volley",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 47,
+     "req": 45,
+     "account": "megabig3#8054"
+    },
+    {
+     "name": "Sorrow Guide",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 48,
+     "req": 45,
+     "account": "xRaom#6309"
+    },
+    {
+     "name": "Armageddon Strike",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 67,
+     "req": 45,
+     "account": "Khijo#8595"
+    },
+    {
+     "name": "Rift Stinger",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 49,
+     "req": 45,
+     "account": "LightsAura#3843"
+    },
+    {
+     "name": "Morbid Barrage",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 45,
+     "req": 45,
+     "account": "HiddeOnUwU#0991"
+    },
+    {
+     "name": "Torment Bane",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 49,
+     "req": 45,
+     "account": "d-jir#8752"
+    },
+    {
+     "name": "Eagle Breeze",
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 51,
+     "req": 45,
+     "account": "exevir#7515"
+    }
+   ]
+  }
+ },
+ "11": {
+  "num": 11,
+  "name_ru": "Артиллерийский лук",
+  "base": "Artillery Bow",
+  "slot": "Weapon 1",
+  "req_level": 45,
+  "attempts": [
+   {
+    "label": "artillery_bow_normal",
+    "total_matches": 414,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.6185,
+     "p25": 1.0,
+     "median": 1.0,
+     "p75": 1.0,
+     "max": 1.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOUQrDMAxDrzL8HXaA_m3XKGW4nTcCXhwclxJC7r50ZZD6S-ZJQgWSoa0JhgISzUuAARItq-LMBNX9eMNjAcuRGsXwBAcvz0a6g6lO7s9uap6ZNF_usvWuI_3o_k4uaPQWzacRG2GUcJ1bT1uhqN7OhiD6QYa63xeOcB27xwAAAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 3.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.6185,
+      "ilvl": 47,
+      "req": 45,
+      "account": "Nekisloy#5603"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 53,
+      "req": 45,
+      "account": "Deapz#3978"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 48,
+      "req": 45,
+      "account": "svinayOtbivnay#5341"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 49,
+      "req": 45,
+      "account": "JUnstoppableK#3070"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 51,
+      "req": 45,
+      "account": "MaaKo#0756"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 58,
+      "req": 45,
+      "account": "Shreeyer#0347"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 59,
+      "req": 45,
+      "account": "Nelo86#3377"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 48,
+      "req": 45,
+      "account": "Ruu33#7431"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 46,
+      "req": 45,
+      "account": "ephelea#7770"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 54,
+      "req": 45,
+      "account": "DziQus32#3186"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 48,
+      "req": 45,
+      "account": "Ruu33#7431"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 48,
+      "req": 45,
+      "account": "Slick x Walrus#7748"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "artillery_bow_normal",
+   "total_matches": 414,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.6185,
+    "p25": 1.0,
+    "median": 1.0,
+    "p75": 1.0,
+    "max": 1.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOUQrDMAxDrzL8HXaA_m3XKGW4nTcCXhwclxJC7r50ZZD6S-ZJQgWSoa0JhgISzUuAARItq-LMBNX9eMNjAcuRGsXwBAcvz0a6g6lO7s9uap6ZNF_usvWuI_3o_k4uaPQWzacRG2GUcJ1bT1uhqN7OhiD6QYa63xeOcB27xwAAAA",
+   "listings": [
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 3.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.6185,
+     "ilvl": 47,
+     "req": 45,
+     "account": "Nekisloy#5603"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 53,
+     "req": 45,
+     "account": "Deapz#3978"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 48,
+     "req": 45,
+     "account": "svinayOtbivnay#5341"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 49,
+     "req": 45,
+     "account": "JUnstoppableK#3070"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 51,
+     "req": 45,
+     "account": "MaaKo#0756"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 58,
+     "req": 45,
+     "account": "Shreeyer#0347"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 59,
+     "req": 45,
+     "account": "Nelo86#3377"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 48,
+     "req": 45,
+     "account": "Ruu33#7431"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 46,
+     "req": 45,
+     "account": "ephelea#7770"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 54,
+     "req": 45,
+     "account": "DziQus32#3186"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 48,
+     "req": 45,
+     "account": "Ruu33#7431"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 48,
+     "req": 45,
+     "account": "Slick x Walrus#7748"
+    }
+   ]
+  }
+ },
+ "12": {
+  "num": 12,
+  "name_ru": "Артиллерийский лук высокого качества",
+  "base": "Artillery Bow",
+  "slot": "Weapon 1",
+  "req_level": 45,
+  "attempts": [
+   {
+    "label": "artillery_bow_normal_q>=10",
+    "total_matches": 39,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 1.0,
+     "p25": 5.0,
+     "median": 10.913,
+     "p75": 32.7391,
+     "max": 55.4164
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1XOzQrDIAwH8FcZOcvYrr1trzHKSNtsCFZdjBQR3326D7A5JfyS8M8QBCUGGDI4L9pZGCDQHBknQ1DUxyvfMkjyVBXtAgoe2ghxg7GM6m8XFm0McTpc3dZvfa_v3dy1Mwo9HaddiI3QO3uc6p-agpG17Bes4xVNw1dE89NVVzqfSqs39X-EgdwAAAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 66,
+      "req": 45,
+      "account": "Xanitos#2124"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 67,
+      "req": 45,
+      "account": "SolidStick#0054"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 58,
+      "req": 45,
+      "account": "Delvaleris#7071"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 4.0,
+      "price_currency": "exalted",
+      "price_exalted": 4.0,
+      "ilvl": 51,
+      "req": 45,
+      "account": "Chaparrau#5542"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 5.0,
+      "price_currency": "exalted",
+      "price_exalted": 5.0,
+      "ilvl": 48,
+      "req": 45,
+      "account": "krzpio#9434"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 5.0,
+      "price_currency": "exalted",
+      "price_exalted": 5.0,
+      "ilvl": 67,
+      "req": 45,
+      "account": "sobaka_udzumaka#8528"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 50,
+      "req": 45,
+      "account": "copsinyourcomputer#3870"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 69,
+      "req": 45,
+      "account": "RitualistEmperor#2887"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 76,
+      "req": 45,
+      "account": "REstrela94#6050"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 51,
+      "req": 45,
+      "account": "zZ_AWM_Zz#5097"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 60,
+      "req": 45,
+      "account": "alaatalep#1322"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 2.0,
+      "price_currency": "chaos",
+      "price_exalted": 21.826,
+      "ilvl": 79,
+      "req": 45,
+      "account": "Hikaruen#3974"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "artillery_bow_normal_q>=10",
+   "total_matches": 39,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 1.0,
+    "p25": 5.0,
+    "median": 10.913,
+    "p75": 32.7391,
+    "max": 55.4164
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1XOzQrDIAwH8FcZOcvYrr1trzHKSNtsCFZdjBQR3326D7A5JfyS8M8QBCUGGDI4L9pZGCDQHBknQ1DUxyvfMkjyVBXtAgoe2ghxg7GM6m8XFm0McTpc3dZvfa_v3dy1Mwo9HaddiI3QO3uc6p-agpG17Bes4xVNw1dE89NVVzqfSqs39X-EgdwAAAA",
+   "listings": [
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 66,
+     "req": 45,
+     "account": "Xanitos#2124"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 3.0,
+     "price_currency": "exalted",
+     "price_exalted": 3.0,
+     "ilvl": 67,
+     "req": 45,
+     "account": "SolidStick#0054"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 3.0,
+     "price_currency": "exalted",
+     "price_exalted": 3.0,
+     "ilvl": 58,
+     "req": 45,
+     "account": "Delvaleris#7071"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 4.0,
+     "price_currency": "exalted",
+     "price_exalted": 4.0,
+     "ilvl": 51,
+     "req": 45,
+     "account": "Chaparrau#5542"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 5.0,
+     "price_currency": "exalted",
+     "price_exalted": 5.0,
+     "ilvl": 48,
+     "req": 45,
+     "account": "krzpio#9434"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 5.0,
+     "price_currency": "exalted",
+     "price_exalted": 5.0,
+     "ilvl": 67,
+     "req": 45,
+     "account": "sobaka_udzumaka#8528"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 10.0,
+     "price_currency": "exalted",
+     "price_exalted": 10.0,
+     "ilvl": 50,
+     "req": 45,
+     "account": "copsinyourcomputer#3870"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 69,
+     "req": 45,
+     "account": "RitualistEmperor#2887"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 76,
+     "req": 45,
+     "account": "REstrela94#6050"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 51,
+     "req": 45,
+     "account": "zZ_AWM_Zz#5097"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 60,
+     "req": 45,
+     "account": "alaatalep#1322"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 2.0,
+     "price_currency": "chaos",
+     "price_exalted": 21.826,
+     "ilvl": 79,
+     "req": 45,
+     "account": "Hikaruen#3974"
+    }
+   ]
+  }
+ },
+ "13": {
+  "num": 13,
+  "name_ru": "Лук подвижника",
+  "base": "Zealot Bow",
+  "slot": "Weapon 1",
+  "req_level": 39,
+  "attempts": [
+   {
+    "label": "zealot_bow_normal",
+    "total_matches": 331,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.4123,
+     "p25": 0.758,
+     "median": 0.758,
+     "p75": 0.891,
+     "max": 1.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOUQrCMBBEryLzHTxAPz2GUmRbVwnEbNhsKSXk7qaKkO7XLG9mmIJsZEvGUCDJvEQMyDwvSlNgVPflDd8KbEvcKMUHHJ4-GOsOxjq6P7syBbHTRdbe8oveu7-TMxm_RLfDgpUpSTxPradNUFJvR0MUfVNA3e8D2EKZgsQAAAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 2.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.4123,
+      "ilvl": 56,
+      "req": 39,
+      "account": "HEXYDOU#3643"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 2.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.4123,
+      "ilvl": 48,
+      "req": 39,
+      "account": "Hyf0905#3707"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 2.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.4123,
+      "ilvl": 44,
+      "req": 39,
+      "account": "Hyf0905#3707"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 2.0,
+      "price_currency": "aug",
+      "price_exalted": 0.4455,
+      "ilvl": 40,
+      "req": 39,
+      "account": "Jita44#3326"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 49,
+      "req": 39,
+      "account": "merk1422#6700"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 41,
+      "req": 39,
+      "account": "LootGoblin#7202"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 49,
+      "req": 39,
+      "account": "Phexous#5161"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 54,
+      "req": 39,
+      "account": "RyLi#1379"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 70,
+      "req": 39,
+      "account": "Sobansobansoban#5295"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 41,
+      "req": 39,
+      "account": "Zakle#0390"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 39,
+      "account": "Wiszu#6948"
+     },
+     {
+      "name": null,
+      "base": "Zealot Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 47,
+      "req": 39,
+      "account": "Archangelace#7636"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "zealot_bow_normal",
+   "total_matches": 331,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.4123,
+    "p25": 0.758,
+    "median": 0.758,
+    "p75": 0.891,
+    "max": 1.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOUQrCMBBEryLzHTxAPz2GUmRbVwnEbNhsKSXk7qaKkO7XLG9mmIJsZEvGUCDJvEQMyDwvSlNgVPflDd8KbEvcKMUHHJ4-GOsOxjq6P7syBbHTRdbe8oveu7-TMxm_RLfDgpUpSTxPradNUFJvR0MUfVNA3e8D2EKZgsQAAAA",
+   "listings": [
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 2.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.4123,
+     "ilvl": 56,
+     "req": 39,
+     "account": "HEXYDOU#3643"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 2.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.4123,
+     "ilvl": 48,
+     "req": 39,
+     "account": "Hyf0905#3707"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 2.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.4123,
+     "ilvl": 44,
+     "req": 39,
+     "account": "Hyf0905#3707"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 2.0,
+     "price_currency": "aug",
+     "price_exalted": 0.4455,
+     "ilvl": 40,
+     "req": 39,
+     "account": "Jita44#3326"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 49,
+     "req": 39,
+     "account": "merk1422#6700"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 41,
+     "req": 39,
+     "account": "LootGoblin#7202"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 49,
+     "req": 39,
+     "account": "Phexous#5161"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 54,
+     "req": 39,
+     "account": "RyLi#1379"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 70,
+     "req": 39,
+     "account": "Sobansobansoban#5295"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 41,
+     "req": 39,
+     "account": "Zakle#0390"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 39,
+     "account": "Wiszu#6948"
+    },
+    {
+     "name": null,
+     "base": "Zealot Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 47,
+     "req": 39,
+     "account": "Archangelace#7636"
+    }
+   ]
+  }
+ },
+ "14": {
+  "num": 14,
+  "name_ru": "Бирюзовый Двойной ремень саламандры",
+  "base": "Double Belt",
+  "slot": "Belt",
+  "req_level": 44,
+  "attempts": [
+   {
+    "label": "double_belt_magic_lvl<=48",
+    "total_matches": 2815,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.2062,
+     "p25": 0.6185,
+     "median": 0.758,
+     "p75": 0.758,
+     "max": 0.758
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOzQrCMBCEX0XmHDx5kB7Ft5Ai27iWQNrUZCOWkHc3UYT04F7255sZNiEISQzoEtwixs3oEFhHT4NlZPXhBV8SZF24UJpvULgbK-wr6HOvfuzsYrHtTmyl1Xy912ZvRk3Co_Pr5gXSmkMo1_1Qs8ofnryRrWii0WjkXCk__sTbp61tohe6wzHXegN2OBn19QAAAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 72,
+      "req": null,
+      "account": "Volming#1478"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 1.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.2062,
+      "ilvl": 67,
+      "req": 44,
+      "account": "Sens#1988"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 2.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.4123,
+      "ilvl": 54,
+      "req": 44,
+      "account": "Shimoh#2578"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 2.0,
+      "price_currency": "aug",
+      "price_exalted": 0.4455,
+      "ilvl": 49,
+      "req": 44,
+      "account": "IIIXeinonIII#7512"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 2.0,
+      "price_currency": "aug",
+      "price_exalted": 0.4455,
+      "ilvl": 60,
+      "req": 44,
+      "account": "flashxu#1718"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 3.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.6185,
+      "ilvl": 62,
+      "req": 44,
+      "account": "flashxu#1718"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 3.0,
+      "price_currency": "aug",
+      "price_exalted": 0.6682,
+      "ilvl": 54,
+      "req": 44,
+      "account": "Elrika#3220"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 51,
+      "req": 44,
+      "account": "NumberUno#6045"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 58,
+      "req": 44,
+      "account": "Deadmanrunning#7299"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 48,
+      "req": 44,
+      "account": "musicmanivi#2256"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 59,
+      "req": 44,
+      "account": "WesleyHicks#4179"
+     },
+     {
+      "name": null,
+      "base": "Double Belt",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 57,
+      "req": 44,
+      "account": "Heichan#7846"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "double_belt_magic_lvl<=48",
+   "total_matches": 2815,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.2062,
+    "p25": 0.6185,
+    "median": 0.758,
+    "p75": 0.758,
+    "max": 0.758
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOzQrCMBCEX0XmHDx5kB7Ft5Ai27iWQNrUZCOWkHc3UYT04F7255sZNiEISQzoEtwixs3oEFhHT4NlZPXhBV8SZF24UJpvULgbK-wr6HOvfuzsYrHtTmyl1Xy912ZvRk3Co_Pr5gXSmkMo1_1Qs8ofnryRrWii0WjkXCk__sTbp61tohe6wzHXegN2OBn19QAAAA",
+   "listings": [
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 1.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.2062,
+     "ilvl": 72,
+     "req": null,
+     "account": "Volming#1478"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 1.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.2062,
+     "ilvl": 67,
+     "req": 44,
+     "account": "Sens#1988"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 2.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.4123,
+     "ilvl": 54,
+     "req": 44,
+     "account": "Shimoh#2578"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 2.0,
+     "price_currency": "aug",
+     "price_exalted": 0.4455,
+     "ilvl": 49,
+     "req": 44,
+     "account": "IIIXeinonIII#7512"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 2.0,
+     "price_currency": "aug",
+     "price_exalted": 0.4455,
+     "ilvl": 60,
+     "req": 44,
+     "account": "flashxu#1718"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 3.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.6185,
+     "ilvl": 62,
+     "req": 44,
+     "account": "flashxu#1718"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 3.0,
+     "price_currency": "aug",
+     "price_exalted": 0.6682,
+     "ilvl": 54,
+     "req": 44,
+     "account": "Elrika#3220"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 51,
+     "req": 44,
+     "account": "NumberUno#6045"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 58,
+     "req": 44,
+     "account": "Deadmanrunning#7299"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 48,
+     "req": 44,
+     "account": "musicmanivi#2256"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 59,
+     "req": 44,
+     "account": "WesleyHicks#4179"
+    },
+    {
+     "name": null,
+     "base": "Double Belt",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 57,
+     "req": 44,
+     "account": "Heichan#7846"
+    }
+   ]
+  }
+ },
+ "15": {
+  "num": 15,
+  "name_ru": "Игниферис",
+  "base": "Crimson Amulet",
+  "slot": "Amulet",
+  "req_level": 35,
+  "attempts": [
+   {
+    "label": "igniferis_unique",
+    "total_matches": 6886,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 1.0,
+     "p25": 2.0,
+     "median": 2.0,
+     "p75": 2.0,
+     "max": 2.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOwQ3DMAhFd-FsdYBs0BmqqKIuiZAcnAI-RFZ2r91eHE7w30d6FczRi8FUIe_OWWACo1gUX4ngDD_e8KOCHzs1ivKGAAsnJ-1gPucAgltn91V4IWUbG__P53APa0SnNetxEcAYyaylN9xKIu8eisp-rRXhT2mSfb4St6EuyQAAAA",
+    "listings": [
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 69,
+      "req": null,
+      "account": "ImHKpeople#9066"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 74,
+      "req": null,
+      "account": "Nelonchik#0101"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 66,
+      "req": null,
+      "account": "Mordread#1059"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 74,
+      "req": null,
+      "account": "100kk#3552"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 53,
+      "req": null,
+      "account": "ScreamZYX#1105"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 55,
+      "req": null,
+      "account": "Tsurayuki_kino#2437"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 41,
+      "req": null,
+      "account": "titanbear11#4641"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 51,
+      "req": null,
+      "account": "S1mpleXmp#5620"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 63,
+      "req": null,
+      "account": "Zaco619#3313"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 53,
+      "req": null,
+      "account": "mothafockerjhonson#2526"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 66,
+      "req": null,
+      "account": "Exi7tence#7576"
+     },
+     {
+      "name": "Igniferis",
+      "base": "Crimson Amulet",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 53,
+      "req": null,
+      "account": "khokho871#6920"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "igniferis_unique",
+   "total_matches": 6886,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 1.0,
+    "p25": 2.0,
+    "median": 2.0,
+    "p75": 2.0,
+    "max": 2.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOwQ3DMAhFd-FsdYBs0BmqqKIuiZAcnAI-RFZ2r91eHE7w30d6FczRi8FUIe_OWWACo1gUX4ngDD_e8KOCHzs1ivKGAAsnJ-1gPucAgltn91V4IWUbG__P53APa0SnNetxEcAYyaylN9xKIu8eisp-rRXhT2mSfb4St6EuyQAAAA",
+   "listings": [
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 69,
+     "req": null,
+     "account": "ImHKpeople#9066"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 74,
+     "req": null,
+     "account": "Nelonchik#0101"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 66,
+     "req": null,
+     "account": "Mordread#1059"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 74,
+     "req": null,
+     "account": "100kk#3552"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 53,
+     "req": null,
+     "account": "ScreamZYX#1105"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 55,
+     "req": null,
+     "account": "Tsurayuki_kino#2437"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 41,
+     "req": null,
+     "account": "titanbear11#4641"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 51,
+     "req": null,
+     "account": "S1mpleXmp#5620"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 63,
+     "req": null,
+     "account": "Zaco619#3313"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 53,
+     "req": null,
+     "account": "mothafockerjhonson#2526"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 66,
+     "req": null,
+     "account": "Exi7tence#7576"
+    },
+    {
+     "name": "Igniferis",
+     "base": "Crimson Amulet",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 53,
+     "req": null,
+     "account": "khokho871#6920"
+    }
+   ]
+  }
+ },
+ "16": {
+  "num": 16,
+  "name_ru": "Кольцо без камня",
+  "base": "Unset Ring",
+  "slot": "Ring",
+  "req_level": 44,
+  "attempts": [
+   {
+    "label": "unset_ring_normal",
+    "total_matches": 5817,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.758,
+     "p25": 0.758,
+     "median": 0.758,
+     "p75": 0.758,
+     "max": 0.758
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOwQoCMQxEf0XmXPyA_QzBkywSa1wKtV2S7GEp_XdbRejmlOTNDFOgRrYppoK8WsgJE5T9JvSIjOq-vOFbge0rN0rpCYdXiMbSwVxn92fXpGynS0jLKPlZ78M9rJ6Mlyz7oQF5z6rte5ae1WoISbCjKGV5U0Tt8wH5j7ITyAAAAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 66,
+      "req": 44,
+      "account": "Chrismiss5457#2442"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 57,
+      "req": 44,
+      "account": "F4LK3N#2845"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 69,
+      "req": 44,
+      "account": "청하사랑#5492"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 59,
+      "req": 44,
+      "account": "bangsssss#4095"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 45,
+      "req": 44,
+      "account": "kopilino#7205"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 67,
+      "req": 44,
+      "account": "Zeeba_#5652"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 55,
+      "req": 44,
+      "account": "SplatterHell#4179"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 53,
+      "req": 44,
+      "account": "sfr#7781"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 59,
+      "req": 44,
+      "account": "DragonKing4k#7048"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 60,
+      "req": 44,
+      "account": "OLEO_KR#5028"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 72,
+      "req": 44,
+      "account": "SuckDeezTities#5433"
+     },
+     {
+      "name": null,
+      "base": "Unset Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 80,
+      "req": 44,
+      "account": "vxa1537#4422"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "unset_ring_normal",
+   "total_matches": 5817,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.758,
+    "p25": 0.758,
+    "median": 0.758,
+    "p75": 0.758,
+    "max": 0.758
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOwQoCMQxEf0XmXPyA_QzBkywSa1wKtV2S7GEp_XdbRejmlOTNDFOgRrYppoK8WsgJE5T9JvSIjOq-vOFbge0rN0rpCYdXiMbSwVxn92fXpGynS0jLKPlZ78M9rJ6Mlyz7oQF5z6rte5ae1WoISbCjKGV5U0Tt8wH5j7ITyAAAAA",
+   "listings": [
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 66,
+     "req": 44,
+     "account": "Chrismiss5457#2442"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 57,
+     "req": 44,
+     "account": "F4LK3N#2845"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 69,
+     "req": 44,
+     "account": "청하사랑#5492"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 59,
+     "req": 44,
+     "account": "bangsssss#4095"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 45,
+     "req": 44,
+     "account": "kopilino#7205"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 67,
+     "req": 44,
+     "account": "Zeeba_#5652"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 55,
+     "req": 44,
+     "account": "SplatterHell#4179"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 53,
+     "req": 44,
+     "account": "sfr#7781"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 59,
+     "req": 44,
+     "account": "DragonKing4k#7048"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 60,
+     "req": 44,
+     "account": "OLEO_KR#5028"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 72,
+     "req": 44,
+     "account": "SuckDeezTities#5433"
+    },
+    {
+     "name": null,
+     "base": "Unset Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 80,
+     "req": 44,
+     "account": "vxa1537#4422"
+    }
+   ]
+  }
+ },
+ "17": {
+  "num": 17,
+  "name_ru": "Нежелающая осада",
+  "base": "Shortbow",
+  "slot": "Weapon 1",
+  "req_level": 8,
+  "attempts": [
+   {
+    "label": "shortbow_rare_lvl<=10",
+    "total_matches": 729,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.758,
+     "p25": 1.0,
+     "median": 1.0,
+     "p75": 1.0,
+     "max": 1.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOPQ7CMAyF7-I5QrDmGoyoQm4xECnEwXVpqyh3JwEhpQNe_PM9PzvBqKjTCDYBR3UcwMJIwyTYe4JsPrzgUwJdIxWK4QIGrs4rSQVd7syPHe8s2vPcCr6L56ZvygGVbizr5v5MGDnsqk95QFCcbgVlVH7LFdLzj7N_-ZoeuIA97HONN4bznTLtAAAA",
+    "listings": [
+     {
+      "name": "Hypnotic Horn",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 5,
+      "req": 5,
+      "account": "Ishaba#6248"
+     },
+     {
+      "name": "Damnation Arch",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 13,
+      "req": 8,
+      "account": "Illsionary#7198"
+     },
+     {
+      "name": "Pandemonium Stinger",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 8,
+      "req": 6,
+      "account": "RaCCoon#3012"
+     },
+     {
+      "name": "Golem Song",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 13,
+      "req": 10,
+      "account": "Inphinate#6871"
+     },
+     {
+      "name": "Victory Siege",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 8,
+      "req": 6,
+      "account": "AntrozCL#3796"
+     },
+     {
+      "name": "Corpse Song",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 8,
+      "req": 6,
+      "account": "BoratQc#7383"
+     },
+     {
+      "name": "Vortex Volley",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 8,
+      "req": 6,
+      "account": "searistras#2472"
+     },
+     {
+      "name": "Morbid Volley",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 15,
+      "req": 8,
+      "account": "ccl_poe#6613"
+     },
+     {
+      "name": "Fate Strike",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 8,
+      "req": 6,
+      "account": "Espresso88#6987"
+     },
+     {
+      "name": "Fate Fletch",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 8,
+      "req": 6,
+      "account": "fortuneseeker1#7252"
+     },
+     {
+      "name": "Morbid Rain",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 8,
+      "req": 8,
+      "account": "Hs--junk#5388"
+     },
+     {
+      "name": "Hypnotic Guide",
+      "base": "Shortbow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 17,
+      "req": 8,
+      "account": "WSS79#5750"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "shortbow_rare_lvl<=10",
+   "total_matches": 729,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.758,
+    "p25": 1.0,
+    "median": 1.0,
+    "p75": 1.0,
+    "max": 1.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOPQ7CMAyF7-I5QrDmGoyoQm4xECnEwXVpqyh3JwEhpQNe_PM9PzvBqKjTCDYBR3UcwMJIwyTYe4JsPrzgUwJdIxWK4QIGrs4rSQVd7syPHe8s2vPcCr6L56ZvygGVbizr5v5MGDnsqk95QFCcbgVlVH7LFdLzj7N_-ZoeuIA97HONN4bznTLtAAAA",
+   "listings": [
+    {
+     "name": "Hypnotic Horn",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 5,
+     "req": 5,
+     "account": "Ishaba#6248"
+    },
+    {
+     "name": "Damnation Arch",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 13,
+     "req": 8,
+     "account": "Illsionary#7198"
+    },
+    {
+     "name": "Pandemonium Stinger",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 8,
+     "req": 6,
+     "account": "RaCCoon#3012"
+    },
+    {
+     "name": "Golem Song",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 13,
+     "req": 10,
+     "account": "Inphinate#6871"
+    },
+    {
+     "name": "Victory Siege",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 8,
+     "req": 6,
+     "account": "AntrozCL#3796"
+    },
+    {
+     "name": "Corpse Song",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 8,
+     "req": 6,
+     "account": "BoratQc#7383"
+    },
+    {
+     "name": "Vortex Volley",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 8,
+     "req": 6,
+     "account": "searistras#2472"
+    },
+    {
+     "name": "Morbid Volley",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 15,
+     "req": 8,
+     "account": "ccl_poe#6613"
+    },
+    {
+     "name": "Fate Strike",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 8,
+     "req": 6,
+     "account": "Espresso88#6987"
+    },
+    {
+     "name": "Fate Fletch",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 8,
+     "req": 6,
+     "account": "fortuneseeker1#7252"
+    },
+    {
+     "name": "Morbid Rain",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 8,
+     "req": 8,
+     "account": "Hs--junk#5388"
+    },
+    {
+     "name": "Hypnotic Guide",
+     "base": "Shortbow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 17,
+     "req": 8,
+     "account": "WSS79#5750"
+    }
+   ]
+  }
+ },
+ "18": {
+  "num": 18,
+  "name_ru": "Артиллерийский лук",
+  "base": "Artillery Bow",
+  "slot": "Weapon 1",
+  "req_level": 45,
+  "attempts": [
+   {
+    "label": "artillery_bow_normal",
+    "total_matches": 414,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.6185,
+     "p25": 1.0,
+     "median": 1.0,
+     "p75": 1.0,
+     "max": 1.0
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOUQrDMAxDrzL8HXaA_m3XKGW4nTcCXhwclxJC7r50ZZD6S-ZJQgWSoa0JhgISzUuAARItq-LMBNX9eMNjAcuRGsXwBAcvz0a6g6lO7s9uap6ZNF_usvWuI_3o_k4uaPQWzacRG2GUcJ1bT1uhqN7OhiD6QYa63xeOcB27xwAAAA",
+    "listings": [
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 3.0,
+      "price_currency": "transmute",
+      "price_exalted": 0.6185,
+      "ilvl": 47,
+      "req": 45,
+      "account": "Nekisloy#5603"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 49,
+      "req": 45,
+      "account": "JUnstoppableK#3070"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 48,
+      "req": 45,
+      "account": "svinayOtbivnay#5341"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 53,
+      "req": 45,
+      "account": "Deapz#3978"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 56,
+      "req": 45,
+      "account": "강태산#4947"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 46,
+      "req": 45,
+      "account": "ozymus#5563"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 45,
+      "req": 45,
+      "account": "TheJaff#5555"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 56,
+      "req": 45,
+      "account": "deshi#1389"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 51,
+      "req": 45,
+      "account": "etojebruh#9324"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 52,
+      "req": 45,
+      "account": "Pasio#6780"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 52,
+      "req": 45,
+      "account": "Ward#9003"
+     },
+     {
+      "name": null,
+      "base": "Artillery Bow",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 56,
+      "req": 45,
+      "account": "MarcelC#5808"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "artillery_bow_normal",
+   "total_matches": 414,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.6185,
+    "p25": 1.0,
+    "median": 1.0,
+    "p75": 1.0,
+    "max": 1.0
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA1WOUQrDMAxDrzL8HXaA_m3XKGW4nTcCXhwclxJC7r50ZZD6S-ZJQgWSoa0JhgISzUuAARItq-LMBNX9eMNjAcuRGsXwBAcvz0a6g6lO7s9uap6ZNF_usvWuI_3o_k4uaPQWzacRG2GUcJ1bT1uhqN7OhiD6QYa63xeOcB27xwAAAA",
+   "listings": [
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 3.0,
+     "price_currency": "transmute",
+     "price_exalted": 0.6185,
+     "ilvl": 47,
+     "req": 45,
+     "account": "Nekisloy#5603"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 49,
+     "req": 45,
+     "account": "JUnstoppableK#3070"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 48,
+     "req": 45,
+     "account": "svinayOtbivnay#5341"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 53,
+     "req": 45,
+     "account": "Deapz#3978"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 56,
+     "req": 45,
+     "account": "강태산#4947"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 46,
+     "req": 45,
+     "account": "ozymus#5563"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 45,
+     "req": 45,
+     "account": "TheJaff#5555"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 56,
+     "req": 45,
+     "account": "deshi#1389"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 51,
+     "req": 45,
+     "account": "etojebruh#9324"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 52,
+     "req": 45,
+     "account": "Pasio#6780"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 52,
+     "req": 45,
+     "account": "Ward#9003"
+    },
+    {
+     "name": null,
+     "base": "Artillery Bow",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 56,
+     "req": 45,
+     "account": "MarcelC#5808"
+    }
+   ]
+  }
+ },
+ "19": {
+  "num": 19,
+  "name_ru": "Сумрачная кайма",
+  "base": "Emerald Ring",
+  "slot": "Ring",
+  "req_level": 26,
+  "attempts": [
+   {
+    "label": "emerald_phys_fire_cold_lvl<=35",
+    "total_matches": 4,
+    "fetched": 4,
+    "summary": {
+     "n": 4,
+     "min": 2.0,
+     "p25": 10.913,
+     "median": 300.8,
+     "p75": 300.8,
+     "max": 300.8
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VQ0Q6CMAz8FdNnQuYABd79AV8NIXVUs2QCboNoyP7dojHBqHvq7nrX9iZwHv3goJyg673uWijBkRosHg1BiJ4804cJ_L0nZrFtIIKTNp7si9ANw3TrjVbax7OgTkQis0Js8px7RzQDzRMumu3TEKLfmmIj5TYXxbdmnf0TpVIKIbeFTL9FPKkKVfRefHchi6ZZ7XV7Xl7wuqxe_BelQk_nzt4_AkKlyDlGYzt7cUoWrfafTQxxgGEm6frH3YzmuS7eoEz4Rn4PCwavSZIBAAA",
+    "listings": [
+     {
+      "name": "Brimstone Band",
+      "base": "Emerald Ring",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 44,
+      "req": 26,
+      "account": "merzabec#0084"
+     },
+     {
+      "name": "Miracle Band",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 32,
+      "req": 26,
+      "account": "HugEOOOOOOOO#7684"
+     },
+     {
+      "name": "Grim Spiral",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 300.8,
+      "ilvl": 81,
+      "req": 29,
+      "account": "jayl#9572"
+     },
+     {
+      "name": "Corruption Knuckle",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 300.8,
+      "ilvl": 53,
+      "req": 28,
+      "account": "Fraternis#6925"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "emerald_phys_fire_cold_lvl<=35",
+   "total_matches": 4,
+   "fetched": 4,
+   "summary": {
+    "n": 4,
+    "min": 2.0,
+    "p25": 10.913,
+    "median": 300.8,
+    "p75": 300.8,
+    "max": 300.8
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VQ0Q6CMAz8FdNnQuYABd79AV8NIXVUs2QCboNoyP7dojHBqHvq7nrX9iZwHv3goJyg673uWijBkRosHg1BiJ4804cJ_L0nZrFtIIKTNp7si9ANw3TrjVbax7OgTkQis0Js8px7RzQDzRMumu3TEKLfmmIj5TYXxbdmnf0TpVIKIbeFTL9FPKkKVfRefHchi6ZZ7XV7Xl7wuqxe_BelQk_nzt4_AkKlyDlGYzt7cUoWrfafTQxxgGEm6frH3YzmuS7eoEz4Rn4PCwavSZIBAAA",
+   "listings": [
+    {
+     "name": "Brimstone Band",
+     "base": "Emerald Ring",
+     "price_amount": 2.0,
+     "price_currency": "exalted",
+     "price_exalted": 2.0,
+     "ilvl": 44,
+     "req": 26,
+     "account": "merzabec#0084"
+    },
+    {
+     "name": "Miracle Band",
+     "base": "Emerald Ring",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 32,
+     "req": 26,
+     "account": "HugEOOOOOOOO#7684"
+    },
+    {
+     "name": "Grim Spiral",
+     "base": "Emerald Ring",
+     "price_amount": 1.0,
+     "price_currency": "divine",
+     "price_exalted": 300.8,
+     "ilvl": 81,
+     "req": 29,
+     "account": "jayl#9572"
+    },
+    {
+     "name": "Corruption Knuckle",
+     "base": "Emerald Ring",
+     "price_amount": 1.0,
+     "price_currency": "divine",
+     "price_exalted": 300.8,
+     "ilvl": 53,
+     "req": 28,
+     "account": "Fraternis#6925"
+    }
+   ]
+  }
+ },
+ "20": {
+  "num": 20,
+  "name_ru": "Скорбная спираль",
+  "base": "Ruby Ring",
+  "slot": "Ring",
+  "req_level": 32,
+  "attempts": [
+   {
+    "label": "ruby_fire_allres_fireres_lvl<=45",
+    "total_matches": 13,
+    "fetched": 13,
+    "summary": {
+     "n": 13,
+     "min": 10.913,
+     "p25": 54.5651,
+     "median": 300.8,
+     "p75": 300.8,
+     "max": 2105.6
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5VQwa7CIBD8FbPnxgAFee1n9GqMQVwNCbYVqLFp-Pe31bykRj08TjCzM8vMBDGZNESoJ-j65LoWaohoh2AOHiEXD57o7QRp7JFY0x6hgJPzCcOTcEeC8d57Z11az4I9V7rkJdMbSbM34wecN1wc2XOWc_FRJCrGq5-NVuwforLUQgkppH4TCfV1E5eSV4Ip9Saqct7lXfGXthkO46px7XmZ-dnFfvFeXK1JeO7C-FKpsRZjJHQdZi_qNZjg0usQQVR5nkm8fnH3N__4qrlDLSkfnV_JkgZ5xAEAAA",
+    "listings": [
+     {
+      "name": "Victory Whorl",
+      "base": "Ruby Ring",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 80,
+      "req": 43,
+      "account": "DerICh23#1560"
+     },
+     {
+      "name": "Sorrow Hold",
+      "base": "Ruby Ring",
+      "price_amount": 3.0,
+      "price_currency": "chaos",
+      "price_exalted": 32.7391,
+      "ilvl": 78,
+      "req": 43,
+      "account": "ecktorz#2133"
+     },
+     {
+      "name": "Horror Finger",
+      "base": "Ruby Ring",
+      "price_amount": 4.0,
+      "price_currency": "chaos",
+      "price_exalted": 43.6521,
+      "ilvl": 74,
+      "req": 43,
+      "account": "LillyKit#5439"
+     },
+     {
+      "name": "Pain Eye",
+      "base": "Ruby Ring",
+      "price_amount": 5.0,
+      "price_currency": "chaos",
+      "price_exalted": 54.5651,
+      "ilvl": 50,
+      "req": 32,
+      "account": "GoblinGuide#2576"
+     },
+     {
+      "name": "Dread Nail",
+      "base": "Ruby Ring",
+      "price_amount": 99.0,
+      "price_currency": "exalted",
+      "price_exalted": 99.0,
+      "ilvl": 48,
+      "req": 38,
+      "account": "Декан#1921"
+     },
+     {
+      "name": "Doom Band",
+      "base": "Ruby Ring",
+      "price_amount": 15.0,
+      "price_currency": "chaos",
+      "price_exalted": 163.6954,
+      "ilvl": 50,
+      "req": 36,
+      "account": "Segaton7877#0477"
+     },
+     {
+      "name": "Hypnotic Whorl",
+      "base": "Ruby Ring",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 300.8,
+      "ilvl": 48,
+      "req": 38,
+      "account": "qq1403102533#4350"
+     },
+     {
+      "name": "Viper Circle",
+      "base": "Ruby Ring",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 300.8,
+      "ilvl": 50,
+      "req": 38,
+      "account": "Krepcio#5725"
+     },
+     {
+      "name": "Hate Finger",
+      "base": "Ruby Ring",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 300.8,
+      "ilvl": 47,
+      "req": 32,
+      "account": "BreadTheFirst#3528"
+     },
+     {
+      "name": "Rune Eye",
+      "base": "Ruby Ring",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 300.8,
+      "ilvl": 80,
+      "req": 44,
+      "account": "fanfa#4350"
+     },
+     {
+      "name": "Hypnotic Gyre",
+      "base": "Ruby Ring",
+      "price_amount": 2.0,
+      "price_currency": "divine",
+      "price_exalted": 601.6,
+      "ilvl": 72,
+      "req": 43,
+      "account": "Darrenxyz#5247"
+     },
+     {
+      "name": "Brood Twirl",
+      "base": "Ruby Ring",
+      "price_amount": 3.0,
+      "price_currency": "divine",
+      "price_exalted": 902.4,
+      "ilvl": 80,
+      "req": 43,
+      "account": "qq1256004260#8308"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "ruby_fire_allres_fireres_lvl<=45",
+   "total_matches": 13,
+   "fetched": 13,
+   "summary": {
+    "n": 13,
+    "min": 10.913,
+    "p25": 54.5651,
+    "median": 300.8,
+    "p75": 300.8,
+    "max": 2105.6
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA5VQwa7CIBD8FbPnxgAFee1n9GqMQVwNCbYVqLFp-Pe31bykRj08TjCzM8vMBDGZNESoJ-j65LoWaohoh2AOHiEXD57o7QRp7JFY0x6hgJPzCcOTcEeC8d57Z11az4I9V7rkJdMbSbM34wecN1wc2XOWc_FRJCrGq5-NVuwforLUQgkppH4TCfV1E5eSV4Ip9Saqct7lXfGXthkO46px7XmZ-dnFfvFeXK1JeO7C-FKpsRZjJHQdZi_qNZjg0usQQVR5nkm8fnH3N__4qrlDLSkfnV_JkgZ5xAEAAA",
+   "listings": [
+    {
+     "name": "Victory Whorl",
+     "base": "Ruby Ring",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 80,
+     "req": 43,
+     "account": "DerICh23#1560"
+    },
+    {
+     "name": "Sorrow Hold",
+     "base": "Ruby Ring",
+     "price_amount": 3.0,
+     "price_currency": "chaos",
+     "price_exalted": 32.7391,
+     "ilvl": 78,
+     "req": 43,
+     "account": "ecktorz#2133"
+    },
+    {
+     "name": "Horror Finger",
+     "base": "Ruby Ring",
+     "price_amount": 4.0,
+     "price_currency": "chaos",
+     "price_exalted": 43.6521,
+     "ilvl": 74,
+     "req": 43,
+     "account": "LillyKit#5439"
+    },
+    {
+     "name": "Pain Eye",
+     "base": "Ruby Ring",
+     "price_amount": 5.0,
+     "price_currency": "chaos",
+     "price_exalted": 54.5651,
+     "ilvl": 50,
+     "req": 32,
+     "account": "GoblinGuide#2576"
+    },
+    {
+     "name": "Dread Nail",
+     "base": "Ruby Ring",
+     "price_amount": 99.0,
+     "price_currency": "exalted",
+     "price_exalted": 99.0,
+     "ilvl": 48,
+     "req": 38,
+     "account": "Декан#1921"
+    },
+    {
+     "name": "Doom Band",
+     "base": "Ruby Ring",
+     "price_amount": 15.0,
+     "price_currency": "chaos",
+     "price_exalted": 163.6954,
+     "ilvl": 50,
+     "req": 36,
+     "account": "Segaton7877#0477"
+    },
+    {
+     "name": "Hypnotic Whorl",
+     "base": "Ruby Ring",
+     "price_amount": 1.0,
+     "price_currency": "divine",
+     "price_exalted": 300.8,
+     "ilvl": 48,
+     "req": 38,
+     "account": "qq1403102533#4350"
+    },
+    {
+     "name": "Viper Circle",
+     "base": "Ruby Ring",
+     "price_amount": 1.0,
+     "price_currency": "divine",
+     "price_exalted": 300.8,
+     "ilvl": 50,
+     "req": 38,
+     "account": "Krepcio#5725"
+    },
+    {
+     "name": "Hate Finger",
+     "base": "Ruby Ring",
+     "price_amount": 1.0,
+     "price_currency": "divine",
+     "price_exalted": 300.8,
+     "ilvl": 47,
+     "req": 32,
+     "account": "BreadTheFirst#3528"
+    },
+    {
+     "name": "Rune Eye",
+     "base": "Ruby Ring",
+     "price_amount": 1.0,
+     "price_currency": "divine",
+     "price_exalted": 300.8,
+     "ilvl": 80,
+     "req": 44,
+     "account": "fanfa#4350"
+    },
+    {
+     "name": "Hypnotic Gyre",
+     "base": "Ruby Ring",
+     "price_amount": 2.0,
+     "price_currency": "divine",
+     "price_exalted": 601.6,
+     "ilvl": 72,
+     "req": 43,
+     "account": "Darrenxyz#5247"
+    },
+    {
+     "name": "Brood Twirl",
+     "base": "Ruby Ring",
+     "price_amount": 3.0,
+     "price_currency": "divine",
+     "price_exalted": 902.4,
+     "ilvl": 80,
+     "req": 43,
+     "account": "qq1256004260#8308"
+    }
+   ]
+  }
+ },
+ "21": {
+  "num": 21,
+  "name_ru": "Мучительная неволя",
+  "base": "Pearlescent Amulet",
+  "slot": "Amulet",
+  "req_level": 36,
+  "attempts": [
+   {
+    "label": "amulet_spirit40_lvl<=45",
+    "total_matches": 0,
+    "fetched": 0,
+    "summary": null,
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WPTQqEMAyF75K1iBRF8CqDSKZmhkL9mTYVRXp3U93oYrJK3pe8vu7gGTl4aHaYZjbTCA140sHh2xLE7OSCXzvwNpNQHHvI4GMsk7uA6UWmdbZGG87TQafqolSqUlUtuwvaQOmFwYh9WcTYxvZmcVl3t_nWamT6Tm57JEStyXtRcxyCJU5BHTrDzzWR5A8xQfr98beLPaPhKtGqmOoA4GpgeBUBAAA",
+    "listings": []
+   },
+   {
+    "label": "pearlescent_rare_lvl<=45",
+    "total_matches": 10000,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.758,
+     "p25": 0.758,
+     "median": 0.758,
+     "p75": 0.758,
+     "max": 0.758
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOwQoCMQxEf0VyLp700pt_4F0WiTVKoduubSq7lP67qYvQPZhLknnDMAUSI-cEukCY2AYPGhKZHPHmCKr6csGXArxMJBT9HRQ8rGOKDQx1UD92JoyOkiHPu9OYHXFvXSOu3d-dBpmeIS6bJmgMpSTqHtc0KRQxWt7aRJKutUF6_cl3b9fWiDPow7G2-QDa8WqR_QAAAA",
+    "listings": [
+     {
+      "name": "Brood Noose",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 30,
+      "account": "Reymura#9336"
+     },
+     {
+      "name": "Gloom Choker",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 36,
+      "account": "cpsolorzano#2628"
+     },
+     {
+      "name": "Miracle Noose",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 36,
+      "account": "yugo215#2582"
+     },
+     {
+      "name": "Damnation Braid",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 30,
+      "account": "law113#0428"
+     },
+     {
+      "name": "Pandemonium Medallion",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 30,
+      "account": "Magpain13#3283"
+     },
+     {
+      "name": "Maelström Charm",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 30,
+      "account": "yeti1099#9267"
+     },
+     {
+      "name": "Demon Charm",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 30,
+      "account": "Aydıner#4195"
+     },
+     {
+      "name": "Foe Beads",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 33,
+      "account": "Genie#4976"
+     },
+     {
+      "name": "Rift Braid",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 30,
+      "account": "PIPINGUS#5500"
+     },
+     {
+      "name": "Entropy Beads",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 36,
+      "account": "Lumenci#6887"
+     },
+     {
+      "name": "Sol Choker",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 36,
+      "account": "WizardSage#2867"
+     },
+     {
+      "name": "Vortex Charm",
+      "base": "Pearlescent Amulet",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 46,
+      "req": 36,
+      "account": "동신동#3222"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "pearlescent_rare_lvl<=45",
+   "total_matches": 10000,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.758,
+    "p25": 0.758,
+    "median": 0.758,
+    "p75": 0.758,
+    "max": 0.758
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3WOwQoCMQxEf0VyLp700pt_4F0WiTVKoduubSq7lP67qYvQPZhLknnDMAUSI-cEukCY2AYPGhKZHPHmCKr6csGXArxMJBT9HRQ8rGOKDQx1UD92JoyOkiHPu9OYHXFvXSOu3d-dBpmeIS6bJmgMpSTqHtc0KRQxWt7aRJKutUF6_cl3b9fWiDPow7G2-QDa8WqR_QAAAA",
+   "listings": [
+    {
+     "name": "Brood Noose",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 30,
+     "account": "Reymura#9336"
+    },
+    {
+     "name": "Gloom Choker",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 36,
+     "account": "cpsolorzano#2628"
+    },
+    {
+     "name": "Miracle Noose",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 36,
+     "account": "yugo215#2582"
+    },
+    {
+     "name": "Damnation Braid",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 30,
+     "account": "law113#0428"
+    },
+    {
+     "name": "Pandemonium Medallion",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 30,
+     "account": "Magpain13#3283"
+    },
+    {
+     "name": "Maelström Charm",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 30,
+     "account": "yeti1099#9267"
+    },
+    {
+     "name": "Demon Charm",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 30,
+     "account": "Aydıner#4195"
+    },
+    {
+     "name": "Foe Beads",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 33,
+     "account": "Genie#4976"
+    },
+    {
+     "name": "Rift Braid",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 30,
+     "account": "PIPINGUS#5500"
+    },
+    {
+     "name": "Entropy Beads",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 36,
+     "account": "Lumenci#6887"
+    },
+    {
+     "name": "Sol Choker",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 36,
+     "account": "WizardSage#2867"
+    },
+    {
+     "name": "Vortex Charm",
+     "base": "Pearlescent Amulet",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 46,
+     "req": 36,
+     "account": "동신동#3222"
+    }
+   ]
+  }
+ },
+ "22": {
+  "num": 22,
+  "name_ru": "Катастрофическая петля",
+  "base": "Emerald Ring",
+  "slot": "Ring",
+  "req_level": 37,
+  "attempts": [
+   {
+    "label": "emerald_fire_eva_rar_lvl<=45",
+    "total_matches": 21,
+    "fetched": 20,
+    "summary": {
+     "n": 20,
+     "min": 0.758,
+     "p25": 7.0,
+     "median": 10.913,
+     "p75": 10.913,
+     "max": 196.4344
+    },
+    "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VQ0Q6CMAz8FdNnYhgMEd79AV-NMXVUs2QCboNoyP7dIjHBoHvq7nrXawdwHn3noBygab1uaijBkeosng1BiN4804cB_LMlZrGuIIKLNp7sROiKYXq0Rivt16PgJLI8FWmcbyT39mg6GifcNNuLOITopygRUooiibNsIdr-FaWFyOW2EDJZTspCOIZj9Em-u5FFU632ur7OV5hWO83-s1Khp2tjn18XQqXIOUbXdvTiM1m02n83McQXDCNJ9z_upjfvuPiAUnJcfi9w60tRkwEAAA",
+    "listings": [
+     {
+      "name": "Soul Knuckle",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.758,
+      "ilvl": 56,
+      "req": 37,
+      "account": "Steve147#8457"
+     },
+     {
+      "name": "Brood Gyre",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 47,
+      "req": 36,
+      "account": "Tatort Toilette#8726"
+     },
+     {
+      "name": "Armageddon Knuckle",
+      "base": "Emerald Ring",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 57,
+      "req": 43,
+      "account": "mesiaspowa#6818"
+     },
+     {
+      "name": "Tempest Knuckle",
+      "base": "Emerald Ring",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 56,
+      "req": 36,
+      "account": "kpoff#6963"
+     },
+     {
+      "name": "Onslaught Whorl",
+      "base": "Emerald Ring",
+      "price_amount": 4.0,
+      "price_currency": "exalted",
+      "price_exalted": 4.0,
+      "ilvl": 49,
+      "req": 37,
+      "account": "freeformjams#6594"
+     },
+     {
+      "name": "Eagle Whorl",
+      "base": "Emerald Ring",
+      "price_amount": 7.0,
+      "price_currency": "exalted",
+      "price_exalted": 7.0,
+      "ilvl": 58,
+      "req": 43,
+      "account": "voytos#1752"
+     },
+     {
+      "name": "Brimstone Gyre",
+      "base": "Emerald Ring",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 76,
+      "req": 43,
+      "account": "Skill-excluded#9157"
+     },
+     {
+      "name": "Dusk Hold",
+      "base": "Emerald Ring",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 58,
+      "req": 43,
+      "account": "wtmosha#0269"
+     },
+     {
+      "name": "Morbid Finger",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 82,
+      "req": 43,
+      "account": "eizoa#9124"
+     },
+     {
+      "name": "Fate Knot",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 81,
+      "req": 39,
+      "account": "Kingjsem#4218"
+     },
+     {
+      "name": "Onslaught Loop",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 71,
+      "req": 44,
+      "account": "BroccolliAssasin#7577"
+     },
+     {
+      "name": "Viper Hold",
+      "base": "Emerald Ring",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.913,
+      "ilvl": 49,
+      "req": 37,
+      "account": "Pszepotenrzny69#1615"
+     }
+    ]
+   }
+  ],
+  "chosen": {
+   "label": "emerald_fire_eva_rar_lvl<=45",
+   "total_matches": 21,
+   "fetched": 20,
+   "summary": {
+    "n": 20,
+    "min": 0.758,
+    "p25": 7.0,
+    "median": 10.913,
+    "p75": 10.913,
+    "max": 196.4344
+   },
+   "trade_url": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA3VQ0Q6CMAz8FdNnYhgMEd79AV-NMXVUs2QCboNoyP7dIjHBoHvq7nrXawdwHn3noBygab1uaijBkeosng1BiN4804cB_LMlZrGuIIKLNp7sROiKYXq0Rivt16PgJLI8FWmcbyT39mg6GifcNNuLOITopygRUooiibNsIdr-FaWFyOW2EDJZTspCOIZj9Em-u5FFU632ur7OV5hWO83-s1Khp2tjn18XQqXIOUbXdvTiM1m02n83McQXDCNJ9z_upjfvuPiAUnJcfi9w60tRkwEAAA",
+   "listings": [
+    {
+     "name": "Soul Knuckle",
+     "base": "Emerald Ring",
+     "price_amount": 1.0,
+     "price_currency": "regal",
+     "price_exalted": 0.758,
+     "ilvl": 56,
+     "req": 37,
+     "account": "Steve147#8457"
+    },
+    {
+     "name": "Brood Gyre",
+     "base": "Emerald Ring",
+     "price_amount": 1.0,
+     "price_currency": "exalted",
+     "price_exalted": 1.0,
+     "ilvl": 47,
+     "req": 36,
+     "account": "Tatort Toilette#8726"
+    },
+    {
+     "name": "Armageddon Knuckle",
+     "base": "Emerald Ring",
+     "price_amount": 3.0,
+     "price_currency": "exalted",
+     "price_exalted": 3.0,
+     "ilvl": 57,
+     "req": 43,
+     "account": "mesiaspowa#6818"
+    },
+    {
+     "name": "Tempest Knuckle",
+     "base": "Emerald Ring",
+     "price_amount": 3.0,
+     "price_currency": "exalted",
+     "price_exalted": 3.0,
+     "ilvl": 56,
+     "req": 36,
+     "account": "kpoff#6963"
+    },
+    {
+     "name": "Onslaught Whorl",
+     "base": "Emerald Ring",
+     "price_amount": 4.0,
+     "price_currency": "exalted",
+     "price_exalted": 4.0,
+     "ilvl": 49,
+     "req": 37,
+     "account": "freeformjams#6594"
+    },
+    {
+     "name": "Eagle Whorl",
+     "base": "Emerald Ring",
+     "price_amount": 7.0,
+     "price_currency": "exalted",
+     "price_exalted": 7.0,
+     "ilvl": 58,
+     "req": 43,
+     "account": "voytos#1752"
+    },
+    {
+     "name": "Brimstone Gyre",
+     "base": "Emerald Ring",
+     "price_amount": 10.0,
+     "price_currency": "exalted",
+     "price_exalted": 10.0,
+     "ilvl": 76,
+     "req": 43,
+     "account": "Skill-excluded#9157"
+    },
+    {
+     "name": "Dusk Hold",
+     "base": "Emerald Ring",
+     "price_amount": 10.0,
+     "price_currency": "exalted",
+     "price_exalted": 10.0,
+     "ilvl": 58,
+     "req": 43,
+     "account": "wtmosha#0269"
+    },
+    {
+     "name": "Morbid Finger",
+     "base": "Emerald Ring",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 82,
+     "req": 43,
+     "account": "eizoa#9124"
+    },
+    {
+     "name": "Fate Knot",
+     "base": "Emerald Ring",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 81,
+     "req": 39,
+     "account": "Kingjsem#4218"
+    },
+    {
+     "name": "Onslaught Loop",
+     "base": "Emerald Ring",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 71,
+     "req": 44,
+     "account": "BroccolliAssasin#7577"
+    },
+    {
+     "name": "Viper Hold",
+     "base": "Emerald Ring",
+     "price_amount": 1.0,
+     "price_currency": "chaos",
+     "price_exalted": 10.913,
+     "ilvl": 49,
+     "req": 37,
+     "account": "Pszepotenrzny69#1615"
+    }
+   ]
+  }
+ }
+}

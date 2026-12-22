@@ -78,7 +78,7 @@ F:\JAVA\POE2\
 ├─ .cache/       # POE2BRAIN_CACHE_DIR: рантайм PoB2, gamedata, pob_slots, http-кэш
 └─ .zcode/
    ├─ config.json # локальный конфиг MCP (не коммитим)
-   └─ skills/     # скиллы репозитория (poe2-character-audit, poe2-gear-upgrade)
+   └─ skills/     # скиллы репозитория (poe2-character-audit, poe2-gear-upgrade, poe2-stash-eval)
 ```
 
 Правила раскладки:
@@ -108,10 +108,12 @@ F:\JAVA\POE2\
 | `scripts/ninja_sync.py` | Синхронизация персонажа с poe.ninja, снапшоты `ninja_charN.xml`, замер PoB2 и аудит |
 | `scripts/gear_upgrade.py` | Поиск апгрейда на Trade2 под остаток валюты, PoB2 `what_if` и прямые ссылки на лоты |
 | `scripts/trade_find.py` | Универсальный поиск предметов на Trade2 с опциональным замером в PoB2 |
+| `scripts/stash_price_eval.py` | Оценка предметов из дампа: ступенчатый поиск аналогов Trade2 (точное → ±5/±10 → шире → отброс модов) и what-if в PoB2 |
 | `scripts/sniper_lib.py`, `sniper_stages.py`, `sniper_ref.py` | Сборка, конфиги кампании и замеры билдов через headless PoB2 |
 | `scripts/items_dump_ru.py`, `items_stash_eval.py` | Разбор русского дампа инвентаря и оценка предметов |
 | `.zcode/skills/poe2-character-audit/` | Скилл «обновить персонажа и провести аудит» |
 | `.zcode/skills/poe2-gear-upgrade/` | Скилл «найти апгрейд на аукционе под персонажа и бюджет» |
+| `.zcode/skills/poe2-stash-eval/` | Скилл «оценить предметы из сундука и проверить их в билде» |
 
 Скиллы лежат в репозитории (`.zcode/skills/`), потому что не содержат cookie; локальный
 `.zcode/config.json` не коммитится. При обновлении персонажа параметры читаются из `.env`,

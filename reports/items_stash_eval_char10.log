@@ -1,0 +1,100 @@
+BASE level=43 main=Lightning Arrow calc_group=None dps=4,767 combined=4,888 ehp=5,214 life=1063 es=0 evasion=2550 (56.0%) res=[75, 75, 75, 0] mana=335 mana/s=-11.4 spirit=[60, 60] attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+
+--- #0 Душевная плеть (Linen Belt, Belt, req 2)
+  Belt        dps=  4,767 (  +0.0%) ehp= 4,376 ( -16.1%) life=1063 es=  0 ev=2550 res=56/75/54/0     mana=349 m/s= -10.6 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=0.9731ex median=1.0ex min=0.758ex matches=691 strategy=smart_core listed=6
+
+--- #1 Кровавый кастет (Iron Ring, Ring, req 4)
+  Ring 1      dps=  4,681 (  -1.8%) ehp= 4,423 ( -15.2%) life=1001 es=  0 ev=2550 res=75/58/69/0     mana=299 m/s= -16.1 spirit=60/60 attrs=False sdi=[27, 92, 7] req=[20, 65, 15]
+  Ring 2      dps=  4,652 (  -2.4%) ehp= 4,626 ( -11.3%) life=1038 es=  0 ev=2550 res=75/75/54/0     mana=322 m/s= -12.2 spirit=60/60 attrs=True sdi=[27, 92, 25] req=[20, 65, 15]
+  price: est=1.0ex median=1.0ex min=1.0ex matches=8510 strategy=relaxed_core listed=6
+
+--- #2 Драконий медальон (Crimson Amulet, Amulet, req 12)
+  Amulet      dps=  4,767 (  +0.0%) ehp= 3,999 ( -23.3%) life= 923 es= 21 ev=2247 res=64/72/75/0     mana=364 m/s=  -9.7 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=1246.1714ex median=601.6ex min=32.7391ex matches=16 strategy=exact listed=6
+
+--- #3 Тяжёлый застрельщик (Dualstring Bow, Weapon 1, req 28)
+  Weapon 1    dps=  3,117 ( -34.6%) ehp= 5,214 (  +0.0%) life=1063 es=  0 ev=2550 res=75/75/75/0     mana=335 m/s=-10.11 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=0.9731ex median=1.0ex min=0.758ex matches=10000 strategy=base_floor listed=6
+
+--- #4 Фениксовый гром (Dualstring Bow, Weapon 1, req 48)
+  Weapon 1    dps=  4,438 (  -6.9%) ehp= 5,214 (  +0.0%) life=1063 es=  0 ev=2550 res=75/75/75/0     mana=335 m/s= -12.7 spirit=60/60 attrs=True sdi=[22, 105, 25] req=[20, 65, 15]
+  price: est=11.3098ex median=10.913ex min=1.0ex matches=236 strategy=smart_core listed=6
+
+--- #5 Орлиные кулаки (Firm Bracers, Gloves, req 12)
+  Gloves      dps=  4,693 (  -1.6%) ehp= 4,428 ( -15.1%) life=1027 es=  0 ev=2369 res=75/75/55/4     mana=335 m/s= -11.4 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=167.011ex median=109.1302ex min=10.0ex matches=138 strategy=exact listed=6
+
+--- #6 Передник Эмирана (Hermit Garb, Body Armour, req 12)
+  Body Armour dps=  4,767 (  +0.0%) ehp= 3,829 ( -26.6%) life=1054 es= 39 ev=1620 res=57/75/75/0     mana=335 m/s= -11.4 spirit=60/60 attrs=True sdi=[28, 112, 25] req=[20, 65, 15]
+  price: est=2.0ex median=2.0ex min=2.0ex matches=1 strategy=exact listed=1
+
+--- #7 Пожирающая диадема (Wicker Tiara, Helmet, req 10)
+  Helmet      dps=  4,767 (  +0.0%) ehp= 4,332 ( -16.9%) life=1028 es= 68 ev=1693 res=75/70/75/19    mana=331 m/s= -11.6 spirit=60/60 attrs=True sdi=[22, 92, 45] req=[20, 65, 17]
+  price: est=10.913ex median=10.913ex min=1.0ex matches=7 strategy=exact listed=6
+
+--- #8 Фениксовая поступь (Threaded Shoes, Boots, req 16)
+  Boots       dps=  4,767 (  +0.0%) ehp= 4,765 (  -8.6%) life=1055 es= 15 ev=2250 res=75/71/75/0     mana=348 m/s= -10.6 spirit=60/60 attrs=True sdi=[22, 91, 31] req=[20, 65, 15]
+  price: est=32.7391ex median=32.7391ex min=10.913ex matches=3 strategy=exact listed=3
+
+--- #9 Гипнотические гвозди (Fire Quiver, Weapon 2, req 12)
+  parse unrecognized: ['+14% Surpassing chance to Pierce a target']
+  Weapon 2    dps=  3,906 ( -18.1%) ehp= 5,214 (  +0.0%) life=1063 es=  0 ev=2550 res=75/75/75/0     mana=335 m/s= -9.46 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=1.0ex median=1.0ex min=1.0ex matches=10000 strategy=smart_core listed=6
+
+--- #10 Планомерный Артиллерийский лук прилипалы (Artillery Bow, Weapon 1, req 45)
+  Weapon 1    dps=  2,572 ( -46.0%) ehp= 5,214 (  +0.0%) life=1063 es=  0 ev=2550 res=75/75/75/0     mana=335 m/s=-10.11 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 80, 15]
+  price: est=0.758ex median=0.758ex min=0.2062ex matches=9510 strategy=exact listed=6
+
+--- #11 Артиллерийский лук (Artillery Bow, Weapon 1, req 45)
+  Weapon 1    dps=  2,572 ( -46.0%) ehp= 5,214 (  +0.0%) life=1063 es=  0 ev=2550 res=75/75/75/0     mana=335 m/s=-10.11 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 80, 15]
+  price: est=0.4902ex median=0.4455ex min=0.2227ex matches=10000 strategy=exact listed=6
+
+--- #12 Артиллерийский лук высокого качества (Artillery Bow, Weapon 1, req 45)
+  Weapon 1    dps=  2,685 ( -43.7%) ehp= 5,214 (  +0.0%) life=1063 es=  0 ev=2550 res=75/75/75/0     mana=335 m/s=-10.11 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 80, 15]
+  price: est=0.304ex median=0.2227ex min=0.2062ex matches=10000 strategy=exact listed=6
+
+--- #13 Лук подвижника (Zealot Bow, Weapon 1, req 39)
+  Weapon 1    dps=  2,556 ( -46.4%) ehp= 5,214 (  +0.0%) life=1063 es=  0 ev=2550 res=75/75/75/0     mana=335 m/s= -11.4 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 70, 15]
+  price: est=0.304ex median=0.2227ex min=0.2062ex matches=10000 strategy=exact listed=6
+
+--- #14 Бирюзовый Двойной ремень саламандры (Double Belt, Belt, req 44)
+  Belt        dps=  4,767 (  +0.0%) ehp= 4,578 ( -12.2%) life=1063 es=  0 ev=2550 res=67/75/54/0     mana=370 m/s=  -9.3 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=0.758ex median=0.758ex min=0.758ex matches=10000 strategy=smart_core listed=6
+
+--- #15 Игниферис (Crimson Amulet, Amulet, req 35)
+  parse unrecognized: ['Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration']
+  Amulet      dps=  4,767 (  +0.0%) ehp= 4,082 ( -21.7%) life= 923 es=  0 ev=2247 res=75/68/75/0     mana=335 m/s=  -7.9 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=2.0ex median=2.0ex min=1.0ex matches=2907 strategy=exact listed=6
+
+--- #16 Кольцо без камня (Unset Ring, Ring, req 44)
+  Ring 1      dps=  4,495 (  -5.7%) ehp= 4,233 ( -18.8%) life= 991 es=  0 ev=2550 res=67/58/69/0     mana=299 m/s= -16.1 spirit=60/60 attrs=False sdi=[22, 92, 7] req=[20, 65, 15]
+  Ring 2      dps=  4,459 (  -6.5%) ehp= 4,582 ( -12.1%) life=1028 es=  0 ev=2550 res=75/75/54/0     mana=322 m/s= -12.2 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=0.758ex median=0.758ex min=0.2062ex matches=10000 strategy=exact listed=6
+
+--- #17 Нежелающая осада (Shortbow, Weapon 1, req 8)
+  Weapon 1    dps=  2,870 ( -39.8%) ehp= 5,214 (  +0.0%) life=1063 es=  0 ev=2550 res=75/75/75/0     mana=335 m/s=-14.26 spirit=60/60 attrs=True sdi=[22, 99, 25] req=[20, 65, 15]
+  price: est=1.0ex median=1.0ex min=0.758ex matches=294 strategy=manual_comparables listed=0
+
+--- #18 Артиллерийский лук (Artillery Bow, Weapon 1, req 45)
+  Weapon 1    dps=  2,572 ( -46.0%) ehp= 5,214 (  +0.0%) life=1063 es=  0 ev=2550 res=75/75/75/0     mana=335 m/s=-10.11 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 80, 15]
+  price: est=0.2227ex median=0.2227ex min=0.2062ex matches=10000 strategy=exact listed=6
+
+--- #19 Сумрачная кайма (Emerald Ring, Ring, req 26)
+  Ring 1      dps=  4,678 (  -1.9%) ehp= 4,495 ( -13.8%) life= 991 es=  0 ev=2550 res=67/72/69/0     mana=299 m/s= -16.1 spirit=60/60 attrs=False sdi=[22, 92, 7] req=[20, 65, 15]
+  Ring 2      dps=  4,648 (  -2.5%) ehp= 4,582 ( -12.1%) life=1028 es=  0 ev=2550 res=75/75/54/0     mana=322 m/s= -12.2 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=15.3292ex median=10.913ex min=1.0ex matches=35 strategy=exact listed=6
+
+--- #20 Скорбная спираль (Ruby Ring, Ring, req 32)
+  Ring 1      dps=  4,871 (  +2.2%) ehp= 4,703 (  -9.8%) life= 991 es=  0 ev=2572 res=75/68/75/0     mana=299 m/s= -16.1 spirit=60/60 attrs=False sdi=[22, 92, 7] req=[20, 65, 15]
+  Ring 2      dps=  4,841 (  +1.6%) ehp= 4,790 (  -8.1%) life=1028 es=  0 ev=2572 res=75/75/64/0     mana=322 m/s= -12.2 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=32.2174ex median=32.7391ex min=5.0ex matches=234 strategy=exact listed=6
+
+--- #21 Мучительная неволя (Pearlescent Amulet, Amulet, req 36)
+  Amulet      dps=  4,767 (  +0.0%) ehp= 4,385 ( -15.9%) life= 923 es= 24 ev=2247 res=75/75/75/13    mana=335 m/s= -11.4 spirit=106/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=225.7664ex median=163.6954ex min=10.913ex matches=70 strategy=pseudo_resist_core listed=6
+
+--- #22 Катастрофическая петля (Emerald Ring, Ring, req 37)
+  Ring 1      dps=  4,856 (  +1.9%) ehp= 4,454 ( -14.6%) life= 991 es=  0 ev=2760 res=67/58/69/0     mana=299 m/s= -16.1 spirit=60/60 attrs=False sdi=[22, 92, 7] req=[20, 65, 15]
+  Ring 2      dps=  4,827 (  +1.2%) ehp= 4,822 (  -7.5%) life=1028 es=  0 ev=2760 res=75/75/54/0     mana=322 m/s= -12.2 spirit=60/60 attrs=True sdi=[22, 92, 25] req=[20, 65, 15]
+  price: est=1.0ex median=1.0ex min=0.758ex matches=9074 strategy=relaxed_core listed=6

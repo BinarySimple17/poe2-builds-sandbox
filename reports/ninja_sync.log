@@ -1,46 +1,83 @@
 poe.ninja profile: account=MEGAPIXAR9000-0826 league=conquerorsofwraeclast character=soft_pickles
-model: level=37 class=Deadeye account=MEGAPIXAR9000#0826 updatedUtc=2026-12-19T13:45:22.485729Z updatedChecked=2026-12-19T13:45:22.485729Z
+model: level=43 class=Deadeye account=MEGAPIXAR9000#0826 updatedUtc=2026-12-20T18:11:18.026063Z updatedChecked=2026-12-20T18:11:18.026063Z
 raw model saved to reports/ninja_model_latest.json
-PoB export CHANGED -> saved reports/ninja_char8_code.txt + ninja_char8.xml (8772 chars code, 33039 bytes XML)
---- build: level=37 class=Ranger ascendancy=Deadeye mainSocketGroup=3
+PoB export CHANGED -> saved reports/ninja_char10_code.txt + ninja_char10.xml (8628 chars code, 32203 bytes XML)
+--- build: level=43 class=Ranger ascendancy=Deadeye mainSocketGroup=3
 equipped items:
-  Weapon 1     Behemoth Fletch (Dualstring Bow, RARE)
-  Weapon 2     Hypnotic Nails (Fire Quiver, RARE)
-  Helmet       The Devouring Diadem (Wicker Tiara, UNIQUE)
-  Body Armour  Apron of Emiran (Hermit Garb, UNIQUE)
-  Gloves       Eagle Fist (Firm Bracers, RARE)
-  Boots        Phoenix Pace (Threaded Shoes, RARE)
-  Amulet       Dragon Medallion (Crimson Amulet, RARE)
-  Ring 1       Blood Knuckle (Iron Ring, RARE)
+  Weapon 1     Damnation Arch (Cultist Bow, RARE)
+  Weapon 2     Demon Impaler (Sacral Quiver, RARE)
+  Helmet       Rage Shelter (Hunter Hood, RARE)
+  Body Armour  Carrion Suit (Serpentscale Coat, RARE)
+  Gloves       Agony Hold (Spined Bracers, RARE)
+  Boots        Havoc Hoof (Lizardscale Boots, RARE)
+  Amulet       Foe Gorget (Bloodstone Amulet, RARE)
+  Ring 1       Fate Knuckle (Prismatic Ring, RARE)
   Ring 2       Phoenix Grasp (Topaz Ring, RARE)
-  Belt         Soul Lash (Linen Belt, RARE)
+  Belt         Armageddon Girdle (Ornate Belt, RARE)
   Charm 1      Blooming Ruby Charm of the Plentiful (?, MAGIC)
   Flask 1      Undiluted Colossal Life Flask of the Practitioner (?, MAGIC)
   Flask 2      Undiluted Colossal Mana Flask of the Wide (?, MAGIC)
---- changes vs ninja_char7 ---
-  ~ Weapon 1: Behemoth Fletch -> Behemoth Fletch (Dualstring Bow -> Dualstring Bow)
-      -Adds 6 to 16 Physical Damage
-      +{fractured}Adds 12 to 20 Physical Damage
-  skills: no changes
-  passive tree: no changes
+--- changes vs ninja_char9 ---
+build attrs: {'level': 38, 'class': 'Ranger', 'ascendancy': 'Deadeye', 'main_socket_group': '3'} -> {'level': 43, 'class': 'Ranger', 'ascendancy': 'Deadeye', 'main_socket_group': '3'}
+  ~ Body Armour: Carrion Suit -> Carrion Suit (Serpentscale Coat -> Serpentscale Coat)
+      -Evasion: 395
+      +Evasion: 420
+      -Quality: 0
+      +Quality: 5
+      -Rune: Lesser Iron Rune
+      +Rune: Iron Rune
+      -{enchant}{rune}14% increased Armour, Evasion and Energy Shield
+      +{enchant}{rune}16% increased Armour, Evasion and Energy Shield
+  ~ Helmet: Rage Shelter -> Rage Shelter (Hunter Hood -> Hunter Hood)
+      -Evasion: 334
+      +Evasion: 351
+      -Quality: 0
+      +Quality: 5
+  ~ Weapon 2: Demon Impaler -> Demon Impaler (Sacral Quiver -> Sacral Quiver)
+      +{desecrated}9% increased Attack Speed
+  -g1 Weapon 1: Bow Shot 10; Rapid Attacks I 1; Chain I 1
+  -g2 : Wind Dancer 9
+  -g3 : Electrocuting Arrow 9; Rapid Attacks I 1; Elemental Armament II 1
+  -g4 : Herald of Thunder 7; Concentrated Area 1; Elemental Armament II 1; Magnified Area I 1
+  -g5 : Barrage 8; Heightened Charges 1
+  +g1 Weapon 1: Bow Shot 11; Rapid Attacks I 1; Chain I 1
+  +g2 : Wind Dancer 10
+  +g3 : Electrocuting Arrow 10; Rapid Attacks I 1; Elemental Armament II 1
+  +g4 : Herald of Thunder 10; Concentrated Area 1; Elemental Armament II 1; Elemental Focus 1
+  +g5 : Barrage 9; Heightened Charges 1
+  + node 12033: Endless Munitions (notable, Deadeye)
+  + node 15625: Evasion (small)
+  + node 18818: Attack Damage and Speed (small)
+  + node 22811: The Wild Cat (notable)
+  + node 23253: Evasion (small)
+  + node 28044: Coming Calamity (notable)
+  + node 28835: Herald Damage (small)
+  + node 29517: Attribute (small)
+  + node 46854: Projectile Speed (small, Deadeye)
+  + node 56847: Herald Damage (small)
+  + node 65009: Attribute (small)
+  - node 7526: Attribute (small)
+  - node 21495: Elemental Attack Damage (small)
+  - node 21572: Damage against Ailments (small)
+  - node 43044: Attribute (small)
+  attribute override strNodes: ['2582', '7526', '48116'] -> ['2582', '27500', '48116']
+  attribute override dexNodes: ['11825', '24287', '27500', '28050', '34015', '35901', '43044', '54984', '60505', '63888'] -> ['11825', '24287', '28050', '29517', '34015', '35901', '54984', '60505', '63888', '65009']
 --- PoB2 measurement ---
 config: {'enemyIsBoss': 'None', 'enemyDistance': 10, 'conditionEnemyShocked': False, 'resistancePenalty': -20}
 main skill requested: Lightning Arrow (group 7)
-main skill: Lightning Arrow | groups: g1=Guillotine, g2=Electrocuting Arrow, g3=Herald of Thunder, g4=Barrage, g5=Voltaic Mark, g6=Lightning Rod, g7=Lightning Arrow, g8=Wind Dancer, g9=Guillotine, g10=Thorns
-dps=2,038 ehp=1,151 life=691 es=143 mana=327 mana/s=-11.13 sustain=False spirit=60/60 res=49/16/27/23 attrs=True str/dex/int=28/106/33 req=21/57/17 aps=1.53 crit=6.3x2.13 evade%=10 hits=848/1635/993/1142/990 nodes=50
-extra stats: {'life_regen': 12.0, 'mana_regen': 16.4, 'mana_per_second_cost': 27.531, 'mana_payable': True, 'evade_chance': 10.0, 'movement_speed_mod': 1.193, 'spirit_unreserved': 0}
-deltas vs ninja_char7: {'total_dps': '+118 (+6.1%)', 'total_ehp': '+0 (+0.0%)', 'life': '+0.0', 'energy_shield': '+0.0', 'mana': '+0.0', 'mana_net_sustain': '+0.0', 'fire_resist': '+0.0', 'cold_resist': '+0.0', 'lightning_resist': '+0.0', 'chaos_resist': '+0.0', 'phys_max_hit': '+0.0', 'fire_max_hit': '+0.0', 'cold_max_hit': '+0.0', 'lightning_max_hit': '+0.0', 'chaos_max_hit': '+0.0'}
+main skill: Lightning Arrow | groups: g1=Wind Dancer, g2=Electrocuting Arrow, g3=Herald of Thunder, g4=Barrage, g5=Voltaic Mark, g6=Lightning Rod, g7=Lightning Arrow, g8=Thorns
+dps=4,767 ehp=5,214 life=1063 es=0 mana=335 mana/s=-11.4 sustain=False spirit=60/60 res=75/75/75/0 attrs=True str/dex/int=22/92/25 req=20/65/15 aps=1.73 crit=8.65x2.0 evade%=56 hits=1104/4252/4252/4252/1063 nodes=58
+extra stats: {'life_regen': 10.5, 'mana_regen': 19.7, 'mana_per_second_cost': 31.104, 'mana_payable': True, 'evade_chance': 56.0, 'movement_speed_mod': 1.242, 'spirit_unreserved': 0}
+deltas vs ninja_char9: {'total_dps': '+658 (+16.0%)', 'total_ehp': '+885 (+20.4%)', 'life': '+60.0', 'energy_shield': '+0', 'mana': '+20.0', 'mana_net_sustain': '-1.2', 'fire_resist': '+0.0', 'cold_resist': '+0.0', 'lightning_resist': '+0.0', 'chaos_resist': '+0', 'phys_max_hit': '+61.0', 'fire_max_hit': '+240.0', 'cold_max_hit': '+240.0', 'lightning_max_hit': '+240.0', 'chaos_max_hit': '+60.0'}
 gem groups:
-  g1 [Weapon 1] Bow Shot: Bow Shot(10), Rapid Attacks I(1), Chain I(1)
-  g2 [-] Guillotine: Guillotine(4)
-  g3 [-] Electrocuting Arrow: Electrocuting Arrow(9), Rapid Attacks I(1), Elemental Armament II(1)
-  g4 [-] Herald of Thunder: Herald of Thunder(7), Concentrated Area(1), Elemental Armament II(1), Magnified Area I(1)
-  g5 [-] Barrage: Barrage(8), Heightened Charges(1)
+  g1 [Weapon 1] Bow Shot: Bow Shot(11), Rapid Attacks I(1), Chain I(1)
+  g2 [-] Wind Dancer: Wind Dancer(10)
+  g3 [-] Electrocuting Arrow: Electrocuting Arrow(10), Rapid Attacks I(1), Elemental Armament II(1)
+  g4 [-] Herald of Thunder: Herald of Thunder(10), Concentrated Area(1), Elemental Armament II(1), Elemental Focus(1)
+  g5 [-] Barrage: Barrage(9), Heightened Charges(1)
   g6 [-] Voltaic Mark: Voltaic Mark(9)
   g7 [-] Lightning Rod: Lightning Rod(9), Elemental Armament II(1), Concentrated Area(1), Deliberation(1)
   g8 [-] Lightning Arrow: Lightning Arrow(9), Elemental Armament II(1), Rapid Attacks I(1), Innervate(1)
-  g9 [-] Wind Dancer: Wind Dancer(9)
-  g10 [Body Armour] Guillotine: Guillotine(4)
-  g11 [Thorns] ?: ?(1)
-audit: {'dps_inflation_pct': 107.49, 'unparsed_modifiers': [{'source': 'Weapon 1', 'item_name': 'Behemoth Fletch, Dualstring Bow', 'line': 'Bow Attacks have +50% Surpassing chance to fire an additional Projectile'}, {'source': 'Weapon 2', 'item_name': 'Hypnotic Nails, Fire Quiver', 'line': '+14% Surpassing chance to Pierce a target'}, {'source': 'Helmet', 'item_name': 'The Devouring Diadem, Wicker Tiara', 'line': 'Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life'}], 'warnings': ['Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).', 'Configured DPS is inflated by +107.5% above sustainable Pinnacle Boss baseline.', 'Configured EHP is inflated by +26.8% above sustainable Pinnacle Boss baseline.', 'PoB2 kept skill group #7 on Weapon Set 1. No separate calculation for Weapon Set 2.', 'Uncapped Fire Resistance (24% / 75%)', 'Uncapped Cold Resistance (16% / 75%)', 'Uncapped Lightning Resistance (27% / 75%)', "5 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: Deadeye) — Equipped items (Weapon 1 (Behemoth Fletch, Dualstring Bow: Lesser Storm Rune, Lesser Storm Rune), Helmet (The Devouring Diadem, Wicker Tiara: Lesser Iron Rune), Body Armour (Apron of Emiran, Hermit Garb: Lesser Storm Rune, Lesser Robust Rune), Gloves (Eagle Fist, Firm Bracers: Lesser Iron Rune), Boots (Phoenix Pace, Threaded Shoes: Desert Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).", '[CRITICAL] Chaos Hits Deal 2x ES Damage (Chaos Max Hit 990 @ 23% Res)', '1.0: Corrupted Blood 2x Stored Burst Risk (Cap 346 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 346 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]', '1.0: 2/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]', 'Multi-part skill (Lightning Arrow: Projectile: 986, Beam: 986) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher.']}
-refresh note: poe.ninja model updatedUtc=2026-12-19T13:45:22.485729Z; forcing a poe.ninja refresh needs a logged-in session (--refresh with POE_NINJA_COOKIE) or the site button.
+  g9 [Thorns] ?: ?(1)
+audit: {'dps_inflation_pct': 96.63, 'unparsed_modifiers': [], 'warnings': ['Configured DPS is inflated by +96.6% above sustainable Pinnacle Boss baseline.', 'Configured EHP is inflated by +122.9% above sustainable Pinnacle Boss baseline.', 'PoB2 kept skill group #7 on Weapon Set 1. No separate calculation for Weapon Set 2.', 'Uncapped Fire Resistance (50% / 75%)', 'Thin Elemental Resist Overcap (< +30%: Lightning +2%, Cold +13%) — Capped elemental resistance overcap (Lightning +2%, Cold +13%) is below the +30% target. Overcap buffers resistance reductions from Exposure (-30%) and curses. Penetration applies separately to Hits after the cap.', "5 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: Deadeye) — Equipped items (Weapon 1 (Damnation Arch, Cultist Bow: Storm Rune, Lesser Storm Rune), Helmet (Rage Shelter, Hunter Hood: Lesser Mind Rune), Body Armour (Carrion Suit, Serpentscale Coat: Iron Rune, Lesser Rebirth Rune), Gloves (Agony Hold, Spined Bracers: Lesser Iron Rune), Boots (Havoc Hoof, Lizardscale Boots: Lesser Body Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).", '1.0: Corrupted Blood 2x Stored Burst Risk (Cap 532 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 532 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]', '1.0: 2/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]', 'Multi-part skill (Lightning Arrow: Projectile: 2,486, Beam: 2,486) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher.']}
+refresh note: poe.ninja model updatedUtc=2026-12-20T18:11:18.026063Z; forcing a poe.ninja refresh needs a logged-in session (--refresh with POE_NINJA_COOKIE) or the site button.

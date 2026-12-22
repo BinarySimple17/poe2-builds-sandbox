@@ -4,30 +4,30 @@
  "league": "conquerorsofwraeclast",
  "character": "soft_pickles",
  "model": {
-  "level": 37,
+  "level": 43,
   "class": "Deadeye",
   "account": "MEGAPIXAR9000#0826",
   "name": "soft_pickles",
   "league": "Conquerors of Wraeclast",
-  "updatedUtc": "2026-12-19T13:45:22.485729Z",
-  "lastCheckedUtc": "2026-12-19T13:45:22.485729Z",
+  "updatedUtc": "2026-12-20T18:11:18.026063Z",
+  "lastCheckedUtc": "2026-12-20T18:11:18.026063Z",
   "lastSeenUtc": null,
   "passiveCounts": {
-   "passives": 46,
+   "passives": 52,
    "anoints": 0,
-   "ascendancy": 2,
+   "ascendancy": 4,
    "bonusPassives": 0
   },
   "defensiveStats": {
-   "life": 691,
-   "energyShield": 143,
+   "life": 1063,
+   "energyShield": 0,
    "ward": 0,
-   "mana": 327,
-   "spirit": 30,
-   "movementSpeed": 119,
-   "lifeRegen": 12,
-   "evasionRating": 168,
-   "evadeChance": 2,
+   "mana": 335,
+   "spirit": 60,
+   "movementSpeed": 124,
+   "lifeRegen": 10,
+   "evasionRating": 2550,
+   "evadeChance": 22,
    "evadeChanceMax": 95,
    "enemyAccuracy": 2114,
    "baseEvadeChance": 0,
@@ -39,32 +39,32 @@
     "lightning": null,
     "chaos": null
    },
-   "deflectChance": 0,
+   "deflectChance": 3,
    "deflectChanceMax": 95,
-   "deflectionRating": 0,
+   "deflectionRating": 306,
    "deflectEffect": 40,
-   "strength": 28,
-   "dexterity": 106,
-   "intelligence": 33,
+   "strength": 22,
+   "dexterity": 92,
+   "intelligence": 25,
    "enduranceCharges": 3,
    "frenzyCharges": 3,
    "powerCharges": 3,
-   "effectiveHealthPool": 718,
-   "physicalMaximumHitTaken": 828,
-   "fireMaximumHitTaken": 826,
-   "coldMaximumHitTaken": 673,
-   "lightningMaximumHitTaken": 738,
-   "chaosMaximumHitTaken": 990,
-   "fireResistance": -1,
+   "effectiveHealthPool": 1833,
+   "physicalMaximumHitTaken": 1083,
+   "fireMaximumHitTaken": 1563,
+   "coldMaximumHitTaken": 1933,
+   "lightningMaximumHitTaken": 1611,
+   "chaosMaximumHitTaken": 1063,
+   "fireResistance": 35,
    "fireResistanceOverCap": 0,
    "fireResistanceMax": 75,
-   "coldResistance": -24,
+   "coldResistance": 48,
    "coldResistanceOverCap": 0,
    "coldResistanceMax": 75,
-   "lightningResistance": -13,
+   "lightningResistance": 37,
    "lightningResistanceOverCap": 0,
    "lightningResistanceMax": 75,
-   "chaosResistance": 23,
+   "chaosResistance": 0,
    "chaosResistanceOverCap": 0,
    "chaosResistanceMax": 75,
    "blockChance": 0,
@@ -98,7 +98,7 @@
      "takenAsFromHits": null,
      "attackMult": 1,
      "spellMult": 1,
-     "dotMult": 1.01,
+     "dotMult": 0.65,
      "flat": null,
      "esBypass": null,
      "momShare": 0
@@ -108,7 +108,7 @@
      "takenAsFromHits": null,
      "attackMult": 1,
      "spellMult": 1,
-     "dotMult": 1.24,
+     "dotMult": 0.52,
      "flat": null,
      "esBypass": null,
      "momShare": 0
@@ -118,35 +118,21 @@
      "takenAsFromHits": null,
      "attackMult": 1,
      "spellMult": 1,
-     "dotMult": 1.13,
+     "dotMult": 0.63,
      "flat": null,
      "esBypass": null,
      "momShare": 0
     },
-    "chaos": {
-     "takenAs": null,
-     "takenAsFromHits": null,
-     "attackMult": 1,
-     "spellMult": 1,
-     "dotMult": 0.77,
-     "flat": null,
-     "esBypass": null,
-     "momShare": 0
-    }
+    "chaos": null
    },
    "recovery": {
     "regen": {
-     "life": 12,
+     "life": 10,
      "energyShield": 0,
-     "mana": 13
+     "mana": 16
     },
     "overleech": false,
-    "recharge": {
-     "energyShield": 17,
-     "life": 0,
-     "delay": 4,
-     "wardDelay": 2
-    },
+    "recharge": null,
     "recoup": null,
     "onIncomingHit": null,
     "maxLifeLeechRate": 0,
@@ -154,64 +140,64 @@
    },
    "lifeLossPrevention": null,
    "companionRedirect": null,
-   "lowestMaximumHitTaken": 673
+   "lowestMaximumHitTaken": 1063
   }
  },
  "snapshot": {
-  "slot": "ninja_char8",
-  "number": 8,
+  "slot": "ninja_char10",
+  "number": 10,
   "changed": true,
-  "prev_number": 7,
-  "code_len": 8772,
-  "xml_bytes": 33039
+  "prev_number": 9,
+  "code_len": 8628,
+  "xml_bytes": 32203
  },
  "main_skill_requested": "Lightning Arrow",
  "main_skill_group": 7,
  "build": {
-  "level": 37,
+  "level": 43,
   "class": "Ranger",
   "ascendancy": "Deadeye",
   "main_socket_group": "3"
  },
  "items": {
   "Weapon 1": {
-   "name": "Behemoth Fletch",
-   "base": "Dualstring Bow",
+   "name": "Damnation Arch",
+   "base": "Cultist Bow",
    "rarity": "RARE"
   },
   "Weapon 2": {
-   "name": "Hypnotic Nails",
-   "base": "Fire Quiver",
+   "name": "Demon Impaler",
+   "base": "Sacral Quiver",
    "rarity": "RARE"
   },
   "Helmet": {
-   "name": "The Devouring Diadem",
-   "base": "Wicker Tiara",
-   "rarity": "UNIQUE"
+   "name": "Rage Shelter",
+   "base": "Hunter Hood",
+   "rarity": "RARE"
   },
   "Body Armour": {
-   "name": "Apron of Emiran",
-   "base": "Hermit Garb",
-   "rarity": "UNIQUE"
+   "name": "Carrion Suit",
+   "base": "Serpentscale Coat",
+   "rarity": "RARE"
   },
   "Gloves": {
-   "name": "Eagle Fist",
-   "base": "Firm Bracers",
+   "name": "Agony Hold",
+   "base": "Spined Bracers",
    "rarity": "RARE"
   },
   "Boots": {
-   "name": "Phoenix Pace",
-   "base": "Threaded Shoes",
+   "name": "Havoc Hoof",
+   "base": "Lizardscale Boots",
    "rarity": "RARE"
   },
   "Amulet": {
-   "name": "Dragon Medallion",
-   "base": "Crimson Amulet",
+   "name": "Foe Gorget",
+   "base": "Bloodstone Amulet",
    "rarity": "RARE"
   },
   "Ring 1": {
-   "name": "Blood Knuckle",
-   "base": "Iron Ring",
+   "name": "Fate Knuckle",
+   "base": "Prismatic Ring",
    "rarity": "RARE"
   },
   "Ring 2": {
@@ -220,8 +206,8 @@
    "rarity": "RARE"
   },
   "Belt": {
-   "name": "Soul Lash",
-   "base": "Linen Belt",
+   "name": "Armageddon Girdle",
+   "base": "Ornate Belt",
    "rarity": "RARE"
   },
   "Charm 1": {
@@ -255,7 +241,7 @@
    "gems": [
     {
      "name": "Bow Shot",
-     "level": "10",
+     "level": "11",
      "quality": "0",
      "enabled": "true"
     },
@@ -275,14 +261,14 @@
   },
   {
    "index": 2,
-   "label": "Guillotine",
+   "label": "Wind Dancer",
    "slot": null,
    "source": null,
    "enabled": "true",
    "gems": [
     {
-     "name": "Guillotine",
-     "level": "4",
+     "name": "Wind Dancer",
+     "level": "10",
      "quality": "0",
      "enabled": "true"
     }
@@ -297,7 +283,7 @@
    "gems": [
     {
      "name": "Electrocuting Arrow",
-     "level": "9",
+     "level": "10",
      "quality": "0",
      "enabled": "true"
     },
@@ -324,7 +310,7 @@
    "gems": [
     {
      "name": "Herald of Thunder",
-     "level": "7",
+     "level": "10",
      "quality": "0",
      "enabled": "true"
     },
@@ -341,7 +327,7 @@
      "enabled": "true"
     },
     {
-     "name": "Magnified Area I",
+     "name": "Elemental Focus",
      "level": "1",
      "quality": "0",
      "enabled": "true"
@@ -357,7 +343,7 @@
    "gems": [
     {
      "name": "Barrage",
-     "level": "8",
+     "level": "9",
      "quality": "0",
      "enabled": "true"
     },
@@ -427,7 +413,7 @@
     {
      "name": "Lightning Arrow",
      "level": "9",
-     "quality": "5",
+     "quality": "10",
      "enabled": "true"
     },
     {
@@ -452,36 +438,6 @@
   },
   {
    "index": 9,
-   "label": "Wind Dancer",
-   "slot": null,
-   "source": null,
-   "enabled": "true",
-   "gems": [
-    {
-     "name": "Wind Dancer",
-     "level": "9",
-     "quality": "0",
-     "enabled": "true"
-    }
-   ]
-  },
-  {
-   "index": 10,
-   "label": "Guillotine",
-   "slot": "Body Armour",
-   "source": "Item:1:Apron of Emiran, Hermit Garb",
-   "enabled": "true",
-   "gems": [
-    {
-     "name": "Guillotine",
-     "level": "4",
-     "quality": "0",
-     "enabled": "true"
-    }
-   ]
-  },
-  {
-   "index": 11,
    "label": "?",
    "slot": null,
    "source": "Thorns",
@@ -502,22 +458,28 @@
   "4313",
   "5305",
   "6789",
-  "7526",
   "11825",
+  "12033",
   "12611",
+  "15625",
   "17854",
+  "18818",
   "20649",
-  "21495",
   "22049",
   "22795",
+  "22811",
+  "23253",
   "24287",
   "25055",
   "25700",
   "26068",
   "27500",
+  "28044",
   "28050",
   "28061",
+  "28835",
   "28992",
+  "29517",
   "31433",
   "32155",
   "34015",
@@ -532,8 +494,8 @@
   "42416",
   "42781",
   "42794",
-  "43044",
   "43082",
+  "46854",
   "46990",
   "48116",
   "50459",
@@ -541,83 +503,85 @@
   "54984",
   "55429",
   "56651",
+  "56847",
   "60505",
   "61461",
   "62464",
   "62998",
   "63600",
-  "63888"
+  "63888",
+  "65009"
  ],
  "attr_override": {
   "strNodes": [
    "2582",
+   "27500",
    "48116"
   ],
   "dexNodes": [
-   "7526",
    "11825",
    "24287",
-   "27500",
    "28050",
+   "29517",
    "34015",
    "35901",
-   "43044",
    "54984",
    "60505",
-   "63888"
+   "63888",
+   "65009"
   ],
   "intNodes": []
  },
  "stats": {
-  "level": 37,
+  "level": 43,
   "main_skill": "Lightning Arrow",
   "source_skill_group": 3,
   "skill_groups": {
-   "1": "Guillotine",
+   "1": "Wind Dancer",
    "2": "Electrocuting Arrow",
    "3": "Herald of Thunder",
    "4": "Barrage",
    "5": "Voltaic Mark",
    "6": "Lightning Rod",
    "7": "Lightning Arrow",
-   "8": "Wind Dancer",
-   "9": "Guillotine",
-   "10": "Thorns"
+   "8": "Thorns"
   },
   "full_dps": 0.0,
-  "total_dps": 2037.9942953479,
-  "combined_dps": 2046.8403099716,
-  "total_ehp": 1150.532160352,
-  "life": 691.0,
-  "energy_shield": 143.0,
-  "mana": 327.0,
+  "total_dps": 4766.886977592,
+  "combined_dps": 4887.4708638381,
+  "total_ehp": 5213.9814081235,
+  "life": 1063.0,
+  "energy_shield": 0.0,
+  "mana": 335.0,
   "mana_cost": 18.0,
-  "mana_net_sustain": -11.13,
+  "mana_net_sustain": -11.4,
   "mana_sustainable": false,
   "spirit_total": 60,
   "spirit_reserved": 60,
-  "fire_resist": 49.0,
-  "cold_resist": 16.0,
-  "lightning_resist": 27.0,
-  "chaos_resist": 23.0,
-  "evade_chance": 10.0,
-  "deflect_chance": 0.0,
-  "evasion": 168.0,
+  "fire_resist": 75.0,
+  "cold_resist": 75.0,
+  "lightning_resist": 75.0,
+  "chaos_resist": 0.0,
+  "evade_chance": 56.0,
+  "deflect_chance": 11.0,
+  "evasion": 2550.0,
   "armour": 0.0,
-  "str_total": 28,
-  "dex_total": 106,
-  "int_total": 33,
-  "req_str": 21,
-  "req_dex": 57,
-  "req_int": 17,
+  "str_total": 22,
+  "dex_total": 92,
+  "int_total": 25,
+  "req_str": 20,
+  "req_dex": 65,
+  "req_int": 15,
   "attributes_met": true,
-  "attack_cast_speed": 1.5295,
-  "crit_chance": 6.3,
-  "crit_multiplier": 2.13,
-  "allocated_nodes": 50,
+  "attack_cast_speed": 1.728,
+  "crit_chance": 8.65,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 58,
   "notables": [
    "Harness the Elements",
    "Escape Velocity",
+   "The Wild Cat",
+   "Coming Calamity",
    "Honed Instincts",
    "Catalysis",
    "Electrocution",
@@ -627,43 +591,42 @@
    "Primal Sundering"
   ],
   "ascendancy_notables": [
+   "Endless Munitions",
    "Point Blank"
   ],
   "keystones": [],
   "active_skills": [
-   "Guillotine",
+   "Wind Dancer",
    "Electrocuting Arrow",
    "Herald of Thunder",
    "Barrage",
    "Voltaic Mark",
    "Lightning Rod",
    "Lightning Arrow",
-   "Wind Dancer",
    "Thorns"
   ],
   "import_warnings": [
-   "Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).",
    "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
   ],
   "unmodeled_1_0_elements": [],
   "unresolved_equipment_slots": [],
-  "movement_speed_mod": 1.193,
-  "phys_max_hit": 848.0,
-  "fire_max_hit": 1635.0,
-  "cold_max_hit": 993.0,
-  "lightning_max_hit": 1142.0,
-  "chaos_max_hit": 990.0
+  "movement_speed_mod": 1.242,
+  "phys_max_hit": 1104.0,
+  "fire_max_hit": 4252.0,
+  "cold_max_hit": 4252.0,
+  "lightning_max_hit": 4252.0,
+  "chaos_max_hit": 1063.0
  },
  "extra": {
-  "life_regen": 12.0,
-  "mana_regen": 16.4,
-  "mana_per_second_cost": 27.531,
+  "life_regen": 10.5,
+  "mana_regen": 19.7,
+  "mana_per_second_cost": 31.104,
   "mana_payable": true,
-  "evade_chance": 10.0,
-  "movement_speed_mod": 1.193,
+  "evade_chance": 56.0,
+  "movement_speed_mod": 1.242,
   "spirit_unreserved": 0,
-  "total_dps": 2037.9942953479,
-  "player_skill_dps": 2046.8403099716
+  "total_dps": 4766.886977592,
+  "player_skill_dps": 4887.4708638381
  },
  "config": {
   "enemyIsBoss": "None",
@@ -684,52 +647,50 @@
   "questAct 3Venom CryptsVenom Draught": "25% increased Mana Regeneration Rate"
  },
  "prev_stats": {
-  "level": 37,
+  "level": 38,
   "main_skill": "Lightning Arrow",
   "source_skill_group": 3,
   "skill_groups": {
-   "1": "Guillotine",
+   "1": "Wind Dancer",
    "2": "Electrocuting Arrow",
    "3": "Herald of Thunder",
    "4": "Barrage",
    "5": "Voltaic Mark",
    "6": "Lightning Rod",
    "7": "Lightning Arrow",
-   "8": "Wind Dancer",
-   "9": "Guillotine",
-   "10": "Thorns"
+   "8": "Thorns"
   },
   "full_dps": 0.0,
-  "total_dps": 1920.0433200312,
-  "combined_dps": 1928.8893346549,
-  "total_ehp": 1150.532160352,
-  "life": 691.0,
-  "energy_shield": 143.0,
-  "mana": 327.0,
+  "total_dps": 4109.1714411565,
+  "combined_dps": 4236.6191195971,
+  "total_ehp": 4328.7776693136,
+  "life": 1003.0,
+  "energy_shield": 0.0,
+  "mana": 315.0,
   "mana_cost": 18.0,
-  "mana_net_sustain": -11.13,
+  "mana_net_sustain": -10.23,
   "mana_sustainable": false,
   "spirit_total": 60,
   "spirit_reserved": 60,
-  "fire_resist": 49.0,
-  "cold_resist": 16.0,
-  "lightning_resist": 27.0,
-  "chaos_resist": 23.0,
-  "evade_chance": 10.0,
+  "fire_resist": 75.0,
+  "cold_resist": 75.0,
+  "lightning_resist": 75.0,
+  "chaos_resist": 0.0,
+  "evade_chance": 52.0,
   "deflect_chance": 0.0,
-  "evasion": 168.0,
+  "evasion": 1745.0,
   "armour": 0.0,
-  "str_total": 28,
-  "dex_total": 106,
-  "int_total": 33,
-  "req_str": 21,
-  "req_dex": 57,
-  "req_int": 17,
+  "str_total": 22,
+  "dex_total": 82,
+  "int_total": 25,
+  "req_str": 20,
+  "req_dex": 60,
+  "req_int": 15,
   "attributes_met": true,
-  "attack_cast_speed": 1.5295,
-  "crit_chance": 6.3,
-  "crit_multiplier": 2.13,
-  "allocated_nodes": 50,
+  "attack_cast_speed": 1.596,
+  "crit_chance": 8.65,
+  "crit_multiplier": 2.0,
+  "allocated_nodes": 51,
   "notables": [
    "Harness the Elements",
    "Escape Velocity",
@@ -746,61 +707,40 @@
   ],
   "keystones": [],
   "active_skills": [
-   "Guillotine",
+   "Wind Dancer",
    "Electrocuting Arrow",
    "Herald of Thunder",
    "Barrage",
    "Voltaic Mark",
    "Lightning Rod",
    "Lightning Arrow",
-   "Wind Dancer",
    "Thorns"
   ],
   "import_warnings": [
-   "Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).",
    "dewater_recommended: Build config has enemyIsBoss='None' — run poe2_pob_audit / audit_build for sustainable Pinnacle Boss numbers."
   ],
   "unmodeled_1_0_elements": [],
   "unresolved_equipment_slots": [],
-  "movement_speed_mod": 1.193,
-  "phys_max_hit": 848.0,
-  "fire_max_hit": 1635.0,
-  "cold_max_hit": 993.0,
-  "lightning_max_hit": 1142.0,
-  "chaos_max_hit": 990.0
+  "movement_speed_mod": 1.242,
+  "phys_max_hit": 1043.0,
+  "fire_max_hit": 4012.0,
+  "cold_max_hit": 4012.0,
+  "lightning_max_hit": 4012.0,
+  "chaos_max_hit": 1003.0
  },
  "audit": {
-  "dps_inflation_pct": 107.49,
-  "unparsed_modifiers": [
-   {
-    "source": "Weapon 1",
-    "item_name": "Behemoth Fletch, Dualstring Bow",
-    "line": "Bow Attacks have +50% Surpassing chance to fire an additional Projectile"
-   },
-   {
-    "source": "Weapon 2",
-    "item_name": "Hypnotic Nails, Fire Quiver",
-    "line": "+14% Surpassing chance to Pierce a target"
-   },
-   {
-    "source": "Helmet",
-    "item_name": "The Devouring Diadem, Wicker Tiara",
-    "line": "Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life"
-   }
-  ],
+  "dps_inflation_pct": 96.63,
+  "unparsed_modifiers": [],
   "warnings": [
-   "Skill(s) Guillotine appear on equipped item/passive grants and as standalone socket groups — both remain enabled (check for duplicate Spirit reservation if you only use the item-granted version).",
-   "Configured DPS is inflated by +107.5% above sustainable Pinnacle Boss baseline.",
-   "Configured EHP is inflated by +26.8% above sustainable Pinnacle Boss baseline.",
+   "Configured DPS is inflated by +96.6% above sustainable Pinnacle Boss baseline.",
+   "Configured EHP is inflated by +122.9% above sustainable Pinnacle Boss baseline.",
    "PoB2 kept skill group #7 on Weapon Set 1. No separate calculation for Weapon Set 2.",
-   "Uncapped Fire Resistance (24% / 75%)",
-   "Uncapped Cold Resistance (16% / 75%)",
-   "Uncapped Lightning Resistance (27% / 75%)",
-   "5 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: Deadeye) — Equipped items (Weapon 1 (Behemoth Fletch, Dualstring Bow: Lesser Storm Rune, Lesser Storm Rune), Helmet (The Devouring Diadem, Wicker Tiara: Lesser Iron Rune), Body Armour (Apron of Emiran, Hermit Garb: Lesser Storm Rune, Lesser Robust Rune), Gloves (Eagle Fist, Firm Bracers: Lesser Iron Rune), Boots (Phoenix Pace, Threaded Shoes: Desert Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).",
-   "[CRITICAL] Chaos Hits Deal 2x ES Damage (Chaos Max Hit 990 @ 23% Res)",
-   "1.0: Corrupted Blood 2x Stored Burst Risk (Cap 346 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 346 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]",
+   "Uncapped Fire Resistance (50% / 75%)",
+   "Thin Elemental Resist Overcap (< +30%: Lightning +2%, Cold +13%) — Capped elemental resistance overcap (Lightning +2%, Cold +13%) is below the +30% target. Overcap buffers resistance reductions from Exposure (-30%) and curses. Penetration applies separately to Hits after the cap.",
+   "5 Item(s) With Inactive Bonded Runes/Idols (Non-Shaman: Deadeye) — Equipped items (Weapon 1 (Damnation Arch, Cultist Bow: Storm Rune, Lesser Storm Rune), Helmet (Rage Shelter, Hunter Hood: Lesser Mind Rune), Body Armour (Carrion Suit, Serpentscale Coat: Iron Rune, Lesser Rebirth Rune), Gloves (Agony Hold, Spined Bracers: Lesser Iron Rune), Boots (Havoc Hoof, Lizardscale Boots: Lesser Body Rune)) carry Bonded augment modifiers that do not activate without Shaman's 'Wisdom of the Maji' ascendancy (or a Fox Idol socketed in the same item for Idols).",
+   "1.0: Corrupted Blood 2x Stored Burst Risk (Cap 532 CB / 50% Max Life) — In 1.0, Corrupted Blood is reworked from DoT into a flat stored debuff (up to 532 = 50% Max Life): any non-inflicting Life loss (hits or DoT ticks) consumes equal CB to DOUBLE that Life loss (excess above stored CB is not doubled; PoB2 does not natively model this 2x burst). Overflowing Life Recovery cleanses stored CB. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]",
    "1.0: 2/6 Charm Slots Equipped (Belt +1–2 Implicit / Rune of Liberation) — 1.0 raises max Charm Slots from 3 -> 6 Belt implicits drop +1–3 -> +1–2 Charm Slots and Rune of Liberation (renamed from Rune of Acrobatics) requires a Weapon socket for +1 Charm Slot. [Official GGG 1.0.0 Patch Notes (https://pathofexile2.com/community/post/683).]",
-   "Multi-part skill (Lightning Arrow: Projectile: 986, Beam: 986) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher."
+   "Multi-part skill (Lightning Arrow: Projectile: 2,486, Beam: 2,486) — sheet DPS reflects one part only; overlapping hits or combo stages may scale real boss/clear damage higher."
   ]
  }
 }
