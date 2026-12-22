@@ -5,13 +5,15 @@ The passive tree is the prefix of the optimised endgame plan that fits the budge
 (union of BFS paths to the first N notables), so the guide's leveling order is the
 same order the engine ranked.
 
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/sniper_stages.py <plan.json> [stage ...]
+  uv run --project <POE2BRAIN_HOME> python -I scripts/sniper_stages.py <plan.json> [stage ...]
 """
+import argparse
 import json
+import os
 import re
 import sys
 
-sys.path.insert(0, "F:/JAVA/POE2/scripts")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sniper_lib as L  # noqa: E402
 import sniper_ref as R  # noqa: E402
 
@@ -262,8 +264,13 @@ def stage_config(level):
 
 
 def main():
-    plan = json.load(open(sys.argv[1], encoding="utf-8"))
-    wanted = sys.argv[2:]
+    ap = argparse.ArgumentParser(description="Measure campaign snapshots of the build plan")
+    ap.add_argument("plan", help="path to plan.json")
+    ap.add_argument("stages", nargs="*", help="stage names to measure (default: all)")
+    args = ap.parse_args()
+    with open(args.plan, encoding="utf-8") as fh:
+        plan = json.load(fh)
+    wanted = args.stages
     svc = L.service()
     out = []
     for st in STAGES:

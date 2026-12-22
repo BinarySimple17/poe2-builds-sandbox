@@ -1,11 +1,13 @@
 """Reference endgame build probe for the Lightning Arrow Deadeye.
 
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/sniper_ref.py
+  uv run --project <POE2BRAIN_HOME> python -I scripts/sniper_ref.py
 """
+import argparse
 import json
+import os
 import sys
 
-sys.path.insert(0, "F:/JAVA/POE2/scripts")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sniper_lib as L  # noqa: E402
 
 SLOT = "snip_ref"
@@ -136,6 +138,8 @@ CONFIG = {"enemyIsBoss": "Pinnacle", "conditionEnemyShocked": True, "enemyDistan
 
 
 def main():
+    ap = argparse.ArgumentParser(description="Reference endgame build probe")
+    ap.parse_args()
     svc = L.service()
     ids, steps = L.path_to_targets(OFFENCE + SPEED + DEFENCE)
     off = [s["cumulative"] for s in steps[:len(OFFENCE)]][-1]

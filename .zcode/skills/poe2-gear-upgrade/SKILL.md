@@ -7,44 +7,49 @@ description: Найти апгрейд экипировки Path of Exile 2 на
 
 ## Секреты и окружение
 
-- Параметры `POE_NINJA_ACCOUNT`, `POE_NINJA_LEAGUE`, `POE_NINJA_CHARACTER` лежат в
-  `F:/JAVA/POE2/.env`; шаблон — `.env.example`. `.env` в `.gitignore`.
+- Все команды выполняются из корня toolkit/репозитория (папка, где лежат `scripts/`,
+  `.env`, `reports/`). Пути, лига, PoB2-слот и основной скилл берутся из `.env` через
+  `poe2_config.py`; шаблон — `.env.example`, `.env` в `.gitignore`.
+- Основные переменные: `POE2_LEAGUE`, `POE2_SLOT`, `POE2_MAIN_SKILL`,
+  `POE2_REQUEST_DELAY`, `POE2BRAIN_HOME`, `POE2BRAIN_CACHE_DIR`, `POE2_REPORTS_DIR`,
+  `POE2_BUILDS_DIR`, `POE2_ITEMS_DIR`, `POE2_DOCS_DIR`, `POE2_ENV_FILE`; для poe.ninja —
+  `POE_NINJA_ACCOUNT`, `POE_NINJA_LEAGUE`, `POE_NINJA_CHARACTER`, `POE_NINJA_COOKIE`.
 - `POE_NINJA_COOKIE` (если есть) хранится только в `.env`/окружении. **Никогда не печатай
   его, не читай `.env` целиком в ответ, не копируй в отчёты/логи/коммиты.** Проверять
   наличие можно только так:
 
   ```bash
-  grep -q '^POE_NINJA_COOKIE=.\+' F:/JAVA/POE2/.env && echo cookie-present || echo no-cookie
+  python -I -c "import sys; sys.path.insert(0, 'scripts'); import poe2_config as C; print('cookie-present' if C.ninja_cookie() else 'no-cookie')"
   ```
 
-- Все команды запускай из `F:/JAVA/POE2`, с кэшем внутри проекта и `python -I`:
+- Запускай через `uv` и `python -I` (кэш PoB2/PoE2 задаётся конфигом внутри проекта):
 
   ```bash
-  cd F:/JAVA/POE2
-  POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
-    uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/<script>.py ...
+  uv run --project poe2brain python -I scripts/poe2_doctor.py
   ```
+
+  Если клон `poe2brain` лежит в другом месте, подставь его путь в `--project`
+  (или запусти из окружения, где `poe2brain` уже установлен).
 
 ## Шаг 1. Получить актуальное состояние персонажа
 
-Сначала синхронизируй персонажа через существующий `scripts/ninja_sync.py`.
+Сначала проверь окружение (`scripts/poe2_doctor.py`), затем синхронизируй персонажа через
+`scripts/ninja_sync.py`.
 
-- Если cookie есть — запускай с `--refresh` (модель poe.ninja обновится).
+- Если cookie есть и нужно обновление модели — запускай с `--refresh`.
 - Если cookie нет — запускай без `--refresh`; если `updatedUtc` в модели старый, обязательно
   предупреди пользователя, что снапшот может не отражать только что купленные вещи, и
   предложи нажать «Refresh character» в профиле poe.ninja.
-- Основной скилл по умолчанию — `Lightning Arrow`; если пользователь явно назвал другой
-  основной скилл, передай `--main-skill "<имя>"`. Если в прошлом отчёте уже был другой
-  скилл, сохраняй его, чтобы не сломать замер.
+- Основной скилл берётся из `--main-skill` / `POE2_MAIN_SKILL`, иначе из последнего
+  `reports/ninja_sync.json`; если не задан — передай явно.
 
 ```bash
-cd F:/JAVA/POE2
-POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/ninja_sync.py --refresh
-# без cookie: то же без --refresh
+uv run --project poe2brain python -I scripts/ninja_sync.py
+# с cookie: то же с --refresh
 ```
 
-Прочитай `reports/ninja_sync.log` и `reports/ninja_sync.json`. Запомни:
+Прочитай `reports/ninja_sync.log` и `reports/ninja_sync.json` (каталог — `POE2_REPORTS_DIR`).
+Запомни:
 - `snapshot.slot` (например `ninja_char8`), `build.level`, `main_skill_group`;
 - текущие DPS/EHP/life/evasion/evade_chance/резисты/ману/`mana_net_sustain`/`attributes_met`;
 - `audit` (предупреждения, `dps_inflation_pct`, `unparsed_modifiers`);
@@ -71,6 +76,8 @@ POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
   кольцо → `Ring 1` (или `Ring 2`, если пользователь уточнил).
 - Если слот не назван — не передавай `--equip`, скрипт сам подберёт набор слотов под цель.
   Если запрос явно про один слот — лучше указать `--equip` точно.
+- PoB2-слот по умолчанию — из `POE2_SLOT` или последнего снапшота; при необходимости
+  передай `--slot <slot>`.
 
 **Цель (`--objective`):**
 - «дамаг / дпс / урон» → `dps`
@@ -98,25 +105,27 @@ POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
 Пример для пояса под остаток 6 alch / 7 regal:
 
 ```bash
-cd F:/JAVA/POE2
-POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/gear_upgrade.py \
-    --budget "6alch,7regal" --equip "Belt" --objective res \
-    --stat "res>=30" --eval 12 --limit 8 --save belt_upgrade
+uv run --project poe2brain python -I scripts/gear_upgrade.py \
+  --budget "6alch,7regal" --equip "Belt" --objective res \
+  --stat "res>=30" --eval 12 --limit 8 --save belt_upgrade
 ```
 
 Полезные параметры:
 - `--snapshot <xml>` — явный снапшот вместо последнего;
-- `--skill "<имя>"` — другой основной скилл;
+- `--slot <slot>` — слот PoB2 (по умолчанию из `POE2_SLOT` или последнего снапшота);
+- `--skill "<имя>"` — другой основной скилл (иначе `POE2_MAIN_SKILL` или последний синк);
+- `--league "<лига>"` — иначе `POE2_LEAGUE` из `.env`;
 - `--equip <слот>` — можно повторять или через запятую;
 - `--scan both|cheap|rich` — брать и дешёвые, и близкие к лимиту лоты;
 - `--fetch N` (по умолчанию 40 лотов на валюту), `--eval N` (сколько мерить в PoB2);
+- `--sleep N` — пауза между запросами Trade2 (по умолчанию `POE2_REQUEST_DELAY`/0.3);
 - `--list-only` — только поиск без PoB2 (для быстрой проверки наличия);
 - `--allow-broken-attrs` — показать и лоты, ломающие атрибуты (по умолчанию они отсеиваются).
 
-Скрипт печатает прогресс, итоговые строки с `link:` и сохраняет:
-- `reports/<save>.json` — полные результаты, базовые статы, запросы и ссылки;
-- `reports/<save>.md` — таблицу с кликабельными ссылками.
+Скрипт печатает прогресс, итоговые строки с `link:` и сохраняет в `reports/`
+(или `POE2_REPORTS_DIR`):
+- `<save>.json` — полные результаты, базовые статы, запросы и ссылки;
+- `<save>.md` — таблицу с кликабельными ссылками.
 
 ## Шаг 4. Ответ пользователю
 
@@ -136,7 +145,7 @@ POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
 
 ## Правила
 
-- Не редактируй `poe2brain/`; все новые скрипты/отчёты — в `scripts/` и `reports/`.
+- Не редактируй `poe2brain/`; новые скрипты/отчёты — в `scripts/` и `reports/`.
 - Не печатай `.env`, `POE_NINJA_COOKIE` и не коммить их; коммить только по явной просьбе.
 - Все цифры DPS/EHP/резистов бери из PoB2-вывода, не считай «на глаз».
 - Проверяй `attributes_met`; билд с `false` невалиден (см. AGENTS.md).

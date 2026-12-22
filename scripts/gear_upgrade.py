@@ -9,12 +9,14 @@ The workflow this script automates:
   5. print/save the measured upgrades with direct trade links to each listing.
 
 Run with the project venv, e.g.:
-  POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/gear_upgrade.py \
+  POE2BRAIN_CACHE_DIR=".cache" \
+  uv run --project <POE2BRAIN_HOME> python -I scripts/gear_upgrade.py \
     --budget "7regal,6alch" --equip Belt --objective res --stat "res>=30"
 
   # if no slot is given, a sensible list of slots is scanned for the chosen objective
   ... gear_upgrade.py --budget "3ex" --objective dps
+
+League, paths, default slot and main skill come from `poe2_config` (`.env`).
 """
 import argparse
 import datetime as dt
@@ -26,19 +28,16 @@ import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-sys.path.insert(0, "F:/JAVA/POE2/scripts")
-sys.path.insert(0, "F:/JAVA/POE2/poe2brain/src")
-os.environ.setdefault("POE2BRAIN_CACHE_DIR", "F:/JAVA/POE2/.cache")
-
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import poe2_config as C  # noqa: E402
 import sniper_lib as L  # noqa: E402
 import sniper_stages as S  # noqa: E402
 from trade_find import flat_stats, resolve_stat, item_category, SLOT_CATEGORY  # noqa: E402
 from poe2brain.trade.link_builder import build_trade_link, build_prefilled_trade_url  # noqa: E402
 from poe2brain.trade.trade2_client import Trade2Client  # noqa: E402
 
-ROOT = Path("F:/JAVA/POE2")
-REPORTS = ROOT / "reports"
-LEAGUE_DEFAULT = "Conquerors of Wraeclast"
+ROOT = C.root()
+REPORTS = C.reports_dir()
 CURRENCIES = ("exalted", "regal", "alch")
 
 SLOT_ALIASES = {
@@ -517,11 +516,10 @@ def write_markdown(path, meta, slots_out):
 def main():
     ap = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--env-file", default=str(ROOT / ".env"))
     ap.add_argument("--snapshot", help="snapshot XML path (default: latest from reports/ninja_sync.json)")
-    ap.add_argument("--slot", help="PoB slot name (default: snapshot stem)")
-    ap.add_argument("--skill", help="main skill group to measure (default: ninja_sync main_skill_requested)")
-    ap.add_argument("--league", default=LEAGUE_DEFAULT)
+    ap.add_argument("--slot", help="PoB slot name (default: snapshot stem or POE2_SLOT)")
+    ap.add_argument("--skill", help="main skill group to measure (default: POE2_MAIN_SKILL or ninja_sync main_skill)")
+    ap.add_argument("--league", default=None, help="trade league (default: POE2_LEAGUE)")
     ap.add_argument("--equip", action="append", default=[],
                     help="slot(s) to upgrade, repeatable/comma-separated; omit for objective-based auto slots")
     ap.add_argument("--category", default=None, help="trade2 category override")
@@ -553,10 +551,12 @@ def main():
                     help="include items where attributes_met becomes false")
     ap.add_argument("--list-only", action="store_true", help="search only, skip PoB2 what-if")
     ap.add_argument("--save", default=None, help="report basename (without extension)")
-    ap.add_argument("--sleep", type=float, default=0.3,
-                    help="pause between trade searches to stay below public rate limits")
+    ap.add_argument("--sleep", type=float, default=None,
+                    help="pause between trade searches (default: POE2_REQUEST_DELAY or 0.3)")
     args = ap.parse_args()
 
+    args.league = C.league(args.league)
+    args.sleep = C.request_delay(args.sleep)
     budget = parse_budget(args)
     equip_list = parse_equip_args(args.equip)
     if not equip_list:
@@ -564,14 +564,16 @@ def main():
 
     if args.snapshot:
         xml_path = Path(args.snapshot)
-        slot = args.slot or xml_path.stem
+        slot = args.slot or C.poe2_slot() or xml_path.stem
         sync_data = {}
     else:
         snap_slot, xml_path, sync_data = latest_snapshot()
-        slot = args.slot or snap_slot
+        slot = args.slot or C.poe2_slot() or snap_slot
     xml_text = xml_path.read_text(encoding="utf-8")
     level = level_from_xml(xml_text)
-    main_skill = (args.skill or sync_data.get("main_skill_requested") or "Lightning Arrow")
+    main_skill = C.default_main_skill(args.skill, sync_data or None)
+    if not main_skill:
+        raise SystemExit("main skill is not set: pass --skill or set POE2_MAIN_SKILL in .env")
     max_level = args.max_level or level
 
     svc = L.service()
@@ -736,6 +738,7 @@ def main():
     }
     report_json = REPORTS / f"{tag}.json"
     report_md = REPORTS / f"{tag}.md"
+    report_json.parent.mkdir(parents=True, exist_ok=True)
     report_json.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     write_markdown(report_md, meta, out_slots)
     log(f"\nsaved {report_json}")

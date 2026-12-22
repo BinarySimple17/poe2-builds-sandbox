@@ -1,10 +1,11 @@
-"""Shared helpers for the Lightning Arrow Deadeye ("Sniper") build work.
+"""Shared headless PoB2 helpers for building and measuring PoE2 builds.
 
 Builds PoB2 XML from plain specs, loads it into the headless engine through the
-poe2brain BuildService and measures it. Import from scripts run with the
-poe2brain venv:
+poe2brain BuildService and measures it. Run scripts with the poe2brain venv:
 
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/<script>.py
+  uv run --project <POE2BRAIN_HOME> python -I scripts/<script>.py
+
+Paths, cache and defaults come from `poe2_config` (`.env` / environment).
 """
 import collections
 import json
@@ -14,16 +15,19 @@ import sqlite3
 import sys
 from xml.sax.saxutils import escape, quoteattr
 
-os.environ.setdefault("POE2BRAIN_CACHE_DIR", "F:/JAVA/POE2/.cache")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import poe2_config as C  # noqa: E402
+
+os.environ.setdefault("POE2BRAIN_CACHE_DIR", str(C.cache_dir()))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-ROOT = "F:/JAVA/POE2"
-DB = "file:" + ROOT + "/poe2brain/data/poe2.sqlite?mode=ro"
-ITEMS_DIR = ROOT + "/items/sniper"
-REPORTS = ROOT + "/reports"
-BUILDS = ROOT + "/builds"
-GEMS_LUA = ROOT + "/.cache/pob2/PathOfBuilding-PoE2/src/Data/Gems.lua"
-SKILLS_DIR = ROOT + "/.cache/pob2/PathOfBuilding-PoE2/src/Data/Skills"
+ROOT = str(C.root())
+DB = C.db_uri()
+ITEMS_DIR = str(C.items_dir())
+REPORTS = str(C.reports_dir())
+BUILDS = str(C.builds_dir())
+GEMS_LUA = str(C.gems_lua())
+SKILLS_DIR = str(C.pob2_skills_dir())
 
 SLOT_ORDER = ["Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet",
               "Ring 1", "Ring 2", "Belt", "Flask 1", "Flask 2"]
@@ -459,3 +463,9 @@ def dump_json(obj, name):
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(obj, fh, ensure_ascii=False, indent=1)
     return path
+
+
+if __name__ == "__main__":
+    import argparse
+
+    argparse.ArgumentParser(description=__doc__).parse_args()

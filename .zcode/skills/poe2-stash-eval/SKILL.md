@@ -7,17 +7,20 @@ description: Оценить предметы из сундука/инвента�
 
 ## Секреты и окружение
 
-- Параметры `POE_NINJA_*` и `POE2BRAIN_CACHE_DIR` — в `F:/JAVA/POE2/.env` (шаблон
-  `.env.example`); `.env` в `.gitignore`. **Никогда не печатай `POE_NINJA_COOKIE` и не
-  коммить `.env`.**
-- Запускай из `F:/JAVA/POE2` через `uv` и `python -I`, кэш — внутри проекта:
+- Все команды выполняются из корня toolkit/репозитория (папка, где лежат `scripts/`,
+  `.env`, `reports/`). Пути, лига и PoB2-слот читаются из `.env` через `poe2_config.py`;
+  шаблон — `.env.example`, `.env` в `.gitignore`.
+- Настройки: `POE2_LEAGUE`, `POE2_SLOT`, `POE2_REQUEST_DELAY`, `POE2BRAIN_HOME`,
+  `POE2BRAIN_CACHE_DIR`, `POE2_REPORTS_DIR`, `POE2_ITEMS_DIR`, `POE2_DOCS_DIR`,
+  `POE2_ENV_FILE`. `POE_NINJA_COOKIE` хранится только в `.env`/окружении — **никогда не
+  печатай его и не коммить `.env`**.
+- Запускай через `uv` и `python -I`; кэш PoB2/PoE2 задаётся конфигом внутри проекта:
 
   ```bash
-  cd F:/JAVA/POE2
-  POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
-    uv run --project F:/JAVA/POE2/poe2brain python -I \
-    F:/JAVA/POE2/scripts/stash_price_eval.py ...
+  uv run --project poe2brain python -I scripts/poe2_doctor.py
   ```
+
+  Если клон `poe2brain` лежит в другом месте, подставь его путь в `--project`.
 
 ## Основной инструмент
 
@@ -27,37 +30,39 @@ description: Оценить предметы из сундука/инвента�
 
 - `--file items/dump_en.txt` — английский PoE2 Ctrl+C-дамп (несколько предметов через
   пустую строку, каждый блок начинается с `Item Class:`/`Rarity:`).
-- `--items-py scripts/<file>.py` — Python-файл со списком `ITEMS = [{"text": "<english>"}, ...]`
-  (удобно для заранее переведённых русских дампов; пример —
-  `scripts/archive/char10_stash/stash_items_char10.py`).
+- `--items-py examples/items_template.py` — Python-файл со списком
+  `ITEMS = [{"text": "<english>"}, ...]` (удобно для заранее переведённых русских дампов;
+  шаблон лежит в `examples/items_template.py`).
 - `--text "<english item>"` — один предмет.
-- **Русский дамп (`docs/items.txt`) парсер poe2brain напрямую не читает.** Сначала переведи
-  каждый предмет в английский игровой формат (как в
-  `scripts/archive/char10_stash/stash_items_char10.py`:
-  `Item Class`, `Rarity`, имя, база, `Requirements`/`Requires`, `Item Level`, `Sockets`,
-  `{ Implicit Modifier }` / `(rune)` / `(fractured)` / `(crafted)`, строки модов на
-  английском). Проверь, что парсер распознаёт все моды (скрипт печатает
-  `unrecognized mods`).
+- **Русский дамп парсер poe2brain напрямую не читает.** Сначала переведи каждый предмет в
+  английский игровой формат (`Item Class`, `Rarity`, имя, база, `Requirements`/`Requires`,
+  `Item Level`, `Sockets`, `{ Implicit Modifier }` / `(rune)` / `(fractured)` / `(crafted)`,
+  строки модов на английском; образец — `examples/item_example.txt`). Проверь, что парсер
+  распознаёт все моды (скрипт печатает `unrecognized mods`).
 
 ### Запуск
 
 ```bash
-cd F:/JAVA/POE2
-POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
-  uv run --project F:/JAVA/POE2/poe2brain python -I \
-  F:/JAVA/POE2/scripts/stash_price_eval.py \
-    --items-py scripts/archive/char10_stash/stash_items_char10.py \
-    --slot ninja_char10 \
-    --save items_stash_eval_char10
+uv run --project poe2brain python -I scripts/stash_price_eval.py \
+  --file items/dump_en.txt --slot ninja_char8 --save stash_prices
+```
+
+Для быстрой оценки без PoB2:
+
+```bash
+uv run --project poe2brain python -I scripts/stash_price_eval.py \
+  --text "$(cat examples/item_example.txt)" --no-pob --save example_eval
 ```
 
 Полезные флаги:
-- `--slot <slot>` — слот PoB2 (например `ninja_char10`); без него или с `--no-pob` только цены.
+- `--slot <slot>` — слот PoB2; если не указан, берётся `POE2_SLOT` из `.env`; без слота или
+  с `--no-pob` считаются только цены.
+- `--league "<лига>"` — по умолчанию `POE2_LEAGUE` из `.env`.
 - `--min-matches N` — сколько аналогов считать достаточным (по умолчанию **10**).
-- `--delay 1.5` — пауза между поисковыми запросами Trade2 (беречь rate limit).
+- `--delay 1.5` — пауза между поисковыми запросами Trade2 (по умолчанию
+  `POE2_REQUEST_DELAY`, если не задан — 0.3 с; увеличивай при rate limit).
 - `--start N --limit M` — прогнать часть списка (результат сохраняется после каждого предмета).
-- `--save <name>` — имя отчёта в `reports/<name>.json`.
-- `--league "<лига>"` — по умолчанию `Conquerors of Wraeclast`.
+- `--save <name>` — имя отчёта в `reports/<name>.json` (каталог — `POE2_REPORTS_DIR`).
 
 ## Алгоритм оценки (зашит в скрипт)
 
@@ -88,17 +93,19 @@ POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
    `confidence_pct` (0–100) — эвристика точности цены: строгость ступени поиска,
    размер выборки, средняя похожесть и разброс цен (IQR); в ответе указывай его
    рядом с ценой.
-7. Если передан `--slot`, для каждого предмета строится PoB2-текст и делается `what_if`
-   в его слот (кольца — в оба `Ring 1` и `Ring 2`, берётся лучший). Считаются ΔDPS/ΔEHP,
-   life/ES/уклонение/резисты/мана/дух/`attributes_met`. Конфиг кампании берётся по уровню
-   персонажа (пенальти резистов −10 на 15–29, −20 на 30–44 и т.д.), как в `ninja_sync`.
+7. Если передан `--slot` (или задан `POE2_SLOT`), для каждого предмета строится PoB2-текст
+   и делается `what_if` в его слот (кольца — в оба `Ring 1` и `Ring 2`, берётся лучший).
+   Считаются ΔDPS/ΔEHP, life/ES/уклонение/резисты/мана/дух/`attributes_met`. Конфиг
+   кампании берётся по уровню персонажа (пенальти резистов −10 на 15–29, −20 на 30–44
+   и т.д.), как в `ninja_sync`.
 
 ## Шаги работы
 
-1. Уточни/прочитай вход: путь к дампу или уже переведённый `ITEMS`-файл. Если дамп
-   русский — переведи в английский формат и сохрани в `scripts/archive/<name>/<name>_items.py`.
+1. Уточни/прочитай вход: путь к дампу или уже переведённый `ITEMS`-файл (шаблон —
+   `examples/items_template.py`). Если дамп русский — переведи в английский формат и сохрани
+   в `items/<name>_items.py`.
 2. Если нужна проверка «подходит ли в билд» — убедись, что слот PoB2 синхронизирован
-   (`scripts/ninja_sync.py`) и передай `--slot <slot>`.
+   (`scripts/ninja_sync.py`, слот из `POE2_SLOT`/`--slot`) и передай `--slot <slot>`.
 3. Запусти скрипт (при необходимости батчами `--start/--limit`; rate limit GGG может
    заставлять ждать десятки секунд).
 4. Прочитай `reports/<save>.json`: для каждого предмета — цена в трёх валютах, ступень

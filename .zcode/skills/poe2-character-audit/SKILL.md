@@ -7,44 +7,59 @@ description: Синхронизировать персонажа Path of Exile 2
 
 ## Параметры и секреты
 
-- `POE_NINJA_ACCOUNT`, `POE_NINJA_LEAGUE`, `POE_NINJA_CHARACTER` хранятся в `F:/JAVA/POE2/.env`.
-  Шаблон — `.env.example`; `.env` в `.gitignore`.
-- Если `.env` отсутствует — скопируй `.env.example` в `.env`, впиши аккаунт/лигу/персонажа
+- Все команды выполняются из корня toolkit/репозитория (папка, где лежат `scripts/` и
+  `.env`). Пути, лига, PoB2-слот и основной скилл читаются из `.env` через `poe2_config.py`.
+- `POE_NINJA_ACCOUNT`, `POE_NINJA_LEAGUE`, `POE_NINJA_CHARACTER`, `POE2_LEAGUE`,
+  `POE2_SLOT`, `POE2_MAIN_SKILL`, `POE2_REQUEST_DELAY`, `POE2BRAIN_HOME`,
+  `POE2BRAIN_CACHE_DIR`, `POE2_REPORTS_DIR` — в `.env` (шаблон `.env.example`).
+  `POE2_ENV_FILE` может указать на `.env` вне корня. Сам `.env` в `.gitignore`.
+- Если `.env` отсутствует — скопируй `.env.example` в `.env` и впиши аккаунт/лигу/персонажа
   (или передай их разово через `--account`, `--league`, `--character`, `--url`).
-- `POE_NINJA_COOKIE` (если есть) лежит только в `.env` или окружении. Никогда не печатай его,
-  не копируй в `reports/`, логи, коммиты или ответ пользователю и не запускай `cat .env`.
+- `POE_NINJA_COOKIE` (если есть) лежит только в `.env` или окружении. **Никогда не печатай
+  его, не читай `.env` целиком в ответ, не копируй в `reports/`, логи, коммиты или ответ
+  пользователю.** Проверять наличие можно так (выводит только `cookie-present`/`no-cookie`):
+
+  ```bash
+  python -I -c "import sys; sys.path.insert(0, 'scripts'); import poe2_config as C; print('cookie-present' if C.ninja_cookie() else 'no-cookie')"
+  ```
+
+## Шаг 0. Проверить окружение
+
+```bash
+uv run --project poe2brain python -I scripts/poe2_doctor.py
+# если клон poe2brain лежит в другом месте (POE2BRAIN_HOME), укажи его через --project
+```
+
+Если doctor нашёл `[FAIL]` (нет `poe2brain`, gamedata/PoB2 runtime и т.п.) — сначала
+исправь окружение по его подсказкам и только потом продолжай.
 
 ## Запуск
 
-1. Проверь наличие cookie, не раскрывая значение:
+1. Если cookie есть и пользователь просит именно обновить модель poe.ninja — добавь
+   `--refresh`. Если cookie нет — запускай без `--refresh` (скрипт возьмёт текущую модель
+   poe.ninja и предупредит, если она устарела). Для свежих данных без cookie пользователь
+   должен нажать «Refresh character» на странице профиля.
 
    ```bash
-   grep -q '^POE_NINJA_COOKIE=.\+' F:/JAVA/POE2/.env && echo cookie-present || echo no-cookie
+   uv run --project poe2brain python -I scripts/ninja_sync.py
+   # с cookie, когда нужно обновить модель на стороне poe.ninja:
+   uv run --project poe2brain python -I scripts/ninja_sync.py --refresh
    ```
 
-2. Если cookie есть и пользователь просит именно обновить модель poe.ninja — добавь `--refresh`.
-   Если cookie нет — запускай без `--refresh` (скрипт возьмёт текущую модель poe.ninja и
-   предупредит, если она устарела). В этом случае для свежих данных пользователь должен
-   нажать «Refresh character» на странице профиля.
+   Основной скилл берётся из `--main-skill`, затем из `POE2_MAIN_SKILL` в `.env`, затем из
+   `main_skill_requested` последнего `reports/ninja_sync.json`; если ничего не задано —
+   скрипт остановится с понятной ошибкой. Явные параметры:
 
    ```bash
-   cd F:/JAVA/POE2
-   POE2BRAIN_CACHE_DIR="F:/JAVA/POE2/.cache" \
-     uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/ninja_sync.py
+   uv run --project poe2brain python -I scripts/ninja_sync.py \
+     --account <account-slug> --league <league-slug> --character <character-name> \
+     --main-skill "Имя Скилла"
    ```
 
-   Основной скилл по умолчанию — `Lightning Arrow`; другой выбирается через
-   `--main-skill "Имя Скилла"`. Явные параметры:
-
-   ```bash
-   ... python -I F:/JAVA/POE2/scripts/ninja_sync.py \
-     --account <account-slug> --league <league-slug> --character <character-name>
-   ```
-
-3. Скрипт создаёт/обновляет:
-   - `reports/ninja_model_latest.json` — сырая модель poe.ninja;
-   - `reports/ninja_char<N>.xml` и `_code.txt` — при изменившемся PoB-экспорте;
-   - `reports/ninja_sync.log` и `reports/ninja_sync.json` — замер PoB2, диффы и аудит.
+2. Скрипт создаёт/обновляет в каталоге отчётов (`POE2_REPORTS_DIR`, по умолчанию `reports/`):
+   - `ninja_model_latest.json` — сырая модель poe.ninja;
+   - `ninja_char<N>.xml` и `ninja_char<N>_code.txt` — при изменившемся PoB-экспорте;
+   - `ninja_sync.log` и `ninja_sync.json` — замер PoB2, диффы и аудит.
    При ненулевом коде возврата прочитай вывод и `reports/ninja_sync.log` и покажи ошибку.
 
 ## Что проверить и доложить
@@ -73,3 +88,5 @@ description: Синхронизировать персонажа Path of Exile 2
 - Скрипт уже запускает `audit_build`; при обычном запросе не дублируй аудит другими командами.
 - Если менялся основной скилл, проверяй, что в логе посчитана нужная группа, а не сохранённая
   в XML `mainSocketGroup`.
+- `POE2_SLOT`/`--slot` в этом сценарии не обязателен: снапшот сохраняется в слот
+  `ninja_charN`, который затем используют остальные скиллы.

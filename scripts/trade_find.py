@@ -5,7 +5,7 @@ loaded PoB2 slot (non-destructive `what_if`) and rank by DPS / EHP / balanced sc
 
 Usage
 -----
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/trade_find.py \
+  uv run --project <POE2BRAIN_HOME> python -I scripts/trade_find.py \
       --slot ninja_char3 --equip "Ring 1" --budget 5 \
       --stat "str>=8" --stat "life>=30" --stat "res>=25"
 
@@ -20,6 +20,9 @@ Usage
   ... --unique "The Devouring Diadem" --budget 20 --list-only
   ... --base "Shortbow" --min-pdps 200 --stat "lightning damage>=1" --list-only
 
+If `POE2_SLOT` is set in `.env`/environment, `--slot` may be omitted when
+`--equip` is given. League defaults to `POE2_LEAGUE` (see `poe2_config`).
+
 Stat syntax: "<name-or-id> <op> <value>" with op in >= <= = > < (omit op = stat present).
 Names are resolved through a short alias table (str/dex/int/life/mana/es/res/fireres/
 coldres/lightres/chaosres/allres/movespeed/attributes) and then by substring match against
@@ -29,24 +32,22 @@ A raw trade id like "explicit.stat_4080418644" or "pseudo.pseudo_total_life" is 
 Configs for evaluation (--config):
   campaign  - level-derived resistance penalty, Act 1..N quest rewards by level, normal mob,
               10 m, no shock (default for --slot)
-  endgame   - Pinnacle boss, shocked, 60 m (same as reports/../sniper_ref.CONFIG)
+  endgame   - Pinnacle boss, shocked, 60 m (same as sniper_ref.CONFIG)
   slot      - keep the slot's current engine config untouched
 """
 import argparse
 import json
+import os
 import re
 import sys
 import time
 
-sys.path.insert(0, "F:/JAVA/POE2/scripts")
-sys.path.insert(0, "F:/JAVA/POE2/poe2brain/src")
-
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import poe2_config as C  # noqa: E402
 import sniper_lib as L  # noqa: E402
 import sniper_ref as R  # noqa: E402
 from poe2brain.trade.link_builder import build_trade_link  # noqa: E402
 from poe2brain.trade.trade2_client import Trade2Client  # noqa: E402
-
-LEAGUE_DEFAULT = "Conquerors of Wraeclast"
 
 SLOT_CATEGORY = {
     "Helmet": "armour.helmet",
@@ -250,7 +251,7 @@ def main():
     ap.add_argument("--budget", type=float, default=5.0, help="max price in --currency (default: 5 ex)")
     ap.add_argument("--currency", default="exalted")
     ap.add_argument("--max-level", type=int, default=None, help="required level ceiling (default: slot level)")
-    ap.add_argument("--league", default=LEAGUE_DEFAULT)
+    ap.add_argument("--league", default=None, help="trade league (default: POE2_LEAGUE)")
     ap.add_argument("--category", default=None,
                     help="trade2 category (ring, boots, bow, gem, jewel, ...); derived from --equip if omitted")
     ap.add_argument("--base", default=None, help="base type filter (e.g. Shortbow)")
@@ -279,6 +280,9 @@ def main():
     ap.add_argument("--save", default=None, help="report basename for reports/trade_find_<save>.json")
     args = ap.parse_args()
 
+    args.league = C.league(args.league)
+    if args.slot is None and args.equip:
+        args.slot = C.poe2_slot()
     if args.slot and not args.equip:
         ap.error("--slot requires --equip")
 

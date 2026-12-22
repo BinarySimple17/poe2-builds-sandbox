@@ -1,0 +1,16 @@
+Item Class: Rings
+Rarity: Rare
+Goldband
+Iron Ring
+--------
+Requirements:
+Level: 4
+--------
+Item Level: 12
+--------
+{ Implicit Modifier — Damage, Physical, Attack }
+Adds 1 to 4 Physical Damage to Attacks
+--------
++10 to maximum Life
++15% to Fire Resistance
++10% to Cold Resistance

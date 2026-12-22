@@ -34,9 +34,9 @@ Optional build-fit:
   Ring 1 and Ring 2) against the current character and prints DPS/EHP deltas.
 
 Run:
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/stash_price_eval.py \
-      --items-py F:/JAVA/POE2/scripts/archive/char10_stash/stash_items_char10.py --slot ninja_char10
-  ... --file items/dump_en.txt --no-pob
+  uv run --project <POE2BRAIN_HOME> python -I scripts/stash_price_eval.py \
+      --items-py examples/items_template.py --no-pob
+  ... --file items/dump_en.txt --slot <pob slot>
 """
 import argparse
 import importlib.util
@@ -48,10 +48,10 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = "F:/JAVA/POE2"
-os.environ.setdefault("POE2BRAIN_CACHE_DIR", ROOT + "/.cache")
-sys.path.insert(0, ROOT + "/scripts")
-sys.path.insert(0, ROOT + "/poe2brain/src")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import poe2_config as C  # noqa: E402
+
+os.environ.setdefault("POE2BRAIN_CACHE_DIR", str(C.cache_dir()))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 import sniper_lib as L  # noqa: E402
@@ -68,7 +68,6 @@ from poe2brain.trade.stat_matcher import (  # noqa: E402
 )
 from poe2brain.trade.price_plan import score_item_mods  # noqa: E402
 
-LEAGUE_DEFAULT = "Conquerors of Wraeclast"
 FETCH_N = 20
 MIN_MATCHES_DEFAULT = 10
 
@@ -131,7 +130,7 @@ def load_items(text=None, file_path=None, items_py=None):
     if "Класс предмета:" in raw or "Редкость:" in raw:
         raise SystemExit(
             "Russian Ctrl+C dump detected: translate each item to English PoE2 clipboard "
-            "format first (see scripts/archive/char10_stash/stash_items_char10.py) or pass "
+            "format first (see examples/items_template.py) or pass "
             "--items-py with a module exposing ITEMS = [{'text': '<english item>', ...}, ...]."
         )
     raw = raw.replace("\r\n", "\n")
@@ -143,7 +142,10 @@ def load_items(text=None, file_path=None, items_py=None):
             continue
         if not ("Rarity:" in b and ("Item Class:" in b or "--------" in b)):
             continue
-        out.append({"text": b, "label": b.splitlines()[1] if len(b.splitlines()) > 1 else b[:60]})
+        lines = b.splitlines()
+        label = lines[2] if len(lines) > 2 and lines[1].startswith("Rarity:") else (
+            lines[1] if len(lines) > 1 else b[:60])
+        out.append({"text": b, "label": label})
     return out
 
 
@@ -694,15 +696,20 @@ def main():
     ap.add_argument("--text", help="Raw English PoE2 item text (single item)")
     ap.add_argument("--file", help="Path to English Ctrl+C dump")
     ap.add_argument("--items-py", help="Python file exposing ITEMS list with 'text' keys")
-    ap.add_argument("--league", default=LEAGUE_DEFAULT)
-    ap.add_argument("--slot", default=None, help="PoB2 slot for fit eval (e.g. ninja_char10)")
+    ap.add_argument("--league", default=None, help="trade league (default: POE2_LEAGUE)")
+    ap.add_argument("--slot", default=None, help="PoB2 slot for fit eval (default: POE2_SLOT)")
     ap.add_argument("--no-pob", action="store_true")
     ap.add_argument("--min-matches", type=int, default=MIN_MATCHES_DEFAULT)
-    ap.add_argument("--delay", type=float, default=1.5, help="Pause between trade searches (s)")
+    ap.add_argument("--delay", type=float, default=None,
+                    help="Pause between trade searches (default: POE2_REQUEST_DELAY or 0.3 s)")
     ap.add_argument("--start", type=int, default=0)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--save", default="stash_price_eval")
     args = ap.parse_args()
+
+    args.league = C.league(args.league)
+    args.slot = None if args.no_pob else C.poe2_slot(args.slot)
+    args.delay = C.request_delay(args.delay)
 
     items = load_items(args.text, args.file, args.items_py)
     if args.start or args.limit:
@@ -735,7 +742,9 @@ def main():
         "pob_base": fit.base if fit else None,
         "items": [],
     }
-    json_path = ROOT + "/reports/" + args.save + ".json"
+    reports = C.reports_dir()
+    reports.mkdir(parents=True, exist_ok=True)
+    json_path = reports / f"{args.save}.json"
 
     def save():
         with open(json_path, "w", encoding="utf-8", newline="\n") as fh:

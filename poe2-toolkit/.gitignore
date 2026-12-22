@@ -1,0 +1,13 @@
+# Local configuration and secrets (template is committed)
+.env
+.env.*
+!.env.example
+
+# Generated runtime data (PoB2 runtime/cache, reports, saved items/builds)
+.cache/
+reports/
+items/
+builds/
+__pycache__/
+*.pyc
+*.tmp

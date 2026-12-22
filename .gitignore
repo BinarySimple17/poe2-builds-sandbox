@@ -13,6 +13,15 @@ __pycache__/
 .zcode/*
 !.zcode/skills/
 
+# Portable toolkit runtime output (never commit local reports/env)
+poe2-toolkit/.env
+poe2-toolkit/.env.*
+!poe2-toolkit/.env.example
+poe2-toolkit/.cache/
+poe2-toolkit/reports/
+poe2-toolkit/items/
+poe2-toolkit/builds/
+
 # Одноразовые тестовые/дублирующие выгрузки
 reports/test_*
 reports/trade_find_test_*

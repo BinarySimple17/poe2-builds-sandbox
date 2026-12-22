@@ -14,9 +14,9 @@ What it does:
   5. If a previous snapshot exists, diffs level/class, equipped items by slot,
      gem groups, passive nodes and attribute-node choices, plus key stat deltas.
 
-Character parameters (account, league, character) are read from F:/JAVA/POE2/.env
-(or --env-file) and can be overridden by CLI args. Copy .env.example to .env;
-.env is gitignored. Recognised variables:
+Character parameters (account, league, character) are read from `.env` in the
+toolkit/repo root (or `POE2_ENV_FILE`) and can be overridden by CLI args.
+Copy `.env.example` to `.env`; `.env` is gitignored. Recognised variables:
   POE_NINJA_ACCOUNT, POE_NINJA_LEAGUE, POE_NINJA_CHARACTER, POE_NINJA_COOKIE
 
 Refreshing poe.ninja itself:
@@ -28,9 +28,9 @@ Refreshing poe.ninja itself:
   to reports or logs.
 
 Usage:
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/ninja_sync.py
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/ninja_sync.py --refresh
-  uv run --project F:/JAVA/POE2/poe2brain python -I F:/JAVA/POE2/scripts/ninja_sync.py --account MEGAPIXAR9000-0826 --league conquerorsofwraeclast --character soft_pickles
+  uv run --project <POE2BRAIN_HOME> python -I scripts/ninja_sync.py
+  uv run --project <POE2BRAIN_HOME> python -I scripts/ninja_sync.py --refresh
+  uv run --project <POE2BRAIN_HOME> python -I scripts/ninja_sync.py --account <account> --league <league-slug> --character <character>
 """
 import argparse
 import base64
@@ -45,13 +45,13 @@ import xml.etree.ElementTree as ET
 import zlib
 from pathlib import Path
 
-sys.path.insert(0, "F:/JAVA/POE2/scripts")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import poe2_config as C  # noqa: E402
 import sniper_lib as L  # noqa: E402
 import sniper_stages as S  # noqa: E402
 
-ROOT = Path("F:/JAVA/POE2")
-REPORTS = ROOT / "reports"
-DEFAULT_LEAGUE = "conquerorsofwraeclast"
+ROOT = C.root()
+REPORTS = C.reports_dir()
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
@@ -89,41 +89,6 @@ def parse_profile_url(url):
     if not m:
         raise SystemExit(f"cannot parse poe.ninja profile URL: {url}")
     return m.group(1), m.group(2), m.group(3)
-
-
-def read_env_file(path):
-    """Parse KEY=VALUE lines from a .env file; supports comments and quotes."""
-    data = {}
-    p = Path(path)
-    if not p.is_file():
-        return data
-    for raw in p.read_text(encoding="utf-8-sig").splitlines():
-        line = raw.strip()
-        if not line or line.startswith("#"):
-            continue
-        if line.startswith("export "):
-            line = line[7:].strip()
-        if "=" not in line:
-            continue
-        key, value = line.split("=", 1)
-        key = key.strip()
-        value = value.strip()
-        if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
-            value = value[1:-1]
-        if key:
-            data[key] = value
-    return data
-
-
-def setting(cli_value, key, file_env, default=None):
-    """CLI value > process environment > .env file > default."""
-    if cli_value not in (None, ""):
-        return cli_value
-    for source in (os.environ, file_env):
-        value = source.get(key)
-        if value not in (None, ""):
-            return value
-    return default
 
 
 def campaign_penalty(level):
@@ -260,35 +225,30 @@ def measure(svc, slot, xml_text, level, main_skill="Lightning Arrow"):
 
 def main():
     ap = argparse.ArgumentParser(description="Pull poe.ninja character PoB export and analyse it")
-    ap.add_argument("--env-file", default=str(ROOT / ".env"),
-                    help="path to .env with account/league/character defaults")
     ap.add_argument("--url", help="poe.ninja profile character URL")
     ap.add_argument("--account", help="poe.ninja account slug (default: POE_NINJA_ACCOUNT from .env)")
-    ap.add_argument("--league", help="league slug (default: POE_NINJA_LEAGUE from .env)")
+    ap.add_argument("--league", help="league slug (default: POE_NINJA_LEAGUE or POE2_LEAGUE from .env)")
     ap.add_argument("--character", help="character name (default: POE_NINJA_CHARACTER from .env)")
     ap.add_argument("--refresh", action="store_true",
                     help="POST poe.ninja refresh-character first (needs POE_NINJA_COOKIE)")
     ap.add_argument("--no-pob", action="store_true", help="only pull/decode, skip PoB2 analysis")
-    ap.add_argument("--main-skill", default="Lightning Arrow",
-                    help='skill group to measure (default: "Lightning Arrow")')
+    ap.add_argument("--main-skill", default=None,
+                    help="skill group to measure (default: POE2_MAIN_SKILL or last ninja_sync.json)")
     args = ap.parse_args()
-
-    file_env = read_env_file(args.env_file)
-    # keep PoB2 cache inside the project even when the caller forgot the env var
-    os.environ.setdefault("POE2BRAIN_CACHE_DIR",
-                          file_env.get("POE2BRAIN_CACHE_DIR") or str(ROOT / ".cache"))
 
     url_account = url_league = url_character = None
     if args.url:
         url_account, url_league, url_character = parse_profile_url(args.url)
-    account = args.account or url_account or setting(None, "POE_NINJA_ACCOUNT", file_env)
-    league = (args.league or url_league or setting(None, "POE_NINJA_LEAGUE", file_env)
-              or DEFAULT_LEAGUE)
-    character = args.character or url_character or setting(None, "POE_NINJA_CHARACTER", file_env)
+    account = args.account or url_account or C.ninja_account()
+    league = args.league or url_league or C.ninja_league()
+    character = args.character or url_character or C.ninja_character()
     if not account or not character:
         raise SystemExit("account/character are not set: pass --account and --character, "
                          "or set POE_NINJA_ACCOUNT and POE_NINJA_CHARACTER in .env "
                          "(copy .env.example to .env)")
+    main_skill = C.default_main_skill(args.main_skill)
+    if not args.no_pob and not main_skill:
+        raise SystemExit("main skill is not set: pass --main-skill or set POE2_MAIN_SKILL in .env")
     # poe.ninja profile/API uses the account-tag slug with '-' in URLs
     account = account.replace("#", "-")
     profile_url = (args.url or
@@ -297,7 +257,7 @@ def main():
     log(f"poe.ninja profile: account={account} league={league} character={character}")
 
     if args.refresh:
-        cookie = (setting(None, "POE_NINJA_COOKIE", file_env) or "").strip()
+        cookie = C.ninja_cookie()
         if not cookie:
             log("--refresh skipped: POE_NINJA_COOKIE is not set (refresh needs a logged-in poe.ninja session)")
         else:
@@ -441,19 +401,19 @@ def main():
     if cmp_text and prev:
         p_lvl = prev["build"]["level"] or cur["build"]["level"]
         try:
-            prev_summ, _, _, _, _ = measure(svc, "ninja_prev_cmp", cmp_text, p_lvl, args.main_skill)
+            prev_summ, _, _, _, _ = measure(svc, "ninja_prev_cmp", cmp_text, p_lvl, main_skill)
         except Exception as e:  # noqa: BLE001
             log("warning: could not measure previous snapshot:", e)
-    summ, raw, extra, cfg, chosen = measure(svc, slot, xml_text, cur["build"]["level"], args.main_skill)
+    summ, raw, extra, cfg, chosen = measure(svc, slot, xml_text, cur["build"]["level"], main_skill)
     L.save_slot(svc, slot)
     log("--- PoB2 measurement ---")
     log("config:", {k: cfg.get(k) for k in ("enemyIsBoss", "enemyDistance",
                                              "conditionEnemyShocked", "resistancePenalty")})
-    if args.main_skill:
+    if main_skill:
         if chosen is not None:
-            log(f"main skill requested: {args.main_skill} (group {chosen})")
+            log(f"main skill requested: {main_skill} (group {chosen})")
         else:
-            log(f"main skill requested: {args.main_skill} NOT FOUND; using saved group")
+            log(f"main skill requested: {main_skill} NOT FOUND; using saved group")
     log("main skill:", summ.get("main_skill"), "| groups:",
         ", ".join(f"g{k}={v}" for k, v in (summ.get("skill_groups") or {}).items()))
     log(brief_stats(summ))
@@ -490,7 +450,7 @@ def main():
         "snapshot": {"slot": slot, "number": num, "changed": changed,
                      "prev_number": cmp_num,
                      "code_len": len(code), "xml_bytes": len(xml_text.encode("utf-8"))},
-        "main_skill_requested": args.main_skill, "main_skill_group": chosen,
+        "main_skill_requested": main_skill, "main_skill_group": chosen,
         "build": cur["build"], "items": {k: {"name": v["name"], "base": v["base"],
                                              "rarity": v["rarity"]} for k, v in cur["slots"].items()},
         "groups": cur["groups"], "nodes": cur["nodes"], "attr_override": cur["attr_override"],
