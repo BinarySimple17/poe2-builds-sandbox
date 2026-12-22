@@ -55,6 +55,11 @@ os.environ.setdefault("POE2BRAIN_CACHE_DIR", str(C.cache_dir()))
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 import sniper_lib as L  # noqa: E402
+from trade_pacer import (  # noqa: E402
+    DEFAULT_RATE_LIMITS,
+    TradeSearchPacer,
+    parse_rate_windows,
+)
 from poe2brain.trade.item_parser import (  # noqa: E402
     parse_clipboard_item,
     parsed_item_to_pob2_text,
@@ -70,6 +75,7 @@ from poe2brain.trade.price_plan import score_item_mods  # noqa: E402
 
 FETCH_N = 20
 MIN_MATCHES_DEFAULT = 10
+SEARCH_PACER: TradeSearchPacer | None = None
 
 # (label, ilvl_tolerance, effect_tolerance)
 STAGES = [
@@ -474,6 +480,8 @@ def _search_attempt(client, payload, label, stage, ilvl, eff_tol, league,
         "effect_tol": eff_tol, "matched": None, "error": None,
     }
     try:
+        if SEARCH_PACER is not None:
+            SEARCH_PACER.wait()
         resp = client.search(payload, league=league, securable_only=True,
                              sort={"price": "asc"})
         total = resp.total
@@ -702,6 +710,9 @@ def main():
     ap.add_argument("--min-matches", type=int, default=MIN_MATCHES_DEFAULT)
     ap.add_argument("--delay", type=float, default=None,
                     help="Pause between trade searches (default: POE2_REQUEST_DELAY or 0.3 s)")
+    ap.add_argument("--rate-limits", default=DEFAULT_RATE_LIMITS,
+                    help="Trade2 search caps as comma-separated limit:seconds "
+                         f"sliding windows (default: {DEFAULT_RATE_LIMITS})")
     ap.add_argument("--start", type=int, default=0)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--save", default="stash_price_eval")
@@ -733,6 +744,12 @@ def main():
 
     bundle = get_default_bundle()
     fit = None if (args.no_pob or not args.slot) else BuildFit(args.slot)
+    global SEARCH_PACER
+    SEARCH_PACER = TradeSearchPacer(
+        windows=parse_rate_windows(args.rate_limits),
+        state_path=C.cache_dir() / "trade_search_pacer.json",
+        log=log,
+    )
 
     out = {
         "league": args.league,

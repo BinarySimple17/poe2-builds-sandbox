@@ -34,6 +34,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import poe2_config as C  # noqa: E402
 import sniper_lib as L  # noqa: E402
 import sniper_stages as S  # noqa: E402
+from trade_pacer import (  # noqa: E402
+    DEFAULT_RATE_LIMITS,
+    TradeSearchPacer,
+    parse_rate_windows,
+)
 from trade_find import flat_stats, resolve_stat, item_category, SLOT_CATEGORY  # noqa: E402
 from poe2brain.trade.link_builder import build_trade_link  # noqa: E402
 from poe2brain.trade.trade2_client import Trade2Client, build_trade_url  # noqa: E402
@@ -415,7 +420,7 @@ def score_measured(v, base, objective):
     return round(score, 2), round(dps_pct, 1), round(ehp_pct, 1), missing_gain
 
 
-def search_listings(client, args, category, cur, amount, stat_specs, max_level):
+def search_listings(client, args, category, cur, amount, stat_specs, max_level, pacer=None):
     kwargs = dict(
         league=args.league, live=False, max_price=amount, price_currency=cur,
         category=category, base_type=args.base, unique_name=args.unique,
@@ -439,6 +444,8 @@ def search_listings(client, args, category, cur, amount, stat_specs, max_level):
     totals = []
     for sort in sorts:
         try:
+            if pacer is not None:
+                pacer.wait()
             resp = client.search(payload, league=args.league, securable_only=True, sort=sort)
         except Exception as e:  # noqa: BLE001
             L.log(f"  search {cur} {amount:g} {sort}: ERROR {type(e).__name__}: {e}")
@@ -564,6 +571,9 @@ def main():
     ap.add_argument("--save", default=None, help="report basename (without extension)")
     ap.add_argument("--sleep", type=float, default=None,
                     help="pause between trade searches (default: POE2_REQUEST_DELAY or 0.3)")
+    ap.add_argument("--rate-limits", default=DEFAULT_RATE_LIMITS,
+                    help="Trade2 search caps as comma-separated limit:seconds "
+                         f"sliding windows (default: {DEFAULT_RATE_LIMITS})")
     args = ap.parse_args()
 
     args.league = C.league(args.league)
@@ -602,6 +612,11 @@ def main():
         f"attrs={base.get('attributes_met')}")
 
     out_slots = {}
+    pacer = TradeSearchPacer(
+        windows=parse_rate_windows(args.rate_limits),
+        state_path=C.cache_dir() / "trade_search_pacer.json",
+        log=log,
+    )
     with Trade2Client() as client:
         stat_specs = []
         if args.stat:
@@ -632,7 +647,8 @@ def main():
                     continue
                 try:
                     got, urls, matches = search_listings(
-                        client, args, category, cur, amount, stat_specs, max_level)
+                        client, args, category, cur, amount, stat_specs, max_level,
+                        pacer=pacer)
                 except Exception as e:  # noqa: BLE001
                     log(f"  {cur}: ERROR {type(e).__name__}: {e}")
                     data_slot.setdefault("search_errors", []).append(f"{cur}: {e}")

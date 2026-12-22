@@ -1,0 +1,74 @@
+items: 25 | league: Conquerors of Wraeclast | min_matches: 10
+rates: 1 chaos=10.833302999999999 ex, 1 alch=1.2455768 ex
+Build slot ninja_char12: level=51 DPS=7,639 EHP=4,985 life=1169 res=[65, 75, 69, 0] attrs=True
+
+=== [0] Sire of Shards
+  unrecognized mods: ['58% more Spell Damage', 'Spells fire 4 additional Projectiles', 'Spells fire Projectiles in a circle']
+  unique Chiming Staff ilvl=51 category=weapon.staff mods=7 matched=4
+    stage 0 exact                                    total=1      fetched=1  summary={'median_alch': 4144.1205, 'median_ex': 5161.8203, 'median_chaos': 476.4771, 'count': 1, 'confidence_pct': 75}
+    stage 1 ilvl+-5_eff+-10                          total=668    fetched=20 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 20, 'confidence_pct': 82}
+  PRICE [ilvl+-5_eff+-10] n=20 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=668, conf=82%, sim=0.5835)
+  POB Weapon 1: DPS 0 (-100.0%) EHP 5,055 (+1.4%) attrs=False res=[72, 75, 75, 0]
+
+=== [1] Foreseeing Scorpion
+  unrecognized mods: ['+14% Surpassing chance to Pierce a target']
+  rare Broadhead Quiver ilvl=52 category=armour.quiver mods=5 matched=4
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=9      fetched=9  summary={'median_alch': 24.0852, 'median_ex': 30.0, 'median_chaos': 2.7692, 'count': 9, 'confidence_pct': 61}
+    stage 2 ilvl+-10_eff+-20                         total=49     fetched=20 summary={'median_alch': 2.4085, 'median_ex': 3.0, 'median_chaos': 0.2769, 'count': 20, 'confidence_pct': 69}
+  PRICE [ilvl+-10_eff+-20] n=20 median: 2.4085 alch / 3.0 ex / 0.2769 chaos (total matches=49, conf=69%, sim=0.5034)
+  POB Weapon 2: DPS 5,944 (-22.2%) EHP 4,985 (+0.0%) attrs=True res=[65, 75, 69, 0]
+
+=== [2] Skull Finger
+  rare Lazuli Ring ilvl=35 category=accessory.ring mods=7 matched=7
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+GGG rate limit for trade-search-request-limit. Waiting 1.3 seconds.
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+GGG rate limit for trade-search-request-limit. Waiting 0.7 seconds.
+    stage 5 drop_mods_5of6explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+    stage 6 drop_mods_4of6explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+GGG rate limit for trade-search-request-limit. Waiting 1.2 seconds.
+    stage 7 drop_mods_3of6explicit_ilvl+-5_eff+-10   total=3      fetched=3  summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 3, 'confidence_pct': 50}
+    stage 8 base_rarity_ilvl+-5                      total=1982   fetched=20 summary={'median_alch': 0.592, 'median_ex': 0.7374, 'median_chaos': 0.0681, 'count': 20, 'confidence_pct': 63}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.592 alch / 0.7374 ex / 0.0681 chaos (total matches=1982, conf=63%, sim=0.6247)
+  POB Ring 2: DPS 7,186 (-5.9%) EHP 4,610 (-7.5%) attrs=True res=[65, 75, 46, 0]
+
+=== [3] Foreseeing Cut
+  rare Ruby ilvl=36 category=jewel mods=3 matched=3
+    stage 0 exact                                    total=0      fetched=0  summary=None
+GGG rate limit for trade-search-request-limit. Waiting 24.6 seconds.
+    stage 1 ilvl+-5_eff+-10                          total=8      fetched=8  summary={'median_alch': 60.8819, 'median_ex': 75.8331, 'median_chaos': 7.0, 'count': 8, 'confidence_pct': 65}
+    stage 2 ilvl+-10_eff+-20                         total=11     fetched=11 summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 11, 'confidence_pct': 61}
+  PRICE [ilvl+-10_eff+-20] n=11 median: 8.6974 alch / 10.8333 ex / 1.0 chaos (total matches=11, conf=61%, sim=0.6728)
+  POB: no slot mapping for category jewel
+
+=== [4] Spirit Blood
+  rare Veiled Mask ilvl=36 category=armour.helmet mods=5 matched=5
+GGG rate limit for trade-search-request-limit. Waiting 4.5 seconds.
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+GGG rate limit for trade-search-request-limit. Waiting 0.7 seconds.
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+GGG rate limit for trade-search-request-limit. Waiting 1.5 seconds.
+    stage 5 drop_mods_4of5explicit_ilvl+-5_eff+-10   total=1      fetched=1  summary={'median_alch': 2.4085, 'median_ex': 3.0, 'median_chaos': 0.2769, 'count': 1, 'confidence_pct': 55}
+    stage 6 drop_mods_3of5explicit_ilvl+-5_eff+-10   total=13     fetched=13 summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 13, 'confidence_pct': 54}
+  PRICE [drop_mods_3of5explicit_ilvl+-5_eff+-10] n=13 median: 8.6974 alch / 10.8333 ex / 1.0 chaos (total matches=13, conf=54%, sim=0.5914)
+  POB Helmet: DPS 7,705 (+0.9%) EHP 3,903 (-21.7%) attrs=True res=[65, 62, 69, 0]
+
+=== [5] Monstrous Artisans
+  rare Sectioned Bracers ilvl=44 category=armour.gloves mods=4 matched=4
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=1      fetched=1  summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 1, 'confidence_pct': 69}
+    stage 2 ilvl+-10_eff+-20                         total=1      fetched=1  summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 1, 'confidence_pct': 64}
+GGG rate limit for trade-search-request-limit. Waiting 0.9 seconds.
+    stage 3 ilvl+-10_eff+-40                         total=1      fetched=1  summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 1, 'confidence_pct': 58}
+    stage 4 ilvl+-10_eff+-120                        total=1      fetched=1  summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 1, 'confidence_pct': 53}
+GGG rate limit for trade-search-request-limit. Waiting 0.0 seconds.
+    stage 5 drop_mods_3of4explicit_ilvl+-5_eff+-10   total=4      fetched=4  summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 4, 'confidence_pct': 44}
+GGG rate limit for trade-search-request-limit. Waiting 202.5 seconds.
+GGG rate limit for trade-search-request-limit. Waiting 1752.0 seconds.

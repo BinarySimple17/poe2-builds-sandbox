@@ -1,0 +1,27 @@
+character: slot=ninja_char12 snapshot=ninja_char12.xml level=51 skill='Lightning Arrow' budget={'exalted': 20.0, 'chaos': 4.0, 'regal': 13.0}
+character model updatedUtc=2026-12-22T15:59:43.613349Z
+base: skillGroup=7 dps=7620.2 ehp=4984.7 life=1169 evasion=3216 (53%) res=65/75/69/0 mana/s=-31.51 attrs=True
+stat 'es>=20' -> pseudo.pseudo_total_energy_shield (+# total maximum Energy Shield) min=20.0 max=None
+stat 'int>=12' -> pseudo.pseudo_total_intelligence (+# total to Intelligence) min=12.0 max=None
+
+=== Helmet ===
+category=armour.helmet
+  exalted <= 20: matches=1196 fetched=24
+  chaos <= 4: matches=846 fetched=24
+  regal <= 13: matches=29 fetched=24
+  skip Blight Keep: attributes_met=false
+  skip Plague Horn: attributes_met=false
+  skip Onslaught Brow: attributes_met=false
+  skip Fate Cowl: attributes_met=false
+  skip Rapture Shelter: attributes_met=false
+  skip Honour Veil: attributes_met=false
+  skip Soul Guardian: attributes_met=false
+evaluated=1 rejected_attrs=7 shown=1
+#1  Grim Veil                Feathered Tiara  4 chaos attrs=True dps=7620 (+0.0%) ehp=4455 (-10.6%) life=1122 ev=2110 ev%=43 res=75/62/69/0 mana/s=-30.91 score=-6.4
+     mods: 18% increased Armour, Evasion and Energy Shield (rune); Bonded: +20 to maximum Life (rune); Bonded: +20 to maximum Mana (rune); +38 to maximum Energy Shield; 111% increased Energy Shield; +34 to maximum Life; +26 to Intelligence; +21% to Fire Resistance; 13.4 Life Regeneration per second
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22Hammars1%230637%22%7D%7D%7D%7D%2C%22type%22%3A%22Feathered%20Tiara%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+
+=== Body Armour ===
+category=armour.chest
+  exalted <= 20: matches=1295 fetched=24
+GGG rate limit for trade-fetch-request-limit. Waiting 299.5 seconds.

@@ -46,6 +46,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import poe2_config as C  # noqa: E402
 import sniper_lib as L  # noqa: E402
 import sniper_ref as R  # noqa: E402
+from trade_pacer import (  # noqa: E402
+    DEFAULT_RATE_LIMITS,
+    TradeSearchPacer,
+    parse_rate_windows,
+)
 from poe2brain.trade.link_builder import build_trade_link  # noqa: E402
 from poe2brain.trade.trade2_client import Trade2Client  # noqa: E402
 
@@ -277,6 +282,9 @@ def main():
                     help="listings to fetch from search and evaluate (default 40)")
     ap.add_argument("--list-only", action="store_true", help="search and list, skip PoB2 evaluation")
     ap.add_argument("--sort", default="score", choices=["score", "price", "dps", "ehp"])
+    ap.add_argument("--rate-limits", default=DEFAULT_RATE_LIMITS,
+                    help="Trade2 search caps as comma-separated limit:seconds "
+                         f"sliding windows (default: {DEFAULT_RATE_LIMITS})")
     ap.add_argument("--save", default=None, help="report basename for reports/trade_find_<save>.json")
     args = ap.parse_args()
 
@@ -311,6 +319,11 @@ def main():
             # leave unrestricted for pure searches unless user asks
             args.max_level = None
 
+    search_pacer = TradeSearchPacer(
+        windows=parse_rate_windows(args.rate_limits),
+        state_path=C.cache_dir() / "trade_search_pacer.json",
+        log=L.log,
+    )
     with Trade2Client() as client:
         stats = flat_stats(client)
         stat_specs = []
@@ -342,6 +355,7 @@ def main():
         payload = link.trade2_query
         L.log("query:", json.dumps(payload["query"], ensure_ascii=False)[:600])
 
+        search_pacer.wait()
         resp = client.search(payload, league=args.league, securable_only=True,
                              sort={"price": "asc"})
         L.log(f"matches={resp.total} url={resp.trade_url}")

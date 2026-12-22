@@ -1,0 +1,188 @@
+character: slot=ninja_char12 snapshot=ninja_char12.xml level=51 skill='Lightning Arrow' budget={'exalted': 20.0, 'chaos': 4.0, 'regal': 13.0}
+character model updatedUtc=2026-12-22T15:59:43.613349Z
+base: skillGroup=7 dps=7620.2 ehp=4984.7 life=1169 evasion=3216 (53%) res=65/75/69/0 mana/s=-31.51 attrs=True
+
+=== Helmet ===
+category=armour.helmet
+  exalted <= 20: matches=10000 fetched=30
+  chaos <= 4: matches=10000 fetched=30
+GGG rate limit for trade-search-request-limit. Waiting 1.9 seconds.
+  regal <= 13: matches=4363 fetched=30
+  skip Dragon Visage: attributes_met=false
+  skip Rage Glance: attributes_met=false
+  skip Vortex Guardian: attributes_met=false
+  skip Rift Shelter: attributes_met=false
+  skip Empyrean Dome: attributes_met=false
+  skip Plague Glance: attributes_met=false
+  skip Soul Glance: attributes_met=false
+evaluated=3 rejected_attrs=7 shown=3
+#1  Hypnotic Shelter         Corsair Cap      20 exalted attrs=True dps=7620 (+0.0%) ehp=5577 (+11.9%) life=1255 ev=3718 ev%=57 res=65/62/69/0 mana/s=-34.21 score=+7.1
+     mods: +176 to Evasion Rating; 37% increased Evasion Rating; +167 to maximum Life; 35% reduced Attribute Requirements
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22xOrzox%233402%22%7D%7D%7D%7D%2C%22type%22%3A%22Corsair%20Cap%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#2  Beast Peak               Hunter Hood      4 chaos attrs=True dps=7620 (+0.0%) ehp=5013 (+0.6%) life=1200 ev=2766 ev%=50 res=75/75/69/0 mana/s=-28.11 score=+3.3
+     mods: 37% increased Evasion Rating; +112 to maximum Life; +99 to maximum Mana; +30% to Fire Resistance; +17% to Cold Resistance; 5.8 Life Regeneration per second
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22sangris92%230088%22%7D%7D%7D%7D%2C%22type%22%3A%22Hunter%20Hood%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#3  Rune Keep                Leatherbound Hood 1 chaos attrs=True dps=7780 (+2.1%) ehp=4812 (-3.5%) life=1220 ev=3037 ev%=52 res=65/62/69/0 mana/s=-28.91 score=-1.2
+     mods: 32% increased Evasion Rating; +132 to maximum Life; +52 to maximum Mana; 30% reduced Attribute Requirements; 27% increased Critical Hit Chance; +17 to Intelligence
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22SwiftyOwns%237550%22%7D%7D%7D%7D%2C%22type%22%3A%22Leatherbound%20Hood%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+
+=== Body Armour ===
+category=armour.chest
+  exalted <= 20: matches=10000 fetched=30
+  chaos <= 4: matches=10000 fetched=30
+GGG rate limit for trade-search-request-limit. Waiting 0.1 seconds.
+GGG rate limit for trade-search-request-limit. Waiting 2.0 seconds.
+  regal <= 13: matches=5944 fetched=30
+  skip Doom Sanctuary: attributes_met=false
+  skip Rapture Ward: attributes_met=false
+  skip Gale Ward: attributes_met=false
+  skip Corpse Veil: attributes_met=false
+  skip Havoc Wrap: attributes_met=false
+  skip Tempest Ward: attributes_met=false
+  skip Plague Guardian: attributes_met=false
+  skip Damnation Wrap: attributes_met=false
+  skip Empyrean Pelt: attributes_met=false
+evaluated=1 rejected_attrs=9 shown=1
+#1  Woe Keep                 Smuggler Coat    1 chaos attrs=True dps=7620 (+0.0%) ehp=5364 (+7.6%) life=1119 ev=3964 ev%=58 res=75/75/58/0 mana/s=-31.51 score=+4.6
+     mods: +28% to Fire Resistance (rune); Bonded: +40 to maximum Life (rune); Bonded: +40 to maximum Mana (rune); +68 to Evasion Rating; +22% to Cold Resistance; 5.7 Life Regeneration per second; +66 to Stun Threshold; 26% increased Evasion Rating (desecrated); +23 to maximum Life (desecrated); 30% increased Evasion Rating (crafted)
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22skarletking47%237062%22%7D%7D%7D%7D%2C%22type%22%3A%22Smuggler%20Coat%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+
+=== Gloves ===
+category=armour.gloves
+GGG rate limit for trade-search-request-limit. Waiting 1.4 seconds.
+  exalted <= 20: matches=10000 fetched=30
+GGG rate limit for trade-search-request-limit. Waiting 28.0 seconds.
+GGG rate limit for trade-search-request-limit. Waiting 272.0 seconds.
+  chaos <= 4: matches=10000 fetched=30
+  regal <= 13: matches=1316 fetched=30
+  skip Dire Mitts: attributes_met=false
+  skip Hypnotic Nails: attributes_met=false
+  skip Phoenix Caress: attributes_met=false
+  skip Empyrean Hand: attributes_met=false
+  skip Pain Mitts: attributes_met=false
+  skip Cataclysm Fingers: attributes_met=false
+  skip Empyrean Talons: attributes_met=false
+  skip Plague Touch: attributes_met=false
+  skip Rift Talons: attributes_met=false
+evaluated=1 rejected_attrs=9 shown=1
+#1  Miracle Touch            Goldcast Cuffs   13 regal attrs=True dps=8104 (+6.4%) ehp=5119 (+2.7%) life=1235 ev=2885 ev%=51 res=65/65/69/0 mana/s=-31.51 score=+4.2
+     mods: Adds 5 to 11 Physical Damage to Attacks; Adds 8 to 12 Fire damage to Attacks; +90 to maximum Life; +6 to Strength; +24% to Lightning Resistance; Gain 5 Life per enemy killed
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A13%2C%22max%22%3A13%7D%2C%22account%22%3A%7B%22input%22%3A%22puffdeda%235906%22%7D%7D%7D%7D%2C%22type%22%3A%22Goldcast%20Cuffs%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+
+=== Boots ===
+category=armour.boots
+  exalted <= 20: matches=10000 fetched=30
+  chaos <= 4: matches=10000 fetched=30
+GGG rate limit for trade-search-request-limit. Waiting 2.6 seconds.
+  regal <= 13: matches=3227 fetched=30
+  skip Anarchy Tread: attributes_met=false
+  skip Dragon Spark: attributes_met=false
+  skip Torment League: attributes_met=false
+  skip Rage Span: attributes_met=false
+  skip Damnation March: attributes_met=false
+  skip Brimstone Sole: attributes_met=false
+evaluated=4 rejected_attrs=6 shown=4
+#1  Vortex Sole              Flared Boots     4 chaos attrs=True dps=7639 (+0.2%) ehp=6250 (+25.4%) life=1290 ev=3341 ev%=54 res=75/75/69/0 mana/s=-33.01 score=+18.3
+     mods: 27% increased Evasion Rating; +151 to maximum Life; +29% to Fire Resistance; +26% to Cold Resistance; Gain Deflection Rating equal to 18% of Evasion Rating; +53 to Stun Threshold; 20% increased Movement Speed (desecrated)
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22Abugslife%231364%22%7D%7D%7D%7D%2C%22type%22%3A%22Flared%20Boots%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#2  Oblivion League          Flared Boots     4 chaos attrs=True dps=7639 (+0.2%) ehp=5836 (+17.1%) life=1238 ev=3380 ev%=54 res=75/75/75/0 mana/s=-27.31 score=+15.1
+     mods: +92 to maximum Mana (fractured); +99 to maximum Life; +16% to Fire Resistance; +26% to Cold Resistance; +28% to Lightning Resistance; 35% increased Evasion Rating (desecrated)
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22Nutnoze%236818%22%7D%7D%7D%7D%2C%22type%22%3A%22Flared%20Boots%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#3  Glyph Road               Steelpoint Shoes 4 chaos attrs=True dps=7639 (+0.2%) ehp=5310 (+6.5%) life=1242 ev=2997 ev%=52 res=75/61/75/0 mana/s=-26.11 score=+4.6
+     mods: +14% to Lightning Resistance (rune); Bonded: +20 to maximum Life (rune); Bonded: +20 to maximum Mana (rune); +19 to Intelligence (fractured); 25% increased Movement Speed; +103 to maximum Life; +74 to maximum Mana; +14% to Fire Resistance; 4.2 Life Regeneration per second
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22KingBlueBerry%231964%22%7D%7D%7D%7D%2C%22type%22%3A%22Steelpoint%20Shoes%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#4  Rapture Road             Steelpoint Shoes 20 exalted attrs=True dps=7639 (+0.2%) ehp=5253 (+5.4%) life=1273 ev=3080 ev%=52 res=65/61/75/0 mana/s=-33.01 score=+3.3
+     mods: 25% increased Movement Speed; 31% increased Evasion and Energy Shield; +134 to maximum Life; 35% reduced Attribute Requirements; +12 to Dexterity; +18% to Lightning Resistance; +60 to Stun Threshold
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22Akemi%231954%22%7D%7D%7D%7D%2C%22type%22%3A%22Steelpoint%20Shoes%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+
+=== Belt ===
+category=accessory.belt
+  exalted <= 20: matches=10000 fetched=30
+GGG rate limit for trade-search-request-limit. Waiting 11.0 seconds.
+  chaos <= 4: matches=10000 fetched=30
+GGG rate limit for trade-search-request-limit. Waiting 61.0 seconds.
+  regal <= 13: matches=2436 fetched=30
+evaluated=10 rejected_attrs=0 shown=5
+#1  Chimeric Snare           Long Belt        1 chaos attrs=True dps=7639 (+0.2%) ehp=5946 (+19.3%) life=1302 ev=3216 ev%=53 res=71/75/46/0 mana/s=-31.51 score=+11.7
+     mods: 16% increased Charm Effect Duration (implicit); Has 2 Charm Slots (implicit); +172 to Armour; +133 to maximum Life; +25% to Fire Resistance; +236 to Stun Threshold; 14% reduced Charm Charges used; Flasks gain 0.4 charges per Second
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22Jaketrav13%230178%22%7D%7D%7D%7D%2C%22type%22%3A%22Long%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#2  Agony Cord               Wide Belt        1 chaos attrs=True dps=7639 (+0.2%) ehp=5720 (+14.7%) life=1324 ev=3216 ev%=53 res=75/75/46/0 mana/s=-31.51 score=+8.9
+     mods: Has 1 Charm Slot (implicit); 28% increased Flask Charges gained (implicit); +71 to Armour; +155 to maximum Life; 9% increased Flask Life Recovery rate; +32% to Fire Resistance; 10% increased Flask Charges gained
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22%5Cu0410%5Cu0439%5Cu0437%5Cu0435%5Cu043a%5Cu041a%5Cu0440%5Cu043e%5Cu0444%5Cu0442%5Cu0434%5Cu043e%5Cu0440%235686%22%7D%7D%7D%7D%2C%22type%22%3A%22Wide%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#3  Ambush Bond              Plate Belt       4 chaos attrs=True dps=7639 (+0.2%) ehp=5680 (+13.9%) life=1296 ev=3216 ev%=53 res=46/75/61/13 mana/s=-30.61 score=+8.5
+     mods: +144 to Armour (implicit); Has 2 Charm Slots (implicit); +15% to Lightning Resistance (fractured); +127 to maximum Life; +13 to maximum Mana; 26% increased Flask Mana Recovery rate; +13% to Chaos Resistance; 17.1 Life Regeneration per second
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22biosunk%232682%22%7D%7D%7D%7D%2C%22type%22%3A%22Plate%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#4  Golem Tether             Plate Belt       20 exalted attrs=True dps=7639 (+0.2%) ehp=5422 (+8.8%) life=1346 ev=3216 ev%=53 res=46/75/46/0 mana/s=-31.51 score=+5.4
+     mods: +153 to Armour (implicit); Has 1 Charm Slot (implicit); +153 to maximum Life; 22% increased Flask Mana Recovery rate; +12 to Strength; +26% to Cold Resistance; 21% increased Flask Charges gained; 14 to 20 Physical Thorns damage
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22nappy1992%239085%22%7D%7D%7D%7D%2C%22type%22%3A%22Plate%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#5  Pandemonium Bind         Plate Belt       1 chaos attrs=True dps=7639 (+0.2%) ehp=5417 (+8.7%) life=1302 ev=3216 ev%=53 res=46/75/46/0 mana/s=-31.51 score=+5.3
+     mods: +142 to Armour (implicit); Has 1 Charm Slot (implicit); +70 to Armour; +133 to maximum Life; 9.2 Life Regeneration per second; 26% increased Flask Charges gained
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22jmcwalk%235152%22%7D%7D%7D%7D%2C%22type%22%3A%22Plate%20Belt%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+
+=== Amulet ===
+category=accessory.amulet
+  exalted <= 20: matches=10000 fetched=30
+  chaos <= 4: matches=10000 fetched=30
+GGG rate limit for trade-search-request-limit. Waiting 9.5 seconds.
+  regal <= 13: matches=2139 fetched=30
+evaluated=10 rejected_attrs=0 shown=5
+#1  Havoc Charm              Gold Amulet      20 exalted attrs=True dps=7639 (+0.2%) ehp=4943 (-0.8%) life=1165 ev=2910 ev%=51 res=74/75/69/0 mana/s=-28.51 score=+2.3
+     mods: 17% increased Rarity of Items found (implicit); 33% increased Spell Damage; +136 to maximum Life; 15% increased Rarity of Items found; +24% to Fire Resistance; 19% increased Mana Regeneration Rate; +19% to Cold Resistance (desecrated)
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22XNatsuzumakiX%237095%22%7D%7D%7D%7D%2C%22type%22%3A%22Gold%20Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#2  Viper Scarab             Bloodstone Amulet 4 chaos attrs=True dps=7639 (+0.2%) ehp=4693 (-5.9%) life=1171 ev=2910 ev%=51 res=75/59/69/0 mana/s=-19.41 score=-3.4
+     mods: +39 to maximum Life (implicit); +19 to maximum Energy Shield; +103 to maximum Life; +61 to maximum Mana; +2 to Level of all Spell Skills; +25% to Fire Resistance; 46% increased Mana Regeneration Rate
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22KlerKzz%237316%22%7D%7D%7D%7D%2C%22type%22%3A%22Bloodstone%20Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#3  Woe Braid                Bloodstone Amulet 1 chaos attrs=True dps=7639 (+0.2%) ehp=4647 (-6.8%) life=1143 ev=3058 ev%=52 res=75/59/69/0 mana/s=-31.51 score=-4.0
+     mods: +37 to maximum Life (implicit); 37% increased Spell Damage; 14% increased Evasion Rating; +77 to maximum Life; +2 to Level of all Trap Skills; +34% to Fire Resistance; 1.1 Life Regeneration per second
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22Kadr%236234%22%7D%7D%7D%7D%2C%22type%22%3A%22Bloodstone%20Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#4  Tempest Scarab           Solar Amulet     4 chaos attrs=True dps=8004 (+5.0%) ehp=4402 (-11.7%) life=1148 ev=2910 ev%=51 res=50/67/69/0 mana/s=-36.22 score=-5.0
+     mods: +10 to Spirit (implicit); +19 to Accuracy Rating; +48 to maximum Energy Shield; +99 to maximum Life; +1 to Level of all Projectile Skills; +10 to all Attributes; +8% to Cold Resistance
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22Adventchaos%235955%22%7D%7D%7D%7D%2C%22type%22%3A%22Solar%20Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#5  Plague Choker            Lunar Amulet     4 chaos attrs=True dps=7639 (+0.2%) ehp=4560 (-8.5%) life=1247 ev=2910 ev%=51 res=50/59/69/0 mana/s=-28.51 score=-5.0
+     mods: +20 to maximum Energy Shield (implicit); +15 to maximum Energy Shield; +159 to maximum Life; 5% increased maximum Life; +25 to Dexterity; +24 to Intelligence; 20.4 Life Regeneration per second
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22Serpent22%234709%22%7D%7D%7D%7D%2C%22type%22%3A%22Lunar%20Amulet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+
+=== Ring 1 ===
+category=accessory.ring
+  exalted <= 20: matches=10000 fetched=30
+  chaos <= 4: matches=10000 fetched=30
+GGG rate limit for trade-search-request-limit. Waiting 299.3 seconds.
+  regal <= 13: matches=1997 fetched=30
+  skip Tempest Whorl: attributes_met=false
+  skip Rage Grasp: attributes_met=false
+  skip Doom Finger: attributes_met=false
+  skip Soul Knot: attributes_met=false
+  skip Vortex Band: attributes_met=false
+  skip Dusk Twirl: attributes_met=false
+  skip Rapture Knot: attributes_met=false
+  skip Woe Loop: attributes_met=false
+  skip Entropy Whorl: attributes_met=false
+  skip Empyrean Hold: attributes_met=false
+evaluated=0 rejected_attrs=10 shown=0
+
+=== Ring 2 ===
+category=accessory.ring
+  exalted <= 20: matches=10000 fetched=30
+  chaos <= 4: matches=10000 fetched=30
+GGG rate limit for trade-search-request-limit. Waiting 2.2 seconds.
+GGG rate limit for trade-search-request-limit. Waiting 59.0 seconds.
+  regal <= 13: matches=2003 fetched=30
+evaluated=10 rejected_attrs=0 shown=5
+#1  Wrath Finger             Topaz Ring       20 exalted attrs=True dps=7179 (-5.8%) ehp=5490 (+10.1%) life=1195 ev=3216 ev%=53 res=75/75/75/0 mana/s=-24.01 score=+8.6
+     mods: +24% to Lightning Resistance (implicit); +61 to maximum Life; +12% to all Elemental Resistances; 55% increased Mana Regeneration Rate; Leech 6.63% of Physical Attack Damage as Mana
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A20%2C%22max%22%3A20%7D%2C%22account%22%3A%7B%22input%22%3A%22PublicSkool%232727%22%7D%7D%7D%7D%2C%22type%22%3A%22Topaz%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#2  Corpse Knot              Prismatic Ring   4 chaos attrs=True dps=8087 (+6.1%) ehp=5478 (+9.9%) life=1302 ev=3216 ev%=53 res=75/75/56/0 mana/s=-32.21 score=+8.4
+     mods: +10% to all Elemental Resistances (implicit); +46 to Accuracy Rating (fractured); Adds 15 to 26 Fire damage to Attacks; +134 to maximum Life; 7% increased Rarity of Items found; +17 to Strength; +17% to Fire Resistance
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A4%2C%22max%22%3A4%7D%2C%22account%22%3A%7B%22input%22%3A%22Mamatoba%237127%22%7D%7D%7D%7D%2C%22type%22%3A%22Prismatic%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#3  Dusk Twirl               Iron Ring        10 regal attrs=True dps=7394 (-3.0%) ehp=5423 (+8.8%) life=1249 ev=3216 ev%=53 res=65/75/73/0 mana/s=-31.51 score=+5.3
+     mods: Adds 1 to 4 Physical Damage to Attacks (implicit); 10% increased Lightning Damage; 22% increased Chaos Damage; +115 to maximum Life; +6 to Intelligence; +27% to Lightning Resistance
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22regal%22%2C%22min%22%3A10%2C%22max%22%3A10%7D%2C%22account%22%3A%7B%22input%22%3A%22443%233199%22%7D%7D%7D%7D%2C%22type%22%3A%22Iron%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#4  Rune Turn                Topaz Ring       1 chaos attrs=True dps=7179 (-5.8%) ehp=5459 (+9.5%) life=1286 ev=3216 ev%=53 res=65/75/68/0 mana/s=-31.61 score=+3.4
+     mods: +22% to Lightning Resistance (implicit); +122 to maximum Life; +5 to all Attributes; +10 to Strength; Leech 7.78% of Physical Attack Damage as Life
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22chaos%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22benzilla8819%235670%22%7D%7D%7D%7D%2C%22type%22%3A%22Topaz%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+#5  Wrath Coil               Iron Ring        1 exalted attrs=True dps=7823 (+2.7%) ehp=5177 (+3.8%) life=1263 ev=3216 ev%=53 res=65/75/60/0 mana/s=-32.21 score=+3.4
+     mods: Adds 1 to 4 Physical Damage to Attacks (implicit); Adds 10 to 14 Fire damage to Attacks; +129 to maximum Life; +14% to Lightning Resistance
+     link: https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22rare%22%7D%7D%7D%2C%22req_filters%22%3A%7B%22filters%22%3A%7B%22lvl%22%3A%7B%22max%22%3A51%7D%7D%7D%2C%22trade_filters%22%3A%7B%22filters%22%3A%7B%22price%22%3A%7B%22option%22%3A%22exalted%22%2C%22min%22%3A1%2C%22max%22%3A1%7D%2C%22account%22%3A%7B%22input%22%3A%22dkshadow38%233727%22%7D%7D%7D%7D%2C%22type%22%3A%22Iron%20Ring%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D
+
+saved F:\JAVA\POE2\reports\gear_upgrade_defense.json
+saved F:\JAVA\POE2\reports\gear_upgrade_defense.md

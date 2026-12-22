@@ -1,0 +1,1086 @@
+{
+ "base": {
+  "dps": 7620.2,
+  "ehp": 4984.7,
+  "life": 1169,
+  "es": 0,
+  "evasion": 3216,
+  "res": [
+   65,
+   75,
+   69,
+   0
+  ],
+  "mana": 385,
+  "mana_s": -31.51,
+  "attrs_met": true,
+  "str_dex_int": [
+   27,
+   115,
+   25
+  ],
+  "req": [
+   25,
+   82,
+   20
+  ]
+ },
+ "items": [
+  {
+   "index": 1,
+   "label": "Sire of Shards",
+   "rarity": "unique",
+   "base_type": "Chiming Staff",
+   "ilvl": 51,
+   "category": "weapon.staff",
+   "req_level": 25,
+   "unrecognized": [
+    "58% more Spell Damage",
+    "Spells fire 4 additional Projectiles",
+    "Spells fire Projectiles in a circle"
+   ],
+   "results": [
+    {
+     "dps": 0,
+     "ehp": 5054.7,
+     "life": 1169,
+     "es": 0,
+     "evasion": 2899,
+     "res": [
+      72,
+      75,
+      75,
+      0
+     ],
+     "mana": 385,
+     "mana_s": 22.6,
+     "attrs_met": false,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      46
+     ],
+     "slot": "Weapon 1",
+     "dps_pct": -100.0,
+     "ehp_pct": 1.4
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "label": "Foreseeing Scorpion",
+   "rarity": "rare",
+   "base_type": "Broadhead Quiver",
+   "ilvl": 52,
+   "category": "armour.quiver",
+   "req_level": 8,
+   "unrecognized": [
+    "+14% Surpassing chance to Pierce a target"
+   ],
+   "results": [
+    {
+     "dps": 5944.4,
+     "ehp": 4984.7,
+     "life": 1169,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      65,
+      75,
+      69,
+      0
+     ],
+     "mana": 385,
+     "mana_s": -30.21,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      97,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Weapon 2",
+     "dps_pct": -21.99,
+     "ehp_pct": 0.0
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "label": "Skull Finger",
+   "rarity": "rare",
+   "base_type": "Lazuli Ring",
+   "ilvl": 35,
+   "category": "accessory.ring",
+   "req_level": 19,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7239.8,
+     "ehp": 4143.3,
+     "life": 1130,
+     "es": 0,
+     "evasion": 3265,
+     "res": [
+      57,
+      49,
+      61,
+      0
+     ],
+     "mana": 378,
+     "mana_s": -35.21,
+     "attrs_met": false,
+     "str_dex_int": [
+      27,
+      115,
+      7
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 1",
+     "dps_pct": -4.99,
+     "ehp_pct": -16.88
+    },
+    {
+     "dps": 7185.9,
+     "ehp": 4609.5,
+     "life": 1167,
+     "es": 0,
+     "evasion": 3265,
+     "res": [
+      65,
+      75,
+      46,
+      0
+     ],
+     "mana": 402,
+     "mana_s": -30.51,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 2",
+     "dps_pct": -5.7,
+     "ehp_pct": -7.53
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "label": "Foreseeing Cut",
+   "rarity": "rare",
+   "base_type": "Ruby",
+   "ilvl": 36,
+   "category": "jewel",
+   "req_level": 0,
+   "unrecognized": [],
+   "results": []
+  },
+  {
+   "index": 5,
+   "label": "Spirit Blood",
+   "rarity": "rare",
+   "base_type": "Veiled Mask",
+   "ilvl": 36,
+   "category": "armour.helmet",
+   "req_level": 28,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7705.3,
+     "ehp": 3903.0,
+     "life": 1088,
+     "es": 53,
+     "evasion": 2399,
+     "res": [
+      65,
+      62,
+      69,
+      0
+     ],
+     "mana": 351,
+     "mana_s": -33.51,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      23
+     ],
+     "slot": "Helmet",
+     "dps_pct": 1.12,
+     "ehp_pct": -21.7
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "label": "Monstrous Artisans",
+   "rarity": "rare",
+   "base_type": "Sectioned Bracers",
+   "ilvl": 44,
+   "category": "armour.gloves",
+   "req_level": 28,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7726.2,
+     "ehp": 4287.5,
+     "life": 1133,
+     "es": 0,
+     "evasion": 3092,
+     "res": [
+      65,
+      65,
+      56,
+      0
+     ],
+     "mana": 385,
+     "mana_s": -31.51,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Gloves",
+     "dps_pct": 1.39,
+     "ehp_pct": -13.99
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "label": "Cursed Glint",
+   "rarity": "rare",
+   "base_type": "Hunter Hood",
+   "ilvl": 44,
+   "category": "armour.helmet",
+   "req_level": 33,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7766.2,
+     "ehp": 3926.5,
+     "life": 1088,
+     "es": 0,
+     "evasion": 2590,
+     "res": [
+      65,
+      62,
+      69,
+      0
+     ],
+     "mana": 339,
+     "mana_s": -34.21,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Helmet",
+     "dps_pct": 1.92,
+     "ehp_pct": -21.23
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "label": "Whisper of the Brotherhood",
+   "rarity": "unique",
+   "base_type": "Sapphire Ring",
+   "ilvl": 44,
+   "category": "accessory.ring",
+   "req_level": 32,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7705.9,
+     "ehp": 4310.3,
+     "life": 1097,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      57,
+      72,
+      61,
+      0
+     ],
+     "mana": 348,
+     "mana_s": -36.15,
+     "attrs_met": false,
+     "str_dex_int": [
+      27,
+      125,
+      7
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 1",
+     "dps_pct": 1.12,
+     "ehp_pct": -13.53
+    },
+    {
+     "dps": 7682.6,
+     "ehp": 4383.2,
+     "life": 1134,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      65,
+      75,
+      46,
+      0
+     ],
+     "mana": 372,
+     "mana_s": -31.45,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      125,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 2",
+     "dps_pct": 0.82,
+     "ehp_pct": -12.07
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "label": "Beast Edge",
+   "rarity": "rare",
+   "base_type": "Winged Spear",
+   "ilvl": 44,
+   "category": "weapon.spear",
+   "req_level": 26,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 0,
+     "ehp": 4760.0,
+     "life": 1169,
+     "es": 0,
+     "evasion": 2899,
+     "res": [
+      65,
+      75,
+      69,
+      0
+     ],
+     "mana": 385,
+     "mana_s": 22.6,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Weapon 1",
+     "dps_pct": -100.0,
+     "ehp_pct": -4.51
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "label": "Corpse Desiccation",
+   "rarity": "rare",
+   "base_type": "Cultist Bow",
+   "ilvl": 46,
+   "category": "weapon.bow",
+   "req_level": 33,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 4933.6,
+     "ehp": 4984.7,
+     "life": 1169,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      65,
+      75,
+      69,
+      0
+     ],
+     "mana": 385,
+     "mana_s": -31.51,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Weapon 1",
+     "dps_pct": -35.26,
+     "ehp_pct": 0.0
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "label": "Healthy Pearl Ring of the Leech",
+   "rarity": "magic",
+   "base_type": "Pearl Ring",
+   "ilvl": 44,
+   "category": "accessory.ring",
+   "req_level": 32,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7233.2,
+     "ehp": 4040.2,
+     "life": 1126,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      57,
+      49,
+      61,
+      0
+     ],
+     "mana": 348,
+     "mana_s": -36.71,
+     "attrs_met": false,
+     "str_dex_int": [
+      27,
+      115,
+      7
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 1",
+     "dps_pct": -5.08,
+     "ehp_pct": -18.95
+    },
+    {
+     "dps": 7179.3,
+     "ehp": 4495.3,
+     "life": 1163,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      65,
+      75,
+      46,
+      0
+     ],
+     "mana": 372,
+     "mana_s": -32.21,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 2",
+     "dps_pct": -5.79,
+     "ehp_pct": -9.82
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "label": "Recovering Mail Belt of the Gorilla",
+   "rarity": "magic",
+   "base_type": "Mail Belt",
+   "ilvl": 44,
+   "category": "accessory.belt",
+   "req_level": 40,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7638.6,
+     "ehp": 4359.5,
+     "life": 1215,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      46,
+      75,
+      46,
+      0
+     ],
+     "mana": 385,
+     "mana_s": -31.51,
+     "attrs_met": true,
+     "str_dex_int": [
+      50,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Belt",
+     "dps_pct": 0.24,
+     "ehp_pct": -12.54
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "label": "Hateful Fortification",
+   "rarity": "rare",
+   "base_type": "Ridged Buckler",
+   "ilvl": 44,
+   "category": "armour.buckler",
+   "req_level": 28,
+   "unrecognized": [],
+   "results": []
+  },
+  {
+   "index": 14,
+   "label": "Superior Slaughter Blade",
+   "rarity": "normal",
+   "base_type": "Slaughter Blade",
+   "ilvl": 49,
+   "category": "weapon.onesword",
+   "req_level": 33,
+   "unrecognized": [],
+   "results": []
+  },
+  {
+   "index": 15,
+   "label": "Foreseeing Brow",
+   "rarity": "rare",
+   "base_type": "Jade Tiara",
+   "ilvl": 50,
+   "category": "armour.helmet",
+   "req_level": 50,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7638.6,
+     "ehp": 4084.8,
+     "life": 1124,
+     "es": 155,
+     "evasion": 2110,
+     "res": [
+      65,
+      62,
+      69,
+      0
+     ],
+     "mana": 359,
+     "mana_s": -33.01,
+     "attrs_met": false,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      71
+     ],
+     "slot": "Helmet",
+     "dps_pct": 0.24,
+     "ehp_pct": -18.05
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "label": "Scout's Vest of the Kiln",
+   "rarity": "magic",
+   "base_type": "Scout's Vest",
+   "ilvl": 44,
+   "category": "armour.chest",
+   "req_level": 33,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7638.6,
+     "ehp": 4174.1,
+     "life": 1096,
+     "es": 0,
+     "evasion": 2669,
+     "res": [
+      70,
+      75,
+      58,
+      0
+     ],
+     "mana": 385,
+     "mana_s": -31.51,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Body Armour",
+     "dps_pct": 0.24,
+     "ehp_pct": -16.26
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "label": "Blood Render",
+   "rarity": "rare",
+   "base_type": "Plate Gauntlets",
+   "ilvl": 48,
+   "category": "armour.gloves",
+   "req_level": 45,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7637.8,
+     "ehp": 4582.2,
+     "life": 1133,
+     "es": 0,
+     "evasion": 3089,
+     "res": [
+      75,
+      65,
+      45,
+      0
+     ],
+     "mana": 447,
+     "mana_s": -27.81,
+     "attrs_met": false,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      32,
+      82,
+      20
+     ],
+     "slot": "Gloves",
+     "dps_pct": 0.23,
+     "ehp_pct": -8.07
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "label": "Potent Lapis Amulet of the Fox",
+   "rarity": "magic",
+   "base_type": "Lapis Amulet",
+   "ilvl": 46,
+   "category": "accessory.amulet",
+   "req_level": 30,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7638.6,
+     "ehp": 3993.0,
+     "life": 1117,
+     "es": 0,
+     "evasion": 2910,
+     "res": [
+      50,
+      59,
+      69,
+      0
+     ],
+     "mana": 406,
+     "mana_s": -30.21,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      131,
+      35
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Amulet",
+     "dps_pct": 0.24,
+     "ehp_pct": -19.89
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "label": "Charged Prismatic Ring of the Listener",
+   "rarity": "magic",
+   "base_type": "Prismatic Ring",
+   "ilvl": 44,
+   "category": "accessory.ring",
+   "req_level": 35,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7340.9,
+     "ehp": 4328.2,
+     "life": 1097,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      65,
+      57,
+      69,
+      0
+     ],
+     "mana": 371,
+     "mana_s": -35.51,
+     "attrs_met": false,
+     "str_dex_int": [
+      27,
+      115,
+      18
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 1",
+     "dps_pct": -3.67,
+     "ehp_pct": -13.17
+    },
+    {
+     "dps": 7279.3,
+     "ehp": 4688.2,
+     "life": 1134,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      73,
+      75,
+      54,
+      0
+     ],
+     "mana": 395,
+     "mana_s": -30.91,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      36
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 2",
+     "dps_pct": -4.47,
+     "ehp_pct": -5.95
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "label": "Windy Bane",
+   "rarity": "rare",
+   "base_type": "Voltfang Talisman",
+   "ilvl": 48,
+   "category": "weapon.talisman",
+   "req_level": 45,
+   "unrecognized": [],
+   "results": []
+  },
+  {
+   "index": 21,
+   "label": "Enchanted Stellar Amulet",
+   "rarity": "magic",
+   "base_type": "Stellar Amulet",
+   "ilvl": 44,
+   "category": "accessory.amulet",
+   "req_level": 26,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7638.6,
+     "ehp": 3714.2,
+     "life": 1039,
+     "es": 0,
+     "evasion": 2910,
+     "res": [
+      50,
+      59,
+      69,
+      0
+     ],
+     "mana": 396,
+     "mana_s": -30.81,
+     "attrs_met": true,
+     "str_dex_int": [
+      32,
+      120,
+      30
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Amulet",
+     "dps_pct": 0.24,
+     "ehp_pct": -25.49
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "label": "Beryl Amethyst Ring of the Fox",
+   "rarity": "magic",
+   "base_type": "Amethyst Ring",
+   "ilvl": 44,
+   "category": "accessory.ring",
+   "req_level": 20,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7233.2,
+     "ehp": 3982.4,
+     "life": 1097,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      57,
+      49,
+      61,
+      8
+     ],
+     "mana": 362,
+     "mana_s": -36.01,
+     "attrs_met": false,
+     "str_dex_int": [
+      27,
+      131,
+      7
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 1",
+     "dps_pct": -5.08,
+     "ehp_pct": -20.11
+    },
+    {
+     "dps": 7179.3,
+     "ehp": 4438.8,
+     "life": 1134,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      65,
+      75,
+      46,
+      8
+     ],
+     "mana": 386,
+     "mana_s": -31.41,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      131,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 2",
+     "dps_pct": -5.79,
+     "ehp_pct": -10.95
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "label": "Strong Lizardscale Boots",
+   "rarity": "magic",
+   "base_type": "Lizardscale Boots",
+   "ilvl": 44,
+   "category": "armour.boots",
+   "req_level": 33,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7638.6,
+     "ehp": 4768.5,
+     "life": 1214,
+     "es": 0,
+     "evasion": 3095,
+     "res": [
+      65,
+      61,
+      69,
+      0
+     ],
+     "mana": 358,
+     "mana_s": -33.01,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      108,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Boots",
+     "dps_pct": 0.24,
+     "ehp_pct": -4.34
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "label": "Demon Impaler",
+   "rarity": "rare",
+   "base_type": "Sacral Quiver",
+   "ilvl": 53,
+   "category": "armour.quiver",
+   "req_level": 36,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7638.6,
+     "ehp": 4984.7,
+     "life": 1169,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      65,
+      75,
+      69,
+      0
+     ],
+     "mana": 385,
+     "mana_s": -31.51,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Weapon 2",
+     "dps_pct": 0.24,
+     "ehp_pct": 0.0
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "label": "Agony Hold",
+   "rarity": "rare",
+   "base_type": "Spined Bracers",
+   "ilvl": 38,
+   "category": "armour.gloves",
+   "req_level": 33,
+   "unrecognized": [],
+   "results": [
+    {
+     "dps": 7638.6,
+     "ehp": 4940.4,
+     "life": 1169,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      65,
+      75,
+      67,
+      0
+     ],
+     "mana": 385,
+     "mana_s": -31.51,
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Gloves",
+     "dps_pct": 0.24,
+     "ehp_pct": -0.89
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+Item Class: Staves
+Rarity: Unique
+Sire of Shards
+Chiming Staff
+--------
+Requires: Level 25, 46 Int
+--------
+Item Level: 51
+--------
+Grants Skill: Level 12 Sigil of Power
+--------
+{ Unique Modifier }
+58(50-60)% more Spell Damage
+{ Unique Modifier }
+15(10-20)% increased Cast Speed
+{ Unique Modifier }
++7(5-10)% to all Elemental Resistances
+{ Unique Modifier }
+20% increased Light Radius
+{ Unique Modifier }
+Spells fire 4 additional Projectiles
+{ Unique Modifier }
+Spells fire Projectiles in a circle
+
+Item Class: Quivers
+Rarity: Rare
+Foreseeing Scorpion
+Broadhead Quiver
+--------
+Requires: Level 8
+--------
+Item Level: 52
+--------
+Adds 1 to 3 Physical Damage to Attacks (implicit)
+--------
+Adds 2(1-2) to 3 Fire Damage to Attacks
++14(12-14)% Surpassing chance to Pierce a target
+5(5-7)% increased Attack Speed
+Gain 5(4-6) Life per enemy killed
+
+Item Class: Rings
+Rarity: Rare
+Skull Finger
+Lazuli Ring
+--------
+Requires: Level 19
+--------
+Item Level: 35
+--------
++29(20-30) to maximum Mana (implicit)
+--------
++33(30-39) to maximum Life
+12(8-12)% increased Chaos Damage
++16(8-17) to Evasion Rating
+Gain 2(2-3) Mana per enemy killed
+3.9(3.1-4) Life Regeneration per second
+11(11-14)% increased Rarity of Items found
+
+Item Class: Jewels
+Rarity: Rare
+Foreseeing Cut
+Ruby
+--------
+Item Level: 36
+--------
+11(8-12)% increased Magnitude of Bleeding you inflict
+6(4-6)% increased Block chance
+18(12-18)% increased Critical Damage Bonus
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right-click to remove from the Socket.
+
+Item Class: Helmets
+Rarity: Rare
+Spirit Blood
+Veiled Mask
+--------
+Evasion Rating: 95
+Energy Shield: 41
+--------
+Requires: Level 28, 23 Dex, 23 Int
+--------
+Item Level: 36
+--------
++11(10-14) to maximum Mana
++20(11-41) to Evasion Rating
++14(9-15) to maximum Energy Shield
+10(8-11)% increased Rarity of Items found
+11(10-14)% increased Critical Hit Chance
+
+Item Class: Gloves
+Rarity: Rare
+Monstrous Artisans
+Sectioned Bracers
+--------
+Evasion Rating: 68
+--------
+Requires: Level 28, 36 Dex
+--------
+Item Level: 44
+--------
+Adds 7(7-8) to 12(12-14) Cold Damage to Attacks
+Gain 8(6-9) Mana per enemy killed
++11(11-15)% to Lightning Resistance
+Leech 6.38(6-6.9)% of Physical Attack Damage as Life
+
+Item Class: Helmets
+Rarity: Rare
+Cursed Glint
+Hunter Hood
+--------
+Evasion Rating: 158
+--------
+Requires: Level 33, 48 Dex
+--------
+Item Level: 44
+--------
+8(8-11)% increased Rarity of Items found
++163(124-167) to Accuracy Rating
++49(41-60) to Accuracy Rating
+15% increased Light Radius
+21(20-24)% increased Critical Hit Chance
+
+Item Class: Rings
+Rarity: Unique
+Whisper of the Brotherhood
+Sapphire Ring
+--------
+Requires: Level 32
+--------
+Item Level: 44
+--------
++23(20-30)% to Cold Resistance (implicit)
+--------
+{ Unique Modifier }
+10(5-10)% increased Skill Speed
+{ Unique Modifier }
+100% of Cold Damage Converted to Lightning Damage
+{ Unique Modifier }
++10(10-20) to Dexterity
+{ Unique Modifier }
+27(25-35)% increased Mana Regeneration Rate
+
+Item Class: Spears
+Rarity: Rare
+Beast Edge
+Winged Spear
+--------
+Physical Damage: 23-44
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.60
+--------
+Requires: Level 26, 12 Str, 25 Dex
+--------
+Item Level: 44
+--------
+Grants Skill: Spear Throw
+--------
+92(85-109)% increased Physical Damage
++14(14-16)% to Critical Damage Bonus
+Gain 26(19-28) Life per enemy killed
+Gain 3(2-3) Mana per enemy killed
+
+Item Class: Bows
+Rarity: Rare
+Corpse Desiccation
+Cultist Bow
+--------
+Physical Damage: 23-41
+Fire Damage: 6-8
+Lightning Damage: 2-28
+Chaos Damage: 7-19
+Critical Hit Chance: 6.50%
+Attacks per Second: 1.20
+--------
+Requires: Level 33, 60 Dex
+--------
+Item Level: 46
+--------
+Adds 1(1-2) to 4(4-5) Physical Damage
+Adds 2(1-2) to 28(20-30) Lightning Damage
+Adds 6(4-6) to 8(7-10) Fire Damage
++16(10-20) to Accuracy Rating
+5% increased Light Radius
+
+Item Class: Rings
+Rarity: Magic
+Healthy Pearl Ring of the Leech
+--------
+Requires: Level 32
+--------
+Item Level: 44
+--------
+8(7-10)% increased Cast Speed (implicit)
+--------
++29(20-29) to maximum Life
+Leech 7.62(7-7.9)% of Physical Attack Damage as Life
+
+Item Class: Belts
+Rarity: Magic
+Recovering Mail Belt of the Gorilla
+--------
+Requires: Level 40
+--------
+Item Level: 44
+--------
+13(10-15)% reduced Flask Charges used (implicit)
+Has 2(1-2) Charm Slots (implicit)
+--------
+15(11-16)% increased Flask Life Recovery rate
++23(21-24) to Strength
+
+Item Class: Bucklers
+Rarity: Rare
+Hateful Fortification
+Ridged Buckler
+--------
+Block chance: 20%
+Evasion Rating: 94
+--------
+Requires: Level 28, 33 Dex
+--------
+Item Level: 44
+--------
+Grants Skill: Parry
+--------
+6(6-13)% increased Evasion Rating
++13(8-13) to Stun Threshold
++34(19-46) to Evasion Rating
++17(10-19) to maximum Life
+Gain Deflection Rating equal to 16(15-17)% of Evasion Rating
++19(16-20)% to Fire Resistance
+
+Item Class: One Hand Swords
+Rarity: Normal
+Superior Slaughter Blade
+--------
+Quality: +7% (augmented)
+Physical Damage: 31-46
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.35
+--------
+Requires: Level 33, 29 Str, 39 Dex
+--------
+Item Level: 49
+
+Item Class: Helmets
+Rarity: Rare
+Foreseeing Brow
+Jade Tiara
+--------
+Energy Shield: 118
+--------
+Requires: Level 50, 71 Int
+--------
+Item Level: 50
+--------
+25(21-26)% increased maximum Energy Shield
++19(17-20) to maximum Mana
++36(30-39) to maximum Life
+37(27-42)% increased Energy Shield
+4.5(4.1-6) Life Regeneration per second
+
+Item Class: Body Armours
+Rarity: Magic
+Scout's Vest of the Kiln
+--------
+Evasion Rating: 240
+--------
+Requires: Level 33, 54 Dex
+--------
+Item Level: 44
+--------
++23(21-25)% to Fire Resistance
+
+Item Class: Gloves
+Rarity: Rare
+Blood Render
+Plate Gauntlets
+--------
+Quality: +16% (augmented)
+Armour: 74
+Evasion Rating: 67
+--------
+Requires: Level 45, 32 Str, 32 Dex
+--------
+Item Level: 48
+--------
++59(55-64) to maximum Mana
+Adds 6(5-7) to 9(9-13) Physical Damage to Attacks
+Gain 12(10-14) Mana per enemy killed
++13(11-15)% to Fire Resistance
+Leech 6.45(6-6.9)% of Physical Attack Damage as Life
+
+Item Class: Amulets
+Rarity: Magic
+Potent Lapis Amulet of the Fox
+--------
+Requires: Level 30
+--------
+Item Level: 46
+--------
++10(10-15) to Intelligence (implicit)
+--------
++88(80-99) to maximum Life
++16(13-16) to Dexterity
+
+Item Class: Rings
+Rarity: Magic
+Charged Prismatic Ring of the Listener
+--------
+Requires: Level 35
+--------
+Item Level: 44
+--------
++8(7-10)% to all Elemental Resistances (implicit)
+--------
+11(8-12)% increased Lightning Damage
++11(9-12) to Intelligence
+
+Item Class: Talismans
+Rarity: Rare
+Windy Bane
+Voltfang Talisman
+--------
+Physical Damage: 17-99
+Lightning Damage: 10-106 (lightning)
+Critical Hit Chance: 9.04% (augmented)
+Attacks per Second: 1.20
+--------
+Requires: Level 45, 44 (augmented) Str, 31 (augmented) Int
+--------
+Item Level: 48
+--------
+23(20-30)% increased Magnitude of Shock you inflict (implicit)
+--------
+Adds 3(1-4) to 64(48-70) Lightning Damage
+13(10-16)% increased Critical Hit Chance
+Causes 50(41-50)% increased Stun Buildup
+15% reduced Attribute Requirements
+
+Item Class: Amulets
+Rarity: Magic
+Enchanted Stellar Amulet
+--------
+Requires: Level 26
+--------
+Item Level: 44
+--------
++5(5-7) to all Attributes (implicit)
+--------
+23(21-26)% increased Spell Damage
+
+Item Class: Rings
+Rarity: Magic
+Beryl Amethyst Ring of the Fox
+--------
+Requires: Level 20
+--------
+Item Level: 44
+--------
++8(7-13)% to Chaos Resistance (implicit)
+--------
++14(10-14) to maximum Mana
++16(13-16) to Dexterity
+
+Item Class: Boots
+Rarity: Magic
+Strong Lizardscale Boots
+--------
+Evasion Rating: 118
+--------
+Requires: Level 33, 45 Dex
+--------
+Item Level: 44
+--------
++75(60-79) to maximum Life
+
+Item Class: Quivers
+Rarity: Rare
+Demon Impaler
+Sacral Quiver
+--------
+Requires: Level 36
+--------
+Item Level: 53
+--------
+Gain 2(2-3) Life per Enemy Hit with Attacks (implicit)
+--------
+Adds 1 to 19(16-22) Lightning Damage to Attacks
+Adds 13(12-13) to 19(18-20) Fire Damage to Attacks
+Adds 9(9-10) to 16(15-17) Cold Damage to Attacks
+Gain 28(19-28) Life per enemy killed
+9(8-10)% increased Attack Speed (desecrated)
++18(17-20) to Dexterity
+
+Item Class: Gloves
+Rarity: Rare
+Agony Hold
+Spined Bracers
+--------
+Evasion Rating: 109
+--------
+Requires: Level 33, 42 Dex
+--------
+Sockets: S
+--------
+Item Level: 38
+--------
+14% increased Armour, Evasion and Energy Shield (rune)
+--------
+Adds 5(4-6) to 10(8-11) Physical Damage to Attacks
+24(15-26)% increased Evasion Rating
++36(30-39) to maximum Life (desecrated)
++22(21-25)% to Lightning Resistance
+Gain 4(4-5) Mana per enemy killed
++13(11-15)% to Cold Resistance (crafted)

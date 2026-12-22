@@ -1,0 +1,5622 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "rates": {
+  "chaos": 10.833302999999999,
+  "alch": 1.2455768
+ },
+ "min_matches": 10,
+ "pob_slot": "ninja_char12",
+ "pob_base": {
+  "dps": 7638.6,
+  "ehp": 4984.7,
+  "life": 1169,
+  "es": 0,
+  "evasion": 3216,
+  "res": [
+   65,
+   75,
+   69,
+   0
+  ],
+  "mana": 385,
+  "mana_s": -31.51,
+  "spirit": [
+   60,
+   60
+  ],
+  "attrs_met": true,
+  "str_dex_int": [
+   27,
+   115,
+   25
+  ],
+  "req": [
+   25,
+   82,
+   20
+  ]
+ },
+ "items": [
+  {
+   "index": 0,
+   "label": "Sire of Shards",
+   "parsed": {
+    "name": "Sire of Shards",
+    "base_type": "Chiming Staff",
+    "rarity": "unique",
+    "item_level": 51,
+    "category": "weapon.staff",
+    "mods": 7,
+    "matched_mods": 4,
+    "unrecognized_mods": [
+     "58% more Spell Damage",
+     "Spells fire 4 additional Projectiles",
+     "Spells fire Projectiles in a circle"
+    ],
+    "requirements": {
+     "level": 25,
+     "strength": 0,
+     "dexterity": 0,
+     "intelligence": 46
+    }
+   },
+   "price_attempts": [
+    {
+     "stage": 0,
+     "label": "exact",
+     "ilvl": 51,
+     "ilvl_range": {
+      "min": 51,
+      "max": 51
+     },
+     "effect_tol": 0,
+     "matched": null,
+     "error": null,
+     "total_matches": 1,
+     "fetched": 1,
+     "summary": {
+      "count": 1,
+      "min_ex": 5161.8203,
+      "p25_ex": 5161.8203,
+      "median_ex": 5161.8203,
+      "p75_ex": 5161.8203,
+      "max_ex": 5161.8203,
+      "unweighted_median_ex": 5161.8203,
+      "median_alch": 4144.1205,
+      "median_chaos": 476.4771,
+      "min_alch": 4144.1205,
+      "min_chaos": 476.4771,
+      "avg_similarity": 0.7273,
+      "confidence_pct": 75,
+      "confidence_components": {
+       "stage": 1.0,
+       "sample": 0.067,
+       "similarity": 0.727,
+       "spread": 1.0
+      }
+     },
+     "listings": [
+      {
+       "id": "4eec2b04734adc079eb9b71558906e15f561bdba2075a878fb6e3e2f9274b125",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 7000.0,
+       "price_currency": "regal",
+       "price_exalted": 5161.8203,
+       "ilvl": 51,
+       "req_level": 25,
+       "account": "Nenesito#6300",
+       "indexed_at": "2026-12-22T04:17:20Z",
+       "mod_lines": [
+        "52% more Spell Damage",
+        "15% increased Cast Speed",
+        "+7% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 12 Sigil of Power (skill)"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.25,
+       "similarity_weight": 0.7273
+      }
+     ]
+    },
+    {
+     "stage": 1,
+     "label": "ilvl+-5_eff+-10",
+     "ilvl": 51,
+     "ilvl_range": {
+      "min": 46,
+      "max": 56
+     },
+     "effect_tol": 10,
+     "matched": null,
+     "error": null,
+     "total_matches": 668,
+     "fetched": 20,
+     "summary": {
+      "count": 20,
+      "min_ex": 0.7374,
+      "p25_ex": 0.7374,
+      "median_ex": 1.0,
+      "p75_ex": 1.0,
+      "max_ex": 1.0,
+      "unweighted_median_ex": 1.0,
+      "median_alch": 0.8028,
+      "median_chaos": 0.0923,
+      "min_alch": 0.592,
+      "min_chaos": 0.0681,
+      "avg_similarity": 0.5835,
+      "confidence_pct": 82,
+      "confidence_components": {
+       "stage": 0.9,
+       "sample": 1.0,
+       "similarity": 0.584,
+       "spread": 0.792
+      }
+     },
+     "listings": [
+      {
+       "id": "521f71fcf5935bdcebbd368d8a68116880f0a66d00ac5c2593987a5c8e3985b3",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 52,
+       "req_level": 25,
+       "account": "몽모니#1426",
+       "indexed_at": "2026-12-22T11:44:25Z",
+       "mod_lines": [
+        "50% more Spell Damage",
+        "17% increased Cast Speed",
+        "+5% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 1,
+       "stat_diff": 0.3508,
+       "similarity_weight": 0.6149
+      },
+      {
+       "id": "dec675e2cb74bb1d87e32059679d678d818b7189a2d30037962c95c9bfa4979f",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 53,
+       "req_level": 25,
+       "account": "TGAK4#7051",
+       "indexed_at": "2026-12-22T16:06:57Z",
+       "mod_lines": [
+        "53% more Spell Damage",
+        "20% increased Cast Speed",
+        "+5% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.3839,
+       "similarity_weight": 0.5631
+      },
+      {
+       "id": "6ab10df55858e1251757d528b906bbf411824e13e84f89026b2e40615bb52fbc",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 53,
+       "req_level": 25,
+       "account": "Samkakrota#4119",
+       "indexed_at": "2026-12-22T15:02:15Z",
+       "mod_lines": [
+        "53% more Spell Damage",
+        "14% increased Cast Speed",
+        "+10% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.3417,
+       "similarity_weight": 0.5839
+      },
+      {
+       "id": "7b8c3dbf3059d89968a8af27ed2814bba09aca2e5763fb332b39d1172a610a4f",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 56,
+       "req_level": 25,
+       "account": "franromano#5114",
+       "indexed_at": "2026-12-22T13:34:21Z",
+       "mod_lines": [
+        "52% more Spell Damage",
+        "20% increased Cast Speed",
+        "+6% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 5,
+       "stat_diff": 0.3482,
+       "similarity_weight": 0.4945
+      },
+      {
+       "id": "d13734320245f9360ac76366b94960d874dc1c6882f140fd819af74a17a808c5",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 51,
+       "req_level": 25,
+       "account": "Jexi#5398",
+       "indexed_at": "2026-12-22T16:00:34Z",
+       "mod_lines": [
+        "55% more Spell Damage",
+        "10% increased Cast Speed",
+        "+7% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 12 Sigil of Power (skill)"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.3333,
+       "similarity_weight": 0.6667
+      },
+      {
+       "id": "0f1708dcd0c64093e257ea5e0f67682cce2fb2c6a467a24092ed3c8d9b89909f",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 53,
+       "req_level": 25,
+       "account": "Lidermann#7964",
+       "indexed_at": "2026-12-22T16:19:25Z",
+       "mod_lines": [
+        "54% more Spell Damage",
+        "19% increased Cast Speed",
+        "+10% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.3776,
+       "similarity_weight": 0.5661
+      },
+      {
+       "id": "83bea7e7c4830ba9ecce9727ec353d133dd2f0ccb518ea625629ecb72d329311",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 55,
+       "req_level": 25,
+       "account": "Akiname#4348",
+       "indexed_at": "2026-12-22T14:58:42Z",
+       "mod_lines": [
+        "53% more Spell Damage",
+        "15% increased Cast Speed",
+        "+5% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.3214,
+       "similarity_weight": 0.5313
+      },
+      {
+       "id": "ddfc71a9530c8b0ade1f9b21d4788f9fb1ea75e91964f95ec7d4125ef0f35493",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 47,
+       "req_level": 25,
+       "account": "roy6945#6002",
+       "indexed_at": "2026-12-20T19:30:20Z",
+       "mod_lines": [
+        "50% more Spell Damage",
+        "13% increased Cast Speed",
+        "+7% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 12 Sigil of Power (skill)"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.2833,
+       "similarity_weight": 0.5479
+      },
+      {
+       "id": "f0c1f9fde8d278b0db4b6e4a504945dc0a047d4d0b21025a47c972bf7d45fd5a",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 51,
+       "req_level": 25,
+       "account": "MTX-Tactical#9430",
+       "indexed_at": "2026-12-20T04:54:18Z",
+       "mod_lines": [
+        "58% more Spell Damage",
+        "15% increased Cast Speed",
+        "+9% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 12 Sigil of Power (skill)"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.3056,
+       "similarity_weight": 0.6857
+      },
+      {
+       "id": "1c38e59ae69f99a7d0c1ded02e42355358a40c9ee96c33bfa51fac8521694d8b",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 56,
+       "req_level": 25,
+       "account": "Quintillius_Gooch#3347",
+       "indexed_at": "2026-12-20T19:48:30Z",
+       "mod_lines": [
+        "56% more Spell Damage",
+        "20% increased Cast Speed",
+        "+10% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 5,
+       "stat_diff": 0.3875,
+       "similarity_weight": 0.4805
+      },
+      {
+       "id": "d357b0cf454d751c28e5fb81942db0b0957406087c10af05e339154b9ace8cff",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 53,
+       "req_level": 25,
+       "account": "hongmwu2#0076",
+       "indexed_at": "2026-12-18T14:37:41Z",
+       "mod_lines": [
+        "52% more Spell Damage",
+        "18% increased Cast Speed",
+        "+5% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.3631,
+       "similarity_weight": 0.5732
+      },
+      {
+       "id": "42342a3e16e415a73fa1de1fdf07426174a00aa524bf2ed8ab5dadb89bac1500",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 55,
+       "req_level": 25,
+       "account": "seasalt#7546",
+       "indexed_at": "2026-12-22T17:07:20Z",
+       "mod_lines": [
+        "56% more Spell Damage",
+        "11% increased Cast Speed",
+        "+8% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.3479,
+       "similarity_weight": 0.5203
+      },
+      {
+       "id": "b96e0cc6f120001cca137d1b289d9062068ee8ec0a566858e585da03d8271fc4",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 56,
+       "req_level": 25,
+       "account": "mooinngaming#6786",
+       "indexed_at": "2026-12-15T15:38:45Z",
+       "mod_lines": [
+        "53% more Spell Damage",
+        "10% increased Cast Speed",
+        "+6% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 5,
+       "stat_diff": 0.369,
+       "similarity_weight": 0.487
+      },
+      {
+       "id": "c3cab2066c704634dd7a07dfbe3b0bbd6ce5b86183cf02a6c39b05e496748a65",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 52,
+       "req_level": 25,
+       "account": "GodOfCow#2691",
+       "indexed_at": "2026-12-22T01:46:38Z",
+       "mod_lines": [
+        "56% more Spell Damage",
+        "19% increased Cast Speed",
+        "+5% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 1,
+       "stat_diff": 0.3741,
+       "similarity_weight": 0.602
+      },
+      {
+       "id": "797e755446245aac877c8ca32a4edf050ef976170e619ff146320ce4d72157cb",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 49,
+       "req_level": 25,
+       "account": "LeBon#1901",
+       "indexed_at": "2026-12-19T23:25:44Z",
+       "mod_lines": [
+        "54% more Spell Damage",
+        "13% increased Cast Speed",
+        "+9% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 12 Sigil of Power (skill)"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.3389,
+       "similarity_weight": 0.5854
+      },
+      {
+       "id": "18dfb7d6a39e487e6022e667f8befd3bba39cd621428c420094dd392ff612f5a",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 51,
+       "req_level": 25,
+       "account": "123klaudas#6922",
+       "indexed_at": "2026-12-20T20:27:51Z",
+       "mod_lines": [
+        "55% more Spell Damage",
+        "13% increased Cast Speed",
+        "+7% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 12 Sigil of Power (skill)"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.2833,
+       "similarity_weight": 0.7018
+      },
+      {
+       "id": "4e944bd9ad1104d6443cc1d1916ec873bc2ccba591a57fe0b530400a251021d9",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 49,
+       "req_level": 25,
+       "account": "Kaffla#5270",
+       "indexed_at": "2026-12-15T07:17:28Z",
+       "mod_lines": [
+        "55% more Spell Damage",
+        "12% increased Cast Speed",
+        "+7% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 12 Sigil of Power (skill)"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.3,
+       "similarity_weight": 0.6061
+      },
+      {
+       "id": "fd9c437173329607c1ce129c7623bbe07ac58d7a683843aa4287c2eb63011516",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 49,
+       "req_level": 25,
+       "account": "Kira#4383",
+       "indexed_at": "2026-12-19T17:24:34Z",
+       "mod_lines": [
+        "59% more Spell Damage",
+        "14% increased Cast Speed",
+        "+9% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 12 Sigil of Power (skill)"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.3222,
+       "similarity_weight": 0.5941
+      },
+      {
+       "id": "02bd22fed51ab873d958bd089d4ffb3b1cff7bfe797b10e0324dd268a15eb7e0",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 50,
+       "req_level": 25,
+       "account": "trill#7806",
+       "indexed_at": "2026-12-15T22:08:48Z",
+       "mod_lines": [
+        "53% more Spell Damage",
+        "18% increased Cast Speed",
+        "+7% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 12 Sigil of Power (skill)"
+       ],
+       "level_diff": 1,
+       "stat_diff": 0.2917,
+       "similarity_weight": 0.6504
+      },
+      {
+       "id": "7f2d7f9aadc77cf05c3fe62615803146f393c456cb26ee3795b0a5c84167a751",
+       "name": "Sire of Shards",
+       "base": "Chiming Staff",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 53,
+       "req_level": 25,
+       "account": "ray#0084",
+       "indexed_at": "2026-12-22T09:43:24Z",
+       "mod_lines": [
+        "58% more Spell Damage",
+        "13% increased Cast Speed",
+        "+7% to all Elemental Resistances",
+        "20% increased Light Radius",
+        "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+        "Grants Skill: Level 13 Sigil of Power (skill)"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.2833,
+       "similarity_weight": 0.6154
+      }
+     ]
+    }
+   ],
+   "price": {
+    "stage": 1,
+    "label": "ilvl+-5_eff+-10",
+    "ilvl": 51,
+    "ilvl_range": {
+     "min": 46,
+     "max": 56
+    },
+    "effect_tol": 10,
+    "matched": null,
+    "error": null,
+    "total_matches": 668,
+    "fetched": 20,
+    "summary": {
+     "count": 20,
+     "min_ex": 0.7374,
+     "p25_ex": 0.7374,
+     "median_ex": 1.0,
+     "p75_ex": 1.0,
+     "max_ex": 1.0,
+     "unweighted_median_ex": 1.0,
+     "median_alch": 0.8028,
+     "median_chaos": 0.0923,
+     "min_alch": 0.592,
+     "min_chaos": 0.0681,
+     "avg_similarity": 0.5835,
+     "confidence_pct": 82,
+     "confidence_components": {
+      "stage": 0.9,
+      "sample": 1.0,
+      "similarity": 0.584,
+      "spread": 0.792
+     }
+    },
+    "listings": [
+     {
+      "id": "521f71fcf5935bdcebbd368d8a68116880f0a66d00ac5c2593987a5c8e3985b3",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 52,
+      "req_level": 25,
+      "account": "몽모니#1426",
+      "indexed_at": "2026-12-22T11:44:25Z",
+      "mod_lines": [
+       "50% more Spell Damage",
+       "17% increased Cast Speed",
+       "+5% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 1,
+      "stat_diff": 0.3508,
+      "similarity_weight": 0.6149
+     },
+     {
+      "id": "dec675e2cb74bb1d87e32059679d678d818b7189a2d30037962c95c9bfa4979f",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 53,
+      "req_level": 25,
+      "account": "TGAK4#7051",
+      "indexed_at": "2026-12-22T16:06:57Z",
+      "mod_lines": [
+       "53% more Spell Damage",
+       "20% increased Cast Speed",
+       "+5% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.3839,
+      "similarity_weight": 0.5631
+     },
+     {
+      "id": "6ab10df55858e1251757d528b906bbf411824e13e84f89026b2e40615bb52fbc",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 53,
+      "req_level": 25,
+      "account": "Samkakrota#4119",
+      "indexed_at": "2026-12-22T15:02:15Z",
+      "mod_lines": [
+       "53% more Spell Damage",
+       "14% increased Cast Speed",
+       "+10% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.3417,
+      "similarity_weight": 0.5839
+     },
+     {
+      "id": "7b8c3dbf3059d89968a8af27ed2814bba09aca2e5763fb332b39d1172a610a4f",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 56,
+      "req_level": 25,
+      "account": "franromano#5114",
+      "indexed_at": "2026-12-22T13:34:21Z",
+      "mod_lines": [
+       "52% more Spell Damage",
+       "20% increased Cast Speed",
+       "+6% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 5,
+      "stat_diff": 0.3482,
+      "similarity_weight": 0.4945
+     },
+     {
+      "id": "d13734320245f9360ac76366b94960d874dc1c6882f140fd819af74a17a808c5",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 51,
+      "req_level": 25,
+      "account": "Jexi#5398",
+      "indexed_at": "2026-12-22T16:00:34Z",
+      "mod_lines": [
+       "55% more Spell Damage",
+       "10% increased Cast Speed",
+       "+7% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 12 Sigil of Power (skill)"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.3333,
+      "similarity_weight": 0.6667
+     },
+     {
+      "id": "0f1708dcd0c64093e257ea5e0f67682cce2fb2c6a467a24092ed3c8d9b89909f",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 53,
+      "req_level": 25,
+      "account": "Lidermann#7964",
+      "indexed_at": "2026-12-22T16:19:25Z",
+      "mod_lines": [
+       "54% more Spell Damage",
+       "19% increased Cast Speed",
+       "+10% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.3776,
+      "similarity_weight": 0.5661
+     },
+     {
+      "id": "83bea7e7c4830ba9ecce9727ec353d133dd2f0ccb518ea625629ecb72d329311",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 55,
+      "req_level": 25,
+      "account": "Akiname#4348",
+      "indexed_at": "2026-12-22T14:58:42Z",
+      "mod_lines": [
+       "53% more Spell Damage",
+       "15% increased Cast Speed",
+       "+5% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 4,
+      "stat_diff": 0.3214,
+      "similarity_weight": 0.5313
+     },
+     {
+      "id": "ddfc71a9530c8b0ade1f9b21d4788f9fb1ea75e91964f95ec7d4125ef0f35493",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 47,
+      "req_level": 25,
+      "account": "roy6945#6002",
+      "indexed_at": "2026-12-20T19:30:20Z",
+      "mod_lines": [
+       "50% more Spell Damage",
+       "13% increased Cast Speed",
+       "+7% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 12 Sigil of Power (skill)"
+      ],
+      "level_diff": 4,
+      "stat_diff": 0.2833,
+      "similarity_weight": 0.5479
+     },
+     {
+      "id": "f0c1f9fde8d278b0db4b6e4a504945dc0a047d4d0b21025a47c972bf7d45fd5a",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 51,
+      "req_level": 25,
+      "account": "MTX-Tactical#9430",
+      "indexed_at": "2026-12-20T04:54:18Z",
+      "mod_lines": [
+       "58% more Spell Damage",
+       "15% increased Cast Speed",
+       "+9% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 12 Sigil of Power (skill)"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.3056,
+      "similarity_weight": 0.6857
+     },
+     {
+      "id": "1c38e59ae69f99a7d0c1ded02e42355358a40c9ee96c33bfa51fac8521694d8b",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 56,
+      "req_level": 25,
+      "account": "Quintillius_Gooch#3347",
+      "indexed_at": "2026-12-20T19:48:30Z",
+      "mod_lines": [
+       "56% more Spell Damage",
+       "20% increased Cast Speed",
+       "+10% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 5,
+      "stat_diff": 0.3875,
+      "similarity_weight": 0.4805
+     },
+     {
+      "id": "d357b0cf454d751c28e5fb81942db0b0957406087c10af05e339154b9ace8cff",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 53,
+      "req_level": 25,
+      "account": "hongmwu2#0076",
+      "indexed_at": "2026-12-18T14:37:41Z",
+      "mod_lines": [
+       "52% more Spell Damage",
+       "18% increased Cast Speed",
+       "+5% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.3631,
+      "similarity_weight": 0.5732
+     },
+     {
+      "id": "42342a3e16e415a73fa1de1fdf07426174a00aa524bf2ed8ab5dadb89bac1500",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 55,
+      "req_level": 25,
+      "account": "seasalt#7546",
+      "indexed_at": "2026-12-22T17:07:20Z",
+      "mod_lines": [
+       "56% more Spell Damage",
+       "11% increased Cast Speed",
+       "+8% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 4,
+      "stat_diff": 0.3479,
+      "similarity_weight": 0.5203
+     },
+     {
+      "id": "b96e0cc6f120001cca137d1b289d9062068ee8ec0a566858e585da03d8271fc4",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 56,
+      "req_level": 25,
+      "account": "mooinngaming#6786",
+      "indexed_at": "2026-12-15T15:38:45Z",
+      "mod_lines": [
+       "53% more Spell Damage",
+       "10% increased Cast Speed",
+       "+6% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 5,
+      "stat_diff": 0.369,
+      "similarity_weight": 0.487
+     },
+     {
+      "id": "c3cab2066c704634dd7a07dfbe3b0bbd6ce5b86183cf02a6c39b05e496748a65",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 52,
+      "req_level": 25,
+      "account": "GodOfCow#2691",
+      "indexed_at": "2026-12-22T01:46:38Z",
+      "mod_lines": [
+       "56% more Spell Damage",
+       "19% increased Cast Speed",
+       "+5% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 1,
+      "stat_diff": 0.3741,
+      "similarity_weight": 0.602
+     },
+     {
+      "id": "797e755446245aac877c8ca32a4edf050ef976170e619ff146320ce4d72157cb",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 49,
+      "req_level": 25,
+      "account": "LeBon#1901",
+      "indexed_at": "2026-12-19T23:25:44Z",
+      "mod_lines": [
+       "54% more Spell Damage",
+       "13% increased Cast Speed",
+       "+9% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 12 Sigil of Power (skill)"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.3389,
+      "similarity_weight": 0.5854
+     },
+     {
+      "id": "18dfb7d6a39e487e6022e667f8befd3bba39cd621428c420094dd392ff612f5a",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 51,
+      "req_level": 25,
+      "account": "123klaudas#6922",
+      "indexed_at": "2026-12-20T20:27:51Z",
+      "mod_lines": [
+       "55% more Spell Damage",
+       "13% increased Cast Speed",
+       "+7% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 12 Sigil of Power (skill)"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.2833,
+      "similarity_weight": 0.7018
+     },
+     {
+      "id": "4e944bd9ad1104d6443cc1d1916ec873bc2ccba591a57fe0b530400a251021d9",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 49,
+      "req_level": 25,
+      "account": "Kaffla#5270",
+      "indexed_at": "2026-12-15T07:17:28Z",
+      "mod_lines": [
+       "55% more Spell Damage",
+       "12% increased Cast Speed",
+       "+7% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 12 Sigil of Power (skill)"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.3,
+      "similarity_weight": 0.6061
+     },
+     {
+      "id": "fd9c437173329607c1ce129c7623bbe07ac58d7a683843aa4287c2eb63011516",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 49,
+      "req_level": 25,
+      "account": "Kira#4383",
+      "indexed_at": "2026-12-19T17:24:34Z",
+      "mod_lines": [
+       "59% more Spell Damage",
+       "14% increased Cast Speed",
+       "+9% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 12 Sigil of Power (skill)"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.3222,
+      "similarity_weight": 0.5941
+     },
+     {
+      "id": "02bd22fed51ab873d958bd089d4ffb3b1cff7bfe797b10e0324dd268a15eb7e0",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 50,
+      "req_level": 25,
+      "account": "trill#7806",
+      "indexed_at": "2026-12-15T22:08:48Z",
+      "mod_lines": [
+       "53% more Spell Damage",
+       "18% increased Cast Speed",
+       "+7% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 12 Sigil of Power (skill)"
+      ],
+      "level_diff": 1,
+      "stat_diff": 0.2917,
+      "similarity_weight": 0.6504
+     },
+     {
+      "id": "7f2d7f9aadc77cf05c3fe62615803146f393c456cb26ee3795b0a5c84167a751",
+      "name": "Sire of Shards",
+      "base": "Chiming Staff",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 53,
+      "req_level": 25,
+      "account": "ray#0084",
+      "indexed_at": "2026-12-22T09:43:24Z",
+      "mod_lines": [
+       "58% more Spell Damage",
+       "13% increased Cast Speed",
+       "+7% to all Elemental Resistances",
+       "20% increased Light Radius",
+       "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+       "Grants Skill: Level 13 Sigil of Power (skill)"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.2833,
+      "similarity_weight": 0.6154
+     }
+    ]
+   },
+   "pob": {
+    "all_slots": [
+     {
+      "dps": 0,
+      "ehp": 5054.7,
+      "life": 1169,
+      "es": 0,
+      "evasion": 2899,
+      "res": [
+       72,
+       75,
+       75,
+       0
+      ],
+      "mana": 385,
+      "mana_s": 22.6,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": false,
+      "str_dex_int": [
+       27,
+       115,
+       25
+      ],
+      "req": [
+       25,
+       82,
+       46
+      ],
+      "slot": "Weapon 1",
+      "dps_pct": -100.0,
+      "ehp_pct": 1.4
+     }
+    ],
+    "best": {
+     "dps": 0,
+     "ehp": 5054.7,
+     "life": 1169,
+     "es": 0,
+     "evasion": 2899,
+     "res": [
+      72,
+      75,
+      75,
+      0
+     ],
+     "mana": 385,
+     "mana_s": 22.6,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": false,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      46
+     ],
+     "slot": "Weapon 1",
+     "dps_pct": -100.0,
+     "ehp_pct": 1.4
+    }
+   }
+  },
+  {
+   "index": 1,
+   "label": "Foreseeing Scorpion",
+   "parsed": {
+    "name": "Foreseeing Scorpion",
+    "base_type": "Broadhead Quiver",
+    "rarity": "rare",
+    "item_level": 52,
+    "category": "armour.quiver",
+    "mods": 5,
+    "matched_mods": 4,
+    "unrecognized_mods": [
+     "+14% Surpassing chance to Pierce a target"
+    ],
+    "requirements": {
+     "level": 8,
+     "strength": 0,
+     "dexterity": 0,
+     "intelligence": 0
+    }
+   },
+   "price_attempts": [
+    {
+     "stage": 0,
+     "label": "exact",
+     "ilvl": 52,
+     "ilvl_range": {
+      "min": 52,
+      "max": 52
+     },
+     "effect_tol": 0,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 1,
+     "label": "ilvl+-5_eff+-10",
+     "ilvl": 52,
+     "ilvl_range": {
+      "min": 47,
+      "max": 57
+     },
+     "effect_tol": 10,
+     "matched": null,
+     "error": null,
+     "total_matches": 9,
+     "fetched": 9,
+     "summary": {
+      "count": 9,
+      "min_ex": 2.0,
+      "p25_ex": 3.0,
+      "median_ex": 30.0,
+      "p75_ex": 216.6661,
+      "max_ex": 324.9991,
+      "unweighted_median_ex": 30.0,
+      "median_alch": 24.0852,
+      "median_chaos": 2.7692,
+      "min_alch": 1.6057,
+      "min_chaos": 0.1846,
+      "avg_similarity": 0.6004,
+      "confidence_pct": 61,
+      "confidence_components": {
+       "stage": 0.9,
+       "sample": 0.6,
+       "similarity": 0.6,
+       "spread": 0.123
+      }
+     },
+     "listings": [
+      {
+       "id": "a7e222b8cd964d3b91f736bdd059664a0e39ccda9eab2bbb1ac0b4e536a8d5ca",
+       "name": "Beast Needle",
+       "base": "Broadhead Quiver",
+       "price_amount": 2.0,
+       "price_currency": "exalted",
+       "price_exalted": 2.0,
+       "ilvl": 54,
+       "req_level": 36,
+       "account": "bigrog13#2189",
+       "indexed_at": "2026-12-21T22:49:22Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 4 to 9 Physical Damage to Attacks",
+        "Adds 7 to 12 Fire damage to Attacks",
+        "31% increased Damage with Bow Skills",
+        "24% increased Critical Hit Chance for Attacks",
+        "5% increased Attack Speed",
+        "Gain 8 Life per enemy killed"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.2768,
+       "similarity_weight": 0.6191
+      },
+      {
+       "id": "b94dcce2c557c9a1f7aa5632d643c5ac66887987dbde2d3311a1628d649d52f6",
+       "name": "Entropy Dart",
+       "base": "Broadhead Quiver",
+       "price_amount": 3.0,
+       "price_currency": "exalted",
+       "price_exalted": 3.0,
+       "ilvl": 53,
+       "req_level": 35,
+       "account": "robinismir#8740",
+       "indexed_at": "2026-12-22T09:55:07Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 2 to 3 Fire damage to Attacks",
+        "Adds 5 to 10 Cold damage to Attacks",
+        "Adds 1 to 17 Lightning damage to Attacks",
+        "29% increased Critical Hit Chance for Attacks",
+        "8% increased Attack Speed",
+        "Gain 4 Life per enemy killed"
+       ],
+       "level_diff": 1,
+       "stat_diff": 0.1437,
+       "similarity_weight": 0.7601
+      },
+      {
+       "id": "3beb2b10c6e848b6e7362e1f5011b4d4ed0e2a47b40897b0b2d2035348e682ab",
+       "name": "Vengeance Bite",
+       "base": "Broadhead Quiver",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 56,
+       "req_level": 36,
+       "account": "그러구살라무네#3692",
+       "indexed_at": "2026-12-13T13:25:23Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "6% increased Attack Speed (fractured)",
+        "Adds 9 to 16 Fire damage to Attacks",
+        "Adds 9 to 17 Cold damage to Attacks",
+        "+73 to Accuracy Rating",
+        "+20 to Dexterity",
+        "Gain 5 Life per enemy killed"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.2405,
+       "similarity_weight": 0.568
+      },
+      {
+       "id": "afb512ac13b93febc895305841825ad9d6adf23fe8ab242040527807cf101bfd",
+       "name": "Gale Rod",
+       "base": "Broadhead Quiver",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 56,
+       "req_level": 36,
+       "account": "Crimsonmight36#6625",
+       "indexed_at": "2026-12-21T23:02:44Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 3 to 9 Fire damage to Attacks",
+        "Adds 9 to 16 Cold damage to Attacks",
+        "Adds 1 to 18 Lightning damage to Attacks",
+        "26% increased Critical Hit Chance for Attacks",
+        "6% increased Attack Speed",
+        "Gain 8 Life per enemy killed"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.2604,
+       "similarity_weight": 0.5585
+      },
+      {
+       "id": "d48b5c734cb3c68f8f2c48cbc90dff28491574f9555d696d0868734667412d70",
+       "name": "Dusk Needle",
+       "base": "Broadhead Quiver",
+       "price_amount": 30.0,
+       "price_currency": "exalted",
+       "price_exalted": 30.0,
+       "ilvl": 49,
+       "req_level": 26,
+       "account": "matzebrock#2755",
+       "indexed_at": "2026-12-13T19:42:31Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 9 to 15 Fire damage to Attacks",
+        "28% increased Damage with Bow Skills",
+        "+17 to Accuracy Rating",
+        "23% increased Critical Hit Chance for Attacks",
+        "5% increased Attack Speed",
+        "Gain 8 Life per enemy killed"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.291,
+       "similarity_weight": 0.5759
+      },
+      {
+       "id": "61f4af2cbbb698521a8f198810be4403443c9c97e0c611cf86fd9321aba32fe6",
+       "name": "Maelström Spike",
+       "base": "Broadhead Quiver",
+       "price_amount": 10.0,
+       "price_currency": "chaos",
+       "price_exalted": 108.333,
+       "ilvl": 54,
+       "req_level": 26,
+       "account": "TOXICK2137#2362",
+       "indexed_at": "2026-12-22T16:46:45Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 11 to 15 Fire damage to Attacks (fractured)",
+        "24% increased Critical Hit Chance for Attacks (fractured)",
+        "Gain 11 Life per enemy killed (fractured)",
+        "Adds 5 to 11 Physical Damage to Attacks",
+        "22% increased Damage with Bow Skills",
+        "8% increased Attack Speed"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.4324,
+       "similarity_weight": 0.541
+      },
+      {
+       "id": "5d616db1a5625b768fb4a1adf7a0657efff08c1c8cb090e5c1f9535366a68416",
+       "name": "Spirit Arrow",
+       "base": "Broadhead Quiver",
+       "price_amount": 20.0,
+       "price_currency": "chaos",
+       "price_exalted": 216.6661,
+       "ilvl": 48,
+       "req_level": 36,
+       "account": "Großfuß#4449",
+       "indexed_at": "2026-12-22T09:32:49Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 2 to 3 Fire damage to Attacks",
+        "Adds 9 to 15 Cold damage to Attacks",
+        "Adds 1 to 17 Lightning damage to Attacks",
+        "5% increased Attack Speed",
+        "Gain 7 Life per enemy killed",
+        "Gain 17 Mana per enemy killed"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.0714,
+       "similarity_weight": 0.6635
+      },
+      {
+       "id": "a4fbb7933e2fc44ca1faa2b609ff0bd79dc5c665eff43f196f556be9c458cafa",
+       "name": "Carrion Bite",
+       "base": "Broadhead Quiver",
+       "price_amount": 1.0,
+       "price_currency": "divine",
+       "price_exalted": 297.7,
+       "ilvl": 52,
+       "req_level": 36,
+       "account": "Fenix#6151",
+       "indexed_at": "2026-12-15T21:56:59Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 4 to 5 Physical Damage to Attacks",
+        "Adds 6 to 11 Fire damage to Attacks",
+        "Adds 1 to 29 Lightning damage to Attacks",
+        "26% increased Critical Hit Chance for Attacks",
+        "11% increased Attack Speed",
+        "Gain 15 Life per enemy killed"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.4773,
+       "similarity_weight": 0.5828
+      },
+      {
+       "id": "7ba7a708376e5e22333552b80a819ff692a5099e05638e6ee8c960e2d05b7fd6",
+       "name": "Hypnotic Dart",
+       "base": "Broadhead Quiver",
+       "price_amount": 30.0,
+       "price_currency": "chaos",
+       "price_exalted": 324.9991,
+       "ilvl": 57,
+       "req_level": 43,
+       "account": "Draxzerr#9067",
+       "indexed_at": "2026-12-16T23:59:45Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 8 to 12 Physical Damage to Attacks",
+        "Adds 5 to 8 Fire damage to Attacks",
+        "Adds 11 to 20 Cold damage to Attacks",
+        "19% increased Critical Hit Chance for Attacks",
+        "5% increased Attack Speed",
+        "Gain 8 Life per enemy killed"
+       ],
+       "level_diff": 5,
+       "stat_diff": 0.2469,
+       "similarity_weight": 0.5347
+      }
+     ]
+    },
+    {
+     "stage": 2,
+     "label": "ilvl+-10_eff+-20",
+     "ilvl": 52,
+     "ilvl_range": {
+      "min": 42,
+      "max": 62
+     },
+     "effect_tol": 20,
+     "matched": null,
+     "error": null,
+     "total_matches": 49,
+     "fetched": 20,
+     "summary": {
+      "count": 20,
+      "min_ex": 1.0,
+      "p25_ex": 2.0,
+      "median_ex": 3.0,
+      "p75_ex": 5.0,
+      "max_ex": 10.8333,
+      "unweighted_median_ex": 4.0,
+      "median_alch": 2.4085,
+      "median_chaos": 0.2769,
+      "min_alch": 0.8028,
+      "min_chaos": 0.0923,
+      "avg_similarity": 0.5034,
+      "confidence_pct": 69,
+      "confidence_components": {
+       "stage": 0.75,
+       "sample": 1.0,
+       "similarity": 0.503,
+       "spread": 0.5
+      }
+     },
+     "listings": [
+      {
+       "id": "8ef883b57f6c6f35fbb4b23eac9db59e01d0ad1e0f9623356e69a45702dca7ee",
+       "name": "Brimstone Spike",
+       "base": "Broadhead Quiver",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 58,
+       "req_level": 43,
+       "account": "Solar_NMD#2545",
+       "indexed_at": "2026-12-16T13:42:46Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 7 to 12 Physical Damage to Attacks",
+        "Adds 11 to 23 Fire damage to Attacks",
+        "8% increased Attack Speed",
+        "Gain 25 Life per enemy killed",
+        "Gain 7 Mana per enemy killed"
+       ],
+       "level_diff": 6,
+       "stat_diff": 0.5047,
+       "similarity_weight": 0.4243
+      },
+      {
+       "id": "698883c9e121d19979a7b69bc59f5e8fa12be885b0d244f9aea183ee0d2efc2b",
+       "name": "Entropy Arrow",
+       "base": "Broadhead Quiver",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 53,
+       "req_level": 36,
+       "account": "SilentDoll#2685",
+       "indexed_at": "2026-12-19T02:43:09Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 7 to 13 Fire damage to Attacks",
+        "34% increased Damage with Bow Skills",
+        "10% increased Critical Hit Chance for Attacks",
+        "9% increased Attack Speed",
+        "Gain 18 Life per enemy killed"
+       ],
+       "level_diff": 1,
+       "stat_diff": 0.4771,
+       "similarity_weight": 0.5508
+      },
+      {
+       "id": "e0f2fddc0bc96382a7104ca33058c7cbd13f4f01ab786bef749bdd83a365afd5",
+       "name": "Gale Shot",
+       "base": "Broadhead Quiver",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 49,
+       "req_level": 36,
+       "account": "Aburntoreo#2508",
+       "indexed_at": "2026-12-21T04:46:58Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 12 to 20 Fire damage to Attacks",
+        "Adds 1 to 3 Cold damage to Attacks",
+        "+75 to Accuracy Rating",
+        "24% increased Critical Hit Chance for Attacks",
+        "11% increased Attack Speed",
+        "Gain 9 Life per enemy killed"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.4579,
+       "similarity_weight": 0.5033
+      },
+      {
+       "id": "2414a6fd018be89ac0597336846fd19f0996a6bc958c971f7a10015905de50e8",
+       "name": "Glyph Bolt",
+       "base": "Broadhead Quiver",
+       "price_amount": 2.0,
+       "price_currency": "exalted",
+       "price_exalted": 2.0,
+       "ilvl": 43,
+       "req_level": 26,
+       "account": "Atlan2021#6352",
+       "indexed_at": "2026-12-20T12:30:39Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 3 to 6 Physical Damage to Attacks",
+        "Adds 10 to 14 Fire damage to Attacks",
+        "7% increased Attack Speed",
+        "Gain 16 Life per enemy killed",
+        "+13% Surpassing chance to Pierce a target"
+       ],
+       "level_diff": 9,
+       "stat_diff": 0.4415,
+       "similarity_weight": 0.3903
+      },
+      {
+       "id": "eed5e643bd161a4c45fc05a4152de4493cf1fa40ad920328cbba00ca05f2d90d",
+       "name": "Doom Bite",
+       "base": "Broadhead Quiver",
+       "price_amount": 2.0,
+       "price_currency": "exalted",
+       "price_exalted": 2.0,
+       "ilvl": 57,
+       "req_level": 36,
+       "account": "CalatinC#1880",
+       "indexed_at": "2026-12-13T18:29:28Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "+19 to Dexterity (fractured)",
+        "Adds 5 to 11 Physical Damage to Attacks",
+        "Adds 12 to 18 Fire damage to Attacks",
+        "+74 to Accuracy Rating",
+        "5% increased Attack Speed",
+        "Gain 6 Life per enemy killed"
+       ],
+       "level_diff": 5,
+       "stat_diff": 0.25,
+       "similarity_weight": 0.5333
+      },
+      {
+       "id": "9ec6f67ece77424334c95526636cad44acb6533794e47f28bb6896b233dcc49e",
+       "name": "Empyrean Skewer",
+       "base": "Broadhead Quiver",
+       "price_amount": 2.0,
+       "price_currency": "exalted",
+       "price_exalted": 2.0,
+       "ilvl": 58,
+       "req_level": 36,
+       "account": "Haliconigen#3449",
+       "indexed_at": "2026-12-20T17:01:02Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 6 to 12 Physical Damage to Attacks",
+        "Adds 11 to 17 Fire damage to Attacks",
+        "Adds 1 to 5 Lightning damage to Attacks",
+        "5% increased Attack Speed",
+        "+21 to Dexterity",
+        "Gain 20 Life per enemy killed"
+       ],
+       "level_diff": 6,
+       "stat_diff": 0.3927,
+       "similarity_weight": 0.4568
+      },
+      {
+       "id": "a7e222b8cd964d3b91f736bdd059664a0e39ccda9eab2bbb1ac0b4e536a8d5ca",
+       "name": "Beast Needle",
+       "base": "Broadhead Quiver",
+       "price_amount": 2.0,
+       "price_currency": "exalted",
+       "price_exalted": 2.0,
+       "ilvl": 54,
+       "req_level": 36,
+       "account": "bigrog13#2189",
+       "indexed_at": "2026-12-21T22:49:22Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 4 to 9 Physical Damage to Attacks",
+        "Adds 7 to 12 Fire damage to Attacks",
+        "31% increased Damage with Bow Skills",
+        "24% increased Critical Hit Chance for Attacks",
+        "5% increased Attack Speed",
+        "Gain 8 Life per enemy killed"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.2768,
+       "similarity_weight": 0.6191
+      },
+      {
+       "id": "b94dcce2c557c9a1f7aa5632d643c5ac66887987dbde2d3311a1628d649d52f6",
+       "name": "Entropy Dart",
+       "base": "Broadhead Quiver",
+       "price_amount": 3.0,
+       "price_currency": "exalted",
+       "price_exalted": 3.0,
+       "ilvl": 53,
+       "req_level": 35,
+       "account": "robinismir#8740",
+       "indexed_at": "2026-12-22T09:55:07Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 2 to 3 Fire damage to Attacks",
+        "Adds 5 to 10 Cold damage to Attacks",
+        "Adds 1 to 17 Lightning damage to Attacks",
+        "29% increased Critical Hit Chance for Attacks",
+        "8% increased Attack Speed",
+        "Gain 4 Life per enemy killed"
+       ],
+       "level_diff": 1,
+       "stat_diff": 0.1437,
+       "similarity_weight": 0.7601
+      },
+      {
+       "id": "1495983344d41aba377b21c18e062daf835d3ca82a745ebc4e418ffd9b102f0e",
+       "name": "Doom Dart",
+       "base": "Broadhead Quiver",
+       "price_amount": 3.0,
+       "price_currency": "exalted",
+       "price_exalted": 3.0,
+       "ilvl": 53,
+       "req_level": 36,
+       "account": "xPagliacci#4673",
+       "indexed_at": "2026-12-12T23:03:21Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 13 to 20 Fire damage to Attacks",
+        "12% increased Attack Speed",
+        "Gain 6 Life per enemy killed",
+        "Gain 13 Mana per enemy killed"
+       ],
+       "level_diff": 1,
+       "stat_diff": 0.3995,
+       "similarity_weight": 0.5885
+      },
+      {
+       "id": "4e8581e1f1aef3c324f55eef90186156ad59aaeff70caa22c69aaf3ebec9a067",
+       "name": "Fate Skewer",
+       "base": "Broadhead Quiver",
+       "price_amount": 3.0,
+       "price_currency": "exalted",
+       "price_exalted": 3.0,
+       "ilvl": 50,
+       "req_level": 26,
+       "account": "Tyatya62#8300",
+       "indexed_at": "2026-12-16T21:48:26Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 4 to 8 Fire damage to Attacks",
+        "Adds 1 to 6 Lightning damage to Attacks",
+        "+90 to Accuracy Rating",
+        "8% increased Attack Speed",
+        "+19 to Dexterity",
+        "Gain 18 Life per enemy killed"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.4149,
+       "similarity_weight": 0.5487
+      },
+      {
+       "id": "cbf20b92588fdd590a80247753bc10e4272bacd01c54ebf153117e53d5fab738",
+       "name": "Horror Arrow",
+       "base": "Broadhead Quiver",
+       "price_amount": 4.0,
+       "price_currency": "exalted",
+       "price_exalted": 4.0,
+       "ilvl": 57,
+       "req_level": 43,
+       "account": "UnequivocallyRahl#0631",
+       "indexed_at": "2026-12-18T19:45:36Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 5 to 10 Physical Damage to Attacks",
+        "Adds 16 to 26 Fire damage to Attacks",
+        "20% increased Projectile Speed",
+        "10% increased Attack Speed",
+        "Gain 20 Life per enemy killed",
+        "Gain 2 Mana per enemy killed"
+       ],
+       "level_diff": 5,
+       "stat_diff": 0.5325,
+       "similarity_weight": 0.435
+      },
+      {
+       "id": "f5f3c73ff011c80853341abc507c07b4f88d04aca59f772e96f289c5e9d45657",
+       "name": "Doom Arrow",
+       "base": "Broadhead Quiver",
+       "price_amount": 5.0,
+       "price_currency": "exalted",
+       "price_exalted": 5.0,
+       "ilvl": 58,
+       "req_level": 36,
+       "account": "Horent#0096",
+       "indexed_at": "2026-12-15T06:38:02Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 12 to 19 Fire damage to Attacks",
+        "Adds 1 to 25 Lightning damage to Attacks",
+        "10% increased Attack Speed",
+        "Gain 21 Life per enemy killed"
+       ],
+       "level_diff": 6,
+       "stat_diff": 0.5249,
+       "similarity_weight": 0.4189
+      },
+      {
+       "id": "2e34dfefa355664efb73ca968d08d5b3f13e2ec1126ca2283a48a1de5efba4ef",
+       "name": "Agony Needle",
+       "base": "Broadhead Quiver",
+       "price_amount": 5.0,
+       "price_currency": "exalted",
+       "price_exalted": 5.0,
+       "ilvl": 52,
+       "req_level": 36,
+       "account": "anyunlan#4554",
+       "indexed_at": "2026-12-13T07:38:36Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 2 to 5 Physical Damage to Attacks",
+        "Adds 13 to 19 Fire damage to Attacks",
+        "Adds 1 to 10 Lightning damage to Attacks",
+        "12% increased Attack Speed",
+        "Gain 13 Life per enemy killed"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.5107,
+       "similarity_weight": 0.5662
+      },
+      {
+       "id": "eff8952353d17736be4b022e61e3a5f7ab141fdaf376e28410364da382cb43dd",
+       "name": "Tempest Nails",
+       "base": "Broadhead Quiver",
+       "price_amount": 5.0,
+       "price_currency": "exalted",
+       "price_exalted": 5.0,
+       "ilvl": 59,
+       "req_level": 17,
+       "account": "WhippingS#2588",
+       "indexed_at": "2026-12-20T19:34:03Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 8 to 12 Fire damage to Attacks",
+        "23% increased Damage with Bow Skills",
+        "11% increased Projectile Speed",
+        "18% increased Critical Damage Bonus for Attack Damage",
+        "8% increased Attack Speed",
+        "Gain 7 Life per enemy killed"
+       ],
+       "level_diff": 7,
+       "stat_diff": 0.3527,
+       "similarity_weight": 0.4486
+      },
+      {
+       "id": "aed5965110f335a59fbe7b73f4c24be3290a4aba16a7b02af351d8524dabb7f0",
+       "name": "Dusk Flight",
+       "base": "Broadhead Quiver",
+       "price_amount": 5.0,
+       "price_currency": "exalted",
+       "price_exalted": 5.0,
+       "ilvl": 43,
+       "req_level": 26,
+       "account": "godline7#5372",
+       "indexed_at": "2026-12-15T11:51:57Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 2 to 4 Physical Damage to Attacks",
+        "Adds 9 to 16 Fire damage to Attacks",
+        "+73 to Accuracy Rating",
+        "5% increased Attack Speed",
+        "Gain 5 Life per enemy killed",
+        "Gain 5 Mana per enemy killed"
+       ],
+       "level_diff": 9,
+       "stat_diff": 0.1988,
+       "similarity_weight": 0.4549
+      },
+      {
+       "id": "14d32b73d30705f7ef9dd7f8e63f5dd564b3b2fd0257463105a465377ef7859c",
+       "name": "Torment Shot",
+       "base": "Broadhead Quiver",
+       "price_amount": 6.0,
+       "price_currency": "exalted",
+       "price_exalted": 6.0,
+       "ilvl": 57,
+       "req_level": 36,
+       "account": "RODINIA95#6345",
+       "indexed_at": "2026-12-22T14:53:33Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 4 to 7 Fire damage to Attacks",
+        "Adds 9 to 17 Cold damage to Attacks",
+        "33% increased Damage with Bow Skills",
+        "5% increased Attack Speed",
+        "Gain 10 Mana per enemy killed",
+        "Gain 25 Life per enemy killed (desecrated)"
+       ],
+       "level_diff": 5,
+       "stat_diff": 0.3339,
+       "similarity_weight": 0.4998
+      },
+      {
+       "id": "c9ffb87618c90d86af05dad74ccfc6ceb10856844464ca8a5c7f2adbab24cde1",
+       "name": "Rapture Flight",
+       "base": "Broadhead Quiver",
+       "price_amount": 6.0,
+       "price_currency": "exalted",
+       "price_exalted": 6.0,
+       "ilvl": 54,
+       "req_level": 43,
+       "account": "rathella#3064",
+       "indexed_at": "2026-12-20T22:17:55Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 8 to 13 Physical Damage to Attacks",
+        "Adds 14 to 25 Fire damage to Attacks",
+        "Adds 10 to 17 Cold damage to Attacks",
+        "9% increased Attack Speed",
+        "+18 to Dexterity",
+        "Gain 23 Life per enemy killed"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.5239,
+       "similarity_weight": 0.5036
+      },
+      {
+       "id": "2cb1a3e2fd9c4171072f2788ee25d20e130a93688d1a182ce0bcbf821f739f9d",
+       "name": "Apocalypse Impaler",
+       "base": "Broadhead Quiver",
+       "price_amount": 10.0,
+       "price_currency": "exalted",
+       "price_exalted": 10.0,
+       "ilvl": 59,
+       "req_level": 36,
+       "account": "EnemySwine#1748",
+       "indexed_at": "2026-12-19T00:06:29Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Adds 2 to 3 Physical Damage to Attacks",
+        "Adds 12 to 20 Fire damage to Attacks",
+        "24% increased Damage with Bow Skills",
+        "14% increased Critical Hit Chance for Attacks",
+        "13% increased Attack Speed",
+        "Gain 15 Life per enemy killed"
+       ],
+       "level_diff": 7,
+       "stat_diff": 0.5309,
+       "similarity_weight": 0.4006
+      },
+      {
+       "id": "3beb2b10c6e848b6e7362e1f5011b4d4ed0e2a47b40897b0b2d2035348e682ab",
+       "name": "Vengeance Bite",
+       "base": "Broadhead Quiver",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 56,
+       "req_level": 36,
+       "account": "그러구살라무네#3692",
+       "indexed_at": "2026-12-13T13:25:23Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "6% increased Attack Speed (fractured)",
+        "Adds 9 to 16 Fire damage to Attacks",
+        "Adds 9 to 17 Cold damage to Attacks",
+        "+73 to Accuracy Rating",
+        "+20 to Dexterity",
+        "Gain 5 Life per enemy killed"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.2405,
+       "similarity_weight": 0.568
+      },
+      {
+       "id": "782e5fe8293c457f19e632bab9feb61178437d877211523752e1f71874f96eef",
+       "name": "Bramble Rod",
+       "base": "Broadhead Quiver",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 60,
+       "req_level": 43,
+       "account": "kk0rk#2455",
+       "indexed_at": "2026-12-20T12:44:29Z",
+       "mod_lines": [
+        "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+        "Gain 14 Life per enemy killed (fractured)",
+        "Adds 6 to 10 Physical Damage to Attacks",
+        "Adds 6 to 10 Fire damage to Attacks",
+        "Adds 2 to 40 Lightning damage to Attacks",
+        "12% increased Attack Speed",
+        "+17% Surpassing chance to Pierce a target"
+       ],
+       "level_diff": 8,
+       "stat_diff": 0.4774,
+       "similarity_weight": 0.3974
+      }
+     ]
+    }
+   ],
+   "price": {
+    "stage": 2,
+    "label": "ilvl+-10_eff+-20",
+    "ilvl": 52,
+    "ilvl_range": {
+     "min": 42,
+     "max": 62
+    },
+    "effect_tol": 20,
+    "matched": null,
+    "error": null,
+    "total_matches": 49,
+    "fetched": 20,
+    "summary": {
+     "count": 20,
+     "min_ex": 1.0,
+     "p25_ex": 2.0,
+     "median_ex": 3.0,
+     "p75_ex": 5.0,
+     "max_ex": 10.8333,
+     "unweighted_median_ex": 4.0,
+     "median_alch": 2.4085,
+     "median_chaos": 0.2769,
+     "min_alch": 0.8028,
+     "min_chaos": 0.0923,
+     "avg_similarity": 0.5034,
+     "confidence_pct": 69,
+     "confidence_components": {
+      "stage": 0.75,
+      "sample": 1.0,
+      "similarity": 0.503,
+      "spread": 0.5
+     }
+    },
+    "listings": [
+     {
+      "id": "8ef883b57f6c6f35fbb4b23eac9db59e01d0ad1e0f9623356e69a45702dca7ee",
+      "name": "Brimstone Spike",
+      "base": "Broadhead Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 58,
+      "req_level": 43,
+      "account": "Solar_NMD#2545",
+      "indexed_at": "2026-12-16T13:42:46Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 7 to 12 Physical Damage to Attacks",
+       "Adds 11 to 23 Fire damage to Attacks",
+       "8% increased Attack Speed",
+       "Gain 25 Life per enemy killed",
+       "Gain 7 Mana per enemy killed"
+      ],
+      "level_diff": 6,
+      "stat_diff": 0.5047,
+      "similarity_weight": 0.4243
+     },
+     {
+      "id": "698883c9e121d19979a7b69bc59f5e8fa12be885b0d244f9aea183ee0d2efc2b",
+      "name": "Entropy Arrow",
+      "base": "Broadhead Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 53,
+      "req_level": 36,
+      "account": "SilentDoll#2685",
+      "indexed_at": "2026-12-19T02:43:09Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 7 to 13 Fire damage to Attacks",
+       "34% increased Damage with Bow Skills",
+       "10% increased Critical Hit Chance for Attacks",
+       "9% increased Attack Speed",
+       "Gain 18 Life per enemy killed"
+      ],
+      "level_diff": 1,
+      "stat_diff": 0.4771,
+      "similarity_weight": 0.5508
+     },
+     {
+      "id": "e0f2fddc0bc96382a7104ca33058c7cbd13f4f01ab786bef749bdd83a365afd5",
+      "name": "Gale Shot",
+      "base": "Broadhead Quiver",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 49,
+      "req_level": 36,
+      "account": "Aburntoreo#2508",
+      "indexed_at": "2026-12-21T04:46:58Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 12 to 20 Fire damage to Attacks",
+       "Adds 1 to 3 Cold damage to Attacks",
+       "+75 to Accuracy Rating",
+       "24% increased Critical Hit Chance for Attacks",
+       "11% increased Attack Speed",
+       "Gain 9 Life per enemy killed"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.4579,
+      "similarity_weight": 0.5033
+     },
+     {
+      "id": "2414a6fd018be89ac0597336846fd19f0996a6bc958c971f7a10015905de50e8",
+      "name": "Glyph Bolt",
+      "base": "Broadhead Quiver",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 43,
+      "req_level": 26,
+      "account": "Atlan2021#6352",
+      "indexed_at": "2026-12-20T12:30:39Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 3 to 6 Physical Damage to Attacks",
+       "Adds 10 to 14 Fire damage to Attacks",
+       "7% increased Attack Speed",
+       "Gain 16 Life per enemy killed",
+       "+13% Surpassing chance to Pierce a target"
+      ],
+      "level_diff": 9,
+      "stat_diff": 0.4415,
+      "similarity_weight": 0.3903
+     },
+     {
+      "id": "eed5e643bd161a4c45fc05a4152de4493cf1fa40ad920328cbba00ca05f2d90d",
+      "name": "Doom Bite",
+      "base": "Broadhead Quiver",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 57,
+      "req_level": 36,
+      "account": "CalatinC#1880",
+      "indexed_at": "2026-12-13T18:29:28Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "+19 to Dexterity (fractured)",
+       "Adds 5 to 11 Physical Damage to Attacks",
+       "Adds 12 to 18 Fire damage to Attacks",
+       "+74 to Accuracy Rating",
+       "5% increased Attack Speed",
+       "Gain 6 Life per enemy killed"
+      ],
+      "level_diff": 5,
+      "stat_diff": 0.25,
+      "similarity_weight": 0.5333
+     },
+     {
+      "id": "9ec6f67ece77424334c95526636cad44acb6533794e47f28bb6896b233dcc49e",
+      "name": "Empyrean Skewer",
+      "base": "Broadhead Quiver",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 58,
+      "req_level": 36,
+      "account": "Haliconigen#3449",
+      "indexed_at": "2026-12-20T17:01:02Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 6 to 12 Physical Damage to Attacks",
+       "Adds 11 to 17 Fire damage to Attacks",
+       "Adds 1 to 5 Lightning damage to Attacks",
+       "5% increased Attack Speed",
+       "+21 to Dexterity",
+       "Gain 20 Life per enemy killed"
+      ],
+      "level_diff": 6,
+      "stat_diff": 0.3927,
+      "similarity_weight": 0.4568
+     },
+     {
+      "id": "a7e222b8cd964d3b91f736bdd059664a0e39ccda9eab2bbb1ac0b4e536a8d5ca",
+      "name": "Beast Needle",
+      "base": "Broadhead Quiver",
+      "price_amount": 2.0,
+      "price_currency": "exalted",
+      "price_exalted": 2.0,
+      "ilvl": 54,
+      "req_level": 36,
+      "account": "bigrog13#2189",
+      "indexed_at": "2026-12-21T22:49:22Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 4 to 9 Physical Damage to Attacks",
+       "Adds 7 to 12 Fire damage to Attacks",
+       "31% increased Damage with Bow Skills",
+       "24% increased Critical Hit Chance for Attacks",
+       "5% increased Attack Speed",
+       "Gain 8 Life per enemy killed"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.2768,
+      "similarity_weight": 0.6191
+     },
+     {
+      "id": "b94dcce2c557c9a1f7aa5632d643c5ac66887987dbde2d3311a1628d649d52f6",
+      "name": "Entropy Dart",
+      "base": "Broadhead Quiver",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 53,
+      "req_level": 35,
+      "account": "robinismir#8740",
+      "indexed_at": "2026-12-22T09:55:07Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 2 to 3 Fire damage to Attacks",
+       "Adds 5 to 10 Cold damage to Attacks",
+       "Adds 1 to 17 Lightning damage to Attacks",
+       "29% increased Critical Hit Chance for Attacks",
+       "8% increased Attack Speed",
+       "Gain 4 Life per enemy killed"
+      ],
+      "level_diff": 1,
+      "stat_diff": 0.1437,
+      "similarity_weight": 0.7601
+     },
+     {
+      "id": "1495983344d41aba377b21c18e062daf835d3ca82a745ebc4e418ffd9b102f0e",
+      "name": "Doom Dart",
+      "base": "Broadhead Quiver",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 53,
+      "req_level": 36,
+      "account": "xPagliacci#4673",
+      "indexed_at": "2026-12-12T23:03:21Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 13 to 20 Fire damage to Attacks",
+       "12% increased Attack Speed",
+       "Gain 6 Life per enemy killed",
+       "Gain 13 Mana per enemy killed"
+      ],
+      "level_diff": 1,
+      "stat_diff": 0.3995,
+      "similarity_weight": 0.5885
+     },
+     {
+      "id": "4e8581e1f1aef3c324f55eef90186156ad59aaeff70caa22c69aaf3ebec9a067",
+      "name": "Fate Skewer",
+      "base": "Broadhead Quiver",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 50,
+      "req_level": 26,
+      "account": "Tyatya62#8300",
+      "indexed_at": "2026-12-16T21:48:26Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 4 to 8 Fire damage to Attacks",
+       "Adds 1 to 6 Lightning damage to Attacks",
+       "+90 to Accuracy Rating",
+       "8% increased Attack Speed",
+       "+19 to Dexterity",
+       "Gain 18 Life per enemy killed"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.4149,
+      "similarity_weight": 0.5487
+     },
+     {
+      "id": "cbf20b92588fdd590a80247753bc10e4272bacd01c54ebf153117e53d5fab738",
+      "name": "Horror Arrow",
+      "base": "Broadhead Quiver",
+      "price_amount": 4.0,
+      "price_currency": "exalted",
+      "price_exalted": 4.0,
+      "ilvl": 57,
+      "req_level": 43,
+      "account": "UnequivocallyRahl#0631",
+      "indexed_at": "2026-12-18T19:45:36Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 5 to 10 Physical Damage to Attacks",
+       "Adds 16 to 26 Fire damage to Attacks",
+       "20% increased Projectile Speed",
+       "10% increased Attack Speed",
+       "Gain 20 Life per enemy killed",
+       "Gain 2 Mana per enemy killed"
+      ],
+      "level_diff": 5,
+      "stat_diff": 0.5325,
+      "similarity_weight": 0.435
+     },
+     {
+      "id": "f5f3c73ff011c80853341abc507c07b4f88d04aca59f772e96f289c5e9d45657",
+      "name": "Doom Arrow",
+      "base": "Broadhead Quiver",
+      "price_amount": 5.0,
+      "price_currency": "exalted",
+      "price_exalted": 5.0,
+      "ilvl": 58,
+      "req_level": 36,
+      "account": "Horent#0096",
+      "indexed_at": "2026-12-15T06:38:02Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 12 to 19 Fire damage to Attacks",
+       "Adds 1 to 25 Lightning damage to Attacks",
+       "10% increased Attack Speed",
+       "Gain 21 Life per enemy killed"
+      ],
+      "level_diff": 6,
+      "stat_diff": 0.5249,
+      "similarity_weight": 0.4189
+     },
+     {
+      "id": "2e34dfefa355664efb73ca968d08d5b3f13e2ec1126ca2283a48a1de5efba4ef",
+      "name": "Agony Needle",
+      "base": "Broadhead Quiver",
+      "price_amount": 5.0,
+      "price_currency": "exalted",
+      "price_exalted": 5.0,
+      "ilvl": 52,
+      "req_level": 36,
+      "account": "anyunlan#4554",
+      "indexed_at": "2026-12-13T07:38:36Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 2 to 5 Physical Damage to Attacks",
+       "Adds 13 to 19 Fire damage to Attacks",
+       "Adds 1 to 10 Lightning damage to Attacks",
+       "12% increased Attack Speed",
+       "Gain 13 Life per enemy killed"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.5107,
+      "similarity_weight": 0.5662
+     },
+     {
+      "id": "eff8952353d17736be4b022e61e3a5f7ab141fdaf376e28410364da382cb43dd",
+      "name": "Tempest Nails",
+      "base": "Broadhead Quiver",
+      "price_amount": 5.0,
+      "price_currency": "exalted",
+      "price_exalted": 5.0,
+      "ilvl": 59,
+      "req_level": 17,
+      "account": "WhippingS#2588",
+      "indexed_at": "2026-12-20T19:34:03Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 8 to 12 Fire damage to Attacks",
+       "23% increased Damage with Bow Skills",
+       "11% increased Projectile Speed",
+       "18% increased Critical Damage Bonus for Attack Damage",
+       "8% increased Attack Speed",
+       "Gain 7 Life per enemy killed"
+      ],
+      "level_diff": 7,
+      "stat_diff": 0.3527,
+      "similarity_weight": 0.4486
+     },
+     {
+      "id": "aed5965110f335a59fbe7b73f4c24be3290a4aba16a7b02af351d8524dabb7f0",
+      "name": "Dusk Flight",
+      "base": "Broadhead Quiver",
+      "price_amount": 5.0,
+      "price_currency": "exalted",
+      "price_exalted": 5.0,
+      "ilvl": 43,
+      "req_level": 26,
+      "account": "godline7#5372",
+      "indexed_at": "2026-12-15T11:51:57Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 2 to 4 Physical Damage to Attacks",
+       "Adds 9 to 16 Fire damage to Attacks",
+       "+73 to Accuracy Rating",
+       "5% increased Attack Speed",
+       "Gain 5 Life per enemy killed",
+       "Gain 5 Mana per enemy killed"
+      ],
+      "level_diff": 9,
+      "stat_diff": 0.1988,
+      "similarity_weight": 0.4549
+     },
+     {
+      "id": "14d32b73d30705f7ef9dd7f8e63f5dd564b3b2fd0257463105a465377ef7859c",
+      "name": "Torment Shot",
+      "base": "Broadhead Quiver",
+      "price_amount": 6.0,
+      "price_currency": "exalted",
+      "price_exalted": 6.0,
+      "ilvl": 57,
+      "req_level": 36,
+      "account": "RODINIA95#6345",
+      "indexed_at": "2026-12-22T14:53:33Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 4 to 7 Fire damage to Attacks",
+       "Adds 9 to 17 Cold damage to Attacks",
+       "33% increased Damage with Bow Skills",
+       "5% increased Attack Speed",
+       "Gain 10 Mana per enemy killed",
+       "Gain 25 Life per enemy killed (desecrated)"
+      ],
+      "level_diff": 5,
+      "stat_diff": 0.3339,
+      "similarity_weight": 0.4998
+     },
+     {
+      "id": "c9ffb87618c90d86af05dad74ccfc6ceb10856844464ca8a5c7f2adbab24cde1",
+      "name": "Rapture Flight",
+      "base": "Broadhead Quiver",
+      "price_amount": 6.0,
+      "price_currency": "exalted",
+      "price_exalted": 6.0,
+      "ilvl": 54,
+      "req_level": 43,
+      "account": "rathella#3064",
+      "indexed_at": "2026-12-20T22:17:55Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 8 to 13 Physical Damage to Attacks",
+       "Adds 14 to 25 Fire damage to Attacks",
+       "Adds 10 to 17 Cold damage to Attacks",
+       "9% increased Attack Speed",
+       "+18 to Dexterity",
+       "Gain 23 Life per enemy killed"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.5239,
+      "similarity_weight": 0.5036
+     },
+     {
+      "id": "2cb1a3e2fd9c4171072f2788ee25d20e130a93688d1a182ce0bcbf821f739f9d",
+      "name": "Apocalypse Impaler",
+      "base": "Broadhead Quiver",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 59,
+      "req_level": 36,
+      "account": "EnemySwine#1748",
+      "indexed_at": "2026-12-19T00:06:29Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Adds 2 to 3 Physical Damage to Attacks",
+       "Adds 12 to 20 Fire damage to Attacks",
+       "24% increased Damage with Bow Skills",
+       "14% increased Critical Hit Chance for Attacks",
+       "13% increased Attack Speed",
+       "Gain 15 Life per enemy killed"
+      ],
+      "level_diff": 7,
+      "stat_diff": 0.5309,
+      "similarity_weight": 0.4006
+     },
+     {
+      "id": "3beb2b10c6e848b6e7362e1f5011b4d4ed0e2a47b40897b0b2d2035348e682ab",
+      "name": "Vengeance Bite",
+      "base": "Broadhead Quiver",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.8333,
+      "ilvl": 56,
+      "req_level": 36,
+      "account": "그러구살라무네#3692",
+      "indexed_at": "2026-12-13T13:25:23Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "6% increased Attack Speed (fractured)",
+       "Adds 9 to 16 Fire damage to Attacks",
+       "Adds 9 to 17 Cold damage to Attacks",
+       "+73 to Accuracy Rating",
+       "+20 to Dexterity",
+       "Gain 5 Life per enemy killed"
+      ],
+      "level_diff": 4,
+      "stat_diff": 0.2405,
+      "similarity_weight": 0.568
+     },
+     {
+      "id": "782e5fe8293c457f19e632bab9feb61178437d877211523752e1f71874f96eef",
+      "name": "Bramble Rod",
+      "base": "Broadhead Quiver",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.8333,
+      "ilvl": 60,
+      "req_level": 43,
+      "account": "kk0rk#2455",
+      "indexed_at": "2026-12-20T12:44:29Z",
+      "mod_lines": [
+       "Adds 1 to 3 Physical Damage to Attacks (implicit)",
+       "Gain 14 Life per enemy killed (fractured)",
+       "Adds 6 to 10 Physical Damage to Attacks",
+       "Adds 6 to 10 Fire damage to Attacks",
+       "Adds 2 to 40 Lightning damage to Attacks",
+       "12% increased Attack Speed",
+       "+17% Surpassing chance to Pierce a target"
+      ],
+      "level_diff": 8,
+      "stat_diff": 0.4774,
+      "similarity_weight": 0.3974
+     }
+    ]
+   },
+   "pob": {
+    "all_slots": [
+     {
+      "dps": 5944.4,
+      "ehp": 4984.7,
+      "life": 1169,
+      "es": 0,
+      "evasion": 3216,
+      "res": [
+       65,
+       75,
+       69,
+       0
+      ],
+      "mana": 385,
+      "mana_s": -30.21,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       27,
+       97,
+       25
+      ],
+      "req": [
+       25,
+       82,
+       20
+      ],
+      "slot": "Weapon 2",
+      "dps_pct": -22.18,
+      "ehp_pct": 0.0
+     }
+    ],
+    "best": {
+     "dps": 5944.4,
+     "ehp": 4984.7,
+     "life": 1169,
+     "es": 0,
+     "evasion": 3216,
+     "res": [
+      65,
+      75,
+      69,
+      0
+     ],
+     "mana": 385,
+     "mana_s": -30.21,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      97,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Weapon 2",
+     "dps_pct": -22.18,
+     "ehp_pct": 0.0
+    }
+   }
+  },
+  {
+   "index": 2,
+   "label": "Skull Finger",
+   "parsed": {
+    "name": "Skull Finger",
+    "base_type": "Lazuli Ring",
+    "rarity": "rare",
+    "item_level": 35,
+    "category": "accessory.ring",
+    "mods": 7,
+    "matched_mods": 7,
+    "unrecognized_mods": [],
+    "requirements": {
+     "level": 19,
+     "strength": 0,
+     "dexterity": 0,
+     "intelligence": 0
+    }
+   },
+   "price_attempts": [
+    {
+     "stage": 0,
+     "label": "exact",
+     "ilvl": 35,
+     "ilvl_range": {
+      "min": 35,
+      "max": 35
+     },
+     "effect_tol": 0,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 1,
+     "label": "ilvl+-5_eff+-10",
+     "ilvl": 35,
+     "ilvl_range": {
+      "min": 30,
+      "max": 40
+     },
+     "effect_tol": 10,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 2,
+     "label": "ilvl+-10_eff+-20",
+     "ilvl": 35,
+     "ilvl_range": {
+      "min": 25,
+      "max": 45
+     },
+     "effect_tol": 20,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 3,
+     "label": "ilvl+-10_eff+-40",
+     "ilvl": 35,
+     "ilvl_range": {
+      "min": 25,
+      "max": 45
+     },
+     "effect_tol": 40,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 4,
+     "label": "ilvl+-10_eff+-120",
+     "ilvl": 35,
+     "ilvl_range": {
+      "min": 25,
+      "max": 45
+     },
+     "effect_tol": 120,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 5,
+     "label": "drop_mods_5of6explicit_ilvl+-5_eff+-10",
+     "ilvl": 35,
+     "ilvl_range": {
+      "min": 30,
+      "max": 40
+     },
+     "effect_tol": 10,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 6,
+     "label": "drop_mods_4of6explicit_ilvl+-5_eff+-10",
+     "ilvl": 35,
+     "ilvl_range": {
+      "min": 30,
+      "max": 40
+     },
+     "effect_tol": 10,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 7,
+     "label": "drop_mods_3of6explicit_ilvl+-5_eff+-10",
+     "ilvl": 35,
+     "ilvl_range": {
+      "min": 30,
+      "max": 40
+     },
+     "effect_tol": 10,
+     "matched": null,
+     "error": null,
+     "total_matches": 3,
+     "fetched": 3,
+     "summary": {
+      "count": 3,
+      "min_ex": 3.0,
+      "p25_ex": 3.0,
+      "median_ex": 10.8333,
+      "p75_ex": 10.8333,
+      "max_ex": 10.8333,
+      "unweighted_median_ex": 10.8333,
+      "median_alch": 8.6974,
+      "median_chaos": 1.0,
+      "min_alch": 2.4085,
+      "min_chaos": 0.2769,
+      "avg_similarity": 0.6239,
+      "confidence_pct": 50,
+      "confidence_components": {
+       "stage": 0.55,
+       "sample": 0.2,
+       "similarity": 0.624,
+       "spread": 0.58
+      }
+     },
+     "listings": [
+      {
+       "id": "112f366cf21363497ba7e2996f999da213339c4122f99dcbdf1844c513d1e94a",
+       "name": "Dread Knuckle",
+       "base": "Lazuli Ring",
+       "price_amount": 3.0,
+       "price_currency": "exalted",
+       "price_exalted": 3.0,
+       "ilvl": 38,
+       "req_level": 26,
+       "account": "the_Feem#0864",
+       "indexed_at": "2026-12-19T19:39:25Z",
+       "mod_lines": [
+        "+23 to maximum Mana (implicit)",
+        "19% increased Chaos Damage",
+        "+35 to maximum Life",
+        "7% increased Rarity of Items found",
+        "6.5 Life Regeneration per second"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.2792,
+       "similarity_weight": 0.5818
+      },
+      {
+       "id": "ca365c40f76d88cbf37f74214b2152f98819a203c2253cd94e279db2d828e87f",
+       "name": "Foe Turn",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 38,
+       "req_level": 26,
+       "account": "vusedamoose#0738",
+       "indexed_at": "2026-12-19T03:08:15Z",
+       "mod_lines": [
+        "+23 to maximum Mana (implicit)",
+        "13% increased Chaos Damage",
+        "+36 to maximum Life",
+        "+58 to maximum Mana",
+        "13% increased Rarity of Items found",
+        "+20 to Dexterity",
+        "+18% to Cold Resistance"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.1302,
+       "similarity_weight": 0.6687
+      },
+      {
+       "id": "77f99a04c61670bfabc0721fb9905a87252cf39757c0e85035a0a545f44d1d58",
+       "name": "Phoenix Twirl",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 33,
+       "req_level": 26,
+       "account": "NoName1488#6234",
+       "indexed_at": "2026-12-21T13:26:37Z",
+       "mod_lines": [
+        "+20 to maximum Mana (implicit)",
+        "18% increased Chaos Damage",
+        "+27 to maximum Life",
+        "15% increased Rarity of Items found",
+        "+17 to Strength",
+        "Leech 6.05% of Physical Attack Damage as Life",
+        "32% increased Mana Regeneration Rate"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.273,
+       "similarity_weight": 0.6213
+      }
+     ]
+    },
+    {
+     "stage": 8,
+     "label": "base_rarity_ilvl+-5",
+     "ilvl": 35,
+     "ilvl_range": {
+      "min": 30,
+      "max": 40
+     },
+     "effect_tol": 0,
+     "matched": null,
+     "error": null,
+     "total_matches": 1982,
+     "fetched": 20,
+     "summary": {
+      "count": 20,
+      "min_ex": 0.7374,
+      "p25_ex": 0.7374,
+      "median_ex": 0.7374,
+      "p75_ex": 1.0,
+      "max_ex": 1.0,
+      "unweighted_median_ex": 0.7374,
+      "median_alch": 0.592,
+      "median_chaos": 0.0681,
+      "min_alch": 0.592,
+      "min_chaos": 0.0681,
+      "avg_similarity": 0.6247,
+      "confidence_pct": 63,
+      "confidence_components": {
+       "stage": 0.35,
+       "sample": 1.0,
+       "similarity": 0.625,
+       "spread": 0.737
+      }
+     },
+     "listings": [
+      {
+       "id": "0e5a3b1588cbdd98539490559dfe92cfe6249fcc636b56e24ccc92aeacde4400",
+       "name": "Horror Band",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 38,
+       "req_level": 20,
+       "account": "G ShoNuff#8239",
+       "indexed_at": "2026-12-22T07:45:23Z",
+       "mod_lines": [
+        "+22 to maximum Mana (implicit)",
+        "+90 to Accuracy Rating",
+        "+38 to Evasion Rating",
+        "+37 to maximum Life",
+        "14% increased Rarity of Items found"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.2857,
+       "similarity_weight": 0.5785
+      },
+      {
+       "id": "bd1e81226f82722befd2457ab602228e16a9b4d7d49d4ed6051ea700a4d29f9f",
+       "name": "Maelström Turn",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 38,
+       "req_level": 26,
+       "account": "Ragnarzk#4898",
+       "indexed_at": "2026-12-22T12:10:46Z",
+       "mod_lines": [
+        "+20 to maximum Mana (implicit)",
+        "+48 to Evasion Rating",
+        "+20 to Strength",
+        "+7% to all Elemental Resistances",
+        "Gain 22 Life per enemy killed"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.4885,
+       "similarity_weight": 0.4919
+      },
+      {
+       "id": "f3dcf1c49d076341602713cba6af71f25260edabf34d28a5612958c31a48c41d",
+       "name": "Eagle Coil",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 38,
+       "req_level": 26,
+       "account": "chinopain#4309",
+       "indexed_at": "2026-12-21T19:50:35Z",
+       "mod_lines": [
+        "+22 to maximum Mana (implicit)",
+        "+46 to Accuracy Rating",
+        "+105 to Evasion Rating",
+        "12% increased Cast Speed",
+        "+3% to all Elemental Resistances",
+        "14% increased Mana Regeneration Rate"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.5445,
+       "similarity_weight": 0.4724
+      },
+      {
+       "id": "9be4fd75295cc8e4e02a92d319204fd4d5fd7617b2c2be02fe821cf773b2a794",
+       "name": "Dusk Circle",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 35,
+       "req_level": 26,
+       "account": "Cr1zzla#2273",
+       "indexed_at": "2026-12-22T12:22:33Z",
+       "mod_lines": [
+        "+24 to maximum Mana (implicit)",
+        "Adds 3 to 8 Fire damage to Attacks",
+        "+62 to Evasion Rating",
+        "+36 to maximum Life",
+        "+8 to Strength",
+        "+7% to Cold Resistance",
+        "Gain 27 Life per enemy killed"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.3326,
+       "similarity_weight": 0.6672
+      },
+      {
+       "id": "24faafa7d62eb4f4ebc24c6160160dea06a5a75f38db1d4157eb75d46cfa4f4f",
+       "name": "Vengeance Grasp",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 38,
+       "req_level": 28,
+       "account": "Aaananas#2469",
+       "indexed_at": "2026-12-22T13:14:38Z",
+       "mod_lines": [
+        "+22 to maximum Mana (implicit)",
+        "+161 to Accuracy Rating",
+        "+38 to maximum Mana",
+        "+18% to Fire Resistance",
+        "+12% to Lightning Resistance",
+        "2.8 Life Regeneration per second"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.2594,
+       "similarity_weight": 0.592
+      },
+      {
+       "id": "595773a93c773f1dfc7b121f2baaa1c3dd0635901daf4b3af3c7bef1ba2b21ea",
+       "name": "Vengeance Hold",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 38,
+       "req_level": 26,
+       "account": "Xidvad#2741",
+       "indexed_at": "2026-12-22T16:29:04Z",
+       "mod_lines": [
+        "+24 to maximum Mana (implicit)",
+        "21% increased Lightning Damage",
+        "+13 to maximum Mana",
+        "+13 to Strength",
+        "17% increased Mana Regeneration Rate",
+        "10% increased Light Radius"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.1724,
+       "similarity_weight": 0.6416
+      },
+      {
+       "id": "1617bb8baa90acb81ecf20b7ca12f38f4e7626feeb5283b2927c12820b967ec4",
+       "name": "Honour Grip",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 38,
+       "req_level": 26,
+       "account": "Vo1anz#2946",
+       "indexed_at": "2026-12-21T17:11:52Z",
+       "mod_lines": [
+        "+29 to maximum Mana (implicit)",
+        "+99 to Evasion Rating",
+        "+60 to maximum Mana",
+        "+10% to Lightning Resistance",
+        "22% increased Mana Regeneration Rate"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.4192,
+       "similarity_weight": 0.5185
+      },
+      {
+       "id": "5010fe7e96c74c75d5b00b2d1840ec7e23f7d6feb9ff05f90006041b79a04545",
+       "name": "Foe Whorl",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 38,
+       "req_level": 30,
+       "account": "Kllasika#9019",
+       "indexed_at": "2026-12-22T15:15:40Z",
+       "mod_lines": [
+        "+29 to maximum Mana (implicit)",
+        "15% increased Cold Damage",
+        "+25% to Fire Resistance",
+        "Leech 6.23% of Physical Attack Damage as Mana",
+        "Gain 7 Mana per enemy killed"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.3571,
+       "similarity_weight": 0.5447
+      },
+      {
+       "id": "863d70f41b8372ed27368965e25667ebcd382b652f26cf3a6cd7a344eb22f5d0",
+       "name": "Sol Grasp",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 38,
+       "req_level": 26,
+       "account": "lulumellon#6587",
+       "indexed_at": "2026-12-22T13:12:22Z",
+       "mod_lines": [
+        "+24 to maximum Mana (implicit)",
+        "Adds 1 to 3 Cold damage to Attacks",
+        "+15 to Evasion Rating",
+        "+55 to maximum Mana",
+        "20% increased Mana Regeneration Rate",
+        "15% increased Light Radius"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.1175,
+       "similarity_weight": 0.6774
+      },
+      {
+       "id": "c6ce8abc6540ec2bd1881e89c5feeb76bca9eb6267acd1c5ce133ee2cd678adb",
+       "name": "Fate Twirl",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 35,
+       "req_level": 26,
+       "account": "Medicaster#7968",
+       "indexed_at": "2026-12-22T15:16:34Z",
+       "mod_lines": [
+        "+30 to maximum Mana (implicit)",
+        "+14 to maximum Mana",
+        "+18 to Strength",
+        "+8% to Cold Resistance",
+        "2.7 Life Regeneration per second"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.1705,
+       "similarity_weight": 0.7963
+      },
+      {
+       "id": "e4e7e58a579dee50fdeb14cf6fa7c8dee487cbcde2e7f3f04a5fb9d87fc59b80",
+       "name": "Demon Hold",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 40,
+       "req_level": 32,
+       "account": "Iborama#8041",
+       "indexed_at": "2026-12-22T01:23:26Z",
+       "mod_lines": [
+        "+24 to maximum Mana (implicit)",
+        "+78 to Evasion Rating",
+        "+11% to all Elemental Resistances",
+        "Gain 9 Life per enemy killed"
+       ],
+       "level_diff": 5,
+       "stat_diff": 0.4836,
+       "similarity_weight": 0.4493
+      },
+      {
+       "id": "e455867723414b42959e725242ea5e5402fe8aa679d4d13c0937df216c172492",
+       "name": "Entropy Twirl",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 38,
+       "req_level": 26,
+       "account": "Trust99#6890",
+       "indexed_at": "2026-12-22T12:45:35Z",
+       "mod_lines": [
+        "+26 to maximum Mana (implicit)",
+        "Adds 5 to 11 Cold damage to Attacks",
+        "+72 to maximum Life",
+        "+14 to Strength",
+        "Gain 4 Life per enemy killed"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.3226,
+       "similarity_weight": 0.5606
+      },
+      {
+       "id": "661448c449dec9da236ff1ca871216cae9bf7dd26eb58946f00594228d5770d4",
+       "name": "Dire Whorl",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 38,
+       "req_level": 9,
+       "account": "Nomarrow#0653",
+       "indexed_at": "2026-12-21T23:00:36Z",
+       "mod_lines": [
+        "+27 to maximum Mana (implicit)",
+        "9% increased Cold Damage",
+        "+11% to Fire Resistance",
+        "+9% to Lightning Resistance",
+        "1.7 Life Regeneration per second"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.3165,
+       "similarity_weight": 0.5634
+      },
+      {
+       "id": "4a6a62ebdda96af7c8a1136f0cd8bb96da7f0089af1638637b365329d583aa7b",
+       "name": "Plague Loop",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 35,
+       "req_level": 20,
+       "account": "pierce#6445",
+       "indexed_at": "2026-12-22T16:35:23Z",
+       "mod_lines": [
+        "+22 to maximum Mana (implicit)",
+        "13% increased Lightning Damage",
+        "+87 to Accuracy Rating",
+        "+12% to Cold Resistance",
+        "1.5 Life Regeneration per second",
+        "Gain 6 Life per enemy killed"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.4284,
+       "similarity_weight": 0.6088
+      },
+      {
+       "id": "8722baffcd10421d5aa97bf87be82e55f7624088e0256c1c657b920dd6f01544",
+       "name": "Beast Finger",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 34,
+       "req_level": 26,
+       "account": "고구미#7711",
+       "indexed_at": "2026-12-22T15:28:09Z",
+       "mod_lines": [
+        "+28 to maximum Mana (implicit)",
+        "Adds 2 to 6 Physical Damage to Attacks",
+        "+83 to Accuracy Rating",
+        "+13 to Dexterity",
+        "+7% to all Elemental Resistances",
+        "Gain 23 Life per enemy killed"
+       ],
+       "level_diff": 1,
+       "stat_diff": 0.0345,
+       "similarity_weight": 0.8683
+      },
+      {
+       "id": "9efd5afb191a929e9beda491af5a432532aab00900e77e53b817502034b27aa9",
+       "name": "Demon Grasp",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 35,
+       "req_level": 24,
+       "account": "Riht#6405",
+       "indexed_at": "2026-12-14T11:53:59Z",
+       "mod_lines": [
+        "+28 to maximum Mana (implicit)",
+        "13% increased Chaos Damage",
+        "+34 to Evasion Rating",
+        "+18 to maximum Mana",
+        "+10% to Cold Resistance",
+        "+11% to Chaos Resistance"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.2136,
+       "similarity_weight": 0.7573
+      },
+      {
+       "id": "52fd9414c1b5c01efac70a088c5d13ed2f7a161567d6cb2087ff622a82011300",
+       "name": "Doom Gyre",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 35,
+       "req_level": 28,
+       "account": "GlazedPanda80#7174",
+       "indexed_at": "2026-12-21T18:37:01Z",
+       "mod_lines": [
+        "+27 to maximum Mana (implicit)",
+        "9% increased Fire Damage",
+        "13% increased Chaos Damage",
+        "+45 to Accuracy Rating",
+        "16% increased Cast Speed"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.0729,
+       "similarity_weight": 0.9014
+      },
+      {
+       "id": "8aa3be06a155b551e90790678efd9f784415477b2b96af1a783c840266d61c5b",
+       "name": "Skull Eye",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 38,
+       "req_level": 29,
+       "account": "p4tlim120974#9924",
+       "indexed_at": "2026-12-21T10:39:18Z",
+       "mod_lines": [
+        "+29 to maximum Mana (implicit)",
+        "Adds 5 to 8 Physical Damage to Attacks",
+        "+165 to Accuracy Rating",
+        "+29 to maximum Mana",
+        "+11% to Fire Resistance",
+        "+23% to Lightning Resistance",
+        "5.3 Life Regeneration per second"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.1321,
+       "similarity_weight": 0.6675
+      },
+      {
+       "id": "b9894cfbf051d2d79fd695de02b0fa08bf5e4e5c01f18dfd64131ec2d0a6a00d",
+       "name": "Golem Grasp",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 39,
+       "req_level": 26,
+       "account": "Chindris29#2039",
+       "indexed_at": "2026-12-21T15:46:08Z",
+       "mod_lines": [
+        "+30 to maximum Mana (implicit)",
+        "+48 to maximum Mana",
+        "6% increased Rarity of Items found",
+        "2.6 Life Regeneration per second",
+        "Gain 23 Life per enemy killed"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.2737,
+       "similarity_weight": 0.5523
+      },
+      {
+       "id": "f911dba5b99195e1c6fb070e1c3e70d1ca908df197fa8d36e0c9589e685ad543",
+       "name": "Pain Hold",
+       "base": "Lazuli Ring",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 35,
+       "req_level": 26,
+       "account": "AberronX#3472",
+       "indexed_at": "2026-12-22T16:43:04Z",
+       "mod_lines": [
+        "+26 to maximum Mana (implicit)",
+        "13% increased Fire Damage",
+        "+102 to Evasion Rating",
+        "+20 to Dexterity",
+        "+18 to Intelligence",
+        "+11% to Lightning Resistance"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.4733,
+       "similarity_weight": 0.5848
+      }
+     ]
+    }
+   ],
+   "price": {
+    "stage": 8,
+    "label": "base_rarity_ilvl+-5",
+    "ilvl": 35,
+    "ilvl_range": {
+     "min": 30,
+     "max": 40
+    },
+    "effect_tol": 0,
+    "matched": null,
+    "error": null,
+    "total_matches": 1982,
+    "fetched": 20,
+    "summary": {
+     "count": 20,
+     "min_ex": 0.7374,
+     "p25_ex": 0.7374,
+     "median_ex": 0.7374,
+     "p75_ex": 1.0,
+     "max_ex": 1.0,
+     "unweighted_median_ex": 0.7374,
+     "median_alch": 0.592,
+     "median_chaos": 0.0681,
+     "min_alch": 0.592,
+     "min_chaos": 0.0681,
+     "avg_similarity": 0.6247,
+     "confidence_pct": 63,
+     "confidence_components": {
+      "stage": 0.35,
+      "sample": 1.0,
+      "similarity": 0.625,
+      "spread": 0.737
+     }
+    },
+    "listings": [
+     {
+      "id": "0e5a3b1588cbdd98539490559dfe92cfe6249fcc636b56e24ccc92aeacde4400",
+      "name": "Horror Band",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 38,
+      "req_level": 20,
+      "account": "G ShoNuff#8239",
+      "indexed_at": "2026-12-22T07:45:23Z",
+      "mod_lines": [
+       "+22 to maximum Mana (implicit)",
+       "+90 to Accuracy Rating",
+       "+38 to Evasion Rating",
+       "+37 to maximum Life",
+       "14% increased Rarity of Items found"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.2857,
+      "similarity_weight": 0.5785
+     },
+     {
+      "id": "bd1e81226f82722befd2457ab602228e16a9b4d7d49d4ed6051ea700a4d29f9f",
+      "name": "Maelström Turn",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 38,
+      "req_level": 26,
+      "account": "Ragnarzk#4898",
+      "indexed_at": "2026-12-22T12:10:46Z",
+      "mod_lines": [
+       "+20 to maximum Mana (implicit)",
+       "+48 to Evasion Rating",
+       "+20 to Strength",
+       "+7% to all Elemental Resistances",
+       "Gain 22 Life per enemy killed"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.4885,
+      "similarity_weight": 0.4919
+     },
+     {
+      "id": "f3dcf1c49d076341602713cba6af71f25260edabf34d28a5612958c31a48c41d",
+      "name": "Eagle Coil",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 38,
+      "req_level": 26,
+      "account": "chinopain#4309",
+      "indexed_at": "2026-12-21T19:50:35Z",
+      "mod_lines": [
+       "+22 to maximum Mana (implicit)",
+       "+46 to Accuracy Rating",
+       "+105 to Evasion Rating",
+       "12% increased Cast Speed",
+       "+3% to all Elemental Resistances",
+       "14% increased Mana Regeneration Rate"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.5445,
+      "similarity_weight": 0.4724
+     },
+     {
+      "id": "9be4fd75295cc8e4e02a92d319204fd4d5fd7617b2c2be02fe821cf773b2a794",
+      "name": "Dusk Circle",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 35,
+      "req_level": 26,
+      "account": "Cr1zzla#2273",
+      "indexed_at": "2026-12-22T12:22:33Z",
+      "mod_lines": [
+       "+24 to maximum Mana (implicit)",
+       "Adds 3 to 8 Fire damage to Attacks",
+       "+62 to Evasion Rating",
+       "+36 to maximum Life",
+       "+8 to Strength",
+       "+7% to Cold Resistance",
+       "Gain 27 Life per enemy killed"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.3326,
+      "similarity_weight": 0.6672
+     },
+     {
+      "id": "24faafa7d62eb4f4ebc24c6160160dea06a5a75f38db1d4157eb75d46cfa4f4f",
+      "name": "Vengeance Grasp",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 38,
+      "req_level": 28,
+      "account": "Aaananas#2469",
+      "indexed_at": "2026-12-22T13:14:38Z",
+      "mod_lines": [
+       "+22 to maximum Mana (implicit)",
+       "+161 to Accuracy Rating",
+       "+38 to maximum Mana",
+       "+18% to Fire Resistance",
+       "+12% to Lightning Resistance",
+       "2.8 Life Regeneration per second"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.2594,
+      "similarity_weight": 0.592
+     },
+     {
+      "id": "595773a93c773f1dfc7b121f2baaa1c3dd0635901daf4b3af3c7bef1ba2b21ea",
+      "name": "Vengeance Hold",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 38,
+      "req_level": 26,
+      "account": "Xidvad#2741",
+      "indexed_at": "2026-12-22T16:29:04Z",
+      "mod_lines": [
+       "+24 to maximum Mana (implicit)",
+       "21% increased Lightning Damage",
+       "+13 to maximum Mana",
+       "+13 to Strength",
+       "17% increased Mana Regeneration Rate",
+       "10% increased Light Radius"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.1724,
+      "similarity_weight": 0.6416
+     },
+     {
+      "id": "1617bb8baa90acb81ecf20b7ca12f38f4e7626feeb5283b2927c12820b967ec4",
+      "name": "Honour Grip",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 38,
+      "req_level": 26,
+      "account": "Vo1anz#2946",
+      "indexed_at": "2026-12-21T17:11:52Z",
+      "mod_lines": [
+       "+29 to maximum Mana (implicit)",
+       "+99 to Evasion Rating",
+       "+60 to maximum Mana",
+       "+10% to Lightning Resistance",
+       "22% increased Mana Regeneration Rate"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.4192,
+      "similarity_weight": 0.5185
+     },
+     {
+      "id": "5010fe7e96c74c75d5b00b2d1840ec7e23f7d6feb9ff05f90006041b79a04545",
+      "name": "Foe Whorl",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 38,
+      "req_level": 30,
+      "account": "Kllasika#9019",
+      "indexed_at": "2026-12-22T15:15:40Z",
+      "mod_lines": [
+       "+29 to maximum Mana (implicit)",
+       "15% increased Cold Damage",
+       "+25% to Fire Resistance",
+       "Leech 6.23% of Physical Attack Damage as Mana",
+       "Gain 7 Mana per enemy killed"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.3571,
+      "similarity_weight": 0.5447
+     },
+     {
+      "id": "863d70f41b8372ed27368965e25667ebcd382b652f26cf3a6cd7a344eb22f5d0",
+      "name": "Sol Grasp",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 38,
+      "req_level": 26,
+      "account": "lulumellon#6587",
+      "indexed_at": "2026-12-22T13:12:22Z",
+      "mod_lines": [
+       "+24 to maximum Mana (implicit)",
+       "Adds 1 to 3 Cold damage to Attacks",
+       "+15 to Evasion Rating",
+       "+55 to maximum Mana",
+       "20% increased Mana Regeneration Rate",
+       "15% increased Light Radius"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.1175,
+      "similarity_weight": 0.6774
+     },
+     {
+      "id": "c6ce8abc6540ec2bd1881e89c5feeb76bca9eb6267acd1c5ce133ee2cd678adb",
+      "name": "Fate Twirl",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 35,
+      "req_level": 26,
+      "account": "Medicaster#7968",
+      "indexed_at": "2026-12-22T15:16:34Z",
+      "mod_lines": [
+       "+30 to maximum Mana (implicit)",
+       "+14 to maximum Mana",
+       "+18 to Strength",
+       "+8% to Cold Resistance",
+       "2.7 Life Regeneration per second"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.1705,
+      "similarity_weight": 0.7963
+     },
+     {
+      "id": "e4e7e58a579dee50fdeb14cf6fa7c8dee487cbcde2e7f3f04a5fb9d87fc59b80",
+      "name": "Demon Hold",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 40,
+      "req_level": 32,
+      "account": "Iborama#8041",
+      "indexed_at": "2026-12-22T01:23:26Z",
+      "mod_lines": [
+       "+24 to maximum Mana (implicit)",
+       "+78 to Evasion Rating",
+       "+11% to all Elemental Resistances",
+       "Gain 9 Life per enemy killed"
+      ],
+      "level_diff": 5,
+      "stat_diff": 0.4836,
+      "similarity_weight": 0.4493
+     },
+     {
+      "id": "e455867723414b42959e725242ea5e5402fe8aa679d4d13c0937df216c172492",
+      "name": "Entropy Twirl",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 38,
+      "req_level": 26,
+      "account": "Trust99#6890",
+      "indexed_at": "2026-12-22T12:45:35Z",
+      "mod_lines": [
+       "+26 to maximum Mana (implicit)",
+       "Adds 5 to 11 Cold damage to Attacks",
+       "+72 to maximum Life",
+       "+14 to Strength",
+       "Gain 4 Life per enemy killed"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.3226,
+      "similarity_weight": 0.5606
+     },
+     {
+      "id": "661448c449dec9da236ff1ca871216cae9bf7dd26eb58946f00594228d5770d4",
+      "name": "Dire Whorl",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 38,
+      "req_level": 9,
+      "account": "Nomarrow#0653",
+      "indexed_at": "2026-12-21T23:00:36Z",
+      "mod_lines": [
+       "+27 to maximum Mana (implicit)",
+       "9% increased Cold Damage",
+       "+11% to Fire Resistance",
+       "+9% to Lightning Resistance",
+       "1.7 Life Regeneration per second"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.3165,
+      "similarity_weight": 0.5634
+     },
+     {
+      "id": "4a6a62ebdda96af7c8a1136f0cd8bb96da7f0089af1638637b365329d583aa7b",
+      "name": "Plague Loop",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 35,
+      "req_level": 20,
+      "account": "pierce#6445",
+      "indexed_at": "2026-12-22T16:35:23Z",
+      "mod_lines": [
+       "+22 to maximum Mana (implicit)",
+       "13% increased Lightning Damage",
+       "+87 to Accuracy Rating",
+       "+12% to Cold Resistance",
+       "1.5 Life Regeneration per second",
+       "Gain 6 Life per enemy killed"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.4284,
+      "similarity_weight": 0.6088
+     },
+     {
+      "id": "8722baffcd10421d5aa97bf87be82e55f7624088e0256c1c657b920dd6f01544",
+      "name": "Beast Finger",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 34,
+      "req_level": 26,
+      "account": "고구미#7711",
+      "indexed_at": "2026-12-22T15:28:09Z",
+      "mod_lines": [
+       "+28 to maximum Mana (implicit)",
+       "Adds 2 to 6 Physical Damage to Attacks",
+       "+83 to Accuracy Rating",
+       "+13 to Dexterity",
+       "+7% to all Elemental Resistances",
+       "Gain 23 Life per enemy killed"
+      ],
+      "level_diff": 1,
+      "stat_diff": 0.0345,
+      "similarity_weight": 0.8683
+     },
+     {
+      "id": "9efd5afb191a929e9beda491af5a432532aab00900e77e53b817502034b27aa9",
+      "name": "Demon Grasp",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 35,
+      "req_level": 24,
+      "account": "Riht#6405",
+      "indexed_at": "2026-12-14T11:53:59Z",
+      "mod_lines": [
+       "+28 to maximum Mana (implicit)",
+       "13% increased Chaos Damage",
+       "+34 to Evasion Rating",
+       "+18 to maximum Mana",
+       "+10% to Cold Resistance",
+       "+11% to Chaos Resistance"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.2136,
+      "similarity_weight": 0.7573
+     },
+     {
+      "id": "52fd9414c1b5c01efac70a088c5d13ed2f7a161567d6cb2087ff622a82011300",
+      "name": "Doom Gyre",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 35,
+      "req_level": 28,
+      "account": "GlazedPanda80#7174",
+      "indexed_at": "2026-12-21T18:37:01Z",
+      "mod_lines": [
+       "+27 to maximum Mana (implicit)",
+       "9% increased Fire Damage",
+       "13% increased Chaos Damage",
+       "+45 to Accuracy Rating",
+       "16% increased Cast Speed"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.0729,
+      "similarity_weight": 0.9014
+     },
+     {
+      "id": "8aa3be06a155b551e90790678efd9f784415477b2b96af1a783c840266d61c5b",
+      "name": "Skull Eye",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 38,
+      "req_level": 29,
+      "account": "p4tlim120974#9924",
+      "indexed_at": "2026-12-21T10:39:18Z",
+      "mod_lines": [
+       "+29 to maximum Mana (implicit)",
+       "Adds 5 to 8 Physical Damage to Attacks",
+       "+165 to Accuracy Rating",
+       "+29 to maximum Mana",
+       "+11% to Fire Resistance",
+       "+23% to Lightning Resistance",
+       "5.3 Life Regeneration per second"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.1321,
+      "similarity_weight": 0.6675
+     },
+     {
+      "id": "b9894cfbf051d2d79fd695de02b0fa08bf5e4e5c01f18dfd64131ec2d0a6a00d",
+      "name": "Golem Grasp",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 39,
+      "req_level": 26,
+      "account": "Chindris29#2039",
+      "indexed_at": "2026-12-21T15:46:08Z",
+      "mod_lines": [
+       "+30 to maximum Mana (implicit)",
+       "+48 to maximum Mana",
+       "6% increased Rarity of Items found",
+       "2.6 Life Regeneration per second",
+       "Gain 23 Life per enemy killed"
+      ],
+      "level_diff": 4,
+      "stat_diff": 0.2737,
+      "similarity_weight": 0.5523
+     },
+     {
+      "id": "f911dba5b99195e1c6fb070e1c3e70d1ca908df197fa8d36e0c9589e685ad543",
+      "name": "Pain Hold",
+      "base": "Lazuli Ring",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 35,
+      "req_level": 26,
+      "account": "AberronX#3472",
+      "indexed_at": "2026-12-22T16:43:04Z",
+      "mod_lines": [
+       "+26 to maximum Mana (implicit)",
+       "13% increased Fire Damage",
+       "+102 to Evasion Rating",
+       "+20 to Dexterity",
+       "+18 to Intelligence",
+       "+11% to Lightning Resistance"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.4733,
+      "similarity_weight": 0.5848
+     }
+    ]
+   },
+   "pob": {
+    "all_slots": [
+     {
+      "dps": 7239.8,
+      "ehp": 4143.3,
+      "life": 1130,
+      "es": 0,
+      "evasion": 3265,
+      "res": [
+       57,
+       49,
+       61,
+       0
+      ],
+      "mana": 378,
+      "mana_s": -35.21,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": false,
+      "str_dex_int": [
+       27,
+       115,
+       7
+      ],
+      "req": [
+       25,
+       82,
+       20
+      ],
+      "slot": "Ring 1",
+      "dps_pct": -5.22,
+      "ehp_pct": -16.88
+     },
+     {
+      "dps": 7185.9,
+      "ehp": 4609.5,
+      "life": 1167,
+      "es": 0,
+      "evasion": 3265,
+      "res": [
+       65,
+       75,
+       46,
+       0
+      ],
+      "mana": 402,
+      "mana_s": -30.51,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       27,
+       115,
+       25
+      ],
+      "req": [
+       25,
+       82,
+       20
+      ],
+      "slot": "Ring 2",
+      "dps_pct": -5.93,
+      "ehp_pct": -7.53
+     }
+    ],
+    "best": {
+     "dps": 7185.9,
+     "ehp": 4609.5,
+     "life": 1167,
+     "es": 0,
+     "evasion": 3265,
+     "res": [
+      65,
+      75,
+      46,
+      0
+     ],
+     "mana": 402,
+     "mana_s": -30.51,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      20
+     ],
+     "slot": "Ring 2",
+     "dps_pct": -5.93,
+     "ehp_pct": -7.53
+    }
+   }
+  },
+  {
+   "index": 3,
+   "label": "Foreseeing Cut",
+   "parsed": {
+    "name": "Foreseeing Cut",
+    "base_type": "Ruby",
+    "rarity": "rare",
+    "item_level": 36,
+    "category": "jewel",
+    "mods": 3,
+    "matched_mods": 3,
+    "unrecognized_mods": [],
+    "requirements": {
+     "level": 0,
+     "strength": 0,
+     "dexterity": 0,
+     "intelligence": 0
+    }
+   },
+   "price_attempts": [
+    {
+     "stage": 0,
+     "label": "exact",
+     "ilvl": 36,
+     "ilvl_range": {
+      "min": 36,
+      "max": 36
+     },
+     "effect_tol": 0,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 1,
+     "label": "ilvl+-5_eff+-10",
+     "ilvl": 36,
+     "ilvl_range": {
+      "min": 31,
+      "max": 41
+     },
+     "effect_tol": 10,
+     "matched": null,
+     "error": null,
+     "total_matches": 8,
+     "fetched": 8,
+     "summary": {
+      "count": 8,
+      "min_ex": 10.0,
+      "p25_ex": 10.8333,
+      "median_ex": 75.8331,
+      "p75_ex": 297.7,
+      "max_ex": 5954.0,
+      "unweighted_median_ex": 75.8331,
+      "median_alch": 60.8819,
+      "median_chaos": 7.0,
+      "min_alch": 8.0284,
+      "min_chaos": 0.9231,
+      "avg_similarity": 0.7291,
+      "confidence_pct": 65,
+      "confidence_components": {
+       "stage": 0.9,
+       "sample": 0.533,
+       "similarity": 0.729,
+       "spread": 0.209
+      }
+     },
+     "listings": [
+      {
+       "id": "1b890fb075d4d0461189e3cce7a0d8a1bb8540c2c54a2f1a0cf8021938d47901",
+       "name": "Luminous Essence",
+       "base": "Ruby",
+       "price_amount": 10.0,
+       "price_currency": "exalted",
+       "price_exalted": 10.0,
+       "ilvl": 33,
+       "req_level": null,
+       "account": "synn33#7011",
+       "indexed_at": "2026-12-22T02:31:05Z",
+       "mod_lines": [
+        "15% increased Critical Damage Bonus",
+        "5% increased Block chance",
+        "12% increased Magnitude of Bleeding you inflict",
+        "Banner Skills have 20% increased Duration"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.1389,
+       "similarity_weight": 0.663
+      },
+      {
+       "id": "aad674ee00378c3b970765ef0ddb6870d0317f36e4b9f2a74cbff00f20607652",
+       "name": "Blight Sliver",
+       "base": "Ruby",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 36,
+       "req_level": null,
+       "account": "germypan#1647",
+       "indexed_at": "2026-12-19T23:24:30Z",
+       "mod_lines": [
+        "15% increased Critical Damage Bonus",
+        "5% increased Block chance",
+        "10% increased Magnitude of Bleeding you inflict",
+        "Gain 3 Rage when Hit by an Enemy"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.1414,
+       "similarity_weight": 0.825
+      },
+      {
+       "id": "4f2e7e54db0b50c1751bcdf42848f3ce5525900a953931a4bf54767d562cf337",
+       "name": "Vivid Essence",
+       "base": "Ruby",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 38,
+       "req_level": null,
+       "account": "R3AL_IIIUSION#9328",
+       "indexed_at": "2026-12-21T12:44:15Z",
+       "mod_lines": [
+        "17% increased Critical Damage Bonus",
+        "5% increased Block chance",
+        "8% increased Magnitude of Bleeding you inflict",
+        "4% increased Sand Disk Travel Distance"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.165,
+       "similarity_weight": 0.6909
+      },
+      {
+       "id": "f7745bc5fe5eee6bde07d3a68900636d76c29a1e1977e3743629f7453be83bf0",
+       "name": "Soul Scar",
+       "base": "Ruby",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 39,
+       "req_level": null,
+       "account": "Duh_Elite#3665",
+       "indexed_at": "2026-12-15T22:07:10Z",
+       "mod_lines": [
+        "15% increased Critical Damage Bonus",
+        "4% increased Block chance",
+        "9% increased Skill Effect Duration",
+        "8% increased Magnitude of Bleeding you inflict"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.2576,
+       "similarity_weight": 0.593
+      },
+      {
+       "id": "05a32487464d7aa162ac93be09f296edc3d604d44ec6ec199560df9cf626e479",
+       "name": "Kraken Scar",
+       "base": "Ruby",
+       "price_amount": 7.0,
+       "price_currency": "chaos",
+       "price_exalted": 75.8331,
+       "ilvl": 32,
+       "req_level": null,
+       "account": "Moeske#1714",
+       "indexed_at": "2026-12-21T18:52:44Z",
+       "mod_lines": [
+        "16% increased Critical Damage Bonus",
+        "5% increased Block chance",
+        "12% increased Magnitude of Bleeding you inflict",
+        "13% increased Warcry Speed"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.1204,
+       "similarity_weight": 0.6327
+      },
+      {
+       "id": "b2f4058883d0ecc750634a144615b9f8764db39eb5f374f5723bad99e4fb2583",
+       "name": "Cataclysm Glimmer",
+       "base": "Ruby",
+       "price_amount": 7.0,
+       "price_currency": "chaos",
+       "price_exalted": 75.8331,
+       "ilvl": 36,
+       "req_level": null,
+       "account": "Billzeroth#0920",
+       "indexed_at": "2026-12-17T19:29:22Z",
+       "mod_lines": [
+        "17% increased Critical Damage Bonus",
+        "15% increased Flammability Magnitude",
+        "6% increased Block chance",
+        "8% increased Magnitude of Bleeding you inflict"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.1094,
+       "similarity_weight": 0.859
+      },
+      {
+       "id": "ea7abfb58b3c8bd28ef556eca398965bd5431c236be0723b337df1c5e63227be",
+       "name": "Fulgent Star",
+       "base": "Ruby",
+       "price_amount": 1.0,
+       "price_currency": "divine",
+       "price_exalted": 297.7,
+       "ilvl": 36,
+       "req_level": null,
+       "account": "Coldplayer_dk#9691",
+       "indexed_at": "2026-12-21T08:10:15Z",
+       "mod_lines": [
+        "15% increased Critical Damage Bonus",
+        "6% increased Block chance",
+        "12% increased Magnitude of Bleeding you inflict (desecrated)",
+        "Debilitate Enemies on Hit while you have an Emerald and a Sapphire socketed in your tree (crafted)"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.0833,
+       "similarity_weight": 0.8889
+      },
+      {
+       "id": "122768abbf77102d3c0e8f4799f3ae5fbbc7819491f787c2a126ca5ba29d1ae1",
+       "name": "Glyph Eye",
+       "base": "Ruby",
+       "price_amount": 20.0,
+       "price_currency": "divine",
+       "price_exalted": 5954.0,
+       "ilvl": 36,
+       "req_level": null,
+       "account": "delly22#0673",
+       "indexed_at": "2026-12-20T09:07:10Z",
+       "mod_lines": [
+        "12% increased Critical Damage Bonus",
+        "4% increased Block chance",
+        "8% increased Magnitude of Bleeding you inflict",
+        "9% Surpassing Chance to create an additional Fissure"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.3131,
+       "similarity_weight": 0.6804
+      }
+     ]
+    },
+    {
+     "stage": 2,
+     "label": "ilvl+-10_eff+-20",
+     "ilvl": 36,
+     "ilvl_range": {
+      "min": 26,
+      "max": 46
+     },
+     "effect_tol": 20,
+     "matched": null,
+     "error": null,
+     "total_matches": 11,
+     "fetched": 11,
+     "summary": {
+      "count": 11,
+      "min_ex": 8.0,
+      "p25_ex": 10.8333,
+      "median_ex": 10.8333,
+      "p75_ex": 75.8331,
+      "max_ex": 5954.0,
+      "unweighted_median_ex": 10.8333,
+      "median_alch": 8.6974,
+      "median_chaos": 1.0,
+      "min_alch": 6.4227,
+      "min_chaos": 0.7385,
+      "avg_similarity": 0.6728,
+      "confidence_pct": 61,
+      "confidence_components": {
+       "stage": 0.75,
+       "sample": 0.733,
+       "similarity": 0.673,
+       "spread": 0.143
+      }
+     },
+     "listings": [
+      {
+       "id": "ae2ea2b131fcbca698d4b80db3d44a429dab87e27717706ae1b15a72d3b661c2",
+       "name": "Eagle Wound",
+       "base": "Ruby",
+       "price_amount": 8.0,
+       "price_currency": "exalted",
+       "price_exalted": 8.0,
+       "ilvl": 43,
+       "req_level": null,
+       "account": "Vanilor87#6410",
+       "indexed_at": "2026-12-19T21:51:30Z",
+       "mod_lines": [
+        "16% increased Critical Damage Bonus",
+        "18% increased Flammability Magnitude",
+        "6% increased Block chance",
+        "12% increased Magnitude of Bleeding you inflict"
+       ],
+       "level_diff": 7,
+       "stat_diff": 0.0648,
+       "similarity_weight": 0.5564
+      },
+      {
+       "id": "1b890fb075d4d0461189e3cce7a0d8a1bb8540c2c54a2f1a0cf8021938d47901",
+       "name": "Luminous Essence",
+       "base": "Ruby",
+       "price_amount": 10.0,
+       "price_currency": "exalted",
+       "price_exalted": 10.0,
+       "ilvl": 33,
+       "req_level": null,
+       "account": "synn33#7011",
+       "indexed_at": "2026-12-22T02:31:05Z",
+       "mod_lines": [
+        "15% increased Critical Damage Bonus",
+        "5% increased Block chance",
+        "12% increased Magnitude of Bleeding you inflict",
+        "Banner Skills have 20% increased Duration"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.1389,
+       "similarity_weight": 0.663
+      },
+      {
+       "id": "b89d72fa672df60751aa744a4d49940a84707df7801fbdf296aba86cfed3dd9c",
+       "name": "Pandemonium Desire",
+       "base": "Ruby",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 43,
+       "req_level": null,
+       "account": "SmirkyRabbit#1656",
+       "indexed_at": "2026-12-14T23:30:11Z",
+       "mod_lines": [
+        "15% increased Critical Damage Bonus",
+        "4% increased Block chance",
+        "10% increased Magnitude of Bleeding you inflict"
+       ],
+       "level_diff": 7,
+       "stat_diff": 0.197,
+       "similarity_weight": 0.5011
+      },
+      {
+       "id": "f7745bc5fe5eee6bde07d3a68900636d76c29a1e1977e3743629f7453be83bf0",
+       "name": "Soul Scar",
+       "base": "Ruby",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 39,
+       "req_level": null,
+       "account": "Duh_Elite#3665",
+       "indexed_at": "2026-12-15T22:07:10Z",
+       "mod_lines": [
+        "15% increased Critical Damage Bonus",
+        "4% increased Block chance",
+        "9% increased Skill Effect Duration",
+        "8% increased Magnitude of Bleeding you inflict"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.2576,
+       "similarity_weight": 0.593
+      },
+      {
+       "id": "4f2e7e54db0b50c1751bcdf42848f3ce5525900a953931a4bf54767d562cf337",
+       "name": "Vivid Essence",
+       "base": "Ruby",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 38,
+       "req_level": null,
+       "account": "R3AL_IIIUSION#9328",
+       "indexed_at": "2026-12-21T12:44:15Z",
+       "mod_lines": [
+        "17% increased Critical Damage Bonus",
+        "5% increased Block chance",
+        "8% increased Magnitude of Bleeding you inflict",
+        "4% increased Sand Disk Travel Distance"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.165,
+       "similarity_weight": 0.6909
+      },
+      {
+       "id": "aad674ee00378c3b970765ef0ddb6870d0317f36e4b9f2a74cbff00f20607652",
+       "name": "Blight Sliver",
+       "base": "Ruby",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 36,
+       "req_level": null,
+       "account": "germypan#1647",
+       "indexed_at": "2026-12-19T23:24:30Z",
+       "mod_lines": [
+        "15% increased Critical Damage Bonus",
+        "5% increased Block chance",
+        "10% increased Magnitude of Bleeding you inflict",
+        "Gain 3 Rage when Hit by an Enemy"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.1414,
+       "similarity_weight": 0.825
+      },
+      {
+       "id": "3619d56c027cc8c33307e9a9ca28cf1459679c298750c2126c6480f58ebadade",
+       "name": "Foe Glisten",
+       "base": "Ruby",
+       "price_amount": 11.0,
+       "price_currency": "exalted",
+       "price_exalted": 11.0,
+       "ilvl": 43,
+       "req_level": null,
+       "account": "Akazualele#2252",
+       "indexed_at": "2026-12-22T07:50:25Z",
+       "mod_lines": [
+        "12% increased Critical Damage Bonus",
+        "6% increased Block chance",
+        "9% increased Magnitude of Bleeding you inflict",
+        "8% increased Warcry Cooldown Recovery Rate"
+       ],
+       "level_diff": 7,
+       "stat_diff": 0.1717,
+       "similarity_weight": 0.5108
+      },
+      {
+       "id": "05a32487464d7aa162ac93be09f296edc3d604d44ec6ec199560df9cf626e479",
+       "name": "Kraken Scar",
+       "base": "Ruby",
+       "price_amount": 7.0,
+       "price_currency": "chaos",
+       "price_exalted": 75.8331,
+       "ilvl": 32,
+       "req_level": null,
+       "account": "Moeske#1714",
+       "indexed_at": "2026-12-21T18:52:44Z",
+       "mod_lines": [
+        "16% increased Critical Damage Bonus",
+        "5% increased Block chance",
+        "12% increased Magnitude of Bleeding you inflict",
+        "13% increased Warcry Speed"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.1204,
+       "similarity_weight": 0.6327
+      },
+      {
+       "id": "b2f4058883d0ecc750634a144615b9f8764db39eb5f374f5723bad99e4fb2583",
+       "name": "Cataclysm Glimmer",
+       "base": "Ruby",
+       "price_amount": 7.0,
+       "price_currency": "chaos",
+       "price_exalted": 75.8331,
+       "ilvl": 36,
+       "req_level": null,
+       "account": "Billzeroth#0920",
+       "indexed_at": "2026-12-17T19:29:22Z",
+       "mod_lines": [
+        "17% increased Critical Damage Bonus",
+        "15% increased Flammability Magnitude",
+        "6% increased Block chance",
+        "8% increased Magnitude of Bleeding you inflict"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.1094,
+       "similarity_weight": 0.859
+      },
+      {
+       "id": "ea7abfb58b3c8bd28ef556eca398965bd5431c236be0723b337df1c5e63227be",
+       "name": "Fulgent Star",
+       "base": "Ruby",
+       "price_amount": 1.0,
+       "price_currency": "divine",
+       "price_exalted": 297.7,
+       "ilvl": 36,
+       "req_level": null,
+       "account": "Coldplayer_dk#9691",
+       "indexed_at": "2026-12-21T08:10:15Z",
+       "mod_lines": [
+        "15% increased Critical Damage Bonus",
+        "6% increased Block chance",
+        "12% increased Magnitude of Bleeding you inflict (desecrated)",
+        "Debilitate Enemies on Hit while you have an Emerald and a Sapphire socketed in your tree (crafted)"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.0833,
+       "similarity_weight": 0.8889
+      },
+      {
+       "id": "122768abbf77102d3c0e8f4799f3ae5fbbc7819491f787c2a126ca5ba29d1ae1",
+       "name": "Glyph Eye",
+       "base": "Ruby",
+       "price_amount": 20.0,
+       "price_currency": "divine",
+       "price_exalted": 5954.0,
+       "ilvl": 36,
+       "req_level": null,
+       "account": "delly22#0673",
+       "indexed_at": "2026-12-20T09:07:10Z",
+       "mod_lines": [
+        "12% increased Critical Damage Bonus",
+        "4% increased Block chance",
+        "8% increased Magnitude of Bleeding you inflict",
+        "9% Surpassing Chance to create an additional Fissure"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.3131,
+       "similarity_weight": 0.6804
+      }
+     ]
+    }
+   ],
+   "price": {
+    "stage": 2,
+    "label": "ilvl+-10_eff+-20",
+    "ilvl": 36,
+    "ilvl_range": {
+     "min": 26,
+     "max": 46
+    },
+    "effect_tol": 20,
+    "matched": null,
+    "error": null,
+    "total_matches": 11,
+    "fetched": 11,
+    "summary": {
+     "count": 11,
+     "min_ex": 8.0,
+     "p25_ex": 10.8333,
+     "median_ex": 10.8333,
+     "p75_ex": 75.8331,
+     "max_ex": 5954.0,
+     "unweighted_median_ex": 10.8333,
+     "median_alch": 8.6974,
+     "median_chaos": 1.0,
+     "min_alch": 6.4227,
+     "min_chaos": 0.7385,
+     "avg_similarity": 0.6728,
+     "confidence_pct": 61,
+     "confidence_components": {
+      "stage": 0.75,
+      "sample": 0.733,
+      "similarity": 0.673,
+      "spread": 0.143
+     }
+    },
+    "listings": [
+     {
+      "id": "ae2ea2b131fcbca698d4b80db3d44a429dab87e27717706ae1b15a72d3b661c2",
+      "name": "Eagle Wound",
+      "base": "Ruby",
+      "price_amount": 8.0,
+      "price_currency": "exalted",
+      "price_exalted": 8.0,
+      "ilvl": 43,
+      "req_level": null,
+      "account": "Vanilor87#6410",
+      "indexed_at": "2026-12-19T21:51:30Z",
+      "mod_lines": [
+       "16% increased Critical Damage Bonus",
+       "18% increased Flammability Magnitude",
+       "6% increased Block chance",
+       "12% increased Magnitude of Bleeding you inflict"
+      ],
+      "level_diff": 7,
+      "stat_diff": 0.0648,
+      "similarity_weight": 0.5564
+     },
+     {
+      "id": "1b890fb075d4d0461189e3cce7a0d8a1bb8540c2c54a2f1a0cf8021938d47901",
+      "name": "Luminous Essence",
+      "base": "Ruby",
+      "price_amount": 10.0,
+      "price_currency": "exalted",
+      "price_exalted": 10.0,
+      "ilvl": 33,
+      "req_level": null,
+      "account": "synn33#7011",
+      "indexed_at": "2026-12-22T02:31:05Z",
+      "mod_lines": [
+       "15% increased Critical Damage Bonus",
+       "5% increased Block chance",
+       "12% increased Magnitude of Bleeding you inflict",
+       "Banner Skills have 20% increased Duration"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.1389,
+      "similarity_weight": 0.663
+     },
+     {
+      "id": "b89d72fa672df60751aa744a4d49940a84707df7801fbdf296aba86cfed3dd9c",
+      "name": "Pandemonium Desire",
+      "base": "Ruby",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.8333,
+      "ilvl": 43,
+      "req_level": null,
+      "account": "SmirkyRabbit#1656",
+      "indexed_at": "2026-12-14T23:30:11Z",
+      "mod_lines": [
+       "15% increased Critical Damage Bonus",
+       "4% increased Block chance",
+       "10% increased Magnitude of Bleeding you inflict"
+      ],
+      "level_diff": 7,
+      "stat_diff": 0.197,
+      "similarity_weight": 0.5011
+     },
+     {
+      "id": "f7745bc5fe5eee6bde07d3a68900636d76c29a1e1977e3743629f7453be83bf0",
+      "name": "Soul Scar",
+      "base": "Ruby",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.8333,
+      "ilvl": 39,
+      "req_level": null,
+      "account": "Duh_Elite#3665",
+      "indexed_at": "2026-12-15T22:07:10Z",
+      "mod_lines": [
+       "15% increased Critical Damage Bonus",
+       "4% increased Block chance",
+       "9% increased Skill Effect Duration",
+       "8% increased Magnitude of Bleeding you inflict"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.2576,
+      "similarity_weight": 0.593
+     },
+     {
+      "id": "4f2e7e54db0b50c1751bcdf42848f3ce5525900a953931a4bf54767d562cf337",
+      "name": "Vivid Essence",
+      "base": "Ruby",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.8333,
+      "ilvl": 38,
+      "req_level": null,
+      "account": "R3AL_IIIUSION#9328",
+      "indexed_at": "2026-12-21T12:44:15Z",
+      "mod_lines": [
+       "17% increased Critical Damage Bonus",
+       "5% increased Block chance",
+       "8% increased Magnitude of Bleeding you inflict",
+       "4% increased Sand Disk Travel Distance"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.165,
+      "similarity_weight": 0.6909
+     },
+     {
+      "id": "aad674ee00378c3b970765ef0ddb6870d0317f36e4b9f2a74cbff00f20607652",
+      "name": "Blight Sliver",
+      "base": "Ruby",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.8333,
+      "ilvl": 36,
+      "req_level": null,
+      "account": "germypan#1647",
+      "indexed_at": "2026-12-19T23:24:30Z",
+      "mod_lines": [
+       "15% increased Critical Damage Bonus",
+       "5% increased Block chance",
+       "10% increased Magnitude of Bleeding you inflict",
+       "Gain 3 Rage when Hit by an Enemy"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.1414,
+      "similarity_weight": 0.825
+     },
+     {
+      "id": "3619d56c027cc8c33307e9a9ca28cf1459679c298750c2126c6480f58ebadade",
+      "name": "Foe Glisten",
+      "base": "Ruby",
+      "price_amount": 11.0,
+      "price_currency": "exalted",
+      "price_exalted": 11.0,
+      "ilvl": 43,
+      "req_level": null,
+      "account": "Akazualele#2252",
+      "indexed_at": "2026-12-22T07:50:25Z",
+      "mod_lines": [
+       "12% increased Critical Damage Bonus",
+       "6% increased Block chance",
+       "9% increased Magnitude of Bleeding you inflict",
+       "8% increased Warcry Cooldown Recovery Rate"
+      ],
+      "level_diff": 7,
+      "stat_diff": 0.1717,
+      "similarity_weight": 0.5108
+     },
+     {
+      "id": "05a32487464d7aa162ac93be09f296edc3d604d44ec6ec199560df9cf626e479",
+      "name": "Kraken Scar",
+      "base": "Ruby",
+      "price_amount": 7.0,
+      "price_currency": "chaos",
+      "price_exalted": 75.8331,
+      "ilvl": 32,
+      "req_level": null,
+      "account": "Moeske#1714",
+      "indexed_at": "2026-12-21T18:52:44Z",
+      "mod_lines": [
+       "16% increased Critical Damage Bonus",
+       "5% increased Block chance",
+       "12% increased Magnitude of Bleeding you inflict",
+       "13% increased Warcry Speed"
+      ],
+      "level_diff": 4,
+      "stat_diff": 0.1204,
+      "similarity_weight": 0.6327
+     },
+     {
+      "id": "b2f4058883d0ecc750634a144615b9f8764db39eb5f374f5723bad99e4fb2583",
+      "name": "Cataclysm Glimmer",
+      "base": "Ruby",
+      "price_amount": 7.0,
+      "price_currency": "chaos",
+      "price_exalted": 75.8331,
+      "ilvl": 36,
+      "req_level": null,
+      "account": "Billzeroth#0920",
+      "indexed_at": "2026-12-17T19:29:22Z",
+      "mod_lines": [
+       "17% increased Critical Damage Bonus",
+       "15% increased Flammability Magnitude",
+       "6% increased Block chance",
+       "8% increased Magnitude of Bleeding you inflict"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.1094,
+      "similarity_weight": 0.859
+     },
+     {
+      "id": "ea7abfb58b3c8bd28ef556eca398965bd5431c236be0723b337df1c5e63227be",
+      "name": "Fulgent Star",
+      "base": "Ruby",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 297.7,
+      "ilvl": 36,
+      "req_level": null,
+      "account": "Coldplayer_dk#9691",
+      "indexed_at": "2026-12-21T08:10:15Z",
+      "mod_lines": [
+       "15% increased Critical Damage Bonus",
+       "6% increased Block chance",
+       "12% increased Magnitude of Bleeding you inflict (desecrated)",
+       "Debilitate Enemies on Hit while you have an Emerald and a Sapphire socketed in your tree (crafted)"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.0833,
+      "similarity_weight": 0.8889
+     },
+     {
+      "id": "122768abbf77102d3c0e8f4799f3ae5fbbc7819491f787c2a126ca5ba29d1ae1",
+      "name": "Glyph Eye",
+      "base": "Ruby",
+      "price_amount": 20.0,
+      "price_currency": "divine",
+      "price_exalted": 5954.0,
+      "ilvl": 36,
+      "req_level": null,
+      "account": "delly22#0673",
+      "indexed_at": "2026-12-20T09:07:10Z",
+      "mod_lines": [
+       "12% increased Critical Damage Bonus",
+       "4% increased Block chance",
+       "8% increased Magnitude of Bleeding you inflict",
+       "9% Surpassing Chance to create an additional Fissure"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.3131,
+      "similarity_weight": 0.6804
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "label": "Spirit Blood",
+   "parsed": {
+    "name": "Spirit Blood",
+    "base_type": "Veiled Mask",
+    "rarity": "rare",
+    "item_level": 36,
+    "category": "armour.helmet",
+    "mods": 5,
+    "matched_mods": 5,
+    "unrecognized_mods": [],
+    "requirements": {
+     "level": 28,
+     "strength": 0,
+     "dexterity": 23,
+     "intelligence": 23
+    }
+   },
+   "price_attempts": [
+    {
+     "stage": 0,
+     "label": "exact",
+     "ilvl": 36,
+     "ilvl_range": {
+      "min": 36,
+      "max": 36
+     },
+     "effect_tol": 0,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 1,
+     "label": "ilvl+-5_eff+-10",
+     "ilvl": 36,
+     "ilvl_range": {
+      "min": 31,
+      "max": 41
+     },
+     "effect_tol": 10,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 2,
+     "label": "ilvl+-10_eff+-20",
+     "ilvl": 36,
+     "ilvl_range": {
+      "min": 26,
+      "max": 46
+     },
+     "effect_tol": 20,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 3,
+     "label": "ilvl+-10_eff+-40",
+     "ilvl": 36,
+     "ilvl_range": {
+      "min": 26,
+      "max": 46
+     },
+     "effect_tol": 40,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 4,
+     "label": "ilvl+-10_eff+-120",
+     "ilvl": 36,
+     "ilvl_range": {
+      "min": 26,
+      "max": 46
+     },
+     "effect_tol": 120,
+     "matched": null,
+     "error": null,
+     "total_matches": 0,
+     "fetched": 0,
+     "summary": null,
+     "listings": []
+    },
+    {
+     "stage": 5,
+     "label": "drop_mods_4of5explicit_ilvl+-5_eff+-10",
+     "ilvl": 36,
+     "ilvl_range": {
+      "min": 31,
+      "max": 41
+     },
+     "effect_tol": 10,
+     "matched": null,
+     "error": null,
+     "total_matches": 1,
+     "fetched": 1,
+     "summary": {
+      "count": 1,
+      "min_ex": 3.0,
+      "p25_ex": 3.0,
+      "median_ex": 3.0,
+      "p75_ex": 3.0,
+      "max_ex": 3.0,
+      "unweighted_median_ex": 3.0,
+      "median_alch": 2.4085,
+      "median_chaos": 0.2769,
+      "min_alch": 2.4085,
+      "min_chaos": 0.2769,
+      "avg_similarity": 0.5732,
+      "confidence_pct": 55,
+      "confidence_components": {
+       "stage": 0.55,
+       "sample": 0.067,
+       "similarity": 0.573,
+       "spread": 1.0
+      }
+     },
+     "listings": [
+      {
+       "id": "4f99d1ac31f777534fa67cd00622aca23e82895ab1ea984fe1e50b7ba8b39fef",
+       "name": "Kraken Peak",
+       "base": "Veiled Mask",
+       "price_amount": 3.0,
+       "price_currency": "exalted",
+       "price_exalted": 3.0,
+       "ilvl": 35,
+       "req_level": 28,
+       "account": "dubaismurf#1647",
+       "indexed_at": "2026-12-16T03:10:23Z",
+       "mod_lines": [
+        "+60 to maximum Life (rune)",
+        "Bonded: +20 to maximum Life (rune)",
+        "Bonded: +20 to maximum Mana (rune)",
+        "+9 to Evasion Rating",
+        "+5 to maximum Energy Shield",
+        "+15 to Accuracy Rating",
+        "+21 to maximum Mana",
+        "12% increased Rarity of Items found",
+        "16% increased Critical Hit Chance",
+        "+12% to Lightning Resistance",
+        "5% increased Light Radius"
+       ],
+       "level_diff": 1,
+       "stat_diff": 0.4296,
+       "similarity_weight": 0.5732
+      }
+     ]
+    },
+    {
+     "stage": 6,
+     "label": "drop_mods_3of5explicit_ilvl+-5_eff+-10",
+     "ilvl": 36,
+     "ilvl_range": {
+      "min": 31,
+      "max": 41
+     },
+     "effect_tol": 10,
+     "matched": null,
+     "error": null,
+     "total_matches": 13,
+     "fetched": 13,
+     "summary": {
+      "count": 13,
+      "min_ex": 0.7374,
+      "p25_ex": 3.0,
+      "median_ex": 10.8333,
+      "p75_ex": 70.0,
+      "max_ex": 1488.5,
+      "unweighted_median_ex": 10.8333,
+      "median_alch": 8.6974,
+      "median_chaos": 1.0,
+      "min_alch": 0.592,
+      "min_chaos": 0.0681,
+      "avg_similarity": 0.5914,
+      "confidence_pct": 54,
+      "confidence_components": {
+       "stage": 0.55,
+       "sample": 0.867,
+       "similarity": 0.591,
+       "spread": 0.139
+      }
+     },
+     "listings": [
+      {
+       "id": "600f5357e7fbb0cf2078574bbd17c10e96b0fb2d98e01c6c11422252d01abc1c",
+       "name": "Brimstone Peak",
+       "base": "Veiled Mask",
+       "price_amount": 1.0,
+       "price_currency": "regal",
+       "price_exalted": 0.7374,
+       "ilvl": 36,
+       "req_level": 28,
+       "account": "TurboThorsten#6386",
+       "indexed_at": "2026-12-22T04:04:17Z",
+       "mod_lines": [
+        "+26 to Evasion Rating",
+        "+11 to maximum Energy Shield",
+        "+20 to maximum Life",
+        "10% increased Rarity of Items found",
+        "14% increased Critical Hit Chance",
+        "+4% to Chaos Resistance"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.1648,
+       "similarity_weight": 0.8018
+      },
+      {
+       "id": "7bfa3278c04f1fd13edb61388c2c0708be160e276998947382be48c5fb7d5c98",
+       "name": "Golem Crown",
+       "base": "Veiled Mask",
+       "price_amount": 1.0,
+       "price_currency": "exalted",
+       "price_exalted": 1.0,
+       "ilvl": 40,
+       "req_level": 28,
+       "account": "conandogg#4020",
+       "indexed_at": "2026-12-22T01:43:02Z",
+       "mod_lines": [
+        "+31 to Evasion Rating",
+        "+14 to maximum Energy Shield",
+        "+29 to maximum Life",
+        "11% increased Rarity of Items found",
+        "20% increased Critical Hit Chance",
+        "+6 to Intelligence",
+        "11.2 Life Regeneration per second"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.2239,
+       "similarity_weight": 0.5761
+      },
+      {
+       "id": "4f99d1ac31f777534fa67cd00622aca23e82895ab1ea984fe1e50b7ba8b39fef",
+       "name": "Kraken Peak",
+       "base": "Veiled Mask",
+       "price_amount": 3.0,
+       "price_currency": "exalted",
+       "price_exalted": 3.0,
+       "ilvl": 35,
+       "req_level": 28,
+       "account": "dubaismurf#1647",
+       "indexed_at": "2026-12-16T03:10:23Z",
+       "mod_lines": [
+        "+60 to maximum Life (rune)",
+        "Bonded: +20 to maximum Life (rune)",
+        "Bonded: +20 to maximum Mana (rune)",
+        "+9 to Evasion Rating",
+        "+5 to maximum Energy Shield",
+        "+15 to Accuracy Rating",
+        "+21 to maximum Mana",
+        "12% increased Rarity of Items found",
+        "16% increased Critical Hit Chance",
+        "+12% to Lightning Resistance",
+        "5% increased Light Radius"
+       ],
+       "level_diff": 1,
+       "stat_diff": 0.4296,
+       "similarity_weight": 0.5732
+      },
+      {
+       "id": "a9462defcf12fab16b839ad92bdc66aad4893d44c8232dc984e37b50de18df4b",
+       "name": "Hypnotic Visage",
+       "base": "Veiled Mask",
+       "price_amount": 3.0,
+       "price_currency": "exalted",
+       "price_exalted": 3.0,
+       "ilvl": 38,
+       "req_level": 28,
+       "account": "15_Tanawat#6305",
+       "indexed_at": "2026-12-22T13:30:42Z",
+       "mod_lines": [
+        "+13 to Evasion Rating",
+        "+14 to maximum Energy Shield",
+        "+22 to maximum Mana",
+        "9% increased Rarity of Items found",
+        "19% increased Critical Hit Chance",
+        "+11% to Cold Resistance",
+        "+12% to Lightning Resistance"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.2742,
+       "similarity_weight": 0.6206
+      },
+      {
+       "id": "a57a11ad598fa90358f189fd39b52fcb8b6dcb060fc6375d6eee0adbfcc5854f",
+       "name": "Gale Keep",
+       "base": "Veiled Mask",
+       "price_amount": 5.0,
+       "price_currency": "exalted",
+       "price_exalted": 5.0,
+       "ilvl": 31,
+       "req_level": 28,
+       "account": "VodWicked#2372",
+       "indexed_at": "2026-12-20T01:37:15Z",
+       "mod_lines": [
+        "+10% to Fire Resistance (rune)",
+        "Bonded: +20 to maximum Life (rune)",
+        "Bonded: +20 to maximum Mana (rune)",
+        "+35 to Evasion Rating",
+        "+9 to maximum Energy Shield",
+        "+33 to maximum Mana",
+        "9% increased Rarity of Items found",
+        "+19% to Lightning Resistance",
+        "10% increased Critical Hit Chance (desecrated)"
+       ],
+       "level_diff": 5,
+       "stat_diff": 0.3287,
+       "similarity_weight": 0.5018
+      },
+      {
+       "id": "9f9382c7f771f3f85fea6c84dfc58203a0070100aa6a401476ef8dfbaa130ff7",
+       "name": "Horror Crown",
+       "base": "Veiled Mask",
+       "price_amount": 5.0,
+       "price_currency": "exalted",
+       "price_exalted": 5.0,
+       "ilvl": 39,
+       "req_level": 28,
+       "account": "xI skankinH Ix#8125",
+       "indexed_at": "2026-12-20T09:35:21Z",
+       "mod_lines": [
+        "+57 to Evasion Rating",
+        "+20 to maximum Energy Shield",
+        "12% increased Rarity of Items found",
+        "+1 to Level of all Minion Skills",
+        "19% increased Critical Hit Chance",
+        "+11% to Lightning Resistance"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.3842,
+       "similarity_weight": 0.533
+      },
+      {
+       "id": "f121cd3d684e49500d670b445ef3853cad22e8cc364fdb441b4bff44e7fea875",
+       "name": "Armageddon Corona",
+       "base": "Veiled Mask",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 33,
+       "req_level": 28,
+       "account": "gotham_top_model#8037",
+       "indexed_at": "2026-12-14T10:42:02Z",
+       "mod_lines": [
+        "+46 to Evasion Rating",
+        "+21 to maximum Energy Shield",
+        "+60 to maximum Life",
+        "+61 to maximum Mana",
+        "12% increased Rarity of Items found",
+        "12% increased Critical Hit Chance"
+       ],
+       "level_diff": 3,
+       "stat_diff": 0.3936,
+       "similarity_weight": 0.529
+      },
+      {
+       "id": "4bee6279845baa33852d3c607bbaa80e2c7b1f1e8492840e7dfd046d2ab583fe",
+       "name": "Pain Shelter",
+       "base": "Veiled Mask",
+       "price_amount": 1.0,
+       "price_currency": "chaos",
+       "price_exalted": 10.8333,
+       "ilvl": 32,
+       "req_level": 28,
+       "account": "luizxo#1396",
+       "indexed_at": "2026-12-16T17:06:04Z",
+       "mod_lines": [
+        "+6 to Evasion Rating",
+        "+6 to maximum Energy Shield",
+        "13% increased Rarity of Items found",
+        "17% increased Critical Hit Chance",
+        "+20% to Cold Resistance"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.4638,
+       "similarity_weight": 0.4772
+      },
+      {
+       "id": "4d7572242cba14ab175efd31433329ff9a41475d0066abc23866f4f1a2ee0b9a",
+       "name": "Hate Cowl",
+       "base": "Veiled Mask",
+       "price_amount": 33.0,
+       "price_currency": "exalted",
+       "price_exalted": 33.0,
+       "ilvl": 36,
+       "req_level": 28,
+       "account": "nekopro#4837",
+       "indexed_at": "2026-12-18T12:01:17Z",
+       "mod_lines": [
+        "14% increased Armour, Evasion and Energy Shield (rune)",
+        "Bonded: +20 to maximum Life (rune)",
+        "Bonded: +20 to maximum Mana (rune)",
+        "+21 to Evasion Rating",
+        "+14 to maximum Energy Shield",
+        "+28 to Accuracy Rating",
+        "+43 to maximum Mana",
+        "10% increased Rarity of Items found",
+        "20% increased Critical Hit Chance",
+        "+15% to Lightning Resistance",
+        "10% increased Light Radius"
+       ],
+       "level_diff": 0,
+       "stat_diff": 0.2484,
+       "similarity_weight": 0.7286
+      },
+      {
+       "id": "5cef43489ad1eba2370f66d28e634c11418b250b858df82b49ba70d5e4376faf",
+       "name": "Chimeric Brow",
+       "base": "Veiled Mask",
+       "price_amount": 70.0,
+       "price_currency": "exalted",
+       "price_exalted": 70.0,
+       "ilvl": 32,
+       "req_level": 28,
+       "account": "stegman1#9469",
+       "indexed_at": "2026-12-22T13:11:22Z",
+       "mod_lines": [
+        "+16 to Evasion Rating",
+        "+14 to maximum Energy Shield",
+        "17% increased Evasion and Energy Shield",
+        "+62 to Accuracy Rating",
+        "+14 to maximum Life",
+        "11% increased Rarity of Items found",
+        "19% increased Critical Hit Chance",
+        "+20% to Fire Resistance"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.178,
+       "similarity_weight": 0.5999
+      },
+      {
+       "id": "4aa3dbf547c3c9bd45f12dabf0016edaed436a40bbc9237ae1c931e09af317e7",
+       "name": "Behemoth Shelter",
+       "base": "Veiled Mask",
+       "price_amount": 1.0,
+       "price_currency": "divine",
+       "price_exalted": 297.7,
+       "ilvl": 40,
+       "req_level": 28,
+       "account": "RustBite#1150",
+       "indexed_at": "2026-12-15T23:26:05Z",
+       "mod_lines": [
+        "+63 to Evasion Rating",
+        "+19 to maximum Energy Shield",
+        "+24 to maximum Life",
+        "9% increased Rarity of Items found",
+        "13% increased Critical Hit Chance",
+        "+22% to Fire Resistance",
+        "5.2 Life Regeneration per second"
+       ],
+       "level_diff": 4,
+       "stat_diff": 0.2999,
+       "similarity_weight": 0.5406
+      },
+      {
+       "id": "2fe61b52daa675c3e56a225b84def89346693571d56fd85cd1e46b4cdb9e4a6a",
+       "name": "Corpse Visor",
+       "base": "Veiled Mask",
+       "price_amount": 1.0,
+       "price_currency": "divine",
+       "price_exalted": 297.7,
+       "ilvl": 31,
+       "req_level": 28,
+       "account": "Anjogin#9114",
+       "indexed_at": "2026-12-16T10:29:43Z",
+       "mod_lines": [
+        "+32 to Evasion Rating",
+        "+12 to maximum Energy Shield",
+        "+22 to maximum Mana",
+        "13% increased Rarity of Items found",
+        "+1 to Level of all Minion Skills",
+        "17% increased Critical Hit Chance",
+        "+17% to Cold Resistance"
+       ],
+       "level_diff": 5,
+       "stat_diff": 0.3203,
+       "similarity_weight": 0.5049
+      },
+      {
+       "id": "30facdf2540e6f310cd840e9a228cba0cac602cf772d21583e356d21cac09ecd",
+       "name": "Demon Keep",
+       "base": "Veiled Mask",
+       "price_amount": 5.0,
+       "price_currency": "divine",
+       "price_exalted": 1488.5,
+       "ilvl": 38,
+       "req_level": 30,
+       "account": "Pertoluk#3573",
+       "indexed_at": "2026-12-20T16:49:57Z",
+       "mod_lines": [
+        "+18% to Fire Resistance (rune)",
+        "Bonded: +20 to maximum Life (rune)",
+        "Bonded: +20 to maximum Mana (rune)",
+        "55% increased Evasion and Energy Shield",
+        "+8 to maximum Life",
+        "8% increased Rarity of Items found",
+        "10% increased Critical Hit Chance",
+        "+10% to Lightning Resistance",
+        "+29 to Evasion Rating (desecrated)",
+        "+14 to maximum Energy Shield (desecrated)"
+       ],
+       "level_diff": 2,
+       "stat_diff": 0.1503,
+       "similarity_weight": 0.7015
+      }
+     ]
+    }
+   ],
+   "price": {
+    "stage": 6,
+    "label": "drop_mods_3of5explicit_ilvl+-5_eff+-10",
+    "ilvl": 36,
+    "ilvl_range": {
+     "min": 31,
+     "max": 41
+    },
+    "effect_tol": 10,
+    "matched": null,
+    "error": null,
+    "total_matches": 13,
+    "fetched": 13,
+    "summary": {
+     "count": 13,
+     "min_ex": 0.7374,
+     "p25_ex": 3.0,
+     "median_ex": 10.8333,
+     "p75_ex": 70.0,
+     "max_ex": 1488.5,
+     "unweighted_median_ex": 10.8333,
+     "median_alch": 8.6974,
+     "median_chaos": 1.0,
+     "min_alch": 0.592,
+     "min_chaos": 0.0681,
+     "avg_similarity": 0.5914,
+     "confidence_pct": 54,
+     "confidence_components": {
+      "stage": 0.55,
+      "sample": 0.867,
+      "similarity": 0.591,
+      "spread": 0.139
+     }
+    },
+    "listings": [
+     {
+      "id": "600f5357e7fbb0cf2078574bbd17c10e96b0fb2d98e01c6c11422252d01abc1c",
+      "name": "Brimstone Peak",
+      "base": "Veiled Mask",
+      "price_amount": 1.0,
+      "price_currency": "regal",
+      "price_exalted": 0.7374,
+      "ilvl": 36,
+      "req_level": 28,
+      "account": "TurboThorsten#6386",
+      "indexed_at": "2026-12-22T04:04:17Z",
+      "mod_lines": [
+       "+26 to Evasion Rating",
+       "+11 to maximum Energy Shield",
+       "+20 to maximum Life",
+       "10% increased Rarity of Items found",
+       "14% increased Critical Hit Chance",
+       "+4% to Chaos Resistance"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.1648,
+      "similarity_weight": 0.8018
+     },
+     {
+      "id": "7bfa3278c04f1fd13edb61388c2c0708be160e276998947382be48c5fb7d5c98",
+      "name": "Golem Crown",
+      "base": "Veiled Mask",
+      "price_amount": 1.0,
+      "price_currency": "exalted",
+      "price_exalted": 1.0,
+      "ilvl": 40,
+      "req_level": 28,
+      "account": "conandogg#4020",
+      "indexed_at": "2026-12-22T01:43:02Z",
+      "mod_lines": [
+       "+31 to Evasion Rating",
+       "+14 to maximum Energy Shield",
+       "+29 to maximum Life",
+       "11% increased Rarity of Items found",
+       "20% increased Critical Hit Chance",
+       "+6 to Intelligence",
+       "11.2 Life Regeneration per second"
+      ],
+      "level_diff": 4,
+      "stat_diff": 0.2239,
+      "similarity_weight": 0.5761
+     },
+     {
+      "id": "4f99d1ac31f777534fa67cd00622aca23e82895ab1ea984fe1e50b7ba8b39fef",
+      "name": "Kraken Peak",
+      "base": "Veiled Mask",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 35,
+      "req_level": 28,
+      "account": "dubaismurf#1647",
+      "indexed_at": "2026-12-16T03:10:23Z",
+      "mod_lines": [
+       "+60 to maximum Life (rune)",
+       "Bonded: +20 to maximum Life (rune)",
+       "Bonded: +20 to maximum Mana (rune)",
+       "+9 to Evasion Rating",
+       "+5 to maximum Energy Shield",
+       "+15 to Accuracy Rating",
+       "+21 to maximum Mana",
+       "12% increased Rarity of Items found",
+       "16% increased Critical Hit Chance",
+       "+12% to Lightning Resistance",
+       "5% increased Light Radius"
+      ],
+      "level_diff": 1,
+      "stat_diff": 0.4296,
+      "similarity_weight": 0.5732
+     },
+     {
+      "id": "a9462defcf12fab16b839ad92bdc66aad4893d44c8232dc984e37b50de18df4b",
+      "name": "Hypnotic Visage",
+      "base": "Veiled Mask",
+      "price_amount": 3.0,
+      "price_currency": "exalted",
+      "price_exalted": 3.0,
+      "ilvl": 38,
+      "req_level": 28,
+      "account": "15_Tanawat#6305",
+      "indexed_at": "2026-12-22T13:30:42Z",
+      "mod_lines": [
+       "+13 to Evasion Rating",
+       "+14 to maximum Energy Shield",
+       "+22 to maximum Mana",
+       "9% increased Rarity of Items found",
+       "19% increased Critical Hit Chance",
+       "+11% to Cold Resistance",
+       "+12% to Lightning Resistance"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.2742,
+      "similarity_weight": 0.6206
+     },
+     {
+      "id": "a57a11ad598fa90358f189fd39b52fcb8b6dcb060fc6375d6eee0adbfcc5854f",
+      "name": "Gale Keep",
+      "base": "Veiled Mask",
+      "price_amount": 5.0,
+      "price_currency": "exalted",
+      "price_exalted": 5.0,
+      "ilvl": 31,
+      "req_level": 28,
+      "account": "VodWicked#2372",
+      "indexed_at": "2026-12-20T01:37:15Z",
+      "mod_lines": [
+       "+10% to Fire Resistance (rune)",
+       "Bonded: +20 to maximum Life (rune)",
+       "Bonded: +20 to maximum Mana (rune)",
+       "+35 to Evasion Rating",
+       "+9 to maximum Energy Shield",
+       "+33 to maximum Mana",
+       "9% increased Rarity of Items found",
+       "+19% to Lightning Resistance",
+       "10% increased Critical Hit Chance (desecrated)"
+      ],
+      "level_diff": 5,
+      "stat_diff": 0.3287,
+      "similarity_weight": 0.5018
+     },
+     {
+      "id": "9f9382c7f771f3f85fea6c84dfc58203a0070100aa6a401476ef8dfbaa130ff7",
+      "name": "Horror Crown",
+      "base": "Veiled Mask",
+      "price_amount": 5.0,
+      "price_currency": "exalted",
+      "price_exalted": 5.0,
+      "ilvl": 39,
+      "req_level": 28,
+      "account": "xI skankinH Ix#8125",
+      "indexed_at": "2026-12-20T09:35:21Z",
+      "mod_lines": [
+       "+57 to Evasion Rating",
+       "+20 to maximum Energy Shield",
+       "12% increased Rarity of Items found",
+       "+1 to Level of all Minion Skills",
+       "19% increased Critical Hit Chance",
+       "+11% to Lightning Resistance"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.3842,
+      "similarity_weight": 0.533
+     },
+     {
+      "id": "f121cd3d684e49500d670b445ef3853cad22e8cc364fdb441b4bff44e7fea875",
+      "name": "Armageddon Corona",
+      "base": "Veiled Mask",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.8333,
+      "ilvl": 33,
+      "req_level": 28,
+      "account": "gotham_top_model#8037",
+      "indexed_at": "2026-12-14T10:42:02Z",
+      "mod_lines": [
+       "+46 to Evasion Rating",
+       "+21 to maximum Energy Shield",
+       "+60 to maximum Life",
+       "+61 to maximum Mana",
+       "12% increased Rarity of Items found",
+       "12% increased Critical Hit Chance"
+      ],
+      "level_diff": 3,
+      "stat_diff": 0.3936,
+      "similarity_weight": 0.529
+     },
+     {
+      "id": "4bee6279845baa33852d3c607bbaa80e2c7b1f1e8492840e7dfd046d2ab583fe",
+      "name": "Pain Shelter",
+      "base": "Veiled Mask",
+      "price_amount": 1.0,
+      "price_currency": "chaos",
+      "price_exalted": 10.8333,
+      "ilvl": 32,
+      "req_level": 28,
+      "account": "luizxo#1396",
+      "indexed_at": "2026-12-16T17:06:04Z",
+      "mod_lines": [
+       "+6 to Evasion Rating",
+       "+6 to maximum Energy Shield",
+       "13% increased Rarity of Items found",
+       "17% increased Critical Hit Chance",
+       "+20% to Cold Resistance"
+      ],
+      "level_diff": 4,
+      "stat_diff": 0.4638,
+      "similarity_weight": 0.4772
+     },
+     {
+      "id": "4d7572242cba14ab175efd31433329ff9a41475d0066abc23866f4f1a2ee0b9a",
+      "name": "Hate Cowl",
+      "base": "Veiled Mask",
+      "price_amount": 33.0,
+      "price_currency": "exalted",
+      "price_exalted": 33.0,
+      "ilvl": 36,
+      "req_level": 28,
+      "account": "nekopro#4837",
+      "indexed_at": "2026-12-18T12:01:17Z",
+      "mod_lines": [
+       "14% increased Armour, Evasion and Energy Shield (rune)",
+       "Bonded: +20 to maximum Life (rune)",
+       "Bonded: +20 to maximum Mana (rune)",
+       "+21 to Evasion Rating",
+       "+14 to maximum Energy Shield",
+       "+28 to Accuracy Rating",
+       "+43 to maximum Mana",
+       "10% increased Rarity of Items found",
+       "20% increased Critical Hit Chance",
+       "+15% to Lightning Resistance",
+       "10% increased Light Radius"
+      ],
+      "level_diff": 0,
+      "stat_diff": 0.2484,
+      "similarity_weight": 0.7286
+     },
+     {
+      "id": "5cef43489ad1eba2370f66d28e634c11418b250b858df82b49ba70d5e4376faf",
+      "name": "Chimeric Brow",
+      "base": "Veiled Mask",
+      "price_amount": 70.0,
+      "price_currency": "exalted",
+      "price_exalted": 70.0,
+      "ilvl": 32,
+      "req_level": 28,
+      "account": "stegman1#9469",
+      "indexed_at": "2026-12-22T13:11:22Z",
+      "mod_lines": [
+       "+16 to Evasion Rating",
+       "+14 to maximum Energy Shield",
+       "17% increased Evasion and Energy Shield",
+       "+62 to Accuracy Rating",
+       "+14 to maximum Life",
+       "11% increased Rarity of Items found",
+       "19% increased Critical Hit Chance",
+       "+20% to Fire Resistance"
+      ],
+      "level_diff": 4,
+      "stat_diff": 0.178,
+      "similarity_weight": 0.5999
+     },
+     {
+      "id": "4aa3dbf547c3c9bd45f12dabf0016edaed436a40bbc9237ae1c931e09af317e7",
+      "name": "Behemoth Shelter",
+      "base": "Veiled Mask",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 297.7,
+      "ilvl": 40,
+      "req_level": 28,
+      "account": "RustBite#1150",
+      "indexed_at": "2026-12-15T23:26:05Z",
+      "mod_lines": [
+       "+63 to Evasion Rating",
+       "+19 to maximum Energy Shield",
+       "+24 to maximum Life",
+       "9% increased Rarity of Items found",
+       "13% increased Critical Hit Chance",
+       "+22% to Fire Resistance",
+       "5.2 Life Regeneration per second"
+      ],
+      "level_diff": 4,
+      "stat_diff": 0.2999,
+      "similarity_weight": 0.5406
+     },
+     {
+      "id": "2fe61b52daa675c3e56a225b84def89346693571d56fd85cd1e46b4cdb9e4a6a",
+      "name": "Corpse Visor",
+      "base": "Veiled Mask",
+      "price_amount": 1.0,
+      "price_currency": "divine",
+      "price_exalted": 297.7,
+      "ilvl": 31,
+      "req_level": 28,
+      "account": "Anjogin#9114",
+      "indexed_at": "2026-12-16T10:29:43Z",
+      "mod_lines": [
+       "+32 to Evasion Rating",
+       "+12 to maximum Energy Shield",
+       "+22 to maximum Mana",
+       "13% increased Rarity of Items found",
+       "+1 to Level of all Minion Skills",
+       "17% increased Critical Hit Chance",
+       "+17% to Cold Resistance"
+      ],
+      "level_diff": 5,
+      "stat_diff": 0.3203,
+      "similarity_weight": 0.5049
+     },
+     {
+      "id": "30facdf2540e6f310cd840e9a228cba0cac602cf772d21583e356d21cac09ecd",
+      "name": "Demon Keep",
+      "base": "Veiled Mask",
+      "price_amount": 5.0,
+      "price_currency": "divine",
+      "price_exalted": 1488.5,
+      "ilvl": 38,
+      "req_level": 30,
+      "account": "Pertoluk#3573",
+      "indexed_at": "2026-12-20T16:49:57Z",
+      "mod_lines": [
+       "+18% to Fire Resistance (rune)",
+       "Bonded: +20 to maximum Life (rune)",
+       "Bonded: +20 to maximum Mana (rune)",
+       "55% increased Evasion and Energy Shield",
+       "+8 to maximum Life",
+       "8% increased Rarity of Items found",
+       "10% increased Critical Hit Chance",
+       "+10% to Lightning Resistance",
+       "+29 to Evasion Rating (desecrated)",
+       "+14 to maximum Energy Shield (desecrated)"
+      ],
+      "level_diff": 2,
+      "stat_diff": 0.1503,
+      "similarity_weight": 0.7015
+     }
+    ]
+   },
+   "pob": {
+    "all_slots": [
+     {
+      "dps": 7705.3,
+      "ehp": 3903.0,
+      "life": 1088,
+      "es": 53,
+      "evasion": 2399,
+      "res": [
+       65,
+       62,
+       69,
+       0
+      ],
+      "mana": 351,
+      "mana_s": -33.51,
+      "spirit": [
+       60,
+       60
+      ],
+      "attrs_met": true,
+      "str_dex_int": [
+       27,
+       115,
+       25
+      ],
+      "req": [
+       25,
+       82,
+       23
+      ],
+      "slot": "Helmet",
+      "dps_pct": 0.87,
+      "ehp_pct": -21.7
+     }
+    ],
+    "best": {
+     "dps": 7705.3,
+     "ehp": 3903.0,
+     "life": 1088,
+     "es": 53,
+     "evasion": 2399,
+     "res": [
+      65,
+      62,
+      69,
+      0
+     ],
+     "mana": 351,
+     "mana_s": -33.51,
+     "spirit": [
+      60,
+      60
+     ],
+     "attrs_met": true,
+     "str_dex_int": [
+      27,
+      115,
+      25
+     ],
+     "req": [
+      25,
+      82,
+      23
+     ],
+     "slot": "Helmet",
+     "dps_pct": 0.87,
+     "ehp_pct": -21.7
+    }
+   }
+  }
+ ]
+}
