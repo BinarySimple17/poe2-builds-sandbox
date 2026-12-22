@@ -1,0 +1,280 @@
+items: 20 | league: Conquerors of Wraeclast | min_matches: 10
+rates: 1 chaos=10.833302999999999 ex, 1 alch=1.2455768 ex
+Build slot ninja_char12: level=51 DPS=7,639 EHP=4,985 life=1169 res=[65, 75, 69, 0] attrs=True
+
+=== [0] Monstrous Artisans
+  rare Sectioned Bracers ilvl=44 category=armour.gloves mods=4 matched=4
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=1      fetched=1  summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 1, 'confidence_pct': 69}
+    stage 2 ilvl+-10_eff+-20                         total=1      fetched=1  summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 1, 'confidence_pct': 64}
+    stage 3 ilvl+-10_eff+-40                         total=1      fetched=1  summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 1, 'confidence_pct': 58}
+Trade2 pacer: pause 3.8s (limits 4/10s)
+    stage 4 ilvl+-10_eff+-120                        total=1      fetched=1  summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 1, 'confidence_pct': 53}
+    stage 5 drop_mods_3of4explicit_ilvl+-5_eff+-10   total=4      fetched=4  summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 4, 'confidence_pct': 44}
+    stage 6 base_rarity_ilvl+-5                      total=1000   fetched=20 summary={'median_alch': 0.592, 'median_ex': 0.7374, 'median_chaos': 0.0681, 'count': 20, 'confidence_pct': 67}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.592 alch / 0.7374 ex / 0.0681 chaos (total matches=1000, conf=67%, sim=0.7933)
+  POB Gloves: DPS 7,726 (+1.1%) EHP 4,288 (-14.0%) attrs=True res=[65, 65, 56, 0]
+
+=== [1] Cursed Glint
+  rare Hunter Hood ilvl=44 category=armour.helmet mods=5 matched=5
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 2.7s (limits 4/10s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.6s (limits 4/10s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.9s (limits 4/10s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.6s (limits 4/10s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 31.7s (limits 4/10s, 12/60s)
+    stage 5 drop_mods_4of5explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 12/60s)
+    stage 6 drop_mods_3of5explicit_ilvl+-5_eff+-10   total=2      fetched=2  summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 2, 'confidence_pct': 45}
+    stage 7 base_rarity_ilvl+-5                      total=1411   fetched=20 summary={'median_alch': 0.592, 'median_ex': 0.7374, 'median_chaos': 0.0681, 'count': 20, 'confidence_pct': 69}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.592 alch / 0.7374 ex / 0.0681 chaos (total matches=1411, conf=69%, sim=0.6534)
+  POB Helmet: DPS 7,766 (+1.7%) EHP 3,926 (-21.2%) attrs=True res=[65, 62, 69, 0]
+
+=== [2] Whisper of the Brotherhood
+  unique Sapphire Ring ilvl=44 category=accessory.ring mods=5 matched=5
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 4.1s (limits 4/10s, 12/60s)
+    stage 1 ilvl+-5_eff+-10                          total=278    fetched=20 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 20, 'confidence_pct': 88}
+  PRICE [ilvl+-5_eff+-10] n=20 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=278, conf=88%, sim=0.6761)
+  POB Ring 2: DPS 7,683 (+0.6%) EHP 4,383 (-12.1%) attrs=True res=[65, 75, 46, 0]
+
+=== [3] Beast Edge
+  rare Winged Spear ilvl=44 category=weapon.spear mods=5 matched=4
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.3s (limits 12/60s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.8s (limits 4/10s, 12/60s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 2.7s (limits 4/10s, 12/60s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.3s (limits 4/10s, 12/60s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.6s (limits 4/10s, 12/60s)
+    stage 5 drop_mods_3of4explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.5s (limits 4/10s, 12/60s)
+    stage 6 base_rarity_ilvl+-5                      total=43     fetched=20 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 20, 'confidence_pct': 68}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=43, conf=68%, sim=0.6393)
+  POB Weapon 1: DPS 0 (-100.0%) EHP 4,760 (-4.5%) attrs=True res=[65, 75, 69, 0]
+
+=== [4] Corpse Desiccation
+  rare Cultist Bow ilvl=46 category=weapon.bow mods=5 matched=5
+Trade2 pacer: pause 31.2s (limits 4/10s, 12/60s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 178.3s (limits 12/60s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=5      fetched=5  summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 5, 'confidence_pct': 53}
+    stage 3 ilvl+-10_eff+-40                         total=10     fetched=10 summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 10, 'confidence_pct': 46}
+  PRICE [ilvl+-10_eff+-40] n=10 median: 8.6974 alch / 10.8333 ex / 1.0 chaos (total matches=10, conf=46%, sim=0.4332)
+  POB Weapon 1: DPS 4,934 (-35.4%) EHP 4,985 (+0.0%) attrs=True res=[65, 75, 69, 0]
+
+=== [5] Healthy Pearl Ring of the Leech
+  magic Pearl Ring ilvl=44 category=accessory.ring mods=3 matched=3
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.5s (limits 4/10s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.5s (limits 4/10s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=1      fetched=1  summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 1, 'confidence_pct': 59}
+    stage 3 ilvl+-10_eff+-40                         total=3      fetched=3  summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 3, 'confidence_pct': 38}
+Trade2 pacer: pause 1.9s (limits 4/10s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=11     fetched=11 summary={'median_alch': 1.6057, 'median_ex': 2.0, 'median_chaos': 0.1846, 'count': 11, 'confidence_pct': 47}
+  PRICE [ilvl+-10_eff+-120] n=11 median: 1.6057 alch / 2.0 ex / 0.1846 chaos (total matches=11, conf=47%, sim=0.5164)
+  POB Ring 2: DPS 7,179 (-6.0%) EHP 4,495 (-9.8%) attrs=True res=[65, 75, 46, 0]
+
+=== [6] Recovering Mail Belt of the Gorilla
+  magic Mail Belt ilvl=44 category=accessory.belt mods=4 matched=4
+Trade2 pacer: pause 0.3s (limits 4/10s, 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.3s (limits 4/10s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=1      fetched=1  summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 1, 'confidence_pct': 66}
+Trade2 pacer: pause 0.6s (limits 4/10s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=3      fetched=3  summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 3, 'confidence_pct': 44}
+Trade2 pacer: pause 1.7s (limits 4/10s, 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=3      fetched=3  summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 3, 'confidence_pct': 38}
+Trade2 pacer: pause 29.5s (limits 4/10s, 12/60s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=2      fetched=2  summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 2, 'confidence_pct': 32}
+    stage 5 drop_mods_1of2explicit_ilvl+-5_eff+-10   total=29     fetched=20 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 20, 'confidence_pct': 70}
+  PRICE [drop_mods_1of2explicit_ilvl+-5_eff+-10] n=20 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=29, conf=70%, sim=0.6018)
+  POB Belt: DPS 7,639 (+0.0%) EHP 4,360 (-12.5%) attrs=True res=[46, 75, 46, 0]
+
+=== [7] Hateful Fortification
+  rare Ridged Buckler ilvl=44 category=armour.buckler mods=7 matched=6
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.6s (limits 12/60s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.4s (limits 4/10s, 12/60s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.0s (limits 4/10s, 12/60s, 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.5s (limits 4/10s, 12/60s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.7s (limits 4/10s, 12/60s, 25/300s)
+    stage 5 drop_mods_5of6explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.5s (limits 4/10s, 12/60s, 25/300s)
+    stage 6 drop_mods_4of6explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.2s (limits 4/10s, 12/60s, 25/300s)
+    stage 7 drop_mods_3of6explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.8s (limits 4/10s, 12/60s, 25/300s)
+    stage 8 base_rarity_ilvl+-5                      total=93     fetched=20 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 20, 'confidence_pct': 65}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=93, conf=65%, sim=0.5229)
+  POB: no slot mapping for category armour.buckler
+
+=== [8] Superior Slaughter Blade
+  normal Slaughter Blade ilvl=49 category=weapon.onesword mods=0 matched=0
+Trade2 pacer: pause 0.7s (limits 4/10s, 12/60s)
+    stage 0 exact                                    total=4      fetched=4  summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 4, 'confidence_pct': 67}
+Trade2 pacer: pause 30.0s (limits 4/10s, 12/60s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=35     fetched=20 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 20, 'confidence_pct': 88}
+  PRICE [ilvl+-5_eff+-10] n=20 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=35, conf=88%, sim=0.8162)
+  POB: no slot mapping for category weapon.onesword
+
+=== [9] Foreseeing Brow
+  rare Jade Tiara ilvl=50 category=armour.helmet mods=5 matched=5
+Trade2 pacer: pause 177.1s (limits 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.5s (limits 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.1s (limits 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.6s (limits 4/10s, 25/300s)
+GGG rate limit for trade-search-request-limit. Waiting 9.1 seconds.
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+    stage 5 drop_mods_4of5explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+    stage 6 drop_mods_3of5explicit_ilvl+-5_eff+-10   total=62     fetched=20 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 20, 'confidence_pct': 76}
+  PRICE [drop_mods_3of5explicit_ilvl+-5_eff+-10] n=20 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=62, conf=76%, sim=0.6829)
+  POB Helmet: DPS 7,639 (+0.0%) EHP 4,085 (-18.1%) attrs=False res=[65, 62, 69, 0]
+
+=== [10] Scout's Vest of the Kiln
+  magic Scout's Vest ilvl=44 category=armour.chest mods=1 matched=1
+    stage 0 exact                                    total=1      fetched=1  summary={'median_alch': 239.0057, 'median_ex': 297.7, 'median_chaos': 27.4801, 'count': 1, 'confidence_pct': 81}
+    stage 1 ilvl+-5_eff+-10                          total=9      fetched=9  summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 9, 'confidence_pct': 81}
+Trade2 pacer: pause 1.0s (limits 4/10s)
+    stage 2 ilvl+-10_eff+-20                         total=19     fetched=19 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 19, 'confidence_pct': 77}
+  PRICE [ilvl+-10_eff+-20] n=19 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=19, conf=77%, sim=0.5767)
+  POB Body Armour: DPS 7,639 (+0.0%) EHP 4,174 (-16.3%) attrs=True res=[70, 75, 58, 0]
+
+=== [11] Blood Render
+  rare Plate Gauntlets ilvl=48 category=armour.gloves mods=5 matched=5
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.3s (limits 4/10s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 21.3s (limits 4/10s, 12/60s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.8s (limits 12/60s, 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.6s (limits 12/60s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.6s (limits 12/60s, 25/300s)
+    stage 5 drop_mods_4of5explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.5s (limits 4/10s, 12/60s, 25/300s)
+    stage 6 drop_mods_3of5explicit_ilvl+-5_eff+-10   total=13     fetched=13 summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 13, 'confidence_pct': 56}
+  PRICE [drop_mods_3of5explicit_ilvl+-5_eff+-10] n=13 median: 8.6974 alch / 10.8333 ex / 1.0 chaos (total matches=13, conf=56%, sim=0.6362)
+  POB Gloves: DPS 7,638 (-0.0%) EHP 4,582 (-8.1%) attrs=False res=[75, 65, 45, 0]
+
+=== [12] Potent Lapis Amulet of the Fox
+  magic Lapis Amulet ilvl=46 category=accessory.amulet mods=3 matched=3
+Trade2 pacer: pause 8.5s (limits 4/10s, 12/60s, 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 4.0s (limits 12/60s)
+    stage 2 ilvl+-10_eff+-20                         total=3      fetched=3  summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 3, 'confidence_pct': 52}
+    stage 3 ilvl+-10_eff+-40                         total=8      fetched=8  summary={'median_alch': 1.6057, 'median_ex': 2.0, 'median_chaos': 0.1846, 'count': 8, 'confidence_pct': 47}
+Trade2 pacer: pause 1.2s (limits 4/10s, 12/60s)
+    stage 4 ilvl+-10_eff+-120                        total=15     fetched=15 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 15, 'confidence_pct': 50}
+  PRICE [ilvl+-10_eff+-120] n=15 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=15, conf=50%, sim=0.4979)
+  POB Amulet: DPS 7,639 (+0.0%) EHP 3,993 (-19.9%) attrs=True res=[50, 59, 69, 0]
+
+=== [13] Charged Prismatic Ring of the Listener
+  magic Prismatic Ring ilvl=44 category=accessory.ring mods=3 matched=3
+Trade2 pacer: pause 0.3s (limits 12/60s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.3s (limits 4/10s, 12/60s)
+    stage 1 ilvl+-5_eff+-10                          total=2      fetched=2  summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 2, 'confidence_pct': 70}
+Trade2 pacer: pause 21.1s (limits 4/10s, 12/60s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=15     fetched=15 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 15, 'confidence_pct': 63}
+  PRICE [ilvl+-10_eff+-20] n=15 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=15, conf=63%, sim=0.5149)
+  POB Ring 2: DPS 7,279 (-4.7%) EHP 4,688 (-6.0%) attrs=True res=[73, 75, 54, 0]
+
+=== [14] Windy Bane
+  rare Voltfang Talisman ilvl=48 category=weapon.talisman mods=5 matched=5
+Trade2 pacer: pause 177.1s (limits 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.5s (limits 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.1s (limits 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.3s (limits 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.7s (limits 4/10s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 9.8s (limits 4/10s, 25/300s)
+    stage 5 drop_mods_3of4explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+    stage 6 base_rarity_ilvl+-5                      total=9085   fetched=20 summary={'median_alch': 0.53, 'median_ex': 0.6602, 'median_chaos': 0.0609, 'count': 20, 'confidence_pct': 64}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.53 alch / 0.6602 ex / 0.0609 chaos (total matches=9085, conf=64%, sim=0.7049)
+  POB: no slot mapping for category weapon.talisman
+
+=== [15] Enchanted Stellar Amulet
+  magic Stellar Amulet ilvl=44 category=accessory.amulet mods=2 matched=2
+Trade2 pacer: pause 2.0s (limits 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.4s (limits 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=101    fetched=20 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 20, 'confidence_pct': 84}
+  PRICE [ilvl+-5_eff+-10] n=20 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=101, conf=84%, sim=0.6602)
+  POB Amulet: DPS 7,639 (+0.0%) EHP 3,714 (-25.5%) attrs=True res=[50, 59, 69, 0]
+
+=== [16] Beryl Amethyst Ring of the Fox
+  magic Amethyst Ring ilvl=44 category=accessory.ring mods=3 matched=3
+GGG rate limit for trade-search-request-limit. Waiting 296.9 seconds.
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=3      fetched=3  summary={'median_alch': 2.4085, 'median_ex': 3.0, 'median_chaos': 0.2769, 'count': 3, 'confidence_pct': 53}
+    stage 2 ilvl+-10_eff+-20                         total=10     fetched=10 summary={'median_alch': 0.8028, 'median_ex': 1.0, 'median_chaos': 0.0923, 'count': 10, 'confidence_pct': 61}
+  PRICE [ilvl+-10_eff+-20] n=10 median: 0.8028 alch / 1.0 ex / 0.0923 chaos (total matches=10, conf=61%, sim=0.5745)
+  POB Ring 2: DPS 7,179 (-6.0%) EHP 4,439 (-10.9%) attrs=True res=[65, 75, 46, 8]
+
+=== [17] Strong Lizardscale Boots
+  magic Lizardscale Boots ilvl=44 category=armour.boots mods=1 matched=1
+    stage 0 exact                                    total=0      fetched=0  summary=None
+GGG rate limit for trade-search-request-limit. Waiting 10.7 seconds.
+    stage 1 ilvl+-5_eff+-10                          total=6      fetched=6  summary={'median_alch': 1.6057, 'median_ex': 2.0, 'median_chaos': 0.1846, 'count': 6, 'confidence_pct': 64}
+    stage 2 ilvl+-10_eff+-20                         total=23     fetched=20 summary={'median_alch': 1.0, 'median_ex': 1.2456, 'median_chaos': 0.115, 'count': 20, 'confidence_pct': 75}
+  PRICE [ilvl+-10_eff+-20] n=20 median: 1.0 alch / 1.2456 ex / 0.115 chaos (total matches=23, conf=75%, sim=0.7122)
+  POB Boots: DPS 7,639 (+0.0%) EHP 4,768 (-4.3%) attrs=True res=[65, 61, 69, 0]
+
+=== [18] Demon Impaler
+  rare Sacral Quiver ilvl=53 category=armour.quiver mods=7 matched=7
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+    stage 2 ilvl+-10_eff+-20                         total=1      fetched=1  summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 1, 'confidence_pct': 63}
+Trade2 pacer: pause 4.9s (limits 4/10s)
+GGG rate limit for trade-search-request-limit. Waiting 56.0 seconds.
+    stage 3 ilvl+-10_eff+-40                         total=1      fetched=1  summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 1, 'confidence_pct': 58}
+    stage 4 ilvl+-10_eff+-120                        total=1      fetched=1  summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 1, 'confidence_pct': 53}
+    stage 5 drop_mods_5of6explicit_ilvl+-5_eff+-10   total=2      fetched=2  summary={'median_alch': 24.0852, 'median_ex': 30.0, 'median_chaos': 2.7692, 'count': 2, 'confidence_pct': 51}
+    stage 6 drop_mods_4of6explicit_ilvl+-5_eff+-10   total=4      fetched=4  summary={'median_alch': 8.6974, 'median_ex': 10.8333, 'median_chaos': 1.0, 'count': 4, 'confidence_pct': 50}
+    stage 7 drop_mods_3of6explicit_ilvl+-5_eff+-10   total=28     fetched=20 summary={'median_alch': 4.0142, 'median_ex': 5.0, 'median_chaos': 0.4615, 'count': 20, 'confidence_pct': 63}
+  PRICE [drop_mods_3of6explicit_ilvl+-5_eff+-10] n=20 median: 4.0142 alch / 5.0 ex / 0.4615 chaos (total matches=28, conf=63%, sim=0.6527)
+  POB Weapon 2: DPS 7,639 (+0.0%) EHP 4,985 (+0.0%) attrs=True res=[65, 75, 69, 0]
+
+=== [19] Agony Hold
+  rare Spined Bracers ilvl=38 category=armour.gloves mods=7 matched=6
+Trade2 pacer: pause 0.1s (limits 4/10s)
+GGG rate limit for trade-search-request-limit. Waiting 56.0 seconds.
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 5.5s (limits 4/10s)
+    stage 5 drop_mods_5of6explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+    stage 6 drop_mods_4of6explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+    stage 7 drop_mods_3of6explicit_ilvl+-5_eff+-10   total=7      fetched=7  summary={'median_alch': 17.3948, 'median_ex': 21.6666, 'median_chaos': 2.0, 'count': 7, 'confidence_pct': 47}
+    stage 8 base_rarity_ilvl+-5                      total=2012   fetched=20 summary={'median_alch': 0.592, 'median_ex': 0.7374, 'median_chaos': 0.0681, 'count': 20, 'confidence_pct': 69}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.592 alch / 0.7374 ex / 0.0681 chaos (total matches=2012, conf=69%, sim=0.658)
+  POB Gloves: DPS 7,639 (+0.0%) EHP 4,940 (-0.9%) attrs=True res=[65, 75, 67, 0]
+
+saved F:\JAVA\POE2\reports\items_batch_eval_rest.json
