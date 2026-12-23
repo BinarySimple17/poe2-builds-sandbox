@@ -60,13 +60,13 @@ from trade_pacer import (  # noqa: E402
     TradeSearchPacer,
     parse_rate_windows,
 )
+from trade_stats_overlay import load_bundle_with_latest_stats  # noqa: E402
 from poe2brain.trade.item_parser import (  # noqa: E402
     parse_clipboard_item,
     parsed_item_to_pob2_text,
     resolve_trade_category,
 )
 from poe2brain.trade.trade2_client import Trade2Client  # noqa: E402
-from poe2brain.trade.ee2_bundle import get_default_bundle  # noqa: E402
 from poe2brain.trade.stat_matcher import (  # noqa: E402
     match_item_trade_mods,
     cap_unauth_stat_groups,
@@ -742,7 +742,7 @@ def main():
     except Exception as e:  # noqa: BLE001
         log(f"rates fallback: {e!r}")
 
-    bundle = get_default_bundle()
+    bundle = load_bundle_with_latest_stats(C.cache_dir())
     fit = None if (args.no_pob or not args.slot) else BuildFit(args.slot)
     global SEARCH_PACER
     SEARCH_PACER = TradeSearchPacer(

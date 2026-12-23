@@ -1,0 +1,519 @@
+Item Class: Crossbows
+Rarity: Magic
+Legionnaire's Cumbrous Crossbow of the Marksman
+Cumbrous Crossbow
+--------
+Quality: +11% (augmented)
+Physical Damage: 39-152 (augmented)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.50
+Reload Time: 0.90
+--------
+Requires: Level 54, 53 Str, 53 Dex
+--------
+Item Level: 56
+--------
++1 to Ballista Totem Limit (implicit)
+--------
+52(45-54)% increased Physical Damage
++98(98-123) to Accuracy Rating
++4 to Level of all Projectile Skills
+
+Item Class: Boots
+Rarity: Rare
+Unwilling Reach
+Steelpoint Shoes
+--------
+Evasion Rating: 92 (augmented)
+Energy Shield: 33 (augmented)
+--------
+Requires: Level 45, 34 Dex, 34 Int
+--------
+Item Level: 50
+--------
++67(60-79) to maximum Life
++14(10-14) to maximum Mana
++6(6-10) to Evasion Rating
++5(5-8) to maximum Energy Shield
+12.6(9.1-13) Life Regeneration per second
++14(11-15)% to Lightning Resistance
++26(26-30)% to Fire Resistance
+
+Item Class: Quarterstaves
+Rarity: Rare
+Heavy Growth
+Anima Quarterstaff
+--------
+Physical Damage: 62-103 (augmented)
+Cold Damage: 2-6 (cold)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.30
+--------
+Requires: Level 54, 75 Dex, 30 Int
+--------
+Sockets: S S
+--------
+Item Level: 54
+--------
+10(10-12)% increased Spirit (implicit)
+--------
+31(25-34)% increased Physical Damage
++55(47-72) to Accuracy Rating
+Adds 2(2-3) to 6(4-6) Cold Damage
++13(12-13)% to Critical Damage Bonus
++14(10-20) to Accuracy Rating
+5% increased Light Radius
+
+Item Class: Body Armours
+Rarity: Magic
+Massive Gilded Vestments of Padding
+Gilded Vestments
+--------
+Armour: 230
+Energy Shield: 65
+--------
+Requires: Level 54, 48 Str, 48 Int
+--------
+Sockets: S S
+--------
+Item Level: 54
+--------
++109(100-119) to maximum Life
++32(32-37)% of Armour also applies to Elemental Damage
+
+Item Class: Two Hand Swords
+Rarity: Rare
+Unfortunate Desiccation
+Twilight Longsword
+--------
+Physical Damage: 69-151 (augmented)
+Fire Damage: 4-5 (fire)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.25
+--------
+Requires: Level 54, 62 Str, 44 Dex
+--------
+Sockets: J
+--------
+Item Level: 54
+--------
+Bejewelled (implicit)
+--------
+24(20-24)% increased Physical Damage
++23(21-46) to Accuracy Rating
+Adds 8(7-11) to 21(14-21) Physical Damage
+Adds 4(2-4) to 5(5-7) Fire Damage
+Gain 22(19-28) Life per enemy killed
+Leech 7.69(7-7.9)% of Physical Attack Damage as Mana
+Causes 23(21-30)% increased Stun Buildup
+
+Item Class: Jewels
+Rarity: Rare
+Devilish Scar
+Ruby
+--------
+Item Level: 54
+--------
+Break 8(8-12)% increased Armour
+12(9-12)% increased Damage with Swords
+8(8-12)% increased amount of Life Leeched
+15(12-18)% increased Stun Buildup
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right-click to remove from the Socket.
+
+Item Class: Jewels
+Rarity: Rare
+Foreseeing Passion
+Sapphire
+--------
+Item Level: 54
+--------
+10(9-12)% increased Damage with Daggers
+10(8-12)% increased Cold Damage
+Add 9(8-12)% of maximum Energy Shield to your Stun Threshold
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right-click to remove from the Socket.
+
+Item Class: Jewels
+Rarity: Rare
+Honored Heart
+Emerald
+--------
+Item Level: 54
+--------
+Companions deal 16(12-18)% increased Damage
+12(8-12)% increased Impale Magnitude
+6% reduced Slowing Potency of Debuffs on You
+7(6-9)% increased Flask Charges gained
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right-click to remove from the Socket.
+
+Item Class: Quivers
+Rarity: Rare
+Skull Flight
+Sacral Quiver
+--------
+Requires: Level 36
+--------
+Item Level: 49
+--------
+Gain 2(2-3) Life per Enemy Hit with Attacks (implicit)
+--------
++149(124-167) to Accuracy Rating
++9(9-12) to Dexterity
+Gain 29(29-40) Life per enemy killed
+29(25-29)% increased Critical Damage Bonus for Attack Damage
+
+Item Class: Body Armours
+Rarity: Rare
+Chimeric Refuge
+Corsair Vest
+--------
+Evasion Rating: 518 (augmented)
+--------
+Requires: Level 45, 72 Dex
+--------
+Item Level: 51
+--------
++48(40-59) to maximum Life
+11(6-13)% increased Evasion Rating
++10(7-10) to maximum Life
++50(39-53) to Evasion Rating
+29(27-32)% increased Evasion Rating
++128(125-163) to Stun Threshold
+
+Item Class: Quivers
+Rarity: Magic
+Primed Quiver of Ruin
+Primed Quiver
+--------
+Requires: Level 51
+--------
+Item Level: 52
+--------
+7(7-10)% increased Attack Speed (implicit)
+--------
+22(20-24)% increased Critical Hit Chance for Attacks
+
+Item Class: Amulets
+Rarity: Normal
+Crimson Amulet
+--------
+Item Level: 52
+--------
+3.5(2-4) Life Regeneration per second (implicit)
+
+Item Class: Amulets
+Rarity: Rare
+Mourning Gorget
+Crimson Amulet
+--------
+Requires: Level 39
+--------
+Item Level: 51
+--------
+3.8(2-4) Life Regeneration per second (implicit)
+--------
++32(25-33) to maximum Energy Shield
+16(16-19)% increased Rarity of Items found
++29(26-30)% to Lightning Resistance
++27(26-30)% to Fire Resistance
+14(10-14)% increased Critical Damage Bonus
+
+Item Class: Amulets
+Rarity: Magic
+Healthy Crimson Amulet
+Crimson Amulet
+--------
+Requires: Level 12
+--------
+Item Level: 52
+--------
+4(2-4) Life Regeneration per second (implicit)
+--------
++35(30-39) to maximum Life
+
+Item Class: Quivers
+Rarity: Magic
+Adept Penetrating Quiver of Wrapping
+Penetrating Quiver
+--------
+Requires: Level 55
+--------
+Item Level: 54
+--------
++100% Surpassing chance to Pierce a target (implicit)
+--------
+25(18-25)% increased Projectile Speed
+Gain 13(10-14) Mana per enemy killed
+
+Item Class: Boots
+Rarity: Rare
+Fated Run
+Stacked Sabatons
+--------
+Armour: 99 (augmented)
+Evasion Rating: 88 (augmented)
+--------
+Requires: Level 35, 26 Str, 26 Dex
+--------
+Sockets: S
+--------
+Item Level: 52
+--------
+35(27-42)% increased Armour and Evasion
+4.7(4.1-6) Life Regeneration per second
+44(41-45)% reduced Chill Duration on you
++23(21-24) to Strength
+
+Item Class: Rings
+Rarity: Normal
+Prismatic Ring
+--------
+Requires: Level 35
+--------
+Item Level: 53
+--------
++9(7-10)% to all Elemental Resistances (implicit)
+
+Item Class: Quivers
+Rarity: Magic
+Piercing Serrated Quiver
+Serrated Quiver
+--------
+Requires: Level 44
+--------
+Item Level: 52
+--------
+Attacks have 18(15-20)% chance to Maim on Hit (implicit)
+--------
+26(26-30)% increased Damage with Bow Skills
+
+Item Class: One Hand Swords
+Rarity: Rare
+Painful Cleaver
+Sickle Sword
+--------
+Physical Damage: 37-77 (augmented)
+Lightning Damage: 1-24 (lightning)
+Critical Hit Chance: 8.96% (augmented)
+Attacks per Second: 1.40
+--------
+Requires: Level 30, 19 (augmented) Str, 26 (augmented) Dex
+--------
+Item Level: 52
+--------
+25% increased Melee Strike Range with this weapon (implicit)
+--------
+78(65-84)% increased Physical Damage
+Adds 1(1-2) to 24(20-30) Lightning Damage
+37(35-44)% increased Physical Damage
++91(73-97) to Accuracy Rating
+28(27-36)% increased Critical Hit Chance
+20% reduced Attribute Requirements
+
+Item Class: Daggers
+Rarity: Rare
+Monstrous Desiccation
+Phantom Kris
+--------
+Physical Damage: 19-53 (augmented)
+Elemental Damage: 9-16 (fire), 2-41 (lightning)
+Critical Hit Chance: 18.30% (augmented)
+Attacks per Second: 1.75
+--------
+Requires: Level 49, 57 Dex, 40 Int
+--------
+Sockets: S
+--------
+Item Level: 49
+--------
++6(5-7) to Maximum Darkness (implicit)
+--------
+Adds 2(1-2) to 41(36-52) Lightning Damage
+Adds 5(4-6) to 10(7-11) Physical Damage
+Adds 9(7-11) to 16(13-19) Fire Damage
+22(17-26)% increased Critical Hit Chance
++2 to Level of all Melee Skills
++10(9-12) to Dexterity
+
+Item Class: Amulets
+Rarity: Rare
+Bloody Rosary
+Azure Amulet
+--------
+Requires: Level 35
+--------
+Item Level: 52
+--------
+29(20-30)% increased Mana Regeneration Rate (implicit)
+--------
+10(10-14)% increased Evasion Rating
++11(10-14) to maximum Mana
++42(40-59) to maximum Life
++5(4-7)% to Chaos Resistance
++11(11-15)% to Fire Resistance
+29(25-29)% increased Critical Hit Chance
+
+Item Class: Boots
+Rarity: Magic
+Sleek Steelpoint Shoes of the Storm
+Steelpoint Shoes
+--------
+Evasion Rating: 154 (augmented)
+Energy Shield: 53 (augmented)
+--------
+Requires: Level 45, 34 Dex, 34 Int
+--------
+Item Level: 52
+--------
++68(65-78) to Evasion Rating
++25(22-25) to maximum Energy Shield
++26(26-30)% to Lightning Resistance
+
+Item Class: Amulets
+Rarity: Rare
+Fated Medallion
+Stellar Amulet
+--------
+Requires: Level 24
+--------
+Item Level: 53
+--------
++7(5-7) to all Attributes (implicit)
+--------
+16(15-20)% increased maximum Energy Shield
+20(15-20)% increased Armour
++16(11-32) to Accuracy Rating
+1.1(1-2) Life Regeneration per second
+
+Item Class: Boots
+Rarity: Magic
+Sleek Steelpoint Shoes of the Storm
+Steelpoint Shoes
+--------
+Evasion Rating: 154 (augmented)
+Energy Shield: 53 (augmented)
+--------
+Requires: Level 45, 34 Dex, 34 Int
+--------
+Item Level: 52
+--------
++68(65-78) to Evasion Rating
++25(22-25) to maximum Energy Shield
++26(26-30)% to Lightning Resistance
+
+Item Class: Helmets
+Rarity: Rare
+Shattered Glint
+Corsair Cap
+--------
+Evasion Rating: 244 (augmented)
+--------
+Requires: Level 45, 51 (augmented) Dex
+--------
+Item Level: 49
+--------
+16(14-20)% increased Evasion Rating
++13(9-16) to maximum Mana
+20% reduced Attribute Requirements
+21(20-24)% increased Critical Hit Chance
+Gain Deflection Rating equal to 13(12-14)% of Evasion Rating
+
+Item Class: Traps
+Rarity: Rare
+Foreseeing Contraption
+Conduit Trap
+--------
+Physical Damage: 21-53 (augmented)
+Elemental Damage: 28-41 (cold), 5-14 (lightning)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.75
+--------
+Requires: Level 38, 31 (augmented) Dex, 31 (augmented) Int
+--------
+Item Level: 49
+--------
+Grants Skill: Shrapnel Trap
+Grants Skill: Level 12 Conduit
+--------
+Adds 28(23-28) to 41(35-43) Cold Damage
+Adds 6(5-8) to 9(9-14) Physical Damage
++99(85-123) to Accuracy Rating
+20% reduced Attribute Requirements
+Leech 6.29(6-6.9)% of Physical Attack Damage as Life
++20(10-20) to Accuracy Rating
+5% increased Light Radius
+
+Item Class: Belts
+Rarity: Rare
+Sorrowful Embraces
+Mail Belt
+--------
+Requires: Level 40
+--------
+Item Level: 50
+--------
+13(15-10)% reduced Flask Charges used (implicit)
+Has 2(1-2) Charm Slots (implicit)
+--------
++66(65-79) to maximum Mana
+6(5-10)% increased Flask Life Recovery rate
++79(73-97) to Stun Threshold
++11(11-15)% to Fire Resistance
+
+Item Class: Rings
+Rarity: Magic
+Azure Pearl Ring of Plunder
+Pearl Ring
+--------
+Requires: Level 32
+--------
+Item Level: 50
+--------
+7(7-10)% increased Cast Speed (implicit)
+--------
++72(65-79) to maximum Mana
+10(6-10)% increased Rarity of Items found
+
+Item Class: Quarterstaves
+Rarity: Unique
+The Blood Thorn
+Wrapped Quarterstaff
+--------
+Physical Damage: 15-29 (augmented)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.40
+--------
+Item Level: 54
+--------
+{ Unique Modifier }
+Adds 8(8-12) to 17(16-18) Physical Damage
+{ Unique Modifier }
++13(10-15) to Strength
+{ Unique Modifier }
+Causes Bleeding on Hit
+{ Unique Modifier }
+4(4-5) to 8(8-10) Physical Thorns damage
+
+Item Class: Gloves
+Rarity: Rare
+Agony Hold
+Spined Bracers
+--------
+Evasion Rating: 109 (augmented)
+--------
+Requires: Level 33, 42 Dex
+--------
+Sockets: S
+--------
+Item Level: 38
+--------
+14% increased Armour, Evasion and Energy Shield (rune)
+--------
+Adds 5(4-6) to 10(8-11) Physical Damage to Attacks
+24(15-26)% increased Evasion Rating
++36(30-39) to maximum Life (desecrated)
++22(21-25)% to Lightning Resistance
+Gain 4(4-5) Mana per enemy killed
++13(11-15)% to Cold Resistance (crafted)

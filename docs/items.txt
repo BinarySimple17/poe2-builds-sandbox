@@ -1,512 +1,426 @@
-Класс предмета: Посохи
-Редкость: Уникальный
-Повелитель осколков
-Звенящий посох
+Item Class: Quarterstaves
+Rarity: Magic
+Smouldering Steelpoint Quarterstaff of the Pupil
 --------
-Требуется: Уровень 25, 46 (unmet) Инт
+Physical Damage: 27-49
+Fire Damage: 6-11 (fire)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.35
 --------
-Уровень предмета: 51
+Requires: Level 28, 41 Dex, 18 Int
 --------
-Дарует умение: Печать силы 12 уровня
+Sockets: S S 
 --------
-{ Уникальное свойство }
-На 58(50-60)% больше урона от чар
-{ Уникальное свойство — Чародейский, Скорость }
-15(10-20)% повышение скорости сотворения чар
-{ Уникальное свойство — Стихийный, Огонь, Холод, Молния, Сопротивление }
-+7(5-10)% к сопротивлению всем стихиям
-{ Уникальное свойство }
-20% увеличение радиуса обзора
-{ Уникальное свойство — Чародейский }
-Чары выпускают дополнительных снарядов: 4
-Чары выпускают снаряды кольцом
+Item Level: 47
 --------
-И сломанное может ломать.
+{ Prefix Modifier "Smouldering" (Tier: 9) — Damage, Elemental, Fire, Attack }
+Adds 6(5-9) to 11(9-15) Fire Damage
+{ Suffix Modifier "of the Pupil" (Tier: 8) — Attribute }
++5(5-8) to Intelligence
 
-Класс предмета: Колчаны
-Редкость: Редкий
-Вещий скорпион
-Колчан охотничьих стрел
+Item Class: Gloves
+Rarity: Rare
+Horror Claw
+Spiral Wraps
 --------
-Требуется: Уровень 8
+Evasion Rating: 86 (augmented)
+Energy Shield: 33 (augmented)
 --------
-Уровень предмета: 52
+Requires: Level 33, 24 Dex, 24 Int
 --------
-{ Собственное свойство — Урон, Физический, Атака }
-Добавляет от 1 до 3 физического урона к атакам
+Item Level: 47
 --------
-{ Префикс "Тёплый" (Уровень: 8) — Урон, Стихийный, Огонь, Атака }
-Добавляет от 2(1-2) до 3 урона от огня к атакам
-{ Суффикс "шмеля" (Уровень: 5) }
-+14(12-14)% Surpassing chance to Pierce a target
-{ Суффикс "навыка" (Уровень: 4) — Атака, Скорость }
-5(5-7)% повышение скорости атаки
-{ Суффикс "успеха" (Уровень: 6) — Здоровье }
-Дарует 5(4-6) здоровья за каждого убитого врага
---------
-Можно использовать только с луком в руках.
+{ Prefix Modifier "Consistent" (Tier: 5) — Attack }
++137(124-167) to Accuracy Rating
+{ Prefix Modifier "Sylph's" (Tier: 2) — Evasion, Energy Shield }
++43(42-64) to Evasion Rating
++18(16-21) to maximum Energy Shield
+{ Prefix Modifier "Teal" (Tier: 6) — Mana }
++37(35-54) to maximum Mana
+{ Suffix Modifier "of the Augur" (Tier: 5) — Attribute }
++20(17-20) to Intelligence
+{ Suffix Modifier "of Havoc" (Tier: 4) — Critical }
+15(15-19)% increased Critical Hit Chance
+{ Suffix Modifier "of the Penguin" (Tier: 7) — Elemental, Cold, Resistance }
++13(11-15)% to Cold Resistance
 
-Класс предмета: Кольца
-Редкость: Редкий
-Черепной палец
-Кольцо с лазуритом
+Item Class: Talismans
+Rarity: Rare
+Foe Urge
+Vicious Talisman
 --------
-Требуется: Уровень 19
+Physical Damage: 54-91 (augmented)
+Cold Damage: 6-11 (cold)
+Critical Hit Chance: 10.24% (augmented)
+Attacks per Second: 1.25
 --------
-Уровень предмета: 35
+Requires: Level 40, 47 (unmet) Str, 34 (unmet) Int
 --------
-{ Собственное свойство — Мана }
-+29(20-30) к максимуму маны
+Item Level: 48
 --------
-{ Префикс "Здравый" (Уровень: 6) — Здоровье }
-+33(30-39) к максимуму здоровья
-{ Префикс "Нечестивый" (Уровень: 6) — Урон, Хаос }
-12(8-12)% увеличение урона хаосом
-{ Префикс "Ловкий" (Уровень: 9) — Уклонение }
-+16(8-17) к уклонению
-{ Суффикс "впитывания" (Уровень: 6) — Мана }
-Дарует 2(2-3) маны за каждого убитого врага
-{ Суффикс "плоского червя" (Уровень: 5) — Здоровье }
-Регенерация 3.9(3.1-4) здоровья в секунду
-{ Суффикс "захвата" (Уровень: 2) — Выпадение }
-11(11-14)% повышение редкости найденных предметов
+{ Prefix Modifier "Steady" (Tier: 4) — Attack }
++209(168-236) to Accuracy Rating
+{ Prefix Modifier "Chilled" (Tier: 9) — Damage, Elemental, Cold, Attack }
+Adds 6(5-8) to 11(8-13) Cold Damage
+{ Prefix Modifier "Polished" (Tier: 7) — Damage, Physical, Attack }
+Adds 11(7-11) to 19(14-21) Physical Damage
+{ Suffix Modifier "of Disaster" (Tier: 4) — Attack, Critical }
+28(27-36)% increased Critical Hit Chance
 
-Класс предмета: Самоцветы
-Редкость: Редкий
-Вещий порез
-Рубин
+Item Class: Traps
+Rarity: Rare
+Cataclysm Material
+Snare Trap
 --------
-Уровень предмета: 36
+Physical Damage: 57-96 (augmented)
+Critical Hit Chance: 12.60% (augmented)
+Attacks per Second: 1.70
 --------
-{ Префикс "Кровоизливающий" (Уровень: 1) — Урон, Физический, Атака, Состояние }
-11(8-12)% увеличение силы накладываемого вами кровотечения
-{ Префикс "Защитный" (Уровень: 1) }
-6(4-6)% увеличение шанса блока
-{ Суффикс "мощи" (Уровень: 1) — Урон, Критический }
-18(12-18)% увеличение бонуса к критическому урону
+Requires: Level 45, 45 Dex, 45 (unmet) Int
 --------
-Поместите в доступное гнездо для самоцветов на дереве пассивных умений. Чтобы вынуть из гнезда, щёлкните по нему правой кнопкой мыши.
+Item Level: 47
+--------
+{ Implicit Modifier }
+Snares targets Hit
+--------
+Grants Skill: Shrapnel Trap
+--------
+{ Prefix Modifier "Unleashed" (Tier: 3) — Damage, Elemental, Fire, Cold, Lightning }
+97(86-99)% increased Elemental Damage with Attacks
+{ Prefix Modifier "Vicious" (Tier: 5) — Damage, Physical, Attack }
+104(85-109)% increased Physical Damage
+{ Suffix Modifier "of Havoc" (Tier: 5) — Attack, Critical }
+26(17-26)% increased Critical Hit Chance
+{ Suffix Modifier "of the Prodigy" (Tier: 6) — Attribute }
++16(13-16) to Intelligence
+{ Suffix Modifier "of Conquest" (Tier: 5) — Life }
+Gain 27(19-28) Life per enemy killed
 
-Класс предмета: Шлемы
-Редкость: Редкий
-Духовный кров
-Маска с вуалью
+Item Class: Daggers
+Rarity: Rare
+Viper Hunger
+Mail Breaker
 --------
-Уклонение: 95 (augmented)
-Энергетический щит: 41 (augmented)
+Physical Damage: 23-47 (augmented)
+Elemental Damage: 7-13 (cold), 2-20 (lightning)
+Critical Hit Chance: 15.00%
+Attacks per Second: 1.80
 --------
-Требуется: Уровень 28, 23 Ловк, 23 Инт
+Requires: Level 45, 52 Dex, 37 (unmet) Int
 --------
-Уровень предмета: 36
+Item Level: 47
 --------
-{ Префикс "Берилловый" (Уровень: 10) — Мана }
-+11(10-14) к максимуму маны
-{ Префикс "Точёный" (Уровень: 4) — Уклонение, Энергетический щит }
-+20(11-41) к уклонению
-+14(9-15) к максимуму энергетического щита
-{ Префикс "Ценный" (Уровень: 3) — Выпадение }
-10(8-11)% повышение редкости найденных предметов
-{ Суффикс "угрозы" (Уровень: 5) — Критический }
-11(10-14)% повышение шанса критического удара
+{ Implicit Modifier }
+Ambushing Hits with this weapon Break 440(400-500) Armour
+--------
+{ Prefix Modifier "Mercenary's" (Tier: 5) — Damage, Physical, Attack }
+35(35-44)% increased Physical Damage
++85(73-97) to Accuracy Rating
+{ Prefix Modifier "Snapping" (Tier: 8) — Damage, Elemental, Lightning, Attack }
+Adds 2(1-2) to 20(20-30) Lightning Damage
+{ Prefix Modifier "Icy" (Tier: 8) — Damage, Elemental, Cold, Attack }
+Adds 7(6-9) to 13(10-16) Cold Damage
+{ Suffix Modifier "of Conquest" (Tier: 5) — Life }
+Gain 19(19-28) Life per enemy killed
+{ Suffix Modifier "of the Boxer" (Tier: 4) }
+Causes 48(41-50)% increased Stun Buildup
+{ Suffix Modifier "of the Locust" (Tier: 4) — Life, Physical, Attack }
+Leeches 6.56(6-6.9)% of Physical Damage as Life
 
-Класс предмета: Перчатки
-Редкость: Редкий
-Чудовищные искусники
-Сегментные наручи
+Item Class: Helmets
+Rarity: Rare
+Maelström Keep
+Veiled Mask
 --------
-Уклонение: 68
+Evasion Rating: 75
+Energy Shield: 27
 --------
-Требуется: Уровень 28, 36 Ловк
+Requires: Level 38, 23 Dex, 23 Int
 --------
-Уровень предмета: 44
+Item Level: 50
 --------
-{ Префикс "Холодные" (Уровень: 6) — Урон, Стихийный, Холод, Атака }
-Добавляет от 7(7-8) до 12(12-14) урона от холода к атакам
-{ Суффикс "переливания" (Уровень: 6) — Мана }
-Дарует 8(6-9) маны за каждого убитого врага
-{ Суффикс "шквала" (Уровень: 7) — Стихийный, Молния, Сопротивление }
-+11(11-15)% к сопротивлению молнии
-{ Суффикс "саранчи" (Уровень: 4) — Здоровье, Физический, Атака }
-6.38(6-6.9)% физического урона от атак похищается в виде здоровья
+{ Prefix Modifier "Hale" (Tier: 10) — Life }
++14(10-19) to maximum Life
+{ Prefix Modifier "Cerulean" (Tier: 6) — Mana }
++57(55-64) to maximum Mana
+{ Suffix Modifier "of the Troll" (Tier: 3) — Life }
+11.3(9.1-13) Life Regeneration per second
+{ Suffix Modifier "of the Furnace" (Tier: 4) — Elemental, Fire, Resistance }
++29(26-30)% to Fire Resistance
 
-Класс предмета: Шлемы
-Редкость: Редкий
-Проклятый блеск
-Капюшон охотника
+Item Class: Quarterstaves
+Rarity: Rare
+Oblivion Chant
+Smooth Quarterstaff
 --------
-Уклонение: 158
+Physical Damage: 104-142 (augmented)
+Lightning Damage: 2-80 (lightning)
+Critical Hit Chance: 0.00% (augmented)
+Attacks per Second: 1.40
 --------
-Требуется: Уровень 33, 48 Ловк
+Requires: Level 49, 68 Dex, 28 Int
 --------
-Уровень предмета: 44
+Item Level: 49
 --------
-{ Префикс "Ценный" (Уровень: 3) — Выпадение }
-8(8-11)% повышение редкости найденных предметов
-{ Префикс "Планомерный" (Уровень: 5) — Атака }
-+163(124-167) к меткости
-{ Суффикс "полудня" (Уровень: 1) — Атака }
-+49(41-60) к меткости
-15% увеличение радиуса обзора
-{ Суффикс "разрухи" (Уровень: 3) — Критический }
-21(20-24)% повышение шанса критического удара
+{ Implicit Modifier }
+50% increased Broken Stance Magnitude
+--------
+{ Prefix Modifier "Sparking" (Tier: 6) — Damage, Elemental, Lightning, Attack }
+Adds 2(1-4) to 80(73-81) Lightning Damage
+{ Prefix Modifier "Wicked" (Tier: 6) — Damage, Physical, Attack }
+82(65-84)% increased Physical Damage
+{ Suffix Modifier "of Osmosis" (Tier: 7) — Mana }
+Gain 4(4-5) Mana per enemy killed
+{ Suffix Modifier "of Vanquishing" (Tier: 4) — Life }
+Gain 34(29-40) Life per enemy killed
+{ Suffix Modifier "of Havoc" (Tier: 5) — Attack, Critical }
+23(17-26)% increased Critical Hit Chance
 
-Класс предмета: Кольца
-Редкость: Уникальный
-Шёпот братства
-Кольцо с сапфиром
+Item Class: Body Armours
+Rarity: Rare
+Sorrow Pelt
+Ironclad Vestments
 --------
-Требуется: Уровень 32
+Armour: 227 (augmented)
+Energy Shield: 70 (augmented)
 --------
-Уровень предмета: 44
+Requires: Level 36, 31 Str, 31 (unmet) Int
 --------
-{ Собственное свойство — Стихийный, Холод, Сопротивление }
-+23(20-30)% к сопротивлению холоду
+Item Level: 49
 --------
-{ Уникальное свойство — Скорость }
-10(5-10)% повышение скорости умений
-{ Уникальное свойство }
-100% урона от холода становится уроном от молнии
-{ Уникальное свойство — Характеристика }
-+10(10-20) к ловкости
-{ Уникальное свойство — Мана }
-27(25-35)% повышение скорости регенерации маны
---------
-Выковано последним оставшимся из братьев,
-чтобы вернуть всё, что было когда-то отдано.
+{ Prefix Modifier "Thorny" (Tier: 7) — Damage, Physical }
+2(1-2) to 3(3-4) Physical Thorns damage
+{ Prefix Modifier "Crusader's" (Tier: 3) — Armour, Energy Shield }
++28(24-32) to Armour
++9(9-10) to maximum Energy Shield
+28(27-32)% increased Armour and Energy Shield
+{ Suffix Modifier "of the Antitoxin" (Tier: 5) — Chaos, Ailment }
+39(40-36)% reduced Poison Duration on you
+{ Suffix Modifier "of the Augur" (Tier: 5) — Attribute }
++20(17-20) to Intelligence
 
-Класс предмета: Копья
-Редкость: Редкий
-Звериная грань
-Крылатое копьё
+Item Class: Bows
+Rarity: Rare
+Rage Reach
+Artillery Bow
 --------
-Физический урон: 23-44 (augmented)
-Шанс крит. попадания: 5.00%
-Атак в секунду: 1.60
+Physical Damage: 31-57
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.15
 --------
-Требуется: Уровень 26, 12 Сила, 25 Ловк
+Requires: Level 45, 80 Dex
 --------
-Уровень предмета: 44
+Item Level: 49
 --------
-Дарует умение: Бросок копья
+{ Implicit Modifier }
+Bow Rain Skills fire 50% increased number of Projectiles
 --------
-{ Префикс "Злобная" (Уровень: 5) — Урон, Физический, Атака }
-92(85-109)% увеличение физического урона
-{ Суффикс "гнева" (Уровень: 4) — Урон, Атака, Критический }
-+14(14-16)% к бонусу критического урона
-{ Суффикс "завоевания" (Уровень: 5) — Здоровье }
-Дарует 26(19-28) здоровья за каждого убитого врага
-{ Суффикс "впитывания" (Уровень: 8) — Мана }
-Дарует 3(2-3) маны за каждого убитого врага
+{ Prefix Modifier "Focused" (Tier: 8) — Attack }
++80(61-84) to Accuracy Rating
+{ Suffix Modifier "of Triumph" (Tier: 6) — Life }
+Gain 16(10-18) Life per enemy killed
+{ Suffix Modifier "of the Arid" (Tier: 3) — Mana, Physical, Attack }
+Leeches 6.48(6-6.9)% of Physical Damage as Mana
+{ Suffix Modifier "of the Lynx" (Tier: 7) — Attribute }
++10(9-12) to Dexterity
 
-Класс предмета: Луки
-Редкость: Редкий
-Трупное иссушение
-Лук культиста
+Item Class: Body Armours
+Rarity: Rare
+Beast Shelter
+Juggernaut Plate
 --------
-Физический урон: 23-41 (augmented)
-Урон от стихий: 6-8 (fire), 2-28 (lightning)
-Урон хаосом: 7-19 (chaos)
-Шанс крит. попадания: 6.50%
-Атак в секунду: 1.20
+Armour: 355
 --------
-Требуется: Уровень 33, 60 Ловк
+Requires: Level 45, 72 (unmet) Str
 --------
-Уровень предмета: 46
+Item Level: 51
 --------
-{ Префикс "Рассекающий" (Уровень: 9) — Урон, Физический, Атака }
-Добавляет от 1(1-2) до 4(4-5) физического урона
-{ Префикс "Искристый" (Уровень: 8) — Урон, Стихийный, Молния, Атака }
-Добавляет от 2(1-2) до 28(20-30) урона от молнии
-{ Префикс "Тлеющий" (Уровень: 9) — Урон, Стихийный, Огонь, Атака }
-Добавляет от 6(4-6) до 8(7-10) урона от огня
-{ Суффикс "рассвета" (Уровень: 3) — Атака }
-+16(10-20) к меткости
-5% увеличение радиуса обзора
+{ Prefix Modifier "Spiked" (Tier: 3) — Damage, Physical }
+50(40-60) to 82(61-92) Physical Thorns damage
+{ Suffix Modifier "of the Furnace" (Tier: 4) — Elemental, Fire, Resistance }
++26(26-30)% to Fire Resistance
+{ Suffix Modifier "of the Tempest" (Tier: 4) — Elemental, Lightning, Resistance }
++28(26-30)% to Lightning Resistance
+{ Suffix Modifier "of Quashing" (Tier: 4) — Elemental, Fire, Ailment }
+45(41-45)% reduced Ignite Duration on you
 
-Класс предмета: Кольца
-Редкость: Волшебный
-Здоровое Жемчужное кольцо прилипалы
+Item Class: Boots
+Rarity: Rare
+Carrion Hoof
+Reefsteel Greaves
 --------
-Требуется: Уровень 32
+Armour: 310 (augmented)
 --------
-Уровень предмета: 44
+Requires: Level 45, 60 (unmet) Str
 --------
-{ Собственное свойство — Чародейский, Скорость }
-8(7-10)% повышение скорости сотворения чар
+Item Level: 51
 --------
-{ Префикс "Здоровое" (Уровень: 7) — Здоровье }
-+29(20-29) к максимуму здоровья
-{ Суффикс "прилипалы" (Уровень: 1) — Здоровье, Физический, Атака }
-7.62(7-7.9)% физического урона от атак похищается в виде здоровья
+{ Prefix Modifier "Armadillo's" (Tier: 4) }
+25(21-26)% increased Armour
++34(25-40) to Stun Threshold
+{ Prefix Modifier "Sanguine" (Tier: 7) — Life }
++32(30-39) to maximum Life
+{ Prefix Modifier "Lobstered" (Tier: 5) — Armour }
+53(43-55)% increased Armour
+{ Suffix Modifier "of the Starfish" (Tier: 5) — Life }
+5.2(4.1-6) Life Regeneration per second
+{ Suffix Modifier "of Steel Skin" (Tier: 7) }
++86(73-97) to Stun Threshold
+{ Suffix Modifier "of the Impedance" (Tier: 3) — Elemental, Lightning, Ailment }
+47(46-50)% reduced Shock duration on you
 
-Класс предмета: Пояса
-Редкость: Волшебный
-Восстанавливающий Кольчужный ремень гориллы
+Item Class: Belts
+Rarity: Rare
+Dread Harness
+Heavy Belt
 --------
-Требуется: Уровень 40
+Requires: Level 50
 --------
-Уровень предмета: 44
+Item Level: 51
 --------
-{ Собственное свойство }
-13(15-10)% уменьшение используемого количества зарядов флакона
-{ Собственное свойство — Оберег }
-Имеет 2(1-2) ячейки для оберегов
+{ Implicit Modifier }
+30(20-30)% increased Stun Threshold
+{ Implicit Modifier — Charm }
+Has 2(1-2) Charm Slots
 --------
-{ Префикс "Восстанавливающий" (Уровень: 5) — Здоровье }
-15(11-16)% повышение скорости восстановления здоровья от флакона
-{ Суффикс "гориллы" (Уровень: 5) — Характеристика }
-+23(21-24) к силе
+{ Prefix Modifier "Healthy" (Tier: 9) — Life }
++24(20-29) to maximum Life
+{ Suffix Modifier "of the Brute" (Tier: 9) — Attribute }
++7(5-8) to Strength
+{ Suffix Modifier "of the Salamander" (Tier: 7) — Elemental, Fire, Resistance }
++13(11-15)% to Fire Resistance
+{ Suffix Modifier "of Pouring" (Tier: 3) }
+27(23-28)% increased Flask Charges gained
 
-Класс предмета: Баклеры
-Редкость: Редкий
-Ненавистное укрепление
-Ребристый баклер
+Item Class: One Hand Maces
+Rarity: Rare
+Blood Brand
+Morning Star
 --------
-Шанс блока: 20%
-Уклонение: 94 (augmented)
+Physical Damage: 34-51
+Fire Damage: 7-19 (fire)
+Critical Hit Chance: 8.25% (augmented)
+Attacks per Second: 1.35
 --------
-Требуется: Уровень 28, 33 Ловк
+Requires: Level 45, 80 (unmet) Str
 --------
-Уровень предмета: 44
+Item Level: 51
 --------
-Дарует умение: Парирование
+{ Implicit Modifier }
+15(15-20)% chance to Sunder Fully Broken Armour on hit
 --------
-{ Префикс "Лёгкий" (Уровень: 6) }
-6(6-13)% увеличение уклонения
-+13(8-13) к порогу оглушения
-{ Префикс "Проворный" (Уровень: 9) — Уклонение }
-+34(19-46) к уклонению
-{ Префикс "Крепкий" (Уровень: 11) — Здоровье }
-+17(10-19) к максимуму здоровья
-{ Суффикс "кривизны" (Уровень: 4) — Уклонение }
-Дарует отклонение урона в размере 16(15-17)% от уклонения
-{ Суффикс "дракона" (Уровень: 6) — Стихийный, Огонь, Сопротивление }
-+19(16-20)% к сопротивлению огню
+{ Prefix Modifier "Smoking" (Tier: 8) — Damage, Elemental, Fire, Attack }
+Adds 7(7-11) to 19(13-19) Fire Damage
+{ Prefix Modifier "Infusing" (Tier: 5) — Damage, Elemental, Fire, Cold, Lightning }
+36(36-52)% increased Elemental Damage with Attacks
+{ Suffix Modifier "of the Arena" (Tier: 2) }
+Generate 1 Glory when you kill an enemy
+{ Suffix Modifier "of Disaster" (Tier: 4) — Attack, Critical }
+27(27-36)% increased Critical Hit Chance
+{ Suffix Modifier "of Consumption" (Tier: 4) — Mana }
+Gain 19(15-20) Mana per enemy killed
 
-Класс предмета: Одноручные мечи
-Редкость: Обычный
-Клинок бойни высокого качества
+Item Class: One Hand Maces
+Rarity: Rare
+Beast Crusher
+Warpick
 --------
-Качество: +7% (augmented)
-Физический урон: 31-46 (augmented)
-Шанс крит. попадания: 5.00%
-Атак в секунду: 1.35
+Physical Damage: 27-35 (augmented)
+Fire Damage: 18-26 (fire)
+Critical Hit Chance: 7.00%
+Attacks per Second: 1.40
 --------
-Требуется: Уровень 33, 29 Сила, 39 Ловк
+Requires: Level 26, 41 (unmet) Str
 --------
-Уровень предмета: 49
+Item Level: 51
+--------
+{ Implicit Modifier — Damage, Attack, Critical }
++8(5-10)% to Critical Damage Bonus
+--------
+{ Prefix Modifier "Heavy" (Tier: 8) — Damage, Physical, Attack }
+41(40-49)% increased Physical Damage
+{ Prefix Modifier "Burning" (Tier: 7) — Damage, Elemental, Fire, Attack }
+Adds 18(13-19) to 26(21-29) Fire Damage
+{ Suffix Modifier "of Shining" (Tier: 3) — Attack }
++19(10-20) to Accuracy Rating
+5% increased Light Radius
+{ Suffix Modifier "of the Boxer" (Tier: 4) }
+Causes 48(41-50)% increased Stun Buildup
+{ Suffix Modifier "of Dueling" (Tier: 4) — Attack }
++1 to Level of all Melee Skills
 
-Класс предмета: Шлемы
-Редкость: Редкий
-Вещий выступ
-Нефритовая тиара
+Item Class: Traps
+Rarity: Rare
+Skull Kit
+Lead Trap
 --------
-Энергетический щит: 118 (augmented)
+Physical Damage: 54-79 (augmented)
+Fire Damage: 4-6 (fire)
+Critical Hit Chance: 11.00% (augmented)
+Attacks per Second: 1.79 (augmented)
 --------
-Требуется: Уровень 50, 71 (unmet) Инт
+Requires: Level 48, 48 Dex, 48 (unmet) Int
 --------
-Уровень предмета: 50
+Item Level: 51
 --------
-{ Префикс "Заветный" (Уровень: 4) — Мана, Энергетический щит }
-25(21-26)% увеличение энергетического щита
-+19(17-20) к максимуму маны
-{ Префикс "Здравый" (Уровень: 8) — Здоровье }
-+36(30-39) к максимуму здоровья
-{ Префикс "Волевой" (Уровень: 6) — Энергетический щит }
-37(27-42)% увеличение энергетического щита
-{ Суффикс "морской звезды" (Уровень: 5) — Здоровье }
-Регенерация 4.5(4.1-6) здоровья в секунду
+{ Implicit Modifier }
+Trap Rearm time is 4 seconds
+Traps have 100% Surpassing Chance to Rearm
+--------
+Grants Skill: Shrapnel Trap
+--------
+{ Prefix Modifier "Honed" (Tier: 6) — Damage, Physical, Attack }
+Adds 14(10-16) to 18(18-28) Physical Damage
+{ Prefix Modifier "Heated" (Tier: 10) — Damage, Elemental, Fire, Attack }
+Adds 4(2-4) to 6(5-7) Fire Damage
+{ Suffix Modifier "of Acclaim" (Tier: 1) — Attack, Speed }
+19(17-19)% increased Attack Speed
+{ Suffix Modifier "of Menace" (Tier: 6) — Attack, Critical }
+10(10-16)% increased Critical Hit Chance
 
+Item Class: Helmets
+Rarity: Rare
+Pain Keep
+Jade Tiara
+--------
+Energy Shield: 114 (augmented)
+--------
+Requires: Level 50, 71 (unmet) Int
+--------
+Item Level: 51
+--------
+{ Prefix Modifier "Reliable" (Tier: 8) — Attack }
++40(33-60) to Accuracy Rating
+{ Prefix Modifier "Radiating" (Tier: 4) — Energy Shield }
++41(36-41) to maximum Energy Shield
+{ Prefix Modifier "Healthy" (Tier: 9) — Life }
++21(20-29) to maximum Life
+{ Suffix Modifier "of the Storm" (Tier: 6) — Elemental, Lightning, Resistance }
++19(16-20)% to Lightning Resistance
 
-Класс предмета: Нательные доспехи
-Редкость: Волшебный
-Безрукавка разведчика печи
+Item Class: Talismans
+Rarity: Rare
+Sorrow Grip
+Voltfang Talisman
 --------
-Уклонение: 240
+Physical Damage: 21-122 (augmented)
+Lightning Damage: 7-42 (lightning)
+Critical Hit Chance: 8.00%
+Attacks per Second: 1.20
 --------
-Требуется: Уровень 33, 54 Ловк
+Requires: Level 45, 52 (unmet) Str, 37 (unmet) Int
 --------
-Уровень предмета: 44
+Item Level: 51
 --------
-{ Суффикс "печи" (Уровень: 5) — Стихийный, Огонь, Сопротивление }
-+23(21-25)% к сопротивлению огню
-
-Класс предмета: Перчатки
-Редкость: Редкий
-Кровавый разрыватель
-Латные перчатки
+{ Implicit Modifier — Elemental, Lightning, Ailment }
+27(20-30)% increased Magnitude of Shock you inflict
 --------
-Качество: +16% (augmented)
-Броня: 74 (augmented)
-Уклонение: 67 (augmented)
---------
-Требуется: Уровень 45, 32 Сила, 32 Ловк
---------
-Уровень предмета: 48
---------
-{ Префикс "Лазурный" (Уровень: 5) — Мана }
-+59(55-64) к максимуму маны
-{ Префикс "Калечащий" (Уровень: 5) — Урон, Физический, Атака }
-Добавляет от 6(5-7) до 9(9-13) физического урона к атакам
-{ Суффикс "обволакивания" (Уровень: 5) — Мана }
-Дарует 12(10-14) маны за каждого убитого врага
-{ Суффикс "саламандры" (Уровень: 7) — Стихийный, Огонь, Сопротивление }
-+13(11-15)% к сопротивлению огню
-{ Суффикс "саранчи" (Уровень: 4) — Здоровье, Физический, Атака }
-6.45(6-6.9)% физического урона от атак похищается в виде здоровья
-
-Класс предмета: Амулеты
-Редкость: Волшебный
-Мощный Амулет с лазуритом лисы
---------
-Требуется: Уровень 30
---------
-Уровень предмета: 46
---------
-{ Собственное свойство — Характеристика }
-+10(10-15) к интеллекту
---------
-{ Префикс "Мощный" (Уровень: 4) — Здоровье }
-+88(80-99) к максимуму здоровья
-{ Суффикс "лисы" (Уровень: 6) — Характеристика }
-+16(13-16) к ловкости
-
-Класс предмета: Кольца
-Редкость: Волшебный
-Заряженное Радужное кольцо слушателя
---------
-Требуется: Уровень 35
---------
-Уровень предмета: 44
---------
-{ Собственное свойство — Стихийный, Огонь, Холод, Молния, Сопротивление }
-+8(7-10)% к сопротивлению всем стихиям
---------
-{ Префикс "Заряженное" (Уровень: 6) — Урон, Стихийный, Молния }
-11(8-12)% увеличение урона от молнии
-{ Суффикс "слушателя" (Уровень: 7) — Характеристика }
-+11(9-12) к интеллекту
-
-Класс предмета: Талисманы
-Редкость: Редкий
-Ветреный губитель
-Талисман грозового когтя
---------
-Физический урон: 17-99
-Урон от молнии: 10-106 (lightning)
-Шанс крит. попадания: 9.04% (augmented)
-Атак в секунду: 1.20
---------
-Требуется: Уровень 45, 44 (augmented) Сила, 31 (augmented) Инт
---------
-Уровень предмета: 48
---------
-{ Собственное свойство — Стихийный, Молния, Состояние }
-23(20-30)% увеличение силы накладываемого вами шока
---------
-{ Префикс "Пульсирующий" (Уровень: 7) — Урон, Стихийный, Молния, Атака }
-Добавляет от 3(1-4) до 64(48-70) урона от молнии
-{ Суффикс "угрозы" (Уровень: 6) — Атака, Критический }
-13(10-16)% повышение шанса критического удара
-{ Суффикс "боксёра" (Уровень: 4) }
-Вызывает увеличенное на 50(41-50)% накопление оглушения
-{ Суффикс "уместности" (Уровень: 5) }
-15% снижение требований к характеристикам
-
-Класс предмета: Амулеты
-Редкость: Волшебный
-Зачарованный Звёздный амулет
---------
-Требуется: Уровень 26
---------
-Уровень предмета: 44
---------
-{ Собственное свойство — Характеристика }
-+5(5-7) ко всем характеристикам
---------
-{ Префикс "Зачарованный" (Уровень: 4) — Урон, Чародейский }
-23(21-26)% увеличение урона от чар
-
-Класс предмета: Кольца
-Редкость: Волшебный
-Берилловое Кольцо с аметистом лисы
---------
-Требуется: Уровень 20
---------
-Уровень предмета: 44
---------
-{ Собственное свойство — Хаос, Сопротивление }
-+8(7-13)% к сопротивлению хаосу
---------
-{ Префикс "Берилловое" (Уровень: 12) — Мана }
-+14(10-14) к максимуму маны
-{ Суффикс "лисы" (Уровень: 6) — Характеристика }
-+16(13-16) к ловкости
-
-Класс предмета: Сапоги
-Редкость: Волшебный
-Сильные Сапоги из кожи ящера
---------
-Уклонение: 118
---------
-Требуется: Уровень 33, 45 Ловк
---------
-Уровень предмета: 44
---------
-{ Префикс "Сильные" (Уровень: 5) — Здоровье }
-+75(60-79) к максимуму здоровья
-
-Класс предмета: Колчаны
-Редкость: Редкий
-Демонический пронзатель
-Колчан освящённых стрел
---------
-Требуется: Уровень 36
---------
-Уровень предмета: 53
---------
-{ Собственное свойство — Здоровье, Атака }
-Дарует 2(2-3) здоровья за каждого пораженного атаками врага
---------
-{ Префикс "Искристый" (Уровень: 6) — Урон, Стихийный, Молния, Атака }
-Добавляет от 1 до 19(16-22) урона от молнии к атакам
-{ Префикс "Пылающий" (Уровень: 4) — Урон, Стихийный, Огонь, Атака }
-Добавляет от 13(12-13) до 19(18-20) урона от огня к атакам
-{ Префикс "Замораживающий" (Уровень: 4) — Урон, Стихийный, Холод, Атака }
-Добавляет от 9(9-10) до 16(15-17) урона от холода к атакам
-{ Суффикс "завоевания" (Уровень: 3) — Здоровье }
-Дарует 28(19-28) здоровья за каждого убитого врага
-{ Очернённое Суффикс "подготовки" (Уровень: 3) — Атака, Скорость }
-9(8-10)% повышение скорости атаки
-{ Суффикс "сокола" (Уровень: 5) — Характеристика }
-+18(17-20) к ловкости
---------
-Можно использовать только с луком в руках.
-
-Класс предмета: Перчатки
-Редкость: Редкий
-Агонический захват
-Щетинистые наручи
---------
-Уклонение: 109 (augmented)
---------
-Требуется: Уровень 33, 42 Ловк
---------
-Гнезда: S 
---------
-Уровень предмета: 38
---------
-14% повышение брони, уклонения и энергетического щита (rune)
---------
-{ Префикс "Разрубающий" (Уровень: 6) — Урон, Физический, Атака }
-Добавляет от 5(4-6) до 10(8-11) физического урона к атакам
-{ Префикс "Теневой" (Уровень: 7) — Уклонение }
-24(15-26)% увеличение уклонения
-{ Очернённое Префикс "Здравый" (Уровень: 7) — Здоровье }
-+36(30-39) к максимуму здоровья
-{ Суффикс "грозовой тучи" (Уровень: 5) — Стихийный, Молния, Сопротивление }
-+22(21-25)% к сопротивлению молнии
-{ Суффикс "просачивания" (Уровень: 7) — Мана }
-Дарует 4(4-5) маны за каждого убитого врага
-{ Ремесленное Суффикс "пингвина" (Уровень: 7) — Стихийный, Холод, Сопротивление }
-+13(11-15)% к сопротивлению холоду
+{ Prefix Modifier "Journeyman's" (Tier: 7) — Damage, Physical, Attack }
+23(20-24)% increased Physical Damage
++35(21-46) to Accuracy Rating
+{ Suffix Modifier "of Rejuvenation" (Tier: 4) — Life, Attack }
+Grants 2 Life per Enemy Hit
+{ Suffix Modifier "of Osmosis" (Tier: 7) — Mana }
+Gain 4(4-5) Mana per enemy killed
+{ Suffix Modifier "of Anger" (Tier: 5) — Damage, Attack, Critical }
++12(12-13)% to Critical Damage Bonus

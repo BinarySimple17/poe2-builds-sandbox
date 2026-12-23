@@ -5,56 +5,80 @@
   "name": "soft_pickles",
   "league": "Conquerors of Wraeclast",
   "defensiveStats": {
-   "life": 1169,
-   "energyShield": 0,
-   "ward": 0,
-   "mana": 385,
+   "life": 1362,
+   "energyShield": 19,
+   "ward": 72,
+   "mana": 449,
    "spirit": 60,
    "movementSpeed": 124,
-   "lifeRegen": 10,
-   "evasionRating": 2899,
-   "evadeChance": 24,
+   "lifeRegen": 11,
+   "evasionRating": 2600,
+   "evadeChance": 22,
    "evadeChanceMax": 95,
    "enemyAccuracy": 2114,
    "baseEvadeChance": 0,
-   "armour": 0,
+   "armour": 63,
    "damageReductions": {
-    "physical": null,
-    "fire": null,
-    "cold": null,
-    "lightning": null,
+    "physical": {
+     "value": 1,
+     "max": 90,
+     "effectiveAppliedArmour": 63,
+     "base": 0,
+     "takenDamage": 927
+    },
+    "fire": {
+     "value": 0,
+     "max": 90,
+     "effectiveAppliedArmour": 9,
+     "base": 0,
+     "takenDamage": 992
+    },
+    "cold": {
+     "value": 0,
+     "max": 90,
+     "effectiveAppliedArmour": 9,
+     "base": 0,
+     "takenDamage": 992
+    },
+    "lightning": {
+     "value": 0,
+     "max": 90,
+     "effectiveAppliedArmour": 9,
+     "base": 0,
+     "takenDamage": 992
+    },
     "chaos": null
    },
-   "deflectChance": 3,
+   "deflectChance": 5,
    "deflectChanceMax": 95,
-   "deflectionRating": 347,
+   "deflectionRating": 624,
    "deflectEffect": 40,
-   "strength": 27,
-   "dexterity": 120,
-   "intelligence": 25,
+   "strength": 33,
+   "dexterity": 147,
+   "intelligence": 30,
    "enduranceCharges": 3,
    "frenzyCharges": 3,
    "powerCharges": 3,
-   "effectiveHealthPool": 2899,
-   "physicalMaximumHitTaken": 1210,
-   "fireMaximumHitTaken": 3542,
-   "coldMaximumHitTaken": 4175,
-   "lightningMaximumHitTaken": 3247,
-   "chaosMaximumHitTaken": 1169,
-   "fireResistance": 70,
+   "effectiveHealthPool": 3592,
+   "physicalMaximumHitTaken": 1511,
+   "fireMaximumHitTaken": 4688,
+   "coldMaximumHitTaken": 4688,
+   "lightningMaximumHitTaken": 4688,
+   "chaosMaximumHitTaken": 1444,
+   "fireResistance": 72,
    "fireResistanceOverCap": 0,
    "fireResistanceMax": 75,
-   "coldResistance": 75,
-   "coldResistanceOverCap": 8,
+   "coldResistance": 72,
+   "coldResistanceOverCap": 0,
    "coldResistanceMax": 75,
-   "lightningResistance": 67,
+   "lightningResistance": 72,
    "lightningResistanceOverCap": 0,
    "lightningResistanceMax": 75,
    "chaosResistance": 0,
    "chaosResistanceOverCap": 0,
    "chaosResistanceMax": 75,
    "blockChance": 0,
-   "itemRarity": 14,
+   "itemRarity": 0,
    "physicalTakenAs": {
     "physical": 94.9999,
     "lightning": 1.6667,
@@ -84,7 +108,7 @@
      "takenAsFromHits": null,
      "attackMult": 1,
      "spellMult": 1,
-     "dotMult": 0.3,
+     "dotMult": 0.28,
      "flat": null,
      "esBypass": null,
      "momShare": 0
@@ -94,7 +118,7 @@
      "takenAsFromHits": null,
      "attackMult": 1,
      "spellMult": 1,
-     "dotMult": 0.25,
+     "dotMult": 0.28,
      "flat": null,
      "esBypass": null,
      "momShare": 0
@@ -104,7 +128,7 @@
      "takenAsFromHits": null,
      "attackMult": 1,
      "spellMult": 1,
-     "dotMult": 0.33,
+     "dotMult": 0.28,
      "flat": null,
      "esBypass": null,
      "momShare": 0
@@ -113,12 +137,17 @@
    },
    "recovery": {
     "regen": {
-     "life": 10,
+     "life": 11,
      "energyShield": 0,
-     "mana": 18
+     "mana": 31
     },
     "overleech": false,
-    "recharge": null,
+    "recharge": {
+     "energyShield": 2,
+     "life": 0,
+     "delay": 3.5714,
+     "wardDelay": 2
+    },
     "recoup": null,
     "onIncomingHit": null,
     "maxLifeLeechRate": 0,
@@ -126,16 +155,22 @@
    },
    "lifeLossPrevention": null,
    "companionRedirect": null,
-   "lowestMaximumHitTaken": 1169
+   "lowestMaximumHitTaken": 1444
   },
   "breakdowns": {
    "stats": {
     "4": {
-     "base": 0,
+     "base": 63,
      "inc": 0,
      "more": 1,
-     "total": 0,
-     "mods": [],
+     "total": 63,
+     "mods": [
+      [
+       0,
+       63,
+       9
+      ]
+     ],
      "basePercent": false
     },
     "22": {
@@ -185,11 +220,17 @@
      "basePercent": true
     },
     "35": {
-     "base": 0,
+     "base": 15,
      "inc": 0,
      "more": 1,
-     "total": 0,
-     "mods": [],
+     "total": 15,
+     "mods": [
+      [
+       0,
+       15,
+       84
+      ]
+     ],
      "basePercent": true
     },
     "31": {
@@ -201,14 +242,14 @@
      "basePercent": true
     },
     "15": {
-     "base": 83,
+     "base": 72,
      "inc": 0,
      "more": 1,
-     "total": 75,
+     "total": 72,
      "mods": [
       [
        0,
-       -30,
+       -40,
        0
       ],
       [
@@ -219,37 +260,37 @@
       [
        0,
        20,
-       9
-      ],
-      [
-       0,
-       18,
        10
       ],
       [
        0,
-       13,
+       18,
        11
       ],
       [
        0,
-       8,
+       12,
        12
+      ],
+      [
+       0,
+       8,
+       14
       ],
       [
        0,
        22,
-       12
+       14
       ],
       [
        0,
        10,
-       54
+       55
       ],
       [
        0,
        5,
-       80
+       83
       ]
      ],
      "basePercent": true
@@ -277,24 +318,24 @@
      "basePercent": true
     },
     "25": {
-     "base": 347,
+     "base": 624,
      "inc": 0,
      "more": 1,
-     "total": 347,
+     "total": 624,
      "mods": [
       [
        0,
-       347,
+       624,
        2
       ]
      ],
      "basePercent": false
     },
     "7": {
-     "base": 120,
+     "base": 147,
      "inc": 0,
      "more": 1,
-     "total": 120,
+     "total": 147,
      "mods": [
       [
        0,
@@ -308,7 +349,7 @@
       ],
       [
        0,
-       18,
+       25,
        13
       ],
       [
@@ -319,17 +360,17 @@
       [
        0,
        10,
-       49
-      ],
-      [
-       0,
-       5,
        50
       ],
       [
        0,
-       55,
-       85
+       5,
+       51
+      ],
+      [
+       0,
+       75,
+       90
       ]
      ],
      "basePercent": false
@@ -349,18 +390,52 @@
      "basePercent": false
     },
     "2": {
-     "base": 0,
+     "base": 19,
      "inc": 0,
      "more": 1,
-     "total": 0,
-     "mods": [],
+     "total": 19,
+     "mods": [
+      [
+       0,
+       19,
+       9
+      ]
+     ],
+     "basePercent": false
+    },
+    "85": {
+     "base": 2,
+     "inc": 0,
+     "more": 1,
+     "total": 2,
+     "mods": [
+      [
+       0,
+       2,
+       0
+      ]
+     ],
+     "basePercent": false
+    },
+    "87": {
+     "base": 0,
+     "inc": 12,
+     "more": 1,
+     "total": 12,
+     "mods": [
+      [
+       1,
+       12,
+       84
+      ]
+     ],
      "basePercent": false
     },
     "5": {
-     "base": 1058,
+     "base": 949,
      "inc": 174,
      "more": 1,
-     "total": 2899,
+     "total": 2600,
      "mods": [
       [
        0,
@@ -380,17 +455,12 @@
       [
        0,
        364,
-       10
-      ],
-      [
-       0,
-       109,
        11
       ],
       [
        1,
        29,
-       9
+       10
       ],
       [
        1,
@@ -415,22 +485,28 @@
       [
        1,
        30,
-       77
+       80
       ],
       [
        1,
        15,
-       81
+       85
       ]
      ],
      "basePercent": false
     },
     "34": {
-     "base": 0,
+     "base": 15,
      "inc": 0,
      "more": 1,
-     "total": 0,
-     "mods": [],
+     "total": 15,
+     "mods": [
+      [
+       0,
+       15,
+       84
+      ]
+     ],
      "basePercent": true
     },
     "30": {
@@ -442,20 +518,25 @@
      "basePercent": true
     },
     "14": {
-     "base": 70,
+     "base": 72,
      "inc": 0,
      "more": 1,
-     "total": 70,
+     "total": 72,
      "mods": [
       [
        0,
-       -30,
+       -40,
        0
       ],
       [
        0,
+       19,
+       4
+      ],
+      [
+       0,
        25,
-       5
+       6
       ],
       [
        0,
@@ -465,27 +546,27 @@
       [
        0,
        15,
-       9
+       10
       ],
       [
        0,
-       8,
+       12,
        12
       ],
       [
        0,
-       19,
+       8,
        14
       ],
       [
        0,
        10,
-       69
+       71
       ],
       [
        0,
        5,
-       83
+       87
       ]
      ],
      "basePercent": true
@@ -519,10 +600,10 @@
      "basePercent": false
     },
     "8": {
-     "base": 25,
+     "base": 30,
      "inc": 0,
      "more": 1,
-     "total": 25,
+     "total": 30,
      "mods": [
       [
        0,
@@ -532,40 +613,34 @@
       [
        0,
        18,
-       12
+       14
+      ],
+      [
+       0,
+       5,
+       89
       ]
      ],
      "basePercent": false
     },
     "10": {
      "base": 0,
-     "inc": 14,
+     "inc": 0,
      "more": 1,
-     "total": 14,
-     "mods": [
-      [
-       1,
-       14,
-       6
-      ]
-     ],
+     "total": 0,
+     "mods": [],
      "basePercent": true
     },
     "0": {
-     "base": 1169,
+     "base": 1362,
      "inc": 0,
      "more": 1,
-     "total": 1169,
+     "total": 1362,
      "mods": [
       [
        0,
-       628,
+       700,
        0
-      ],
-      [
-       0,
-       35,
-       6
       ],
       [
        0,
@@ -579,32 +654,42 @@
       ],
       [
        0,
+       29,
+       9
+      ],
+      [
+       0,
+       90,
+       9
+      ],
+      [
+       0,
        31,
-       9
-      ],
-      [
-       0,
-       109,
-       9
-      ],
-      [
-       0,
-       81,
        10
       ],
       [
        0,
-       36,
+       109,
+       10
+      ],
+      [
+       0,
+       81,
        11
       ],
       [
        0,
-       72,
+       61,
        12
       ],
       [
        0,
-       54,
+       72,
+       14
+      ],
+      [
+       0,
+       66,
        29
       ],
       [
@@ -616,30 +701,36 @@
      "basePercent": false
     },
     "77": {
-     "base": 10.8915,
+     "base": 11.567,
      "inc": 0,
      "more": 1,
-     "total": 10,
+     "total": 11,
      "mods": [
       [
        0,
-       4.0915,
+       4.767,
        8
       ],
       [
        0,
        6.8,
-       10
+       11
       ]
      ],
      "basePercent": false
     },
     "36": {
-     "base": 0,
+     "base": 15,
      "inc": 0,
      "more": 1,
-     "total": 0,
-     "mods": [],
+     "total": 15,
+     "mods": [
+      [
+       0,
+       15,
+       84
+      ]
+     ],
      "basePercent": true
     },
     "32": {
@@ -651,20 +742,20 @@
      "basePercent": true
     },
     "16": {
-     "base": 67,
+     "base": 72,
      "inc": 0,
      "more": 1,
-     "total": 67,
+     "total": 72,
      "mods": [
       [
        0,
-       -30,
+       -40,
        0
       ],
       [
        0,
        23,
-       6
+       4
       ],
       [
        0,
@@ -673,23 +764,28 @@
       ],
       [
        0,
-       22,
-       11
+       24,
+       9
       ],
       [
        0,
-       8,
+       12,
        12
       ],
       [
        0,
-       23,
+       24,
+       12
+      ],
+      [
+       0,
+       8,
        14
       ],
       [
        0,
        10,
-       70
+       72
       ]
      ],
      "basePercent": true
@@ -709,25 +805,20 @@
      "basePercent": true
     },
     "1": {
-     "base": 367,
+     "base": 428,
      "inc": 5,
      "more": 1,
-     "total": 385,
+     "total": 449,
      "mods": [
       [
        0,
-       234,
+       258,
        0
       ],
       [
        0,
-       50,
+       60,
        3
-      ],
-      [
-       0,
-       13,
-       6
       ],
       [
        0,
@@ -736,37 +827,47 @@
       ],
       [
        0,
-       20,
-       10
+       30,
+       9
       ],
       [
        0,
        24,
-       10
+       11
+      ],
+      [
+       0,
+       30,
+       11
       ],
       [
        1,
        5,
-       84
+       88
       ]
      ],
      "basePercent": false
     },
     "79": {
-     "base": 15.4,
-     "inc": 22,
+     "base": 17.96,
+     "inc": 77,
      "more": 1,
-     "total": 18,
+     "total": 31,
      "mods": [
       [
        0,
-       15.4,
+       17.96,
        0
       ],
       [
        1,
-       22,
+       55,
        12
+      ],
+      [
+       1,
+       22,
+       14
       ]
      ],
      "basePercent": false
@@ -800,7 +901,7 @@
       [
        1,
        3,
-       64
+       66
       ]
      ],
      "basePercent": true
@@ -841,16 +942,16 @@
       [
        0,
        30,
-       67
+       69
       ]
      ],
      "basePercent": false
     },
     "6": {
-     "base": 27,
+     "base": 33,
      "inc": 0,
      "more": 1,
-     "total": 27,
+     "total": 33,
      "mods": [
       [
        0,
@@ -859,18 +960,29 @@
       ],
       [
        0,
+       6,
+       9
+      ],
+      [
+       0,
        20,
-       86
+       91
       ]
      ],
      "basePercent": false
     },
     "26": {
-     "base": 0,
+     "base": 72,
      "inc": 0,
      "more": 1,
-     "total": 0,
-     "mods": [],
+     "total": 72,
+     "mods": [
+      [
+       0,
+       72,
+       8
+      ]
+     ],
      "basePercent": false
     }
    },
@@ -884,11 +996,15 @@
     ],
     [
      8,
-     "Evasion × 12%"
+     "Evasion × 24%"
     ],
     [
      5,
      "Intelligence"
+    ],
+    [
+     2,
+     "Armageddon Girdle, Ornate Belt"
     ],
     [
      2,
@@ -900,15 +1016,15 @@
     ],
     [
      2,
-     "Phoenix Grasp, Topaz Ring"
-    ],
-    [
-     2,
      "Havoc Hoof, Lizardscale Boots"
     ],
     [
      2,
-     "Carrion Suit, Serpentscale Coat"
+     "Empyrean Curtain, Runeforged Serpentscale Coat"
+    ],
+    [
+     2,
+     "Miracle Touch, Goldcast Cuffs"
     ],
     [
      2,
@@ -920,19 +1036,15 @@
     ],
     [
      2,
-     "Agony Hold, Spined Bracers"
+     "Wrath Finger, Topaz Ring"
+    ],
+    [
+     2,
+     "Apocalypse Bite, Sacral Quiver"
     ],
     [
      2,
      "Fate Knuckle, Prismatic Ring"
-    ],
-    [
-     2,
-     "Demon Impaler, Sacral Quiver"
-    ],
-    [
-     2,
-     "Armageddon Girdle, Ornate Belt"
     ],
     [
      3,
@@ -1074,6 +1186,10 @@
     ],
     [
      1,
+     "27910"
+    ],
+    [
+     1,
      "28044"
     ],
     [
@@ -1123,6 +1239,10 @@
     [
      1,
      "37389"
+    ],
+    [
+     1,
+     "38676"
     ],
     [
      1,
@@ -1194,6 +1314,10 @@
     ],
     [
      1,
+     "53938"
+    ],
+    [
+     1,
      "55429"
     ],
     [
@@ -1214,6 +1338,10 @@
     ],
     [
      1,
+     "61963:Rakiata's Lesson"
+    ],
+    [
+     1,
      "62464"
     ],
     [
@@ -1230,7 +1358,11 @@
     ],
     [
      1,
-     "Attribute:11"
+     "Attribute:1"
+    ],
+    [
+     1,
+     "Attribute:15"
     ],
     [
      1,
@@ -2538,8 +2670,8 @@
     "dps": [
      {
       "name": "Lightning Arrow",
-      "dps": 5548,
-      "dotDps": 12,
+      "dps": 7375,
+      "dotDps": 27,
       "offensive": {
        "categories": [
         {
@@ -2549,23 +2681,23 @@
          "mods": [
           [
            0,
-           300,
+           336,
            0
           ],
           [
            0,
-           720,
+           882,
            1
           ],
           [
            0,
            75,
-           4
+           5
           ],
           [
            0,
            52,
-           9
+           10
           ]
          ]
         },
@@ -2578,7 +2710,19 @@
           [
            1,
            8,
-           71
+           73
+          ]
+         ]
+        },
+        {
+         "tags": [
+          6
+         ],
+         "mods": [
+          [
+           1,
+           16,
+           12
           ]
          ]
         },
@@ -2590,7 +2734,7 @@
           [
            0,
            8.65,
-           4
+           5
           ]
          ]
         },
@@ -2620,17 +2764,17 @@
           [
            1,
            12,
-           48
+           49
           ],
           [
            1,
            25,
-           72
+           74
           ],
           [
            1,
            12,
-           79
+           82
           ]
          ]
         },
@@ -2663,7 +2807,7 @@
           [
            1,
            10,
-           57
+           46
           ],
           [
            1,
@@ -2672,18 +2816,33 @@
           ],
           [
            1,
-           25,
+           10,
+           59
+          ],
+          [
+           1,
+           10,
            60
           ],
           [
            1,
-           10,
-           68
+           25,
+           62
           ],
           [
            1,
            10,
-           75
+           70
+          ],
+          [
+           1,
+           10,
+           77
+          ],
+          [
+           1,
+           10,
+           78
           ]
          ]
         },
@@ -2706,32 +2865,32 @@
           [
            1,
            10,
-           55
+           56
           ],
           [
            1,
            15,
-           62
+           64
           ],
           [
            1,
            8,
-           65
+           67
           ],
           [
            1,
            10,
-           76
+           79
           ],
           [
            1,
            10,
-           78
+           81
           ],
           [
            1,
            8,
-           82
+           86
           ]
          ]
         },
@@ -2745,7 +2904,7 @@
           [
            2,
            20,
-           61
+           63
           ]
          ]
         },
@@ -2762,12 +2921,12 @@
           [
            1,
            8,
-           52
+           53
           ],
           [
            1,
            8,
-           59
+           61
           ]
          ]
         },
@@ -2780,27 +2939,27 @@
           [
            1,
            54,
-           4
+           5
           ],
           [
            1,
            12,
-           47
+           48
           ],
           [
            1,
            20,
-           51
+           52
           ],
           [
            1,
            12,
-           56
+           57
           ],
           [
            1,
            12,
-           63
+           65
           ],
           [
            2,
@@ -2829,7 +2988,7 @@
           [
            1,
            21,
-           12
+           14
           ],
           [
            1,
@@ -2839,7 +2998,7 @@
           [
            1,
            40,
-           46
+           47
           ]
          ]
         },
@@ -2868,17 +3027,17 @@
           [
            1,
            3,
-           53
+           54
           ],
           [
            1,
            6,
-           64
+           66
           ],
           [
            1,
            3,
-           74
+           76
           ]
          ]
         },
@@ -2891,11 +3050,11 @@
           [
            0,
            1.2,
-           4
+           5
           ],
           [
            1,
-           9,
+           14,
            13
           ],
           [
@@ -2911,27 +3070,27 @@
           [
            1,
            6,
-           49
+           50
           ],
           [
            1,
            3,
-           66
+           68
           ],
           [
            1,
            6,
-           72
+           74
           ],
           [
            1,
            3,
-           73
+           75
           ],
           [
            1,
            6,
-           77
+           80
           ]
          ]
         }
@@ -2945,22 +3104,16 @@
          "base": [
           37,
           63,
-          4
+          5
          ],
-         "mods": [
-          [
-           5,
-           10,
-           11
-          ]
-         ],
+         "mods": [],
          "range": null,
          "kept": 0.2,
          "conv": null,
          "convAfterMods": null,
-         "totalMin": 70.98,
-         "totalMax": 123.37,
-         "average": 21.5
+         "totalMin": 62.53,
+         "totalMax": 106.47,
+         "average": 20.25
         },
         {
          "type": "Lightning",
@@ -2968,19 +3121,19 @@
          "multiplier": 1.69,
          "baseMultiplier": 1.69,
          "base": [
-          2,
-          50,
-          4
+          1,
+          30,
+          5
          ],
          "mods": [
           [
-           1,
-           18,
-           6
+           2,
+           39,
+           12
           ],
           [
            1,
-           19,
+           43,
            13
           ]
          ],
@@ -2990,8 +3143,8 @@
           {
            "type": "Physical",
            "mult": 0.8,
-           "min": 56.784,
-           "max": 98.696,
+           "min": 50.024,
+           "max": 85.176,
            "gain": null,
            "mods": [
             [
@@ -3004,8 +3157,8 @@
           {
            "type": "Physical",
            "mult": 0.5,
-           "min": 7.098,
-           "max": 12.337,
+           "min": 6.253,
+           "max": 10.647,
            "gain": true,
            "mods": [
             [
@@ -3022,8 +3175,8 @@
           {
            "type": "Lightning",
            "mult": 0.5,
-           "min": 31.772,
-           "max": 122.863,
+           "min": 28.392,
+           "max": 137.228,
            "gain": true,
            "mods": [
             [
@@ -3040,8 +3193,8 @@
           {
            "type": "Cold",
            "mult": 0.5,
-           "min": 10.985,
-           "max": 17.745,
+           "min": 21.125,
+           "max": 33.8,
            "gain": true,
            "mods": [
             [
@@ -3058,8 +3211,8 @@
           {
            "type": "Fire",
            "mult": 0.5,
-           "min": 27.04,
-           "max": 39.715,
+           "min": 32.955,
+           "max": 54.08,
            "gain": true,
            "mods": [
             [
@@ -3094,34 +3247,38 @@
          ],
          "convAfterMods": null,
          "totalMin": 6.76,
-         "totalMax": 147.03,
-         "average": 2072.8
+         "totalMax": 189.28,
+         "average": 2460
         },
         {
          "type": "Cold",
          "hand": null,
          "multiplier": 1.69,
          "baseMultiplier": 1.69,
-         "base": null,
+         "base": [
+          9,
+          15,
+          5
+         ],
          "mods": [
+          [
+           12,
+           20,
+           13
+          ],
           [
            4,
            5,
-           12
-          ],
-          [
-           9,
-           16,
-           13
+           14
           ]
          ],
          "range": null,
          "kept": null,
          "conv": null,
          "convAfterMods": null,
-         "totalMin": 21.97,
-         "totalMax": 35.49,
-         "average": 133.92
+         "totalMin": 42.25,
+         "totalMax": 67.6,
+         "average": 271.56
         },
         {
          "type": "Fire",
@@ -3131,12 +3288,17 @@
          "base": [
           19,
           28,
-          4
+          5
          ],
          "mods": [
           [
-           13,
-           19,
+           8,
+           12,
+           9
+          ],
+          [
+           12,
+           24,
            13
           ]
          ],
@@ -3144,9 +3306,9 @@
          "kept": null,
          "conv": null,
          "convAfterMods": null,
-         "totalMin": 54.08,
-         "totalMax": 79.43,
-         "average": 311.55
+         "totalMin": 65.91,
+         "totalMax": 108.16,
+         "average": 430.59
         },
         {
          "type": "Chaos",
@@ -3156,7 +3318,7 @@
          "base": [
           7,
           19,
-          4
+          5
          ],
          "mods": [],
          "range": null,
@@ -3165,7 +3327,7 @@
          "convAfterMods": null,
          "totalMin": 11.83,
          "totalMax": 32.11,
-         "average": 97
+         "average": 109.5
         }
        ],
        "dot": null
@@ -3190,10 +3352,10 @@
       },
       "damageTypes": [
        1,
-       78,
-       5,
-       12,
-       4
+       75,
+       8,
+       13,
+       3
       ],
       "dotDamageTypes": [
        0,
@@ -3203,24 +3365,24 @@
        0
       ],
       "damage": [
-       5548,
+       7375,
        1,
-       78,
-       5,
-       12,
-       4,
+       75,
+       8,
+       13,
+       3,
        0
       ],
-      "rate": 2.004,
+      "rate": 2.064,
       "rateKind": 0,
-      "critChance": 8.304,
+      "critChance": 8.5635,
       "critMultiplier": 2,
-      "hitChance": 96,
+      "hitChance": 99,
       "aoeRadius": 3.2,
       "projectiles": 2,
       "forks": 1,
-      "lifeLeechGainRate": 3.8861568,
-      "lifeOnHitRate": 3.8861568
+      "lifeLeechGainRate": 6.1913808,
+      "lifeOnHitRate": 6.1913808
      }
     ]
    },
@@ -5238,8 +5400,8 @@
     "dps": [
      {
       "name": "Lightning Rod",
-      "dps": 3046,
-      "dotDps": 3,
+      "dps": 4020,
+      "dotDps": 7,
       "offensive": {
        "categories": [
         {
@@ -5249,23 +5411,23 @@
          "mods": [
           [
            0,
-           300,
+           336,
            0
           ],
           [
            0,
-           720,
+           882,
            1
           ],
           [
            0,
            75,
-           4
+           5
           ],
           [
            0,
            52,
-           9
+           10
           ]
          ]
         },
@@ -5290,7 +5452,19 @@
           [
            1,
            8,
-           71
+           73
+          ]
+         ]
+        },
+        {
+         "tags": [
+          6
+         ],
+         "mods": [
+          [
+           1,
+           16,
+           12
           ]
          ]
         },
@@ -5302,7 +5476,7 @@
           [
            0,
            8.65,
-           4
+           5
           ]
          ]
         },
@@ -5332,17 +5506,17 @@
           [
            1,
            12,
-           48
+           49
           ],
           [
            1,
            25,
-           72
+           74
           ],
           [
            1,
            12,
-           79
+           82
           ],
           [
            2,
@@ -5380,7 +5554,7 @@
           [
            1,
            10,
-           57
+           46
           ],
           [
            1,
@@ -5389,18 +5563,33 @@
           ],
           [
            1,
-           25,
+           10,
+           59
+          ],
+          [
+           1,
+           10,
            60
           ],
           [
            1,
-           10,
-           68
+           25,
+           62
           ],
           [
            1,
            10,
-           75
+           70
+          ],
+          [
+           1,
+           10,
+           77
+          ],
+          [
+           1,
+           10,
+           78
           ]
          ]
         },
@@ -5436,32 +5625,32 @@
           [
            1,
            10,
-           55
+           56
           ],
           [
            1,
            15,
-           62
+           64
           ],
           [
            1,
            8,
-           65
+           67
           ],
           [
            1,
            10,
-           76
+           79
           ],
           [
            1,
            10,
-           78
+           81
           ],
           [
            1,
            8,
-           82
+           86
           ]
          ]
         },
@@ -5475,7 +5664,7 @@
           [
            2,
            20,
-           61
+           63
           ]
          ]
         },
@@ -5504,12 +5693,12 @@
           [
            1,
            8,
-           52
+           53
           ],
           [
            1,
            8,
-           59
+           61
           ]
          ]
         },
@@ -5522,27 +5711,27 @@
           [
            1,
            54,
-           4
+           5
           ],
           [
            1,
            12,
-           47
+           48
           ],
           [
            1,
            20,
-           51
+           52
           ],
           [
            1,
            12,
-           56
+           57
           ],
           [
            1,
            12,
-           63
+           65
           ],
           [
            2,
@@ -5559,7 +5748,7 @@
           [
            1,
            21,
-           12
+           14
           ],
           [
            1,
@@ -5569,7 +5758,7 @@
           [
            1,
            40,
-           46
+           47
           ]
          ]
         },
@@ -5598,17 +5787,17 @@
           [
            1,
            3,
-           53
+           54
           ],
           [
            1,
            6,
-           64
+           66
           ],
           [
            1,
            3,
-           74
+           76
           ]
          ]
         },
@@ -5621,11 +5810,11 @@
           [
            0,
            1.2,
-           4
+           5
           ],
           [
            1,
-           9,
+           14,
            13
           ],
           [
@@ -5636,27 +5825,27 @@
           [
            1,
            6,
-           49
+           50
           ],
           [
            1,
            3,
-           66
+           68
           ],
           [
            1,
            6,
-           72
+           74
           ],
           [
            1,
            3,
-           73
+           75
           ],
           [
            1,
            6,
-           77
+           80
           ],
           [
            2,
@@ -5675,21 +5864,15 @@
          "base": [
           37,
           63,
-          4
+          5
          ],
-         "mods": [
-          [
-           5,
-           10,
-           11
-          ]
-         ],
+         "mods": [],
          "range": null,
          "kept": 0,
          "conv": null,
          "convAfterMods": null,
-         "totalMin": 22.68,
-         "totalMax": 39.42,
+         "totalMin": 19.98,
+         "totalMax": 34.02,
          "average": 0
         },
         {
@@ -5698,19 +5881,19 @@
          "multiplier": 0.54,
          "baseMultiplier": 0.54,
          "base": [
-          2,
-          50,
-          4
+          1,
+          30,
+          5
          ],
          "mods": [
           [
-           1,
-           18,
-           6
+           2,
+           39,
+           12
           ],
           [
            1,
-           19,
+           43,
            13
           ]
          ],
@@ -5720,8 +5903,8 @@
           {
            "type": "Physical",
            "mult": 1,
-           "min": 22.68,
-           "max": 39.42,
+           "min": 19.98,
+           "max": 34.02,
            "gain": null,
            "mods": [
             [
@@ -5734,8 +5917,8 @@
           {
            "type": "Lightning",
            "mult": 0.5,
-           "min": 12.42,
-           "max": 43.2,
+           "min": 11.07,
+           "max": 47.25,
            "gain": true,
            "mods": [
             [
@@ -5752,8 +5935,8 @@
           {
            "type": "Cold",
            "mult": 0.5,
-           "min": 3.51,
-           "max": 5.67,
+           "min": 6.75,
+           "max": 10.8,
            "gain": true,
            "mods": [
             [
@@ -5770,8 +5953,8 @@
           {
            "type": "Fire",
            "mult": 0.5,
-           "min": 8.64,
-           "max": 12.69,
+           "min": 10.53,
+           "max": 17.28,
            "gain": true,
            "mods": [
             [
@@ -5806,34 +5989,38 @@
          ],
          "convAfterMods": null,
          "totalMin": 2.16,
-         "totalMax": 46.98,
-         "average": 1100
+         "totalMax": 60.48,
+         "average": 1287.6
         },
         {
          "type": "Cold",
          "hand": null,
          "multiplier": 0.54,
          "baseMultiplier": 0.54,
-         "base": null,
+         "base": [
+          9,
+          15,
+          5
+         ],
          "mods": [
+          [
+           12,
+           20,
+           13
+          ],
           [
            4,
            5,
-           12
-          ],
-          [
-           9,
-           16,
-           13
+           14
           ]
          ],
          "range": null,
          "kept": null,
          "conv": null,
          "convAfterMods": null,
-         "totalMin": 7.02,
-         "totalMax": 11.34,
-         "average": 66.65
+         "totalMin": 13.5,
+         "totalMax": 21.6,
+         "average": 135.47
         },
         {
          "type": "Fire",
@@ -5843,12 +6030,17 @@
          "base": [
           19,
           28,
-          4
+          5
          ],
          "mods": [
           [
-           13,
-           19,
+           8,
+           12,
+           9
+          ],
+          [
+           12,
+           24,
            13
           ]
          ],
@@ -5856,9 +6048,9 @@
          "kept": null,
          "conv": null,
          "convAfterMods": null,
-         "totalMin": 17.28,
-         "totalMax": 25.38,
-         "average": 155.31
+         "totalMin": 21.06,
+         "totalMax": 34.56,
+         "average": 214.52
         },
         {
          "type": "Chaos",
@@ -5868,7 +6060,7 @@
          "base": [
           7,
           19,
-          4
+          5
          ],
          "mods": [],
          "range": null,
@@ -5877,7 +6069,7 @@
          "convAfterMods": null,
          "totalMin": 3.78,
          "totalMax": 10.26,
-         "average": 48.5
+         "average": 54.5
         }
        ],
        "dot": null
@@ -5896,10 +6088,10 @@
       },
       "damageTypes": [
        0,
-       80,
-       5,
-       11,
-       4
+       76,
+       8,
+       13,
+       3
       ],
       "dotDamageTypes": [
        0,
@@ -5909,24 +6101,24 @@
        0
       ],
       "damage": [
-       3046,
+       4020,
        0,
-       80,
-       5,
-       11,
-       4,
+       76,
+       8,
+       13,
+       3,
        0
       ],
-      "rate": 2.1168,
+      "rate": 2.1888,
       "rateKind": 0,
-      "critChance": 8.304,
+      "critChance": 8.5635,
       "critMultiplier": 2,
-      "hitChance": 96,
+      "hitChance": 99,
       "duration": 20.031,
       "aoeRadius": 1.4,
       "projectiles": 2,
-      "lifeLeechGainRate": 4.10489856,
-      "lifeOnHitRate": 4.10489856
+      "lifeLeechGainRate": 6.56574336,
+      "lifeOnHitRate": 6.56574336
      }
     ]
    },
@@ -6290,7 +6482,7 @@
          "name": "Level",
          "values": [
           [
-           "12",
+           "13",
            0
           ]
          ],
@@ -6318,7 +6510,7 @@
          "name": "Attack Damage",
          "values": [
           [
-           "211%",
+           "222%",
            0
           ]
          ],
@@ -6335,7 +6527,7 @@
          "name": "Level",
          "values": [
           [
-           "46",
+           "52",
            0
           ]
          ],
@@ -6358,15 +6550,15 @@
        "realm": "poe2",
        "verified": false
       },
-      "level": 12,
+      "level": 13,
       "quality": 0,
       "calculatedLevels": {
-       "level": 12,
+       "level": 13,
        "quality": 0,
        "levelMods": [
         {
          "kind": 0,
-         "value": 12,
+         "value": 13,
          "src": 20
         }
        ],
@@ -8906,9 +9098,9 @@
     "dps": []
    }
   ],
-  "level": 51,
+  "level": 57,
   "class": "Deadeye",
-  "pathOfBuildingExport": "eNrtXetz3DaS_7z6K1i62iunMpKJFx8-Z6_0tJVYtizJdjZfXCAJSlxzSJnkWNam9L9fAyA55AxfIyt73q24KpMR2d0AGt0_dDdAzvP__TqPjS8iy6M0-Wkb7Zrbhkj8NIiSq5-2310e7zjb__u3rednvLh-E-4voljewX_b-stz9YfBc18kwUHM8_w1n4uftg8FD8Sd2Db8a55xvxDZK_FFxHuLIj1NAyAIeZzL20uWc55ciWzbiCXhT9sMbRtzHiUXqf9JFC-ydHHz07azbRQ8uxLF-6qv5keg-xKJWy328vzoaBv69ZfnZzG_E9lFwQsjh4-ftvdgfPxKHPI5fAIPjxfAgG2KdqnrYIcxy9l-Osi7v8jy4kECLm6ECJY8u6ZJ-0jPMnEUhsIvoi_iIIuKg2ue-Mv2nF2L9bF2kpP-piT96SIuops4kqqvutdH_3JNvGv10V6mBY8Pzy5qUsaos-uaGDmuixEa5kuLms_so_wQFdf7Mej1Aa2cXCVRIZqMCO8y13EJtV0XpnSo0XVmmHq0y0yEMLWx6Qwxn6VRnibfoJgHdPpgEcfgsE3OXq2ei1xkX3gRtTvZS3-Qzr0oWZ2ESerYywR_E2pjP-dBtMhPRZGJvJZDdntN8ZQn_CDNi4YfDpGeiQwQqmhxmCMMF8JPAdSaLIzuov7xNBrqZu9t8VUUiumUGw2mZNi0Nw8bx9HFVLqNxqDIN-vHw_r_gWcbUG40hpJhk96cwzozjfIiXcQTKYtsgsuci88twt4V51B8bYDRAKh8blI6vW59khQTWgVxLUKzv3tfUolk43q5zCJvUYgJhBKGj16eLVsH2N5FlFqmS22nF4PPru_yyOfxKf8azRdzWEov-SeRNLSHBhzy6rpIAMH7mAkAbR_zcZSJXj5GcT-wx0EfH0V2fxByzdO8d5TIcvvhM0pe8iTY8_0FxIx3Dab-0b2WqrlagHNNXdpEsAnPxU0EQVJNZ40QvkuyspGpopccJZxMw-dJGoWo038mqU8Sf5rYjv4PNSBZzgHRZHjsxWIyT_-gkWkON3YlkrLFhoGYu4PNvRLCv34B5nXOGy5Odh3HQgNBe826N08XSaE8f5oaFdchWHELfNBQ4LDslsMG51MSN-eTDUntmM8B-W2ODaZGMvZMjbM7GC91T425a7ouZS5FCJkME3dUROcUbSxl-pQdJSK7uru4jkQ8wdWb1JWKDvjNFIyAGW9yT_LkdnNd0zKJtWduJrNu5DZr3NPn4sMkJJdUGypDBmCb6u8Lz5udltHB8ORqhua8grEOiA_ESg6Oe_P7UwHp8WYsZ1n6D1l7iDfkg7HE8QNYHtreoQhjyZdK44TIaAlv1AZcH2FbaYb0Z6hgwtlEN9XEkxy0CgZ1LelcBAt_WphaV4b249T_tDKMcS6l8o1Y94qC-58O0-BKTGVRjWzE0e7fxeLmBtYg6RVTBcgYF6K7qJEB2ROI34BPT4JhGQuvymfjxKvyndEAf6URy57IMX0kMjpfaWUK8eQG6rk8BcScQ_ygSp-naSOg3MX9WUeL68M14MK7HEZ58SmKmws7sbE1UEDNBZhNZ0mpF1COF3E8qeClCNtluH4_T29BbdeyZJ1vRg0J1Dg8HWci-efdZPkt8kkNHCUBrMKgy8ltrHJ0NbO_CMNcf72M5rBG5fkhL7gRlNn6e55FPCmQXPJXL2J1MRc8869fgV3-tN3865jHsQd4BVel_OdP1faE_HbAYz9XTZ4kN4vCSNSewzzK_Y8edEfuHoCgIlM7HkfHx0cHlyfvj8oON1lyaYkfk8XckxVz_f-lZ1_oNcnw0zjmN7kI6p2OCL4qK74QcgWCxhZerql_2n4fiVt181AUPIrzSdIgua72IpqylJzlvSmSIDTys0hOb1PQ0fxGGqQI5PRO65Kq2691RvdEBlByuqdpSu-XNEXpleiA54UKR6dIOVCpe1OIvDJtKCfzGx6vqLa8NnmqL-9uhFbeulIKuJdD2BCFkT9dwY0dmJZuqpLJFBlqz6TNry9NYdbbF23u8tokraqtkxWt6muT7Ev4_K7NrS9NZj4U0t07RJQ3pgiq86K2mPpymsA0TZJ0FIu9KJbr3YqJvE4T5TUARzXBFIGnAGh6BV4R-Ka4Fll1Z4okcDddEs3X3LC6PklXqlbVUpO8MmksqirSZFVXpsFHtOb65bVJ09JK7luY2LwzEVpXRJwvkshXl6fwV6FaS4K6NnEaywymNYX62iRNVOlsSwnlxUlOp7B_70saBeuwtXrzmwWq1OYR-iWTl0cQU-eok2Qdxzz_tOJt5bVe9iJbDHC_g7w6Ku6-TYj012-TIN322yTIYHI-ift8LR46H4yClpx1iLva8JXIH8xfh8MPlqCD9gezq5xi8tIBFiszp661o771bbIuikVSV_YmDGqkVxOwY7osvdBuNFDt_-Ue1zq06RvfLgjCgJdTA9deSXVm_lLwWB5ESeNvE7i6yTdhCnplyQrr4oYnQSXtzSbpQr_20iIHoSoNPJSV3PybegnL__yuIef50yqvfH6QJmF0ZXB9bkv9cSEKma2q9uorqgF9sUosPZgJwZOqBzrPPIxyuaV29PJMhpRvksbSNsgnjxdEsrf7Qsg4FBQLRh3fbcIqs6SH8Cn1qFxCVmQ3ZTy4hrSoSkM24NP5w0Z8p-mXtR6WFYH6ONxrwTPvTragMuMq00dTuM55Jt5k75Lo80JMk5CpmE4i2ZlIwD3vlvQ7xKw4zmLui-s0DkRW8imlXcjMuKuFdfoLP838600YrsHuNqD3laHvp3l-DLf2s1Q5UcVIB4YSiHmaHKfZfK21ASYhLaAKcutqjGmRERZV2qzKJxUfcawpbFVMXrGNdU8WhFebcqtTnINcZ03dkQkMq11jo31rHBmtmSbwrKluSkNyy-OD4J8SkecbT3K5VwJ4rU4KLzntUc7Ss5YseIylznvq7tUnXnp55L7C5tMsuTaa5uZex-RpVqevGw6Cx-ir7YXNB1SzbjSqtR2QyUNr76Vt0tOyyLi0o4GmAJryQmQ6nJ5kR8s14WCRQRBftKsKS7ufJOOQZ58-XEf5TbN5NI01gsBPdmBvPk-l9QSTgLxDwAv44IF4iAwwwIgXADQXviqrbjaEC-5nslAa8RjSw7mYZFcNdkg6EhHUIc1mXVfV8bt3-cMFRDK9UHV0_9OBPBNxIeJwmg7y6CqK34TK7oD_qjOQOFjkRTo_TQPQkchUpGjATEH4WIe1RVTE6rmMkEO_dPj5F8X8tINbhaxP65hVR7rqL_n1ZH6TZoUhvsr_nfGsuKuD8UUuXoBvQX4ngpNCzC_F16LsgoqX5bW8DJLl9zJENvLr9FZWwStTg_yr6vmt4Ddp0oylJWMzjIZoKyrunhmney9ODrZgAOkcgMTYS4ooSAthqOqBkYYGTIPxXmSQMBZbOjgzTg6fGQ7ngRtwhAI_CLGPbcJ9h7ueazk4pMT1LN9BZhgiD-46geCm73rEpn5guz4idOsg4yEM-Jkhe7x1lokw-vrM-D2T69Qzc9e03HvVBxnJy3LKmwSsiWxdLMI2IbtXxY9jCOnKZP5MZKdRsigE3lKjVjj-zCDm1tsFj9WozS118Vx8fmZgugWTE4OjFPkzA21JozVur0Vi3KULw4Mcay4MXa4XwdbvuerAvexWbpi72ChbNQBlDH1Seet3MLr8mXyMZz6DIBXiLF_MYhjE_e83aqD3jXE6rmXdl4dljCcW2XHxD4Ycse6E7I6yOTA2tYirWSTbhpIg93VryG5R0AaFbqTM4p5KpbRtArdt4nzv_GjrJf-S-sbLNA23XkX_5FmQSxAy9lPIDrfKpR7UxZymVVBwdoZdHjqOhS1bIEw5eGdASOi6jh1w6jkscF0CduMJxwqwxULfsi2OLMKIGLMKdl_tdb8X4HPQW7JORC37_lUKvT1J_Exw0F_ZXX3qpTyih9cZEUL3NY8swHWYmwXCD8FBhVQVWr9vMvdeQuflNUy8RCW8ToPZ_TLuJG0jdZpGqp_jAqu82DpfJOIZUOU5WMl-GtwZ8krDjAlpmjHZ-h0AAZaOAkwNCO9_JKZRpMZclx-Ufa2S7IPpStX_iB9KKnVWGn8u44Ta3LH5VyOqNGtUc2ioYKJkCMoS0kzoyVp3FWpZUvtPsL1D8Q9NgeX8GnqCS4G1482hV-vSkPp3_-MTzHYI_aFnGLzaubmvHL9hCao7Pz5hO45ir82i8n-Y44_LHHUmYjVqHndenEny2fLOeoNgNj8-QdYONmHw0J60IeO8ZthaYzCZ42AqmfAOdlUfpWkatW0Oo0Y3rrAGhZ6RTjKrQaZV3UlmN8isfmlOgwx398tt4p0aeD_ekQ68O-BZJm3oYhEVWxciu5H7hwryDlJeLBGPYrOJeAIT3xKh54rQ9HAQmDaiyLcx810KSIh9IWxGvdDihDIUmoFHXeQIahPXDrDLxhDPcugSk6QrsnUam5CNAO81rGRrqHS_kk3gzqW2zqM6oNFBThv6aAvaKF1CG2tAWw1uJ5l0YYlqLbA7F16UFddreGc18Y6uIhSymgChix2zGih4AqChUgtD5xa9AEenYyHtwMI2qToXqwI9iBwI-6uMr5qiVQyRN2OIcVSEyYd_m6NidzgC5oYVKlrmju3-sD52JaQTyUKwjW5kk3cGkW0F2KSVtYCtv9G4MtruluvbQ83LxtEOYrrx2g0GoRVsHTlYgj_oCU-C1iZw6kkbBU49G6PAycYwcxQw9XD6AZN2AOZxKowXqXywXKUPASREiTD2IIUTrUwBY5eYnhsyhEPXYoQ5mFBEcYAdEdJAEMvyAmqRwMbEC6nFfNO0LYBGuIdM1x5DSNtsIGR1qKcjuqP2CpLaHTT3gxBKV0EPNRARr99sRnnVTQW-TVy0cS-qoW6nrUMYsD9i7lCzz0-5Ov7VgRkmkVoDbrJjae5KcW20mBCUKeQh3448sCLKtQ580TR3EPoXYQ9qO3838jxuIIeGo7g1P0XNSKrTk3ETWdTUdpI1c0Y6mjPq-RgJAdEIhKF-SGEdkCKPHcCCLGKIo7deLhL4n8xAg2X0RSzaxBbAC9OiIYXYKxSQUSIfm64VelYYWj51Qx74DPkWtbjne9i03ID7BPMA_mFPmNYYtuAZgHB3bLWXqBSRdpQuGGkDjdWRyBJrKGRjHUkjRff103xCHwZgXTHaJNCh7jIYc3vzzNMI4qTN8swNksjO5HHTPHMcoWDFgZgcnM5xAFcshSudAFWLamWO_YLxY0GfybBFZDDhmDtuL_Bt2j1L5rZoB1t9ue1j56dj6alqNIx58VGqARoBQ14tj63lvBQR271_Yu2iHbcsizU9oBkxDyezygpGM1o8GpPpyRpPZkfz2PE0Vg--H0KtDgjdu0qTOwBNiEAvbuQ7Rox9WNZF1qzZmW4TQwPPd50ABYxD1spNhwvOnCCwhB1iwqkf0MB3TRZakMz6ZsAtD3ELh4w6JAwsgvowNBAwL6qofd-qnrWgsaN8x2Z1bWUvAO9v71V14K3MO8fT30atztcdvu8Eze563UpyTNfTZ-lYsigsguMsnZeHXnhxjR9Q31tmwpNxF9HHyXcfo_Y3jsll-vQEMYlPo_h5U5rAx0DZwKz8X3V5thLngtnkBpOdQ6ZRmY-h7UfFuoo8HwbnbvMtS34QdZPNItTHSFR1BVBi-mCu2lX9XE15paUaT-gO-0FNnIJRtb9rfFIHih55iejwuFbcPRoE055kdQDK2Xh63V9wtMcLjpvk16wfxO2u1FpWiH5JFv6nWAJqlM_BG3zjXHpEA7lNF1t-APEuczjiJvIRYSbGnhMIhh1q-h6k0JwKSKuZ7SMUWMwiLguoacIaAJM8GP2imakBeHkUpyOrthvYqIlKvO1AdhnkrNQy17EW4_v6zQjlIj-2hbKOxruyJHYC-UMMjiWxqF2KZHYTWFlXyj3J8lfTzhEnV7mo8pFud290Xvb_xyf2DiqDKR7HxlElqOEp-RrmtCFyxTe7gJJK-Uy7YNCDkePi6xF1VBsYAL2zg9uB8hK7tNlMrE8SxCAeHKlPDuza1LpFtoxUpYCmnfyRWzcN4O6OjYcxW7qG9I4n2JS7Oa0NNQnhrbBYPu43XEog_SVIPIqizVKCPb7_rGdtFLHJtKpoDx63IFv96wddpwN0D-VRSkM_rphtydMz4GlvF9EX-KsJuo4TEF9YXsBMYXI7CDm1Q9NhPBC2Y3p2aLuBEFxYlicICUMSeszBpusAAnsuHt_iVqC7AqqkA50r0uUZuvW9oSXVEsUbqNsV5LBGNVWBgNql7ahuSofrinh74LjeHl3BYrJZ-bPGsHYog3fID8s9FNUZ42VUGLdRcb0xmCmg7sJKRFRU6epC4cPRsheMXSXfejQ0nvWVgFk5ICldZe3q0EkFyX0ta2mzcnO_AqhuK3ri6NWrkZUo7tau_2ZIvbrDPlg8QKVlIHcHOw3baIW5QxD5CNg4Do3sEeLYAdy0p5Ri3a46QiYtIAgAEl9EWQBx6JsskWHpvoiLLX067CJOyyNTjf1wJpCHmY8J8qjDLSq8wCW2S33P85BvOgG3AmRSj2DshMTCVDjc9C2bYd8PnXBCTKqsSGTyUZPyNDpqb20P7nPvTkjmZcgyuNUNo2tvdVttTLOamIaamIabh8OWIPaS52CpO-CES9V2Uz5Bpk6bMvkGHPAqzVCdQlvktW899i6t_f-7Tbs7KfldC5qIaVsyYHQBjjDt2qmdVGNYHmWSEsiyrHB5nWZJXiLmN-HJY0Ra43CiFTKKKQMZKzK7oic-T3TouZf511sH8iBvXhj76W0bHSzkewHCxPNd06Wm8KnLBURIwvQdzDzkWK4rUOBjmc8GIUaYE-EEDsKY2vYoOuw6MiGVxcCV0KijbqjTf-AxHbXStGuI7bJjmdTuLd-0qQtUtPsU4Qd1_rZO2KoYbh2LLPu-fpGeah93Hzls9616LuQCFs9P5RujBjZ7SGOzB5tdR29egFy52XZRpIAljTM4jQt9pUi8WiBUgYVyE2Z2pHnd1USrfUKQy-fTFoGQJ2TU01TqMG6UhNBq8bCq4GoV7wlhO5S2ApSVWuEjxIsqnsOOxsqW1If2vjTWH5_YZMe1B_bu17p9zfOPWurHeRr0jKJdnug9NvmEkR1rZeerLk-UldaO0Lu9dbU21jXE1zOlvAPWtidsh-3KzBeMYrWsC-tn-9imjFP90k96D2-qDbx2AbryLZU9aNcaRuWBKuJmyKxn9rFOU7Jppymbve8E-87nBQ5SSJP9wngBQQf48oInugahjuJXTw0cpDdRusib-I8EdTBguoMCQhmkxwGXu0jyjaO-jyhBvut6rht4VmA6ZogtzJjpUD8ILMK5PXoWCJdPA9RIWb2EUr9WE39cR1doVfMcfS0yXoZR-OPH9nZ5z7MDcL2BhOZyjzPv8Fzo3BNq7bCVpEj1zCg7WgdvpYxVu0UUO0xiF9ohTktOVQYrRzBc_OkpoTSTG93SgGHgwQdJzhfeXfshkrMY0CEKF3HrAAcJfEtwzzEhWSB-6MNigD3iipBQAQmCafq-3Ikkoe9wGwUWslmITD_Agrqe7Y4en2Vs2mMk2LHWzYC0rYDQnidI2NATJAXkKa16QZilc4NLfNnkQREYCbLx2IMig8YjJxRRMB53h1qbGU8L8FRPRgFPtzZgQF2nsM-uU5FEXyEg4fnN1mV6w_-5tu1BMeehG_rM80Jie7aDhWdxmWLaVAhTeFQetebERQ6FcNKjlrDArJDFQxZw4Y_ZjFxeJ9XgAGSZNbqfbbP2QyVoeiWto-gm1XcMiBFotVWScX_0h52GqSK3q8D2eDlbrUOZq5k7xBzdqHyMYlZZKnpIRWvE65j8Z43t-I48aqITZ0jbex8zCbL0Zr1-pXZI2xGqnnUJqfqpwFCawibVMLs-RrNRLWx3fKdgoArVKokpjY6ih83-uKOHiHYtXS-FfCqzGdIoNbVCmtPoaxqnV2DBrUUMmZ7HIGIhZuhTEto0lKqwPUeQwKXUDAJGIKaxKA1sz6PcY5Cm2sQMiEsCNvoMiN0X1ahKKlkPajR5CeZyXSCr8QxarmTIfmhAIzf2GNphrG2iZecMWREeXJDuVTmHrNSyqmcpF_nIDpbNplVUVkxg-T6Z1Qd81x-b_ctzWYgzImA70ZUP9f3Me3f-Sr5FVT9vrLN9o7bIFs8wi3Fxy28exAejIJ2MzhAj3rwt_MA-4oE-sk7GlyKei6KTgXQyqOcgm2_mW-GyOrlexGCfeScD7mkmLbrpaSe9fgaik8HuZJARTo_5INLPsclkKobuyXC7By3i9hD0A-j1K5-q_nWrTEf-aIqAAX48gd8c4CffyE-_kZ99I781RX_dNqiXrUkTgAYEbGJie2szPk6_ifxX4moj-ZJ-E_lnWSpfFZL-N8BX_j-5cZBGm4F6p4C6B7KIqoTIuqf--U4Zq28bOVx83QBAVW41_gttwNgAwkfh3qTTGk4f1CzAaptPL9XV2zNUiCu_vU4LoV5ELq9WfzxXb9GQ1eHbveCLzCgu0zTO69dq8JsbkSxfeReIvIj0FgWYXqxf4_dcvVa6erlG-arxonyHugoKXoj5K_3jqkmazeufImveLyMpoIhi_VYOsDzu38GtZW_UyzoWN_LtH3BdvuQa7u29egV39KV8_-7w7KJyztbFY3lit_2rkfp9fGV_W6_HUxdX32QC0Vm8CMRJUr6xv-xrzD05Mv2jsXtLHZS3V66q1_aVr5KXL5oveyrk--WrUYqCLP-AmW4ER4bOTupwq0zEyteqPIfRGn6aZYubolQ4OFl5ofHmQl9Wy1Qn9BDB-jwe171pXsTti7UyrrQPn4qCB7zg2syeQvtP1TDhi35Df9nP_fS2_oFdudpJX5e_XSIN-FaaHwSOnysTgD6rl93rBmIhgEZLk2_0V2_jl7fWGnjaqwU1Ew09lH__cVrIny7t9BRcLOLxpZjfpEslNHVwzm-i6mRHbpz0qKKUqIhL2g6tNG-XHN-rYmB9lq8y79KIujWmCUXUoQJ1vT3259os_0XerTFs2L_VjYlu-4fPSu20H6IkOJTLwPL3sGW-tpwYSWBUFJ2TsxTRMTUN-X9OzCYTcyRf6J2l_kJuTu5lWS-etgiNkrJzotZFdkxYR7v_BjB7eTsNaTeGWiV4GG0lyXeqorMsguhLnkqTVeFeJS03oSvSUU3VLBVHt7rWyNZ09gfgAXp4EPZdYUFeg8FLkfE4eBNeXi-SoAnVrWnUVLLqWtN1TuGKtAoE5M8qQVx8Ate-VsjZuNRE1MYMr3ZNKw-mssFqXGVALQL9XvDeDkS65SqNWgpRTX-LpOdSnd9pTJQm8oyUOgisR9UTIDXoDPl79iOhUoNcUndFTSsk33nw-G-AZd-dzuouH8OCno8prCSapCpF2x0-NAj-jMkfBPf7PMvUG4Y7Yb6-2zlR5d2Oqan4viNbbZgqeFGYytcVd9noSyG3pEWy3OwaNtMlffV203V1rNF8h8Zaf_9u05T3aVzwyIdY_FOPuZYUhibpnLWGkI6JajbxveJsIbJEljmbWmiBrCYYUkKFsEtRXfC6vPu9L9cik2dW5OOhvWv1WZbGaXIFXl39UE__Wl3TVqRlU91rdR_1n3nHJs69fOQnDXq8u3FGSdJ0Tl1TTIdNt1r5M_j8jwk-_8xspkU-hyKOvPIR9G4NtSmGlNOk7FBM8_YfHu7855VhaqQaqscuEXG1Fos7QbGvELvS2J_A-B8DjH8Wrscg8SRJRPZF_vh2p24at4eUUpN1eFd97zsPo4_TvpRC3xkav6ToGLq8_Ljgr5_m_WMy3voARNnIg6ZJfV-ZqLVruHWtHnqX7nv0rrtYqnxNteXX6pyOPkQjv15mQlSHaZT48tdn5B8GzyGUCQ5inuflwT99hSf-nXwHj0wHtX9DupPBbb8ixdX3BhWW0yF_Xuqu_IVudQ4rDeS5GswcPCOUoBn8R2aMmGxm2Y47sx3GZq7F6AwhB7MZwiYh8GkhNEPyZQQzRIm8yyx51yaOBZ-OvOI4yJlh06LuDCOCKHza1JphbMor2HYZfDogBz6xOcMEMzLDFDs2fNogBzMTGsfMNuGuZVogzWbyu2NSKj-Z-m6BBOga3HUcAvSO6-IZdhmyZ8QkNozLtJj8blvwHRHK4JPCKAhGIJ9g20QwdhPBdwqNzQjDhMKnYzvw6cq7FrHgCoix4NPFIA1G6s4oMl0LPpljziimCL5j20Hy06WgShO0Solj2zNKbQZ3qUPhLiMu0FugFfi0JY0lNUYtV14HlQClizDcdUHEjJmUufDpOBQ-4caMIYbhE1uWCXNluUBDXXmXUdAPfGKgB8XDTFoWQ_DpUHsGQ4FRWKA2mFxEQW8WKMCdwSzK69gFOTBQkGARh6hPB66Ayt3t8pWhPLvbaxulcpsCrPi9TPrlUTH0sXzc_fm781faZa-L4iZ_9vTp7e3t7g0vrtNQfI1iseun86c3IAisf0d50o6U9HQP_u1fnex_uEo_HH7w3-LzC_YifQeW-wG_-sfRl73L48PXl1f06B_mz293bo6_fJofvPslvnwbX969j45_O0CfvA8X5xy9t8O_v_75muDzT78F55n3Ap96v_1cJB9Y5P_y-uvbl69fB5_Pye2vV59Fcmzd_Yq90MZHhPq_RPyX05_TW_cfV3dv6M97Hz9d4avol5_zG-8gecn9z5-PPme_cftddjf_epldHBeZRfazL-aXnbO95NQ7-ro4_Pltjk3Tf_Xh7vV1ik9-9bMAvSJXH-eLN19_c_Z_vQ0-vt1zrz3qn8Ufdn47dJ23e3saOCrNPf9QHbBHS1dVXqH9ofIE5QPS-kur1ZZa2qiyTmVnpQ1pi5E2USFV3QyumtHOXTqicq_SjZT5r5tzaVzScOoDoPqx-fIv-VO7WRToY4nw93u9KlWXDaFASZ0Rt6mNNDSpE-AAQfUS3c_FXOLiJZcClQls4K_EWrIplJjARpFjsyWbcv4pnUSgrCWb8uAJbMSmZqM15bY12171RqCaMRBfX5fGoiG3CaoaNkt4VDPaBEAFdxpMSqBogkCUFKVguT-cvW4sHnp50ACtIKxeBFsTD2sfrGxqEZRLX7UEvo_ELUAMV78amynx_b_V9s80rY6YEv3Xr2otlt_-Xj7E8vzpGeDMm1D9JjMkUvhvW_8HsUdheQ==",
+  "pathOfBuildingExport": "eNrtfe1znLiy9-fjv4LyU_epbO2Mg14QkCd7bvk18W6cOLYTn90vKQ0ImzUDE2CSeLf8vz8tCRiY4W2c7L05p9ZVITOiuyW1Wj91twTz_L-_zCPjk0izMIl_2kV75q4hYi_xw_jmp913VydTZ_e__7nz_Jznt2-Cg2UYyTv4nzv_eK6-GDzzROwfRjzLXvO5-Gn3SHBf3Itdw7vlKfdykb4Sn0S0v8yTs8QHgoBHmby9Yrng8Y1Id41IEv60a9m7xpyH8WXi3Yn8RZosFz_tOrtGztMbkb8v22p-QLvGp1B81mKvLo6Pd6Fd_3h-HvF7kV7mPDcyuPy0uw_94zfiiM_hCjw8WgIDsYizZzLiENsl1u7TXt6DZZrljxJwuRDCr3gwMNAu0vNUHAeB8PLwkzhMw_zwlsfeqj5nj3XW0kpuMdLLcLaM8nARhVL3Zfu66F9uyHfdLtqrJOfR0fllRWoT29qzHJe4LkLY6edL8orP7KK8DvPbgwgU-4haTm_iMBd1RmzvYRsG07aQw8D6eirdZLapifccRm2HMYKsPubzJMyS-CsU84hGHy6jCGZsnbNTqxciE-knnofNRnbSHybzWRivDcI4deyngr8JtLVfcD9cZmciT0W2mlx7naZ4xmN-mGR5TRV9pOciBYjKGxzmAMOl8BJAtTqLZe3Z3SNUq6idvbPGV2EgxlNu1ZmCYdvWPK4fx5dj6bbqgyLfrh2Pa_81T7eg3KoPBcM2rbmAhWYc5WWyjEZS5iucJ6QbBD7WCXHnFD4SXyoqRO0eeXVKp3Nan8arPpAejPpYJ8S0u3mfEolkw3q5SsPZMhcjCCUMH788r3kALt5jruMghGzCOtf12_ss9Hh0xr-E8-UcltIrfidWLUMWQt0T8uY2jwHBu5gpczpR6SRMxWP4DpPIfxTfLU-yzl5SSrvhM4xf8tjf97wlOI33KyZCOw3wtVTNzRIm19ilTfjb8FwuQnCSKjo2QPguTotKxopecRRwMg6fa8phuMft9J5J6tPYGye2pf19FUiWC0A06R_PIjGap7vTyDT7K7sRcVFjzUDQHuvjeiWEd_sCzOuC16Y420MuIo7pDLLuz5NlnKuZP06NiusIrLgBPqjPcVjNLer2jqckro-n1Se1ZTx75Dc5thgaydg-NATt9fpL7UNj7mHTRSYybRf8WoIGJbSO0LZCxg_YcSzSm_vL21BEtYnijiEvNXTIFyM41YjX2UfN5GZ9bcMyirVjbEazbjVtNrjHj8Z1Hclt3EfWYaTd8CF9sG1V-Iln9XZjZpr946sZ6kOLTKtHvC_WwnDcHScJiJC3YzlPk99l_iHakg_6EkWPYHlsfUciiCRfIu0TnKMVsPc5hIpnrY6eCBVMeOUHM9I7jpp61AwtvUGdTboQ_tIbiTxlbuggSry7tX6Yg1xK4Vux7uc59-6OEv9GjGVRlWzF0Wzf5XKxgEVIzomxAqSTC-5dWAuBuoFgRfwGZnQdiM0-Z3i0_BXxaPmVhz-6kjWO8T2R7vlaLWOIR1dQjeUZ4OUcHAiV_DxLagvlHqbdgFXnur4FVHiXQS8v78KovrQTG7OeFGomwGxac0qd0HCyjKJRGS9F2MzDdc_z5DOo7VYmrbPtqCGCWq1PnU1JRfzH_Wj5DfJRFRzHPizDoMvRdaxztFVzsAyCTH-8CuewQmXZEc-54Rfh-nuehjzOkcTB9UKsCjPBU-_2FdjlT7v1byc8imaAV1Aq5T9_qjYo5KdDHnmZqvI0XixzI1a7DvMw8z7MoDly_wAE5ana8zg-OTk-vDp9f1w0uM6SSUv8EC_nM5ky1__LrQlNealXJMNLoogvMuFXex0hfFRWfCnkEgSVLWeZpv5p930oPqubRyLnYZSNkgbRdbkbUZel5KzujZEErpGXhnJ464KO5wtpkMKXwzuuSSpxv9EY3RLpPsnhHqcpvWNSF6VXokOe5cofHSPlUMXudSGyZFxXTucLHq2ptigbPdRX9wuhlbeplBzuZeA2hEHojVdwbQumoZsyZzJGhto0afLrojHMev-iyV2UjdKq2jtZ06ouG2VfwuP3TW5dNJr5SMjp3iKiuDFGUBUYNcVUxUkMwzRK0nEk9sNIrndrJvI6idWsATiqCMYIPANA0yvwmsA3-a1IyztjJMF00znRbGMaluWjdKWSVQ01yZJRfVFpkTqrKhkHH-HG1C_KRg1LI75vYGL9zkhoXRNxsYxDTxWP4S9dtYYEVTZyGIsQpjGEumyUJspgtqGEonDUpFPYv_8pCf1N2Fq_-dUCVWjzDdolg5dvIKaKUEfJOol4drc224qyTvY8XfZwv4OoOszvv06InK9fJ0FO26-TIJ3J-Sjuiw1_6KLXC1pxVi7uesU3Ins0f-UOP1qCdtofza5iitFLB1isjJza1o7q1tfJusyXcZXaG9GpgVaNwI7xsvRCu1VH9fwvNrk2oU3f-HpB4Aa8HOu4dkqqIvOXgkfyJEoSfZ3A9V2-EUPQKUvmV5cLHvultDfbhAvd2kvyDISqMPBI5nGzr2olLP_z-5qc50_LuPL5YRIH4Y3B9ckt9eVS5DJaVfVVJaoCXVgGljMYCcHjsgU6zjwKM7mndvzyXLqUb-La0tbLJ88XhLK1B0JIPxQUC0Yd3W_DKqOkx_Ap9ahYQuZjt2U8vIWwqAxDtuDT8cNWfGfJp40WFhmB6jzca8HT2b2sQUXGZaSPxnBd8FS8Sd_F4celGCchVT6dRLJzEcP0vF_RT6lZcpxH3BO3SeSLtOBTSruUkXFbDZv0l16SerfbMNyC3W1B7ylDP0iy7ARuHaSJmkQlY3lGpI3TF_MkPknS-UZtPf0X0gJKJ7fKxphlqr6TRaU2y_RJyUccNoat9MlLtqHmyYTwelVueY6zl-u8rjsygmG9adZg22qHRiumETwbqhtTkdzyuBb8LhZZtvUgF3slgNfqrPCK0x7kLGbWigUPsVRxT9U8ZA-pRe4rbD_MkmurYa7vdYweZnX-ujZB8BB9ub2wfYcq1q16tbEDMrprzb20bVpaJBlXdtRTFUBTlotUu9Oj7Gi1JhwuU3Di82ZWYWX3o2Qc8fTu-jbMFvXq0TjWEBw_2YD9-TyR1uOPAvIWAS_gwn3xGBlggCHPAWguPZVW3a4Ll9xLZaI05BGEh3Mxyq5q7BB0xMKvXJrtmq6y4_fvsscLCGV4ofLo3t2hPBRxKaJgnA6y8CaM3gTK7oD_ptWROFxmeTI_S3zQkUiVp2jASIH7WLm1eZhH6smMgEO7tPv5D8X8tIVbuaxPK59Ve7rqm_x4Ol8kaW6IL_K_c57m95UzvszEC5hbEN8J_zQX8yvxJS-aoPxlWZYVTrL8XLjIRnabfJZZ8NLUIP4qW_5Z8EUS131pyVh3o8HbCvP7Z8bZ_ovTwx3oQDIHIDH24zz0k1wYKntgJIEBw2C8FykEjPmOds6M06NnhsO57_ocId_zA-xhm3DP4e7MZQ4OKHFnzHOQGQRoBncdX3DTc2fEpp5vux4idOcw5QF0-JkhW7xznoog_PLM-DOV69Qzc89k7oNqg_TkZTrlTQzWRHYul0GT0HpQyY8TcOmKYP5cpGdhvMwF3lG9Vjj-zCDmztslj1SvzR1VeCE-PjMw3YHBiWCi5NkzA-1IozU-34rYuE-WxgxirLkwdLpe-Dt_ZqoBD7JZmWHuYaOo1QCUMfRR5Z0_weiyZ_JBnvkEnFTwszwxiaATD38uVEcfav10XMYeiqMyxhNGpi7-wZA91o2QzVE2B8amFnE1imTXUBLkvm4F2Q0KWqPQlRRR3FOplKZN4KZNXOxfHO-85J8Sz3iZJMHOq_APnvqZBCHjIIHocKdY6kFdllO3CgqT3cIuDxyHYWYLhCmH2ekTEriuY_uczhzLd10CdjMTDvMxswKP2YwjRiwihqzCeij3ut8LmHPQWrJJRJn98CqB1p7GXio46K9orj7zUpzRw5uMCKGHikcm4FrMjYHwI5igQqoKbd43LfdBQufVLQy8RCW8SYOth5XfSZpG6tSNVD_JBVZ5uXOxjMUzoMoysJKDxL83ZEnNjAmpmzHZ-RMAAZaOHEwNCB9-JKaRJ8Zcpx-Ufa2THIDpStX_iB9LKnVWGH8m_YTK3LH5X0ZYatYox9BQzkTB4BcppInQg7U5VShjUvtPsD2l-Ie6wGJ8DT3AhcBq4s2hVZvSkPp7-PEJtqaE_tDRDV7u3DyUE79mCao5Pz6xpo5ir8yinP8wxh9WMepERKrXPGotnEjyyerOZoVgNj8-QWyKTeg81CdtyLioGHY2GEzLcTCVTHiKXdVGaZpGZZv9qNGOK1aNQo9IKxmrkWlVt5LZNTLWLc2pkeH2drl1vFMd78Y70oJ3x_PFPZhTbIDnmQO4qxkXJADtPsB6upDbiQoBDxOerwCQYnNH7U4ZcnvqmWHjOh4KTDwmgpkrAnOGfd-0EUWejS3PpYCT2BPCtugsYJxQCwWmP6MucgS1iWv72LWG8JA5dIVYcqJamzQ2IVvB4WtY5zYw62Et1sCtC3EVZbUAp4OcJjDSBvBRugI-qwZ8FfSdpnKCS8xrQOGFmIVpfruBhqyOhnQdvxCrw4dOhUwqGOExQIoKPAwdeXTCHx2PlLQFKZuk6syscgPBryDWf0nvqy5aeRhZ3cMYxkwYfPjbHjPbnRUwN6wwk5lT2_1hs-9KSCvOBWAb7bgn7_Ti3hrsSStrwF53pVFptO01V7f7qpeVoymydOXVNOgFXrB15GC5NICe8CjgrcOqHrRBWNWjMQir1hCiDsKp7k43nNIWOD0LU-4BWl4lS-925wX02eNZDuAaBNmOnnDPDEZ2GvMM_Em3Dp8ms4SDLce3MCG-M2Pc9ygF_86kzDI9jCj1GLcoYcHMQUQ4xDStGTiZM9vlNPAH3UnMmvDJ1mnQpFro932YyKt8Vc3xDOTz-stU-jvVWj2RdtuEXd3r_divJzXgq6yYbgKmba2DbguRnNyXOQR_N_ktasNkKVzGKtD0NJkXezFcEtfR10K9bieEU_6W_uYWzuSaa9oGjcP-ZgWFDQibcA3tQmn8Q6ZUvsK1toFTWEmaWKlHrm1d-KZ1S6DDTFY-iKy-ssFJ8d8amHJ16q-qCgw3MxwpEmGNnppNlugDgtk4-IfpQhCDRjrm1O2E_x6XmejVaOUyl6b7V4O4nEygWzTFvTjepoTN1UhOJ-MJnbIfVsuyyo0ad2ozrt-rxoNetTWI_NYw6KuhGvSlSfdKU18A7PYKkbnZprb1wWpZH04SYbyQ3nWukk9-loPbaezPl5Fo5Jkwdok5cwML4cBlFrEcTCii2MeOCKgvCGMznzLi25jMAlgWPNO0GbjOcA-Zrj20BMBSsloCyiOhLbkBaq952nYLzUOvi70B36jmMePNm_UcQXlTOed15IZ4o8vrRe0GXQXAMCOIOaVmz0Suw0hNZURqDbjJlGnuUnFNb3JESN-Gto_xTCFikrEQ-GqmOUXof8g3RU3nsN0z_bZpANSfA9ico_U4vHUW4_pEV0PbSlbPONLBjKMejwGoQwNAh7ohhbVAijy0BguziHKR7rxcxvCfzF_6q2CdMFrHFsALk9GAQmweCH8mkIdNF1xJFgTMo24A3qaFPEYZn3kzbDLX5x7B3Ic_PBMmG8IW6QSy9tgb3D7pvNCWxLdFBnxSwFrC-kJ6qyXlSNFD9TC40EfJrDZ_cRToUHflLrr_3u5iJzTBUmMjiSiOA4DCFKC0ItOm9ycTjt2C8bfCPFMu8njIHdu2eaxwlFhXSvRbpzWHspqq0iDi-QepBqgELHgy4KSBuRPbfXjC9tDULdy0uunXUyn9OVBlBYMuGx502fRgDedAB1224eyn7nw3dtot2HkNermFBUy-UG7nKlnwP4wLaYg1tOR2APjoWB6W_3HO7Rl3OJkxh1PqWIGNsWUGpuMSHxObeZ7nMChkDkPEZ_5gLnMD-NpymdZD7RBS106ODNodOW5EB-1rBzPYZnZzP4pWJpe1xNmWxR6qNzZ046f9UL0Zobmvw-waFlLa5qZ9u-Bn5V3BVDanxByMeYYDy1VNbdEllvKJW6uiK8T05PCt1aLKWvxM6-EJIlNkN5BSjb-hR3JLnOzNWo6CtXVPcWB4lPuoAHB0qhFPEdXDxaPIOC5F1YYsa9_f2oBV-cceZArSchsalCbaREP5cGCb1MmiOCdUDfpGXP2gjN14wqZsT1aTBEZ5uKgY-WKsDJ7pVaTXRaWDLqo16J3aIzbEu9HYGkiMNuJwpeNBULe7sdhpweL9hXTt7heZMA5CGBh5kAe0-XYZfgJwrqdHbXPmuL5tM4q4sCzsE9f1EICzaXkeCxxEcIBmBPmIUpcGxAkApn3fRZ7rUhsNpkfXkp-rM5msy9ldS5Ju0k2qLFAbNNub0FztqrbA9ipwV5amtpNpt9vq1I99UGcwVq6svgy9dOYHT0kt86NSqsbLMDc-h7CENtHuKxJ2SGEqpv0Zu-EKFPz0VGBqj-vxFfSvDEiKpGTEyqC5J8XBgXVofILoFLzwRlZWw0v9EEF37lFv9GN7bae-B4zQN4CiYSSyvhaEurHFbUu7yd3FX-KldxfJCR9mc1gBvA1fz3Qx83yIhS2HI24iDxHLxHjm-MLCDjW9GfUFp4LMAsv2EPKZxYhr-dQ0kemKgY0X8M_WAQW3-npr6FD4ey1HfuT6vuY7bobAGG-4cEOHczp2XE7jXERg9zKwam5jW3U_j1htEPO_4WhsJODtKTLHuRlfgTBUyre-Gb50eIjOFDdj6RXUbOMlyrfuQsg44CWO2dxAtgxmpYC6nfyVh4JqGxvt4fOAr4jV34MMFvAoX7HXh-vZVPjmjpwetcH4nIzbUcfDGytaVd2gi8w2jy6Vduj7oL4XYeoD9L5JY4nEByLKd_RR28soKc6f1o4PWQLNMETcBM2owxkVM9-F2J56s9kMeabjc-Yjk84Ixk5AGKYCfD-P2Rb2vMAJRsCwmowilc_tFVE1ap4E6j0WtDdmj9oeOBkEvWueDGJNSGV1SEV1SMX1k7arpf4lhBpPYEr8YKxU2075BJk6e5_K14np6BIYyiO9y6zyLL71oRb7f_dUy96o_dANnCCmzSRGus4UYdp2sEW3u4wb10C9LF6dC1V5g1XEeHWbpHFWLBa9KDMEL98CXIYPQGqFjN2vbcUL1IIXMBFjjbb7qXe7cyifishy4yD53EQHhryZjzCZea7pUlN41OUimFnC9BxszZDDXFcg38PShfMDjDAnwvEdhDG17UF02HPs4gzLWljXsm2h40TgMR21DDa3J5rPGxV-3P7qvcU67U3bj2Rfq4cZKh-lPH6ziUWsln5T9eP289vNtpUP2V3Cyn5XvH6vZ--D1PY-sNl2UvEFyJV7T5d5AlhSO7JY3ngRcflUTv8WycaZReVSueoYR-FTle5NC50Ku4jZ4gu175SQxgHtk1SIP2B1kk-ALxfjeM64fKR46QuZAlIPwKrnJ8I4gB7l43Bh0rXlXGQhnhBrSmnDQamgo-HrfU3crVSMHY3IDamPbX0xJcDrJlPX7tkw32j2Lc8-aKkf5onf0Yum39950v2JRaZsbdep8vuLHF1LCmPLhKClR0rNQVhBn1hTayMvuJYQbIT_XjEbO8_bq82zZiKgnMEqC6MncD9ss3Hn1oe9QT2yg3s2PQfg6xs3VnezGkdt6s1vXVNw2zNeh8l8wb3ceAG-DUzmJY-1d68enyqf9DpMFmGyzOrLDBLUwbB0OMgn1BKE-Nwhge-61PI8RIlMJs5c158x33TMADNsWaZDPd9nhHN78AQOLp7gqgC5fG2wfhcy_rAJ4nJnR_Ecf8lTXnhr-MOH5iZ1x_NeUF6DWXO1wZi1TF1o3BPKppbZzDyplhlFQysfsZCxbriIYseS4IWmxGnIKQPMogf9YVVHcFIPqXRNPYZBeh_-u1jO7psP_p1HAA9hsIwaxyaI7zHBZ44JMQnxAg9WAzwjrggIFRCHmKYH9-2ABJ7DbeQzZFsBMj0fC-rObHfwoQbLGvfoH3bYphmQphUQ2vHUn9X31F8O4VAj8RqkydzgEmC2ebgPeoJsPPRwX6_xYLWRCcbjTinbznjq3q5uyaDHq2vrMSDaZkAvhXyetQ4sqocNYDkLvyRRcgNubMOUkDmbWYAbxAw8SgKbBhJQ7ZkjiO9Savq-RQBZGKW-PZtRPrPAJ7WJ6ROX-NbgnrLdhS0qaUw2oUWTFyqVo0PWUaV2UhrZj4UVmbiy0NSyGiNaNs5IV_tx7WbxoGI3sha4lk-hQtjaDyW2NS58WjOB1Zt41h-N3nzg-B_PZdRthMB2qsMc9fl89u7ilXz_rH5SW7v2RrU0NnjMXhbj8jNfPIoPekFaGZ0-Rrx9XfiRbcQ9bWStjC9FNBd5KwNpZVBPkNbfabjGRVu5XkRgn1krA-6oJsnb6a1Wen3-t5XBbWWQGxcd5mN3M2wzloqhfSxQO4dM6jXo9aP71cuySu72kdHrLxojoIcfj-A3e_jJV_LTr-S3vpKfjdFfu5HrZWvUAOAeAdvY2P7GiA_TbyP_lbjZSr6k30b-eZrIl6wk_xfgK_t_GUQR4Xag3iqgaoHMkyghMv2gf_pUpmV2jQwKX9cAUGVUjP-DtmCsAeE34d6m0RpOH1UtwGqTTy_V5XtH1CtD5KfXSS7UK9xlafnluXr_iEzSfN73P8lw-SpJoqx6IQlfLES8elmgL7I81PlIML1IvwDxuXohd_lakuIl7Xnx9nnlFLwQ81f6h2njJJ1Xv-JWv194UkARRvp9JmB53LuHW6vWqNecLBfyvSlQLl8PDvf2X72CO7ooO7g_Or8sJ2ej8EQ-c9X8wU39JsOivY0XC6rC9XfAgHcWLX1xGhe_dVC0NeIz2TP9g7v7Kx0Ut9dK1QsPi5fwy1f0Fy0V8s38ZS9FTlZfYKRrzpGhg4zK3SoyNMULaZ5Dbw0vSdPlIi8UDpOsKKi989GTMatqhO4iWN-MR1Vr6oW4WVgp40bP4TORc5_nXJvZU6j_qeomfNC_bVC08yD5XP04sVzt5FyXv_oiDfizND9wHD-WJgBtVj8ToCuIhAAaLU3-FoL6HQN5a6OCp51aUCNR00Px_a_TQvZ0ZadnMMVCHl2J-SJZKaGugwu-CMtDLJlx2qGKQqIiLmhbtFK_XXB8r4qB9Vm-BL5NI-rWkCYUUYsKVHmz78-1Wf4PzW6NYf3zW90YOW3_8lGpJu11GPtHchlY_Za4dG1XAyMJjJKidXBWIlqGpib_74HZZmCO5avQ08Rbyj2C_TSt4ymuD1CD0CgoWwdqU2TLgLXU-28As1efxyHt1lCrBPejrST5TlV0nobgfckjKHKvp1NJq72gknRQUxVLydGurg2yDZ39BXiAHu-EfVdYkFVg8FKkPPLfBFe3y9ivQ3VjGDWVzLpWdK1DuCatBAH5g1TgF59C2ZcSOWtFdUStjfB607TyYChrrMZNCtTC129U72xAqGsuw6iVEFX110h6LtX5nfpESSwPRKg3QOpedThINTqYpoIPuEo1cknd5jWtkXznzuO_AZZ9dzqrmnwCC3o2pLCCaJSqFG27-1Aj-NsnfxTcH_A0Ve9mboX56m7rQBV3W4am5PuObLVmqjCLgkS-6LnNRl8KecRFxKvNrn4zXdGX74XdVMcGzXdorNXn7zZMeZ9EOQ898MXvOsy1oDA0Seuo1YS0DFS9iu8VZ3ORxjLNWddCA2Q1QZ8SSoRdiWqD19Xd7325Fqk8TCwff-hcq8_TJEpi-ZbN8ieOutfqirYkLapqX6u7qP-OO7aZ3Kvz_YnfMbtrh8clTevQ1cW02HSjlr-dz_8Y5_PvyGac53MkonBWPGLVrqEmRZ9y6pQtiqnf_svdnf-8NEyFVH352BUirudicSsodiVi1yr7Gxj_Y4Dx78T1ECSexrFIP8mfLW_VTe12n1IqspbZVd37zt3ok6QrpNB3-vovKVq6Lou_LfjrR_f-moi3OgBRVPKoYVKf1wZqoww3yqqut-m-Q--6iYXKN1RbfCzP6ehDNPLjVSpEeZhGiS9-t0d-MXgGrox_GPEsKw7-6RIee_fyGXMZDur5Ld_fBbe9khSXn2tUWA6H_GGu--K3zdU5rMSX52qw5eAJoQRN4B-ZWMS0Jsx23IntWNbEZRadIORga4KwSQhcGUJwdVxzguTzxxNEiaSxmKSxicPg6sgSx0HOBJuMuhP5MIkJV4IoXG3KJhibshzbrgVXB2TCFQMNwRaZYIodG66MyqsNMrFlQnOwZZtAw0wGkhkleIJtS5bYLoKrY1Iqr5b6zECmfJc4XB0CvI7rAr1rIXtCTGJDr01myc82g8-IUAuuFPpIMIK6CCYmgqstr9REUEKh-gmxMKFwdWwHrq68ywiDEhDG4OpikAl6cCegCyihyHTl1QINUEwRfMa2g-TVpaB0E_RPgU0OgGPbE0ptC2ioQ6GEutBHahHQNmWgP7jakp5JDVPmynJQHtC7CMNdF8RNLBODHMuklgtX2X7LdBwKVyCaWMjCcMWMmTDazAV64hK4UlfSWBT0CVcMvAxEwBWkwpVZIIc5MCLQaegvAzWDqSAEvWOIgrYZqM2Fq8vIhMnBg6sL8kE9IJMRh6irAyXUhhFkMHTubvFWPp7e7zeNXk3LHGbJe5lUkEfR0IfiWfvn7y5eaUi4zfNF9uzp08-fP-8teH6bBOJLGIk9L5k_XYAgmF1TNVOnUtLTffg7uDk94DfJ9dG19xZfXFovkncwM67xq9-PP-1fnRydRQl6c3Rzef42OmJ319PLX39--_H92c078-d3TvTr7fXb_LcX6O7uOn8vCD54-evrn28Jvrj7zb-I377Is9nb3_LfX-DL2W9o-Wt8-Lv37uCPq3_xO985ob_Eiy8ii9w5oXlg42NCvV9C_svZz8ln9_eb-zf05_0Pdzf4Xye_HJ4m8_so-8XzF_cfk8uPH9OP-HqJfnEWKb38cpVenuQpIwfpJ_PT9Hw_PruIvtyQF1_OZjf37169zl-_PDTTV9f3r28TfPovbvv3OXn3SRxNObVP4k9H5_vvnZfB_eGHt_vu7Yx659H19Lcjd_-cfAEV_aRBrNTy8-vysD9awYaaj3omNmefmndyxhVzRM-LxoxQc0FZcmGZdTuUNlbiaFUxLiuuQ08BDRoI1FQvprSeumoqdk2ncpKo6aENWhpodYRVP-VbfJM_s5yGvj5YCd_f63W1LDaEglV1jN6mNtLgqo6kA4hWTkY3l-USF6-4FBSOYAMcIWzFppBsBBtFjm2t2BQojWkkAsWt2BSCjGAjNjVrtSmQGNM3-aBlnc2tfq22vzYkT3lXbBJoKrb98l0uFaMvvryu21WxOG0uP4WNqaWlWEK0pdWWB7UYaCgvwFQBaAMoNfxp4AvjvKhcrY9y4z19XVuV9bqrVziF8pV30bBHcCrAZVDehfQpSt_ifSg-A7Zy9UPGqVzxe34-8I8kKc_uEv3tX8rJkZ9-LZ4Oev70HAD2TaAeEocIFf9z5_8DjRsceg==",
   "items": [
    {
     "itemData": {
@@ -9456,8 +9648,8 @@
      "qualityProperty": 5,
      "id": "e23c6efb9ef0b2dd07141c725c945292cee754bf6a3451f0db4918e47397d295",
      "inventoryId": "BodyArmour",
-     "name": "Carrion Suit",
-     "frameTypeId": "Rare",
+     "name": "Empyrean Curtain",
+     "frameTypeId": "RunicRare",
      "frameType": 2,
      "ilvl": 44,
      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keURleDA4IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a43ac39920/BodyDex08.png",
@@ -9466,8 +9658,8 @@
      "x": 0,
      "y": 0,
      "note": null,
-     "typeLine": "Serpentscale Coat",
-     "baseType": "Serpentscale Coat",
+     "typeLine": "Runeforged Serpentscale Coat",
+     "baseType": "Runeforged Serpentscale Coat",
      "identified": true,
      "corrupted": false,
      "fractured": false,
@@ -9560,6 +9752,20 @@
        "type": 17,
        "suffix": null,
        "icon": null
+      },
+      {
+       "name": "[Ward|Runic Ward]",
+       "values": [
+        [
+         "72",
+         1
+        ]
+       ],
+       "displayMode": 0,
+       "progress": null,
+       "type": 54,
+       "suffix": null,
+       "icon": null
       }
      ],
      "additionalProperties": [],
@@ -9607,6 +9813,339 @@
      "rarity": "Rare"
     },
     "itemSlot": 3
+   },
+   {
+    "itemData": {
+     "doubleCorrupted": false,
+     "desecrated": false,
+     "sanctified": false,
+     "desecratedMods": [],
+     "bondedMods": [],
+     "grantedSkills": [],
+     "runeMods": [
+      "+30 to maximum Mana",
+      "[ShamanOnlyMods|Bonded]: +20 to maximum Life",
+      "[ShamanOnlyMods|Bonded]: +20 to maximum Mana"
+     ],
+     "sockets": [
+      {
+       "group": 0,
+       "attr": null,
+       "sColour": null,
+       "type": "rune"
+      }
+     ],
+     "socketedItems": [
+      {
+       "socket": 0,
+       "doubleCorrupted": false,
+       "desecrated": false,
+       "sanctified": false,
+       "desecratedMods": [],
+       "bondedMods": [
+        "[ShamanOnlyMods|Bonded]:",
+        "[MartialWeapon|Martial Weapon]: 5% increased maximum Mana",
+        "Wand or Staff: 5% increased maximum Mana",
+        "Armour:",
+        "+20 to maximum Life",
+        "+20 to maximum Mana"
+       ],
+       "grantedSkills": [],
+       "runeMods": [],
+       "sockets": [],
+       "socketedItems": [],
+       "support": false,
+       "gemTabs": null,
+       "gemSkill": null,
+       "gemBackground": null,
+       "weaponRequirements": null,
+       "supportGemRequirements": null,
+       "tamedBeastProperties": null,
+       "gemSockets": null,
+       "iconTierText": null,
+       "qualityProperty": null,
+       "id": "91695febcfc8a5e2adf529701f42d106a84c04bcdd3580af9a0402f376dc6ee1",
+       "inventoryId": null,
+       "name": "",
+       "frameTypeId": "Currency",
+       "frameType": 5,
+       "ilvl": 0,
+       "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvTWFuYVJ1bmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8490ee428c/ManaRune.png",
+       "w": 1,
+       "h": 1,
+       "x": null,
+       "y": null,
+       "note": null,
+       "typeLine": "Mind Rune",
+       "baseType": "Mind Rune",
+       "identified": true,
+       "corrupted": false,
+       "fractured": false,
+       "synthesised": false,
+       "duplicated": false,
+       "mods": null,
+       "implicitMods": [],
+       "explicitMods": [
+        "[MartialWeapon|Martial Weapon]: [ManaLeech|Leeches] 6% of [Physical|Physical] Damage as Mana",
+        "Wand or Staff: +60 to maximum Mana",
+        "Armour: +30 to maximum Mana"
+       ],
+       "mutatedMods": [],
+       "mutated": false,
+       "scourgeMods": [],
+       "crucibleMods": [],
+       "fracturedMods": [],
+       "craftedMods": [],
+       "enchantMods": [],
+       "utilityMods": [],
+       "properties": [
+        {
+         "name": "Stack Size",
+         "values": [
+          [
+           "1/10",
+           0
+          ]
+         ],
+         "displayMode": 0,
+         "progress": null,
+         "type": 32,
+         "suffix": null,
+         "icon": null
+        },
+        {
+         "name": "[Rune|Rune]",
+         "values": [],
+         "displayMode": 0,
+         "progress": null,
+         "type": null,
+         "suffix": null,
+         "icon": null
+        }
+       ],
+       "additionalProperties": [],
+       "requirements": [
+        {
+         "name": "Level",
+         "values": [
+          [
+           "15",
+           0
+          ]
+         ],
+         "displayMode": 0,
+         "progress": null,
+         "type": 62,
+         "suffix": null,
+         "icon": null
+        }
+       ],
+       "extended": null,
+       "league": "Conquerors of Wraeclast",
+       "artFilename": null,
+       "flavourText": null,
+       "descrText": "Place into an empty [Augment] Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+       "secDescrText": null,
+       "prophecyText": null,
+       "replica": false,
+       "stackSize": 1,
+       "realm": "poe2",
+       "verified": false,
+       "maxStackSize": 10,
+       "socketedIcon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1VJSW1hZ2VzL0luR2FtZS9SdW5lU29ja2V0RmlsbGVkIiwicmVhbG0iOiJwb2UyIn1d/d02d26cbf0/RuneSocketFilled.png"
+      }
+     ],
+     "support": false,
+     "gemTabs": null,
+     "gemSkill": null,
+     "gemBackground": null,
+     "weaponRequirements": null,
+     "supportGemRequirements": null,
+     "tamedBeastProperties": null,
+     "gemSockets": null,
+     "iconTierText": null,
+     "qualityProperty": null,
+     "id": "065e8258d5233d8b6adc4446704650c2144c6a5436fb813e83005ba4bb79a4fd",
+     "inventoryId": "Gloves",
+     "name": "Miracle Touch",
+     "frameTypeId": "Rare",
+     "frameType": 2,
+     "ilvl": 51,
+     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0ludFN0cjAzIiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/0e34625351/GlovesIntStr03.png",
+     "w": 2,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "note": null,
+     "typeLine": "Goldcast Cuffs",
+     "baseType": "Goldcast Cuffs",
+     "identified": true,
+     "corrupted": false,
+     "fractured": true,
+     "synthesised": false,
+     "duplicated": false,
+     "mods": {
+      "fractured": [
+       {
+        "id": "LocalIncreasedArmourAndEnergyShieldAndLife4",
+        "stats": {
+         "local_armour_and_energy_shield_+%": 28,
+         "base_maximum_life": 29
+        }
+       }
+      ],
+      "explicit": [
+       {
+        "id": "LightningResist4",
+        "stats": {
+         "base_lightning_damage_resistance_%": 24
+        }
+       },
+       {
+        "id": "IncreasedLife6",
+        "stats": {
+         "base_maximum_life": 90
+        }
+       },
+       {
+        "id": "AddedFireDamage3",
+        "stats": {
+         "attack_minimum_added_fire_damage": 8,
+         "attack_maximum_added_fire_damage": 12
+        }
+       },
+       {
+        "id": "Strength1",
+        "stats": {
+         "additional_strength": 6
+        }
+       },
+       {
+        "id": "LifeGainedFromEnemyDeath1",
+        "stats": {
+         "base_life_gained_on_enemy_death": 5
+        }
+       }
+      ]
+     },
+     "implicitMods": [],
+     "explicitMods": [
+      "Adds 8 to 12 [Fire] damage to [Attack|Attacks]",
+      "+90 to maximum Life",
+      "+6 to [Strength|Strength]",
+      "+24% to [Resistances|Lightning Resistance]",
+      "Gain 5 Life per enemy killed"
+     ],
+     "mutatedMods": [],
+     "mutated": false,
+     "scourgeMods": [],
+     "crucibleMods": [],
+     "fracturedMods": [
+      "28% increased [Armour|Armour] and [EnergyShield|Energy Shield]",
+      "+29 to maximum Life"
+     ],
+     "craftedMods": [],
+     "enchantMods": [],
+     "utilityMods": [],
+     "properties": [
+      {
+       "name": "Gloves",
+       "values": [],
+       "displayMode": 0,
+       "progress": null,
+       "type": 109,
+       "suffix": null,
+       "icon": null
+      },
+      {
+       "name": "[Armour]",
+       "values": [
+        [
+         "63",
+         1
+        ]
+       ],
+       "displayMode": 0,
+       "progress": null,
+       "type": 16,
+       "suffix": null,
+       "icon": null
+      },
+      {
+       "name": "[EnergyShield|Energy Shield]",
+       "values": [
+        [
+         "19",
+         1
+        ]
+       ],
+       "displayMode": 0,
+       "progress": null,
+       "type": 18,
+       "suffix": null,
+       "icon": null
+      }
+     ],
+     "additionalProperties": [],
+     "requirements": [
+      {
+       "name": "Level",
+       "values": [
+        [
+         "33",
+         0
+        ]
+       ],
+       "displayMode": 0,
+       "progress": null,
+       "type": 62,
+       "suffix": null,
+       "icon": null
+      },
+      {
+       "name": "[Strength|Str]",
+       "values": [
+        [
+         "24",
+         0
+        ]
+       ],
+       "displayMode": 1,
+       "progress": null,
+       "type": 63,
+       "suffix": null,
+       "icon": null
+      },
+      {
+       "name": "[Intelligence|Int]",
+       "values": [
+        [
+         "24",
+         0
+        ]
+       ],
+       "displayMode": 1,
+       "progress": null,
+       "type": 65,
+       "suffix": null,
+       "icon": null
+      }
+     ],
+     "extended": null,
+     "league": "Conquerors of Wraeclast",
+     "artFilename": null,
+     "flavourText": null,
+     "descrText": null,
+     "secDescrText": null,
+     "prophecyText": null,
+     "replica": false,
+     "stackSize": null,
+     "realm": "poe2",
+     "verified": false,
+     "rarity": "Rare",
+     "forgemarked": true
+    },
+    "itemSlot": 2
    },
    {
     "itemData": {
@@ -9760,7 +10299,7 @@
      "bondedMods": [],
      "grantedSkills": [],
      "runeMods": [
-      "+20 to maximum Mana",
+      "+30 to maximum Mana",
       "[ShamanOnlyMods|Bonded]: +20 to maximum Life",
       "[ShamanOnlyMods|Bonded]: +20 to maximum Mana"
      ],
@@ -9801,20 +10340,20 @@
        "gemSockets": null,
        "iconTierText": null,
        "qualityProperty": null,
-       "id": "f77563524bdc0f77b2409597d7ac5d074232e9cc3f8ee9c7e710193ca93e2775",
+       "id": "10aa303ef0511f83ab3dde57121bdbf167b93351da63109bc146abec744e91e3",
        "inventoryId": null,
        "name": "",
        "frameTypeId": "Currency",
        "frameType": 5,
        "ilvl": 0,
-       "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvTWFuYVJ1bmVUaWVyMSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/4d9378c350/ManaRuneTier1.png",
+       "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvTWFuYVJ1bmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8490ee428c/ManaRune.png",
        "w": 1,
        "h": 1,
        "x": null,
        "y": null,
        "note": null,
-       "typeLine": "Lesser Mind Rune",
-       "baseType": "Lesser Mind Rune",
+       "typeLine": "Mind Rune",
+       "baseType": "Mind Rune",
        "identified": true,
        "corrupted": false,
        "fractured": false,
@@ -9823,9 +10362,9 @@
        "mods": null,
        "implicitMods": [],
        "explicitMods": [
-        "[MartialWeapon|Martial Weapon]: [ManaLeech|Leeches] 5% of [Physical|Physical] Damage as Mana",
-        "Wand or Staff: +45 to maximum Mana",
-        "Armour: +20 to maximum Mana"
+        "[MartialWeapon|Martial Weapon]: [ManaLeech|Leeches] 6% of [Physical|Physical] Damage as Mana",
+        "Wand or Staff: +60 to maximum Mana",
+        "Armour: +30 to maximum Mana"
        ],
        "mutatedMods": [],
        "mutated": false,
@@ -9861,7 +10400,22 @@
         }
        ],
        "additionalProperties": [],
-       "requirements": [],
+       "requirements": [
+        {
+         "name": "Level",
+         "values": [
+          [
+           "15",
+           0
+          ]
+         ],
+         "displayMode": 0,
+         "progress": null,
+         "type": 62,
+         "suffix": null,
+         "icon": null
+        }
+       ],
        "extended": null,
        "league": "Conquerors of Wraeclast",
        "artFilename": null,
@@ -10046,131 +10600,14 @@
    {
     "itemData": {
      "doubleCorrupted": false,
-     "desecrated": true,
+     "desecrated": false,
      "sanctified": false,
-     "desecratedMods": [
-      "+36 to maximum Life"
-     ],
+     "desecratedMods": [],
      "bondedMods": [],
      "grantedSkills": [],
-     "runeMods": [
-      "14% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]",
-      "[ShamanOnlyMods|Bonded]: +20 to maximum Life",
-      "[ShamanOnlyMods|Bonded]: +20 to maximum Mana"
-     ],
-     "sockets": [
-      {
-       "group": 0,
-       "attr": null,
-       "sColour": null,
-       "type": "rune"
-      }
-     ],
-     "socketedItems": [
-      {
-       "socket": 0,
-       "doubleCorrupted": false,
-       "desecrated": false,
-       "sanctified": false,
-       "desecratedMods": [],
-       "bondedMods": [
-        "[ShamanOnlyMods|Bonded]:",
-        "[MartialWeapon|Martial Weapon]: 20% increased effect of [ArmourBreak|Fully Broken Armour]",
-        "Wand or Staff: 15% increased [Immobilised|Immobilisation] Buildup",
-        "Armour:",
-        "+20 to maximum Life",
-        "+20 to maximum Mana"
-       ],
-       "grantedSkills": [],
-       "runeMods": [],
-       "sockets": [],
-       "socketedItems": [],
-       "support": false,
-       "gemTabs": null,
-       "gemSkill": null,
-       "gemBackground": null,
-       "weaponRequirements": null,
-       "supportGemRequirements": null,
-       "tamedBeastProperties": null,
-       "gemSockets": null,
-       "iconTierText": null,
-       "qualityProperty": null,
-       "id": "1a0d515b3c16da9cfcb2cf1ca66f3e95f2ebe5e6bfd81123c7d4697543b14af9",
-       "inventoryId": null,
-       "name": "",
-       "frameTypeId": "Currency",
-       "frameType": 5,
-       "ilvl": 0,
-       "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvRW5oYW5jZVJ1bmVUaWVyMSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/df2be15bb7/EnhanceRuneTier1.png",
-       "w": 1,
-       "h": 1,
-       "x": null,
-       "y": null,
-       "note": null,
-       "typeLine": "Lesser Iron Rune",
-       "baseType": "Lesser Iron Rune",
-       "identified": true,
-       "corrupted": false,
-       "fractured": false,
-       "synthesised": false,
-       "duplicated": false,
-       "mods": null,
-       "implicitMods": [],
-       "explicitMods": [
-        "[MartialWeapon|Martial Weapon]: 14% increased [Physical] Damage",
-        "Wand or Staff: 25% increased [Spell] Damage",
-        "Armour: 14% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]"
-       ],
-       "mutatedMods": [],
-       "mutated": false,
-       "scourgeMods": [],
-       "crucibleMods": [],
-       "fracturedMods": [],
-       "craftedMods": [],
-       "enchantMods": [],
-       "utilityMods": [],
-       "properties": [
-        {
-         "name": "Stack Size",
-         "values": [
-          [
-           "1/10",
-           0
-          ]
-         ],
-         "displayMode": 0,
-         "progress": null,
-         "type": 32,
-         "suffix": null,
-         "icon": null
-        },
-        {
-         "name": "[Rune|Rune]",
-         "values": [],
-         "displayMode": 0,
-         "progress": null,
-         "type": null,
-         "suffix": null,
-         "icon": null
-        }
-       ],
-       "additionalProperties": [],
-       "requirements": [],
-       "extended": null,
-       "league": "Conquerors of Wraeclast",
-       "artFilename": null,
-       "flavourText": null,
-       "descrText": "Place into an empty [Augment] Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
-       "secDescrText": null,
-       "prophecyText": null,
-       "replica": false,
-       "stackSize": 1,
-       "realm": "poe2",
-       "verified": false,
-       "maxStackSize": 10,
-       "socketedIcon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1VJSW1hZ2VzL0luR2FtZS9SdW5lU29ja2V0RmlsbGVkIiwicmVhbG0iOiJwb2UyIn1d/d02d26cbf0/RuneSocketFilled.png"
-      }
-     ],
+     "runeMods": [],
+     "sockets": [],
+     "socketedItems": [],
      "support": false,
      "gemTabs": null,
      "gemSkill": null,
@@ -10181,108 +10618,100 @@
      "gemSockets": null,
      "iconTierText": null,
      "qualityProperty": null,
-     "id": "dbc98d1d5a725a08aea58dd6e7f23a4cd4dc905f692cc0da6b1a62f5483fd631",
-     "inventoryId": "Gloves",
-     "name": "Agony Hold",
+     "id": "a7fc2085c2c208aaa7ba8a3b68a4485f72250f0893d2376ccc86f7268613d6d5",
+     "inventoryId": "Ring2",
+     "name": "Wrath Finger",
      "frameTypeId": "Rare",
      "frameType": 2,
-     "ilvl": 38,
-     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0RleDA1IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b6a93d2794/GlovesDex05.png",
-     "w": 2,
-     "h": 2,
+     "ilvl": 67,
+     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1RvcGF6UmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/83315d9397/TopazRing.png",
+     "w": 1,
+     "h": 1,
      "x": 0,
      "y": 0,
      "note": null,
-     "typeLine": "Spined Bracers",
-     "baseType": "Spined Bracers",
+     "typeLine": "Topaz Ring",
+     "baseType": "Topaz Ring",
      "identified": true,
      "corrupted": false,
      "fractured": false,
      "synthesised": false,
      "duplicated": false,
      "mods": {
+      "implicit": [
+       {
+        "id": "RingImplicitLightningResistance1",
+        "stats": {
+         "base_lightning_damage_resistance_%": 24
+        }
+       }
+      ],
       "explicit": [
        {
-        "id": "LightningResist4",
+        "id": "IncreasedLife5",
         "stats": {
-         "base_lightning_damage_resistance_%": 22
+         "base_maximum_life": 61
         }
        },
        {
-        "id": "AddedPhysicalDamage4",
+        "id": "AllResistances4",
         "stats": {
-         "attack_minimum_added_physical_damage": 5,
-         "attack_maximum_added_physical_damage": 10
+         "base_resist_all_elements_%": 12
         }
        },
        {
-        "id": "ManaGainedFromEnemyDeath2",
+        "id": "ManaRegeneration5",
         "stats": {
-         "base_mana_gained_on_enemy_death": 4
+         "mana_regeneration_rate_+%": 55
         }
        },
        {
-        "id": "LocalIncreasedEvasionRatingPercent1",
+        "id": "ManaLeech3",
         "stats": {
-         "local_evasion_rating_+%": 24
+         "base_mana_leech_from_physical_attack_damage_permyriad": 663
         }
-       }
-      ],
-      "crafted": [
+       },
        {
-        "id": "ColdResist2",
+        "id": "ChaosDamagePercent2",
         "stats": {
-         "base_cold_damage_resistance_%": 13
+         "chaos_damage_+%": 16
         }
-       }
-      ],
-      "desecrated": [
+       },
        {
-        "id": "IncreasedLife3",
+        "id": "AddedLightningDamage6",
         "stats": {
-         "base_maximum_life": 36
+         "attack_minimum_added_lightning_damage": 2,
+         "attack_maximum_added_lightning_damage": 39
         }
        }
       ]
      },
-     "implicitMods": [],
+     "implicitMods": [
+      "+24% to [Resistances|Lightning Resistance]"
+     ],
      "explicitMods": [
-      "24% increased [Evasion|Evasion] Rating",
-      "Adds 5 to 10 [Physical|Physical] Damage to [Attack|Attacks]",
-      "+22% to [Resistances|Lightning Resistance]",
-      "Gain 4 Mana per enemy killed"
+      "Adds 2 to 39 [Lightning] damage to [Attack|Attacks]",
+      "16% increased [Chaos] Damage",
+      "+61 to maximum Life",
+      "+12% to all [ElementalDamage|Elemental] [Resistances]",
+      "55% increased Mana Regeneration Rate",
+      "[ManaLeech|Leech] 6.63% of [Physical] [Attack] Damage as Mana"
      ],
      "mutatedMods": [],
      "mutated": false,
      "scourgeMods": [],
      "crucibleMods": [],
      "fracturedMods": [],
-     "craftedMods": [
-      "+13% to [Resistances|Cold Resistance]"
-     ],
+     "craftedMods": [],
      "enchantMods": [],
      "utilityMods": [],
      "properties": [
       {
-       "name": "Gloves",
+       "name": "Ring",
        "values": [],
        "displayMode": 0,
        "progress": null,
        "type": 109,
-       "suffix": null,
-       "icon": null
-      },
-      {
-       "name": "[Evasion|Evasion Rating]",
-       "values": [
-        [
-         "109",
-         1
-        ]
-       ],
-       "displayMode": 0,
-       "progress": null,
-       "type": 17,
        "suffix": null,
        "icon": null
       }
@@ -10293,27 +10722,13 @@
        "name": "Level",
        "values": [
         [
-         "33",
+         "44",
          0
         ]
        ],
        "displayMode": 0,
        "progress": null,
        "type": 62,
-       "suffix": null,
-       "icon": null
-      },
-      {
-       "name": "[Dexterity|Dex]",
-       "values": [
-        [
-         "42",
-         0
-        ]
-       ],
-       "displayMode": 1,
-       "progress": null,
-       "type": 64,
        "suffix": null,
        "icon": null
       }
@@ -10331,7 +10746,153 @@
      "verified": false,
      "rarity": "Rare"
     },
-    "itemSlot": 2
+    "itemSlot": 9
+   },
+   {
+    "itemData": {
+     "doubleCorrupted": false,
+     "desecrated": false,
+     "sanctified": false,
+     "desecratedMods": [],
+     "bondedMods": [],
+     "grantedSkills": [],
+     "runeMods": [],
+     "sockets": [],
+     "socketedItems": [],
+     "support": false,
+     "gemTabs": null,
+     "gemSkill": null,
+     "gemBackground": null,
+     "weaponRequirements": null,
+     "supportGemRequirements": null,
+     "tamedBeastProperties": null,
+     "gemSockets": null,
+     "iconTierText": null,
+     "qualityProperty": null,
+     "id": "070b89d77641ae552d399c108a05cc6f8132f1b31d14494f38f5f7dd91c99471",
+     "inventoryId": "Offhand",
+     "name": "Apocalypse Bite",
+     "frameTypeId": "Rare",
+     "frameType": 2,
+     "ilvl": 80,
+     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9CYXNldHlwZXMvUXVpdmVyU2FjcmFsIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/22e32f4fc5/QuiverSacral.png",
+     "w": 2,
+     "h": 3,
+     "x": 0,
+     "y": 0,
+     "note": null,
+     "typeLine": "Sacral Quiver",
+     "baseType": "Sacral Quiver",
+     "identified": true,
+     "corrupted": false,
+     "fractured": false,
+     "synthesised": false,
+     "duplicated": false,
+     "mods": {
+      "implicit": [
+       {
+        "id": "QuiverImplicitLifeGainPerTarget1",
+        "stats": {
+         "base_life_gain_per_target": 3
+        }
+       }
+      ],
+      "explicit": [
+       {
+        "id": "AddedColdDamage6",
+        "stats": {
+         "attack_minimum_added_cold_damage": 12,
+         "attack_maximum_added_cold_damage": 20
+        }
+       },
+       {
+        "id": "AddedFireDamage6",
+        "stats": {
+         "attack_minimum_added_fire_damage": 12,
+         "attack_maximum_added_fire_damage": 24
+        }
+       },
+       {
+        "id": "AddedLightningDamage7",
+        "stats": {
+         "attack_minimum_added_lightning_damage": 1,
+         "attack_maximum_added_lightning_damage": 43
+        }
+       },
+       {
+        "id": "Dexterity6",
+        "stats": {
+         "additional_dexterity": 25
+        }
+       },
+       {
+        "id": "IncreasedAttackSpeed4",
+        "stats": {
+         "attack_speed_+%": 14
+        }
+       }
+      ]
+     },
+     "implicitMods": [
+      "Gain 3 Life per Enemy Hit with [Attack|Attacks]"
+     ],
+     "explicitMods": [
+      "Adds 12 to 24 [Fire] damage to [Attack|Attacks]",
+      "Adds 12 to 20 [Cold] damage to [Attack|Attacks]",
+      "Adds 1 to 43 [Lightning] damage to [Attack|Attacks]",
+      "14% increased [Attack] Speed",
+      "+25 to [Dexterity|Dexterity]"
+     ],
+     "mutatedMods": [],
+     "mutated": false,
+     "scourgeMods": [],
+     "crucibleMods": [],
+     "fracturedMods": [],
+     "craftedMods": [],
+     "enchantMods": [],
+     "utilityMods": [],
+     "properties": [
+      {
+       "name": "[Quiver]",
+       "values": [],
+       "displayMode": 0,
+       "progress": null,
+       "type": 109,
+       "suffix": null,
+       "icon": null
+      }
+     ],
+     "additionalProperties": [],
+     "requirements": [
+      {
+       "name": "Level",
+       "values": [
+        [
+         "48",
+         0
+        ]
+       ],
+       "displayMode": 0,
+       "progress": null,
+       "type": 62,
+       "suffix": null,
+       "icon": null
+      }
+     ],
+     "extended": null,
+     "league": "Conquerors of Wraeclast",
+     "artFilename": null,
+     "flavourText": null,
+     "descrText": "Can only be equipped if you are wielding a Bow.",
+     "secDescrText": null,
+     "prophecyText": null,
+     "replica": false,
+     "stackSize": null,
+     "realm": "poe2",
+     "verified": false,
+     "rarity": "Rare"
+    },
+    "itemSlot": 6
    },
    {
     "itemData": {
@@ -10487,162 +11048,6 @@
    {
     "itemData": {
      "doubleCorrupted": false,
-     "desecrated": true,
-     "sanctified": false,
-     "desecratedMods": [
-      "9% increased [Attack] Speed"
-     ],
-     "bondedMods": [],
-     "grantedSkills": [],
-     "runeMods": [],
-     "sockets": [],
-     "socketedItems": [],
-     "support": false,
-     "gemTabs": null,
-     "gemSkill": null,
-     "gemBackground": null,
-     "weaponRequirements": null,
-     "supportGemRequirements": null,
-     "tamedBeastProperties": null,
-     "gemSockets": null,
-     "iconTierText": null,
-     "qualityProperty": null,
-     "id": "088d3ce6bd50e0a7dfa47f085ade780b7f79deeae66be33ff3fb582098c11b92",
-     "inventoryId": "Offhand",
-     "name": "Demon Impaler",
-     "frameTypeId": "Rare",
-     "frameType": 2,
-     "ilvl": 53,
-     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9CYXNldHlwZXMvUXVpdmVyU2FjcmFsIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/22e32f4fc5/QuiverSacral.png",
-     "w": 2,
-     "h": 3,
-     "x": 0,
-     "y": 0,
-     "note": null,
-     "typeLine": "Sacral Quiver",
-     "baseType": "Sacral Quiver",
-     "identified": true,
-     "corrupted": false,
-     "fractured": false,
-     "synthesised": false,
-     "duplicated": false,
-     "mods": {
-      "implicit": [
-       {
-        "id": "QuiverImplicitLifeGainPerTarget1",
-        "stats": {
-         "base_life_gain_per_target": 2
-        }
-       }
-      ],
-      "explicit": [
-       {
-        "id": "LifeGainedFromEnemyDeath4",
-        "stats": {
-         "base_life_gained_on_enemy_death": 28
-        }
-       },
-       {
-        "id": "AddedLightningDamage3",
-        "stats": {
-         "attack_minimum_added_lightning_damage": 1,
-         "attack_maximum_added_lightning_damage": 19
-        }
-       },
-       {
-        "id": "AddedFireDamage5",
-        "stats": {
-         "attack_minimum_added_fire_damage": 13,
-         "attack_maximum_added_fire_damage": 19
-        }
-       },
-       {
-        "id": "AddedColdDamage5",
-        "stats": {
-         "attack_minimum_added_cold_damage": 9,
-         "attack_maximum_added_cold_damage": 16
-        }
-       },
-       {
-        "id": "Dexterity4",
-        "stats": {
-         "additional_dexterity": 18
-        }
-       }
-      ],
-      "desecrated": [
-       {
-        "id": "IncreasedAttackSpeed2",
-        "stats": {
-         "attack_speed_+%": 9
-        }
-       }
-      ]
-     },
-     "implicitMods": [
-      "Gain 2 Life per Enemy Hit with [Attack|Attacks]"
-     ],
-     "explicitMods": [
-      "Adds 13 to 19 [Fire] damage to [Attack|Attacks]",
-      "Adds 9 to 16 [Cold] damage to [Attack|Attacks]",
-      "Adds 1 to 19 [Lightning] damage to [Attack|Attacks]",
-      "+18 to [Dexterity|Dexterity]",
-      "Gain 28 Life per enemy killed"
-     ],
-     "mutatedMods": [],
-     "mutated": false,
-     "scourgeMods": [],
-     "crucibleMods": [],
-     "fracturedMods": [],
-     "craftedMods": [],
-     "enchantMods": [],
-     "utilityMods": [],
-     "properties": [
-      {
-       "name": "[Quiver]",
-       "values": [],
-       "displayMode": 0,
-       "progress": null,
-       "type": 109,
-       "suffix": null,
-       "icon": null
-      }
-     ],
-     "additionalProperties": [],
-     "requirements": [
-      {
-       "name": "Level",
-       "values": [
-        [
-         "36",
-         0
-        ]
-       ],
-       "displayMode": 0,
-       "progress": null,
-       "type": 62,
-       "suffix": null,
-       "icon": null
-      }
-     ],
-     "extended": null,
-     "league": "Conquerors of Wraeclast",
-     "artFilename": null,
-     "flavourText": null,
-     "descrText": "Can only be equipped if you are wielding a Bow.",
-     "secDescrText": null,
-     "prophecyText": null,
-     "replica": false,
-     "stackSize": null,
-     "realm": "poe2",
-     "verified": false,
-     "rarity": "Rare"
-    },
-    "itemSlot": 6
-   },
-   {
-    "itemData": {
-     "doubleCorrupted": false,
      "desecrated": false,
      "sanctified": false,
      "desecratedMods": [],
@@ -10793,8 +11198,10 @@
      "bondedMods": [],
      "grantedSkills": [],
      "runeMods": [
-      "Adds 2 to 50 [Lightning|Lightning] Damage",
-      "[ShamanOnlyMods|Bonded]: 60% increased [BuffMagnitude|Magnitude] of [Shock|Shock] you inflict"
+      "Adds 9 to 15 [Cold|Cold] Damage",
+      "Adds 1 to 30 [Lightning|Lightning] Damage",
+      "[ShamanOnlyMods|Bonded]: 30% increased [Freeze|Freeze] Buildup",
+      "[ShamanOnlyMods|Bonded]: 30% increased [BuffMagnitude|Magnitude] of [Shock|Shock] you inflict"
      ],
      "sockets": [
       {
@@ -10937,8 +11344,8 @@
        "desecratedMods": [],
        "bondedMods": [
         "[ShamanOnlyMods|Bonded]:",
-        "[MartialWeapon|Martial Weapon]: 30% increased [BuffMagnitude|Magnitude] of [Shock|Shock] you inflict",
-        "Wand or Staff: 30% increased [BuffMagnitude|Magnitude] of [Shock|Shock] you inflict",
+        "[MartialWeapon|Martial Weapon]: 30% increased [Freeze|Freeze] Buildup",
+        "Wand or Staff: 30% increased [Freeze|Freeze] Buildup",
         "Armour:",
         "+20 to maximum Life",
         "+20 to maximum Mana"
@@ -10957,20 +11364,20 @@
        "gemSockets": null,
        "iconTierText": null,
        "qualityProperty": null,
-       "id": "9f2a7fdb4e7b1819412d3426efa36bedabdff713022b231a41d37f8ac5aca858",
+       "id": "5660e775cedfae73565941227462ec0ad5537fe6acda33d82cc266e3add015ad",
        "inventoryId": null,
        "name": "",
        "frameTypeId": "Currency",
        "frameType": 5,
        "ilvl": 0,
-       "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvTGlnaHRuaW5nUnVuZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/bd6d087998/LightningRune.png",
+       "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUnVuZXMvQ29sZFJ1bmVUaWVyMiIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e407a6e36d/ColdRuneTier2.png",
        "w": 1,
        "h": 1,
        "x": null,
        "y": null,
        "note": null,
-       "typeLine": "Storm Rune",
-       "baseType": "Storm Rune",
+       "typeLine": "Greater Glacial Rune",
+       "baseType": "Greater Glacial Rune",
        "identified": true,
        "corrupted": false,
        "fractured": false,
@@ -10979,9 +11386,9 @@
        "mods": null,
        "implicitMods": [],
        "explicitMods": [
-        "[MartialWeapon|Martial Weapon]: Adds 1 to 20 [Lightning|Lightning] Damage",
-        "Wand or Staff: [Gain] 14% of Damage as Extra [Lightning] Damage",
-        "Armour: +14% to [Resistances|Lightning Resistance]"
+        "[MartialWeapon|Martial Weapon]: Adds 9 to 15 [Cold|Cold] Damage",
+        "Wand or Staff: [Gain] 16% of Damage as Extra [Cold] Damage",
+        "Armour: +18% to [Resistances|Cold Resistance]"
        ],
        "mutatedMods": [],
        "mutated": false,
@@ -11022,7 +11429,7 @@
          "name": "Level",
          "values": [
           [
-           "15",
+           "30",
            0
           ]
          ],
@@ -11185,7 +11592,11 @@
          4
         ],
         [
-         "2-50",
+         "9-15",
+         5
+        ],
+        [
+         "1-30",
          6
         ]
        ],
@@ -11283,150 +11694,6 @@
      "rarity": "Rare"
     },
     "itemSlot": 7
-   },
-   {
-    "itemData": {
-     "doubleCorrupted": false,
-     "desecrated": false,
-     "sanctified": false,
-     "desecratedMods": [],
-     "bondedMods": [],
-     "grantedSkills": [],
-     "runeMods": [],
-     "sockets": [],
-     "socketedItems": [],
-     "support": false,
-     "gemTabs": null,
-     "gemSkill": null,
-     "gemBackground": null,
-     "weaponRequirements": null,
-     "supportGemRequirements": null,
-     "tamedBeastProperties": null,
-     "gemSockets": null,
-     "iconTierText": null,
-     "qualityProperty": null,
-     "id": "42aaf9fc5bbf37b782eb6a794c74ee0eb43451a39184869b46e6ded16af5daec",
-     "inventoryId": "Ring2",
-     "name": "Phoenix Grasp",
-     "frameTypeId": "Rare",
-     "frameType": 2,
-     "ilvl": 28,
-     "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1RvcGF6UmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/83315d9397/TopazRing.png",
-     "w": 1,
-     "h": 1,
-     "x": 0,
-     "y": 0,
-     "note": null,
-     "typeLine": "Topaz Ring",
-     "baseType": "Topaz Ring",
-     "identified": true,
-     "corrupted": false,
-     "fractured": false,
-     "synthesised": false,
-     "duplicated": false,
-     "mods": {
-      "implicit": [
-       {
-        "id": "RingImplicitLightningResistance1",
-        "stats": {
-         "base_lightning_damage_resistance_%": 23
-        }
-       }
-      ],
-      "explicit": [
-       {
-        "id": "AddedLightningDamage3",
-        "stats": {
-         "attack_minimum_added_lightning_damage": 1,
-         "attack_maximum_added_lightning_damage": 18
-        }
-       },
-       {
-        "id": "LifeGainedFromEnemyDeath2",
-        "stats": {
-         "base_life_gained_on_enemy_death": 9
-        }
-       },
-       {
-        "id": "IncreasedLife3",
-        "stats": {
-         "base_maximum_life": 35
-        }
-       },
-       {
-        "id": "ItemFoundRarityIncrease2",
-        "stats": {
-         "base_item_found_rarity_+%": 14
-        }
-       },
-       {
-        "id": "IncreasedMana1",
-        "stats": {
-         "base_maximum_mana": 13
-        }
-       }
-      ]
-     },
-     "implicitMods": [
-      "+23% to [Resistances|Lightning Resistance]"
-     ],
-     "explicitMods": [
-      "Adds 1 to 18 [Lightning] damage to [Attack|Attacks]",
-      "+35 to maximum Life",
-      "+13 to maximum Mana",
-      "14% increased [ItemRarity|Rarity of Items] found",
-      "Gain 9 Life per enemy killed"
-     ],
-     "mutatedMods": [],
-     "mutated": false,
-     "scourgeMods": [],
-     "crucibleMods": [],
-     "fracturedMods": [],
-     "craftedMods": [],
-     "enchantMods": [],
-     "utilityMods": [],
-     "properties": [
-      {
-       "name": "Ring",
-       "values": [],
-       "displayMode": 0,
-       "progress": null,
-       "type": 109,
-       "suffix": null,
-       "icon": null
-      }
-     ],
-     "additionalProperties": [],
-     "requirements": [
-      {
-       "name": "Level",
-       "values": [
-        [
-         "19",
-         0
-        ]
-       ],
-       "displayMode": 0,
-       "progress": null,
-       "type": 62,
-       "suffix": null,
-       "icon": null
-      }
-     ],
-     "extended": null,
-     "league": "Conquerors of Wraeclast",
-     "artFilename": null,
-     "flavourText": null,
-     "descrText": null,
-     "secDescrText": null,
-     "prophecyText": null,
-     "replica": false,
-     "stackSize": null,
-     "realm": "poe2",
-     "verified": false,
-     "rarity": "Rare"
-    },
-    "itemSlot": 9
    }
   ],
   "keystones": [],
@@ -12129,6 +12396,7 @@
    17854,
    18818,
    20649,
+   21280,
    21314,
    21746,
    22049,
@@ -12137,6 +12405,7 @@
    22820,
    23253,
    24287,
+   24647,
    25700,
    27500,
    28050,
@@ -12158,6 +12427,7 @@
    42781,
    42794,
    43082,
+   43691,
    43877,
    46213,
    46854,
@@ -12171,41 +12441,54 @@
    54984,
    55400,
    55429,
+   56045,
    56493,
    56651,
    60505,
+   61196,
    61461,
    61559,
+   61963,
    62464,
    62998,
    63600,
    63888,
+   64768,
    65009
   ],
   "passiveSelectionSet1": [
    25055,
    26068,
+   27910,
    28044,
    28061,
    28835,
    35878,
    36576,
    37389,
+   38676,
    41580,
    46782,
    50884,
    53698,
+   53938,
    56847
   ],
   "passiveSelectionSet2": [
+   12890,
    13624,
    24786,
+   26432,
    28258,
    30657,
+   32301,
    36927,
    44756,
    44841,
+   44932,
    45390,
+   50277,
+   50701,
    59064,
    63830
   ],
@@ -12214,10 +12497,14 @@
    "2582": "generic_attribute_strength",
    "7855": "QuestFlagRewardPassiveTattoo3_2Used_",
    "11825": "generic_attribute_strength",
+   "12890": "generic_attribute_dexterity",
+   "21280": "generic_attribute_intelligence_",
    "21746": "generic_attribute_dexterity",
    "22820": "QuestFlagRewardPassiveMedallionSerpentActive____",
    "24287": "generic_attribute_dexterity",
+   "24647": "generic_attribute_dexterity",
    "24786": "generic_attribute_dexterity",
+   "26432": "generic_attribute_dexterity",
    "27500": "generic_attribute_strength",
    "28050": "generic_attribute_dexterity",
    "29517": "generic_attribute_dexterity",
@@ -12227,30 +12514,35 @@
    "34015": "generic_attribute_dexterity",
    "35901": "generic_attribute_dexterity",
    "42416": "AscendancyRanger1Notable2_2",
+   "43691": "generic_attribute_dexterity",
    "48116": "generic_attribute_strength",
    "52660": "QuestFlagRewardPassiveSnakeLadyPotionUsed1",
    "54984": "generic_attribute_dexterity",
+   "56045": "generic_attribute_dexterity",
    "60505": "generic_attribute_dexterity",
+   "61196": "generic_attribute_dexterity",
    "61559": "QuestFlagRewardPassiveTattoo2_2Used",
+   "61963": "QuestFlagRewardPassiveAct4RakiataTotemUsed",
    "63888": "generic_attribute_dexterity",
+   "64768": "QuestFlagRewardPassiveJusticeScaleActive1_",
    "65009": "generic_attribute_dexterity"
   },
   "passiveCounts": {
-   "passives": 64,
+   "passives": 72,
    "anoints": 0,
    "ascendancy": 4,
    "bonusPassives": 0
   },
   "passiveTreeName": "PassiveTree-1.0",
   "lastSeenUtc": null,
-  "updatedUtc": "2026-12-22T16:39:53.810201Z",
-  "lastCheckedUtc": "2026-12-22T16:39:53.810201Z",
+  "updatedUtc": "2026-12-23T15:17:51.565961Z",
+  "lastCheckedUtc": "2026-12-23T15:17:51.565961Z",
   "baseClass": 1,
   "useSecondWeaponSet": false,
   "useThirdWeaponSet": null,
   "enableBondedMods": false,
   "questStats": [
-   "40 [BrokenFace|Broken Boss Faces]"
+   "47 [BrokenFace|Broken Boss Faces]"
   ],
   "affinityItems": null
  }

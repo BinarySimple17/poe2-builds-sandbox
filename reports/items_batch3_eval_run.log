@@ -1,0 +1,294 @@
+items: 17 | league: Conquerors of Wraeclast | min_matches: 10
+rates: 1 chaos=11.683776000000002 ex, 1 alch=1.2011136 ex
+Build slot ninja_char14: level=57 DPS=10,270 EHP=5,276 life=1345 res=[67, 67, 71, 0] attrs=True
+
+=== [0] Smouldering Steelpoint Quarterstaff of the Pupil
+  magic Steelpoint Quarterstaff ilvl=47 category=weapon.warstaff mods=2 matched=2
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 7.4s (limits 4/10s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.4s (limits 4/10s)
+    stage 5 drop_mods_1of2explicit_ilvl+-5_eff+-10   total=1      fetched=1  summary={'median_alch': 0.7284, 'median_ex': 0.8749, 'median_chaos': 0.0749, 'count': 1, 'confidence_pct': 53}
+    stage 6 base_rarity_ilvl+-5                      total=39     fetched=20 summary={'median_alch': 0.8326, 'median_ex': 1.0, 'median_chaos': 0.0856, 'count': 20, 'confidence_pct': 73}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.8326 alch / 1.0 ex / 0.0856 chaos (total matches=39, conf=73%, sim=0.8168)
+  POB Weapon 1: DPS 0 (-100.0%) EHP 5,001 (-5.2%) attrs=True res=[67, 67, 71, 0]
+
+=== [1] Horror Claw
+  rare Spiral Wraps ilvl=47 category=armour.gloves mods=7 matched=7
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 2.4s (limits 4/10s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.3s (limits 4/10s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.5s (limits 4/10s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 4.1s (limits 4/10s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 31.5s (limits 4/10s, 12/60s)
+    stage 5 drop_mods_6of7explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.3s (limits 12/60s)
+    stage 6 drop_mods_5of7explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+    stage 7 drop_mods_4of7explicit_ilvl+-5_eff+-10   total=1      fetched=1  summary={'median_alch': 9.7275, 'median_ex': 11.6838, 'median_chaos': 1.0, 'count': 1, 'confidence_pct': 56}
+    stage 8 drop_mods_3of7explicit_ilvl+-5_eff+-10   total=2      fetched=2  summary={'median_alch': 9.7275, 'median_ex': 11.6838, 'median_chaos': 1.0, 'count': 2, 'confidence_pct': 57}
+Trade2 pacer: pause 6.2s (limits 4/10s, 12/60s)
+    stage 9 base_rarity_ilvl+-5                      total=1110   fetched=20 summary={'median_alch': 0.7284, 'median_ex': 0.8749, 'median_chaos': 0.0749, 'count': 20, 'confidence_pct': 67}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.7284 alch / 0.8749 ex / 0.0749 chaos (total matches=1110, conf=67%, sim=0.6068)
+  POB Gloves: DPS 9,516 (-7.3%) EHP 4,606 (-12.7%) attrs=True res=[67, 75, 48, 0]
+
+=== [2] Foe Urge
+  rare Vicious Talisman ilvl=48 category=weapon.talisman mods=4 matched=4
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.1s (limits 12/60s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 4.2s (limits 4/10s, 12/60s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 2.4s (limits 4/10s, 12/60s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.6s (limits 4/10s, 12/60s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 4/10s, 12/60s)
+    stage 5 drop_mods_3of4explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.8s (limits 4/10s, 12/60s)
+    stage 6 base_rarity_ilvl+-5                      total=3662   fetched=20 summary={'median_alch': 0.7284, 'median_ex': 0.8749, 'median_chaos': 0.0749, 'count': 20, 'confidence_pct': 63}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.7284 alch / 0.8749 ex / 0.0749 chaos (total matches=3662, conf=63%, sim=0.5248)
+  POB: no slot mapping for category weapon.talisman
+
+=== [3] Cataclysm Material
+  unrecognized mods: ['Snares targets Hit']
+  rare Snare Trap ilvl=47 category=weapon mods=7 matched=5
+Trade2 pacer: pause 31.3s (limits 4/10s, 12/60s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 178.6s (limits 12/60s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 7.3s (limits 4/10s, 25/300s)
+    stage 5 drop_mods_4of5explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.3s (limits 4/10s, 25/300s)
+    stage 6 drop_mods_3of5explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.4s (limits 4/10s, 25/300s)
+    stage 7 base_rarity_ilvl+-5                      total=10000  fetched=20 summary={'median_alch': 0.213, 'median_ex': 0.2558, 'median_chaos': 0.0219, 'count': 20, 'confidence_pct': 68}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.213 alch / 0.2558 ex / 0.0219 chaos (total matches=10000, conf=68%, sim=0.6529)
+  POB: no slot mapping for category weapon
+
+=== [4] Viper Hunger
+  unrecognized mods: ['Ambushing Hits with this weapon Break 440 Armour']
+  rare Mail Breaker ilvl=47 category=weapon.dagger mods=8 matched=7
+Trade2 pacer: pause 3.9s (limits 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 2.4s (limits 4/10s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.3s (limits 4/10s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.5s (limits 4/10s, 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 4.2s (limits 4/10s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 31.6s (limits 4/10s, 12/60s, 25/300s)
+    stage 5 drop_mods_6of7explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.3s (limits 12/60s, 25/300s)
+    stage 6 drop_mods_5of7explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 12/60s, 25/300s)
+    stage 7 drop_mods_4of7explicit_ilvl+-5_eff+-10   total=9      fetched=9  summary={'median_alch': 6.6605, 'median_ex': 8.0, 'median_chaos': 0.6847, 'count': 9, 'confidence_pct': 57}
+    stage 8 drop_mods_3of7explicit_ilvl+-5_eff+-10   total=28     fetched=20 summary={'median_alch': 2.4977, 'median_ex': 3.0, 'median_chaos': 0.2568, 'count': 20, 'confidence_pct': 60}
+  PRICE [drop_mods_3of7explicit_ilvl+-5_eff+-10] n=20 median: 2.4977 alch / 3.0 ex / 0.2568 chaos (total matches=28, conf=60%, sim=0.6067)
+  POB Weapon 1: DPS 0 (-100.0%) EHP 5,001 (-5.2%) attrs=False res=[67, 67, 71, 0]
+
+=== [5] Maelström Keep
+  rare Veiled Mask ilvl=50 category=armour.helmet mods=4 matched=4
+Trade2 pacer: pause 2.9s (limits 4/10s, 12/60s, 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.5s (limits 4/10s, 12/60s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.4s (limits 12/60s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=1      fetched=1  summary={'median_alch': 1.6651, 'median_ex': 2.0, 'median_chaos': 0.1712, 'count': 1, 'confidence_pct': 60}
+Trade2 pacer: pause 3.8s (limits 12/60s, 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=6      fetched=6  summary={'median_alch': 7.493, 'median_ex': 9.0, 'median_chaos': 0.7703, 'count': 6, 'confidence_pct': 51}
+Trade2 pacer: pause 2.2s (limits 4/10s, 12/60s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=13     fetched=13 summary={'median_alch': 8.3256, 'median_ex': 10.0, 'median_chaos': 0.8559, 'count': 13, 'confidence_pct': 49}
+  PRICE [ilvl+-10_eff+-120] n=13 median: 8.3256 alch / 10.0 ex / 0.8559 chaos (total matches=13, conf=49%, sim=0.4459)
+  POB Helmet: DPS 10,270 (+0.0%) EHP 4,180 (-20.8%) attrs=True res=[75, 50, 71, 0]
+
+=== [6] Oblivion Chant
+  unrecognized mods: ['50% increased Broken Stance Magnitude']
+  rare Smooth Quarterstaff ilvl=49 category=weapon.warstaff mods=6 matched=5
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 4/10s, 12/60s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 4.2s (limits 4/10s, 12/60s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 31.3s (limits 4/10s, 12/60s, 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 178.2s (limits 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.5s (limits 25/300s)
+    stage 5 drop_mods_4of5explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+    stage 6 drop_mods_3of5explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+    stage 7 base_rarity_ilvl+-5                      total=8909   fetched=20 summary={'median_alch': 0.2152, 'median_ex': 0.2585, 'median_chaos': 0.0221, 'count': 20, 'confidence_pct': 68}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.2152 alch / 0.2585 ex / 0.0221 chaos (total matches=8909, conf=68%, sim=0.6466)
+  POB Weapon 1: DPS 0 (-100.0%) EHP 5,001 (-5.2%) attrs=True res=[67, 67, 71, 0]
+
+=== [7] Sorrow Pelt
+  rare Ironclad Vestments ilvl=49 category=armour.chest mods=6 matched=6
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.9s (limits 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.4s (limits 4/10s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.1s (limits 4/10s)
+    stage 5 drop_mods_5of6explicit_ilvl+-5_eff+-10   total=2      fetched=2  summary={'median_alch': 0.8326, 'median_ex': 1.0, 'median_chaos': 0.0856, 'count': 2, 'confidence_pct': 58}
+    stage 6 drop_mods_4of6explicit_ilvl+-5_eff+-10   total=5      fetched=5  summary={'median_alch': 0.8326, 'median_ex': 1.0, 'median_chaos': 0.0856, 'count': 5, 'confidence_pct': 63}
+Trade2 pacer: pause 3.6s (limits 4/10s, 25/300s)
+    stage 7 drop_mods_3of6explicit_ilvl+-5_eff+-10   total=80     fetched=20 summary={'median_alch': 0.8326, 'median_ex': 1.0, 'median_chaos': 0.0856, 'count': 20, 'confidence_pct': 77}
+  PRICE [drop_mods_3of6explicit_ilvl+-5_eff+-10] n=20 median: 0.8326 alch / 1.0 ex / 0.0856 chaos (total matches=80, conf=77%, sim=0.7061)
+  POB Body Armour: DPS 10,270 (+0.0%) EHP 3,978 (-24.6%) attrs=True res=[49, 67, 60, 0]
+
+=== [8] Rage Reach
+  unrecognized mods: ['Bow Rain Skills fire 50% increased number of Projectiles']
+  rare Artillery Bow ilvl=49 category=weapon.bow mods=5 matched=4
+Trade2 pacer: pause 31.3s (limits 4/10s, 12/60s, 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 12/60s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 12/60s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=1      fetched=1  summary={'median_alch': 4.1628, 'median_ex': 5.0, 'median_chaos': 0.4279, 'count': 1, 'confidence_pct': 62}
+Trade2 pacer: pause 0.1s (limits 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=1      fetched=1  summary={'median_alch': 4.1628, 'median_ex': 5.0, 'median_chaos': 0.4279, 'count': 1, 'confidence_pct': 57}
+Trade2 pacer: pause 7.4s (limits 4/10s, 12/60s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=5      fetched=5  summary={'median_alch': 4.1628, 'median_ex': 5.0, 'median_chaos': 0.4279, 'count': 5, 'confidence_pct': 47}
+    stage 5 drop_mods_3of4explicit_ilvl+-5_eff+-10   total=13     fetched=13 summary={'median_alch': 1.6651, 'median_ex': 2.0, 'median_chaos': 0.1712, 'count': 13, 'confidence_pct': 56}
+  PRICE [drop_mods_3of4explicit_ilvl+-5_eff+-10] n=13 median: 1.6651 alch / 2.0 ex / 0.1712 chaos (total matches=13, conf=56%, sim=0.748)
+  POB Weapon 1: DPS 5,865 (-42.9%) EHP 5,276 (+0.0%) attrs=True res=[67, 67, 71, 0]
+
+=== [9] Beast Shelter
+  rare Juggernaut Plate ilvl=51 category=armour.chest mods=4 matched=4
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.4s (limits 12/60s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=1      fetched=1  summary={'median_alch': 9.7275, 'median_ex': 11.6838, 'median_chaos': 1.0, 'count': 1, 'confidence_pct': 71}
+Trade2 pacer: pause 3.3s (limits 4/10s, 12/60s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=1      fetched=1  summary={'median_alch': 9.7275, 'median_ex': 11.6838, 'median_chaos': 1.0, 'count': 1, 'confidence_pct': 66}
+    stage 3 ilvl+-10_eff+-40                         total=2      fetched=2  summary={'median_alch': 9.7275, 'median_ex': 11.6838, 'median_chaos': 1.0, 'count': 2, 'confidence_pct': 51}
+    stage 4 ilvl+-10_eff+-120                        total=4      fetched=4  summary={'median_alch': 9.7275, 'median_ex': 11.6838, 'median_chaos': 1.0, 'count': 4, 'confidence_pct': 48}
+Trade2 pacer: pause 2.9s (limits 4/10s, 12/60s, 25/300s)
+    stage 5 drop_mods_3of4explicit_ilvl+-5_eff+-10   total=19     fetched=19 summary={'median_alch': 9.7275, 'median_ex': 11.6838, 'median_chaos': 1.0, 'count': 19, 'confidence_pct': 68}
+  PRICE [drop_mods_3of4explicit_ilvl+-5_eff+-10] n=19 median: 9.7275 alch / 11.6838 ex / 1.0 chaos (total matches=19, conf=68%, sim=0.6916)
+  POB Body Armour: DPS 10,270 (+0.0%) EHP 4,841 (-8.3%) attrs=False res=[75, 67, 75, 0]
+
+=== [10] Carrion Hoof
+  rare Reefsteel Greaves ilvl=51 category=armour.boots mods=7 matched=7
+Trade2 pacer: pause 31.2s (limits 4/10s, 12/60s, 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 178.4s (limits 12/60s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.1s (limits 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+    stage 3 ilvl+-10_eff+-40                         total=2      fetched=2  summary={'median_alch': 0.8326, 'median_ex': 1.0, 'median_chaos': 0.0856, 'count': 2, 'confidence_pct': 57}
+    stage 4 ilvl+-10_eff+-120                        total=12     fetched=12 summary={'median_alch': 2.4977, 'median_ex': 3.0, 'median_chaos': 0.2568, 'count': 12, 'confidence_pct': 49}
+  PRICE [ilvl+-10_eff+-120] n=12 median: 2.4977 alch / 3.0 ex / 0.2568 chaos (total matches=12, conf=49%, sim=0.525)
+  POB Boots: DPS 10,270 (+0.0%) EHP 5,195 (-1.6%) attrs=False res=[67, 49, 71, 0]
+
+=== [11] Dread Harness
+  rare Heavy Belt ilvl=51 category=accessory.belt mods=6 matched=6
+Trade2 pacer: pause 3.0s (limits 4/10s, 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+    stage 2 ilvl+-10_eff+-20                         total=4      fetched=4  summary={'median_alch': 4.1628, 'median_ex': 5.0, 'median_chaos': 0.4279, 'count': 4, 'confidence_pct': 54}
+Trade2 pacer: pause 1.7s (limits 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=5      fetched=5  summary={'median_alch': 4.1628, 'median_ex': 5.0, 'median_chaos': 0.4279, 'count': 5, 'confidence_pct': 50}
+Trade2 pacer: pause 2.3s (limits 4/10s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=17     fetched=17 summary={'median_alch': 4.1628, 'median_ex': 5.0, 'median_chaos': 0.4279, 'count': 17, 'confidence_pct': 55}
+  PRICE [ilvl+-10_eff+-120] n=17 median: 4.1628 alch / 5.0 ex / 0.4279 chaos (total matches=17, conf=55%, sim=0.5134)
+  POB Belt: DPS 10,270 (+0.0%) EHP 4,778 (-9.4%) attrs=True res=[61, 67, 48, 0]
+
+=== [12] Blood Brand
+  unrecognized mods: ['15% chance to Sunder Fully Broken Armour on hit', 'Generate 1 Glory when you kill an enemy']
+  rare Morning Star ilvl=51 category=weapon.onemace mods=6 matched=4
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.7s (limits 4/10s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 31.4s (limits 4/10s, 12/60s, 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+    stage 5 drop_mods_3of4explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.3s (limits 12/60s, 25/300s)
+    stage 6 base_rarity_ilvl+-5                      total=4695   fetched=20 summary={'median_alch': 0.4259, 'median_ex': 0.5116, 'median_chaos': 0.0438, 'count': 20, 'confidence_pct': 58}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.4259 alch / 0.5116 ex / 0.0438 chaos (total matches=4695, conf=58%, sim=0.621)
+  POB: no slot mapping for category weapon.onemace
+
+=== [13] Beast Crusher
+  rare Warpick ilvl=51 category=weapon.onemace mods=7 matched=7
+Trade2 pacer: pause 6.7s (limits 4/10s, 12/60s, 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 12/60s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.1s (limits 12/60s)
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.0s (limits 12/60s, 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.2s (limits 4/10s, 12/60s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 1.0s (limits 4/10s, 12/60s, 25/300s)
+    stage 5 drop_mods_5of6explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.1s (limits 12/60s)
+    stage 6 drop_mods_4of6explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 2.1s (limits 4/10s, 12/60s, 25/300s)
+    stage 7 drop_mods_3of6explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 31.2s (limits 4/10s, 12/60s, 25/300s)
+    stage 8 base_rarity_ilvl+-5                      total=11     fetched=11 summary={'median_alch': 19.4549, 'median_ex': 23.3676, 'median_chaos': 2.0, 'count': 11, 'confidence_pct': 44}
+  PRICE [base_rarity_ilvl+-5] n=11 median: 19.4549 alch / 23.3676 ex / 2.0 chaos (total matches=11, conf=44%, sim=0.6377)
+  POB: no slot mapping for category weapon.onemace
+
+=== [14] Skull Kit
+  unrecognized mods: ['Trap Rearm time is 4 seconds', 'Traps have 100% Surpassing Chance to Rearm']
+  rare Lead Trap ilvl=51 category=weapon mods=7 matched=4
+Trade2 pacer: pause 178.2s (limits 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+    stage 2 ilvl+-10_eff+-20                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.3s (limits 25/300s)
+    stage 3 ilvl+-10_eff+-40                         total=0      fetched=0  summary=None
+Trade2 pacer: pause 7.5s (limits 4/10s, 25/300s)
+    stage 4 ilvl+-10_eff+-120                        total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.6s (limits 25/300s)
+    stage 5 drop_mods_3of4explicit_ilvl+-5_eff+-10   total=0      fetched=0  summary=None
+Trade2 pacer: pause 0.2s (limits 25/300s)
+    stage 6 base_rarity_ilvl+-5                      total=10000  fetched=20 summary={'median_alch': 0.213, 'median_ex': 0.2558, 'median_chaos': 0.0219, 'count': 20, 'confidence_pct': 68}
+  PRICE [base_rarity_ilvl+-5] n=20 median: 0.213 alch / 0.2558 ex / 0.0219 chaos (total matches=10000, conf=68%, sim=0.6186)
+  POB: no slot mapping for category weapon
+
+=== [15] Pain Keep
+  rare Jade Tiara ilvl=51 category=armour.helmet mods=4 matched=4
+Trade2 pacer: pause 2.6s (limits 25/300s)
+    stage 0 exact                                    total=0      fetched=0  summary=None
+Trade2 pacer: pause 3.2s (limits 4/10s, 25/300s)
+    stage 1 ilvl+-5_eff+-10                          total=1      fetched=1  summary={'median_alch': 48.6373, 'median_ex': 58.4189, 'median_chaos': 5.0, 'count': 1, 'confidence_pct': 73}
+Trade2 pacer: pause 0.6s (limits 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=20     fetched=20 summary={'median_alch': 9.7275, 'median_ex': 11.6838, 'median_chaos': 1.0, 'count': 20, 'confidence_pct': 69}
+  PRICE [ilvl+-10_eff+-20] n=20 median: 9.7275 alch / 11.6838 ex / 1.0 chaos (total matches=20, conf=69%, sim=0.6263)
+  POB Helmet: DPS 10,270 (+0.0%) EHP 4,303 (-18.4%) attrs=False res=[67, 50, 75, 0]
+
+=== [16] Sorrow Grip
+  rare Voltfang Talisman ilvl=51 category=weapon.talisman mods=6 matched=6
+    stage 0 exact                                    total=0      fetched=0  summary=None
+    stage 1 ilvl+-5_eff+-10                          total=0      fetched=0  summary=None
+Trade2 pacer: pause 29.0s (limits 4/10s, 12/60s, 25/300s)
+    stage 2 ilvl+-10_eff+-20                         total=2      fetched=2  summary={'median_alch': 1.6651, 'median_ex': 2.0, 'median_chaos': 0.1712, 'count': 2, 'confidence_pct': 58}
+    stage 3 ilvl+-10_eff+-40                         total=3      fetched=3  summary={'median_alch': 0.8326, 'median_ex': 1.0, 'median_chaos': 0.0856, 'count': 3, 'confidence_pct': 50}
+Trade2 pacer: pause 0.2s (limits 12/60s)
+    stage 4 ilvl+-10_eff+-120                        total=5      fetched=5  summary={'median_alch': 0.8326, 'median_ex': 1.0, 'median_chaos': 0.0856, 'count': 5, 'confidence_pct': 46}
+    stage 5 drop_mods_4of5explicit_ilvl+-5_eff+-10   total=6      fetched=6  summary={'median_alch': 0.8326, 'median_ex': 1.0, 'median_chaos': 0.0856, 'count': 6, 'confidence_pct': 49}
+Trade2 pacer: pause 7.0s (limits 4/10s, 12/60s, 25/300s)
+    stage 6 drop_mods_3of5explicit_ilvl+-5_eff+-10   total=38     fetched=20 summary={'median_alch': 0.8326, 'median_ex': 1.0, 'median_chaos': 0.0856, 'count': 20, 'confidence_pct': 68}
+  PRICE [drop_mods_3of5explicit_ilvl+-5_eff+-10] n=20 median: 0.8326 alch / 1.0 ex / 0.0856 chaos (total matches=38, conf=68%, sim=0.6752)
+  POB: no slot mapping for category weapon.talisman
+
+saved F:\JAVA\POE2\reports\items_batch3_eval.json

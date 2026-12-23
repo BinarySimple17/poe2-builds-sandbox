@@ -1,0 +1,426 @@
+Item Class: Quarterstaves
+Rarity: Magic
+Smouldering Steelpoint Quarterstaff of the Pupil
+--------
+Physical Damage: 27-49
+Fire Damage: 6-11 (fire)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.35
+--------
+Requires: Level 28, 41 Dex, 18 Int
+--------
+Sockets: S S 
+--------
+Item Level: 47
+--------
+{ Prefix Modifier "Smouldering" (Tier: 9) — Damage, Elemental, Fire, Attack }
+Adds 6(5-9) to 11(9-15) Fire Damage
+{ Suffix Modifier "of the Pupil" (Tier: 8) — Attribute }
++5(5-8) to Intelligence
+
+Item Class: Gloves
+Rarity: Rare
+Horror Claw
+Spiral Wraps
+--------
+Evasion Rating: 86 (augmented)
+Energy Shield: 33 (augmented)
+--------
+Requires: Level 33, 24 Dex, 24 Int
+--------
+Item Level: 47
+--------
+{ Prefix Modifier "Consistent" (Tier: 5) — Attack }
++137(124-167) to Accuracy Rating
+{ Prefix Modifier "Sylph's" (Tier: 2) — Evasion, Energy Shield }
++43(42-64) to Evasion Rating
++18(16-21) to maximum Energy Shield
+{ Prefix Modifier "Teal" (Tier: 6) — Mana }
++37(35-54) to maximum Mana
+{ Suffix Modifier "of the Augur" (Tier: 5) — Attribute }
++20(17-20) to Intelligence
+{ Suffix Modifier "of Havoc" (Tier: 4) — Critical }
+15(15-19)% increased Critical Hit Chance
+{ Suffix Modifier "of the Penguin" (Tier: 7) — Elemental, Cold, Resistance }
++13(11-15)% to Cold Resistance
+
+Item Class: Talismans
+Rarity: Rare
+Foe Urge
+Vicious Talisman
+--------
+Physical Damage: 54-91 (augmented)
+Cold Damage: 6-11 (cold)
+Critical Hit Chance: 10.24% (augmented)
+Attacks per Second: 1.25
+--------
+Requires: Level 40, 47 (unmet) Str, 34 (unmet) Int
+--------
+Item Level: 48
+--------
+{ Prefix Modifier "Steady" (Tier: 4) — Attack }
++209(168-236) to Accuracy Rating
+{ Prefix Modifier "Chilled" (Tier: 9) — Damage, Elemental, Cold, Attack }
+Adds 6(5-8) to 11(8-13) Cold Damage
+{ Prefix Modifier "Polished" (Tier: 7) — Damage, Physical, Attack }
+Adds 11(7-11) to 19(14-21) Physical Damage
+{ Suffix Modifier "of Disaster" (Tier: 4) — Attack, Critical }
+28(27-36)% increased Critical Hit Chance
+
+Item Class: Traps
+Rarity: Rare
+Cataclysm Material
+Snare Trap
+--------
+Physical Damage: 57-96 (augmented)
+Critical Hit Chance: 12.60% (augmented)
+Attacks per Second: 1.70
+--------
+Requires: Level 45, 45 Dex, 45 (unmet) Int
+--------
+Item Level: 47
+--------
+{ Implicit Modifier }
+Snares targets Hit
+--------
+Grants Skill: Shrapnel Trap
+--------
+{ Prefix Modifier "Unleashed" (Tier: 3) — Damage, Elemental, Fire, Cold, Lightning }
+97(86-99)% increased Elemental Damage with Attacks
+{ Prefix Modifier "Vicious" (Tier: 5) — Damage, Physical, Attack }
+104(85-109)% increased Physical Damage
+{ Suffix Modifier "of Havoc" (Tier: 5) — Attack, Critical }
+26(17-26)% increased Critical Hit Chance
+{ Suffix Modifier "of the Prodigy" (Tier: 6) — Attribute }
++16(13-16) to Intelligence
+{ Suffix Modifier "of Conquest" (Tier: 5) — Life }
+Gain 27(19-28) Life per enemy killed
+
+Item Class: Daggers
+Rarity: Rare
+Viper Hunger
+Mail Breaker
+--------
+Physical Damage: 23-47 (augmented)
+Elemental Damage: 7-13 (cold), 2-20 (lightning)
+Critical Hit Chance: 15.00%
+Attacks per Second: 1.80
+--------
+Requires: Level 45, 52 Dex, 37 (unmet) Int
+--------
+Item Level: 47
+--------
+{ Implicit Modifier }
+Ambushing Hits with this weapon Break 440(400-500) Armour
+--------
+{ Prefix Modifier "Mercenary's" (Tier: 5) — Damage, Physical, Attack }
+35(35-44)% increased Physical Damage
++85(73-97) to Accuracy Rating
+{ Prefix Modifier "Snapping" (Tier: 8) — Damage, Elemental, Lightning, Attack }
+Adds 2(1-2) to 20(20-30) Lightning Damage
+{ Prefix Modifier "Icy" (Tier: 8) — Damage, Elemental, Cold, Attack }
+Adds 7(6-9) to 13(10-16) Cold Damage
+{ Suffix Modifier "of Conquest" (Tier: 5) — Life }
+Gain 19(19-28) Life per enemy killed
+{ Suffix Modifier "of the Boxer" (Tier: 4) }
+Causes 48(41-50)% increased Stun Buildup
+{ Suffix Modifier "of the Locust" (Tier: 4) — Life, Physical, Attack }
+Leeches 6.56(6-6.9)% of Physical Damage as Life
+
+Item Class: Helmets
+Rarity: Rare
+Maelström Keep
+Veiled Mask
+--------
+Evasion Rating: 75
+Energy Shield: 27
+--------
+Requires: Level 38, 23 Dex, 23 Int
+--------
+Item Level: 50
+--------
+{ Prefix Modifier "Hale" (Tier: 10) — Life }
++14(10-19) to maximum Life
+{ Prefix Modifier "Cerulean" (Tier: 6) — Mana }
++57(55-64) to maximum Mana
+{ Suffix Modifier "of the Troll" (Tier: 3) — Life }
+11.3(9.1-13) Life Regeneration per second
+{ Suffix Modifier "of the Furnace" (Tier: 4) — Elemental, Fire, Resistance }
++29(26-30)% to Fire Resistance
+
+Item Class: Quarterstaves
+Rarity: Rare
+Oblivion Chant
+Smooth Quarterstaff
+--------
+Physical Damage: 104-142 (augmented)
+Lightning Damage: 2-80 (lightning)
+Critical Hit Chance: 0.00% (augmented)
+Attacks per Second: 1.40
+--------
+Requires: Level 49, 68 Dex, 28 Int
+--------
+Item Level: 49
+--------
+{ Implicit Modifier }
+50% increased Broken Stance Magnitude
+--------
+{ Prefix Modifier "Sparking" (Tier: 6) — Damage, Elemental, Lightning, Attack }
+Adds 2(1-4) to 80(73-81) Lightning Damage
+{ Prefix Modifier "Wicked" (Tier: 6) — Damage, Physical, Attack }
+82(65-84)% increased Physical Damage
+{ Suffix Modifier "of Osmosis" (Tier: 7) — Mana }
+Gain 4(4-5) Mana per enemy killed
+{ Suffix Modifier "of Vanquishing" (Tier: 4) — Life }
+Gain 34(29-40) Life per enemy killed
+{ Suffix Modifier "of Havoc" (Tier: 5) — Attack, Critical }
+23(17-26)% increased Critical Hit Chance
+
+Item Class: Body Armours
+Rarity: Rare
+Sorrow Pelt
+Ironclad Vestments
+--------
+Armour: 227 (augmented)
+Energy Shield: 70 (augmented)
+--------
+Requires: Level 36, 31 Str, 31 (unmet) Int
+--------
+Item Level: 49
+--------
+{ Prefix Modifier "Thorny" (Tier: 7) — Damage, Physical }
+2(1-2) to 3(3-4) Physical Thorns damage
+{ Prefix Modifier "Crusader's" (Tier: 3) — Armour, Energy Shield }
++28(24-32) to Armour
++9(9-10) to maximum Energy Shield
+28(27-32)% increased Armour and Energy Shield
+{ Suffix Modifier "of the Antitoxin" (Tier: 5) — Chaos, Ailment }
+39(40-36)% reduced Poison Duration on you
+{ Suffix Modifier "of the Augur" (Tier: 5) — Attribute }
++20(17-20) to Intelligence
+
+Item Class: Bows
+Rarity: Rare
+Rage Reach
+Artillery Bow
+--------
+Physical Damage: 31-57
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.15
+--------
+Requires: Level 45, 80 Dex
+--------
+Item Level: 49
+--------
+{ Implicit Modifier }
+Bow Rain Skills fire 50% increased number of Projectiles
+--------
+{ Prefix Modifier "Focused" (Tier: 8) — Attack }
++80(61-84) to Accuracy Rating
+{ Suffix Modifier "of Triumph" (Tier: 6) — Life }
+Gain 16(10-18) Life per enemy killed
+{ Suffix Modifier "of the Arid" (Tier: 3) — Mana, Physical, Attack }
+Leeches 6.48(6-6.9)% of Physical Damage as Mana
+{ Suffix Modifier "of the Lynx" (Tier: 7) — Attribute }
++10(9-12) to Dexterity
+
+Item Class: Body Armours
+Rarity: Rare
+Beast Shelter
+Juggernaut Plate
+--------
+Armour: 355
+--------
+Requires: Level 45, 72 (unmet) Str
+--------
+Item Level: 51
+--------
+{ Prefix Modifier "Spiked" (Tier: 3) — Damage, Physical }
+50(40-60) to 82(61-92) Physical Thorns damage
+{ Suffix Modifier "of the Furnace" (Tier: 4) — Elemental, Fire, Resistance }
++26(26-30)% to Fire Resistance
+{ Suffix Modifier "of the Tempest" (Tier: 4) — Elemental, Lightning, Resistance }
++28(26-30)% to Lightning Resistance
+{ Suffix Modifier "of Quashing" (Tier: 4) — Elemental, Fire, Ailment }
+45(41-45)% reduced Ignite Duration on you
+
+Item Class: Boots
+Rarity: Rare
+Carrion Hoof
+Reefsteel Greaves
+--------
+Armour: 310 (augmented)
+--------
+Requires: Level 45, 60 (unmet) Str
+--------
+Item Level: 51
+--------
+{ Prefix Modifier "Armadillo's" (Tier: 4) }
+25(21-26)% increased Armour
++34(25-40) to Stun Threshold
+{ Prefix Modifier "Sanguine" (Tier: 7) — Life }
++32(30-39) to maximum Life
+{ Prefix Modifier "Lobstered" (Tier: 5) — Armour }
+53(43-55)% increased Armour
+{ Suffix Modifier "of the Starfish" (Tier: 5) — Life }
+5.2(4.1-6) Life Regeneration per second
+{ Suffix Modifier "of Steel Skin" (Tier: 7) }
++86(73-97) to Stun Threshold
+{ Suffix Modifier "of the Impedance" (Tier: 3) — Elemental, Lightning, Ailment }
+47(46-50)% reduced Shock duration on you
+
+Item Class: Belts
+Rarity: Rare
+Dread Harness
+Heavy Belt
+--------
+Requires: Level 50
+--------
+Item Level: 51
+--------
+{ Implicit Modifier }
+30(20-30)% increased Stun Threshold
+{ Implicit Modifier — Charm }
+Has 2(1-2) Charm Slots
+--------
+{ Prefix Modifier "Healthy" (Tier: 9) — Life }
++24(20-29) to maximum Life
+{ Suffix Modifier "of the Brute" (Tier: 9) — Attribute }
++7(5-8) to Strength
+{ Suffix Modifier "of the Salamander" (Tier: 7) — Elemental, Fire, Resistance }
++13(11-15)% to Fire Resistance
+{ Suffix Modifier "of Pouring" (Tier: 3) }
+27(23-28)% increased Flask Charges gained
+
+Item Class: One Hand Maces
+Rarity: Rare
+Blood Brand
+Morning Star
+--------
+Physical Damage: 34-51
+Fire Damage: 7-19 (fire)
+Critical Hit Chance: 8.25% (augmented)
+Attacks per Second: 1.35
+--------
+Requires: Level 45, 80 (unmet) Str
+--------
+Item Level: 51
+--------
+{ Implicit Modifier }
+15(15-20)% chance to Sunder Fully Broken Armour on hit
+--------
+{ Prefix Modifier "Smoking" (Tier: 8) — Damage, Elemental, Fire, Attack }
+Adds 7(7-11) to 19(13-19) Fire Damage
+{ Prefix Modifier "Infusing" (Tier: 5) — Damage, Elemental, Fire, Cold, Lightning }
+36(36-52)% increased Elemental Damage with Attacks
+{ Suffix Modifier "of the Arena" (Tier: 2) }
+Generate 1 Glory when you kill an enemy
+{ Suffix Modifier "of Disaster" (Tier: 4) — Attack, Critical }
+27(27-36)% increased Critical Hit Chance
+{ Suffix Modifier "of Consumption" (Tier: 4) — Mana }
+Gain 19(15-20) Mana per enemy killed
+
+Item Class: One Hand Maces
+Rarity: Rare
+Beast Crusher
+Warpick
+--------
+Physical Damage: 27-35 (augmented)
+Fire Damage: 18-26 (fire)
+Critical Hit Chance: 7.00%
+Attacks per Second: 1.40
+--------
+Requires: Level 26, 41 (unmet) Str
+--------
+Item Level: 51
+--------
+{ Implicit Modifier — Damage, Attack, Critical }
++8(5-10)% to Critical Damage Bonus
+--------
+{ Prefix Modifier "Heavy" (Tier: 8) — Damage, Physical, Attack }
+41(40-49)% increased Physical Damage
+{ Prefix Modifier "Burning" (Tier: 7) — Damage, Elemental, Fire, Attack }
+Adds 18(13-19) to 26(21-29) Fire Damage
+{ Suffix Modifier "of Shining" (Tier: 3) — Attack }
++19(10-20) to Accuracy Rating
+5% increased Light Radius
+{ Suffix Modifier "of the Boxer" (Tier: 4) }
+Causes 48(41-50)% increased Stun Buildup
+{ Suffix Modifier "of Dueling" (Tier: 4) — Attack }
++1 to Level of all Melee Skills
+
+Item Class: Traps
+Rarity: Rare
+Skull Kit
+Lead Trap
+--------
+Physical Damage: 54-79 (augmented)
+Fire Damage: 4-6 (fire)
+Critical Hit Chance: 11.00% (augmented)
+Attacks per Second: 1.79 (augmented)
+--------
+Requires: Level 48, 48 Dex, 48 (unmet) Int
+--------
+Item Level: 51
+--------
+{ Implicit Modifier }
+Trap Rearm time is 4 seconds
+Traps have 100% Surpassing Chance to Rearm
+--------
+Grants Skill: Shrapnel Trap
+--------
+{ Prefix Modifier "Honed" (Tier: 6) — Damage, Physical, Attack }
+Adds 14(10-16) to 18(18-28) Physical Damage
+{ Prefix Modifier "Heated" (Tier: 10) — Damage, Elemental, Fire, Attack }
+Adds 4(2-4) to 6(5-7) Fire Damage
+{ Suffix Modifier "of Acclaim" (Tier: 1) — Attack, Speed }
+19(17-19)% increased Attack Speed
+{ Suffix Modifier "of Menace" (Tier: 6) — Attack, Critical }
+10(10-16)% increased Critical Hit Chance
+
+Item Class: Helmets
+Rarity: Rare
+Pain Keep
+Jade Tiara
+--------
+Energy Shield: 114 (augmented)
+--------
+Requires: Level 50, 71 (unmet) Int
+--------
+Item Level: 51
+--------
+{ Prefix Modifier "Reliable" (Tier: 8) — Attack }
++40(33-60) to Accuracy Rating
+{ Prefix Modifier "Radiating" (Tier: 4) — Energy Shield }
++41(36-41) to maximum Energy Shield
+{ Prefix Modifier "Healthy" (Tier: 9) — Life }
++21(20-29) to maximum Life
+{ Suffix Modifier "of the Storm" (Tier: 6) — Elemental, Lightning, Resistance }
++19(16-20)% to Lightning Resistance
+
+Item Class: Talismans
+Rarity: Rare
+Sorrow Grip
+Voltfang Talisman
+--------
+Physical Damage: 21-122 (augmented)
+Lightning Damage: 7-42 (lightning)
+Critical Hit Chance: 8.00%
+Attacks per Second: 1.20
+--------
+Requires: Level 45, 52 (unmet) Str, 37 (unmet) Int
+--------
+Item Level: 51
+--------
+{ Implicit Modifier — Elemental, Lightning, Ailment }
+27(20-30)% increased Magnitude of Shock you inflict
+--------
+{ Prefix Modifier "Journeyman's" (Tier: 7) — Damage, Physical, Attack }
+23(20-24)% increased Physical Damage
++35(21-46) to Accuracy Rating
+{ Suffix Modifier "of Rejuvenation" (Tier: 4) — Life, Attack }
+Grants 2 Life per Enemy Hit
+{ Suffix Modifier "of Osmosis" (Tier: 7) — Mana }
+Gain 4(4-5) Mana per enemy killed
+{ Suffix Modifier "of Anger" (Tier: 5) — Damage, Attack, Critical }
++12(12-13)% to Critical Damage Bonus
